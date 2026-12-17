@@ -76,7 +76,7 @@ source .venv/bin/activate
 pip install -r requirements-dev.txt
 
 pytest -v                 # content and build tests (also validates all real content)
-node --test tests/js/     # app logic tests
+node --test tests/js/*.test.js  # app logic tests
 python build.py --serve   # build and serve on http://localhost:8000
 ```
 

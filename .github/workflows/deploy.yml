@@ -31,7 +31,7 @@ jobs:
       - name: Test the build and the content
         run: python -m pytest -q
       - name: Test the app logic
-        run: node --test tests/js/
+        run: node --test tests/js/*.test.js
       - name: Build the site
         run: python build.py
       - uses: actions/upload-pages-artifact@v4
