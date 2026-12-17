@@ -1,0 +1,155 @@
+- id: go-03-q01
+  enunciado: "Según el artículo 97 de la Constitución, el Gobierno ejerce:"
+  opciones:
+    - "La función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
+    - "La potestad legislativa del Estado y la función ejecutiva."
+    - "La función ejecutiva y el control de la potestad reglamentaria."
+    - "La potestad reglamentaria y la dirección de la Administración de Justicia."
+  correcta: 0
+  explicacion: "El art. 97 atribuye al Gobierno la función ejecutiva y la potestad reglamentaria. La potestad legislativa es de las Cortes Generales (art. 66.2) y el control de la potestad reglamentaria corresponde a los Tribunales (art. 106.1)."
+  fuente: "CE, art. 97"
+  cita: "Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
+  dificultad: 1
+
+- id: go-03-q02
+  enunciado: "Según el artículo 103.1 de la Constitución, la Administración Pública actúa de acuerdo con los principios de:"
+  opciones:
+    - "Eficacia, jerarquía, autonomía, descentralización y solidaridad."
+    - "Legalidad, jerarquía, centralización, desconcentración y cooperación."
+    - "Eficacia, jerarquía, descentralización, desconcentración y coordinación."
+    - "Eficiencia, jerarquía, descentralización, unidad de actuación y coordinación."
+  correcta: 2
+  explicacion: "Los cinco principios del art. 103.1 son eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho. La unidad de actuación es un principio del Ministerio Fiscal (art. 124.2)."
+  fuente: "CE, art. 103.1"
+  cita: "actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho."
+  dificultad: 1
+
+- id: go-03-q03
+  enunciado: "Según el artículo 107 de la Constitución, el supremo órgano consultivo del Gobierno es:"
+  opciones:
+    - "La Comisión General de Secretarios de Estado y Subsecretarios."
+    - "El Consejo de Estado."
+    - "El Consejo Económico y Social."
+    - "La Abogacía General del Estado."
+  correcta: 1
+  explicacion: "El art. 107 dice que el Consejo de Estado es el supremo órgano consultivo del Gobierno y remite a una ley orgánica su composición y competencia."
+  fuente: "CE, art. 107"
+  cita: "El Consejo de Estado es el supremo órgano consultivo del Gobierno."
+  dificultad: 1
+
+- id: go-03-q04
+  enunciado: "Según el artículo 104.1 de la Constitución, las Fuerzas y Cuerpos de seguridad actúan bajo la dependencia de:"
+  opciones:
+    - "El Rey."
+    - "Los Jueces, los Tribunales y el Ministerio Fiscal."
+    - "Las Cortes Generales."
+    - "El Gobierno."
+  correcta: 3
+  explicacion: "El art. 104.1 sitúa a las Fuerzas y Cuerpos de seguridad bajo la dependencia del Gobierno. Al Rey le corresponde el mando supremo de las Fuerzas Armadas (art. 62.h) y la policía judicial depende de Jueces, Tribunales y Ministerio Fiscal en sus funciones de averiguación del delito (art. 126)."
+  fuente: "CE, art. 104.1"
+  cita: "Las Fuerzas y Cuerpos de seguridad, bajo la dependencia del Gobierno, tendrán como misión proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana."
+  dificultad: 1
+
+- id: go-03-q05
+  enunciado: "Según el artículo 24.2 de la Ley del Gobierno, los reglamentos se ordenan según la siguiente jerarquía:"
+  opciones:
+    - "1.º Reales Decretos acordados en Consejo de Ministros; 2.º Reales Decretos del Presidente del Gobierno; 3.º Órdenes Ministeriales."
+    - "1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros; 2.º Disposiciones aprobadas por Orden Ministerial."
+    - "1.º Reales Decretos-leyes; 2.º Reales Decretos; 3.º Órdenes Ministeriales."
+    - "1.º Reales Decretos del Presidente del Gobierno; 2.º Acuerdos de las Comisiones Delegadas; 3.º Reales Decretos acordados en Consejo de Ministros."
+  correcta: 1
+  explicacion: "El art. 24.2 establece solo dos niveles: en primer lugar, los Reales Decretos (del Presidente o acordados en Consejo de Ministros), en el mismo rango; en segundo lugar, las Órdenes Ministeriales. Los Reales Decretos-leyes no son reglamentos, sino normas con rango de ley."
+  fuente: "LG, art. 24.2"
+  cita: "1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros. 2.º Disposiciones aprobadas por Orden Ministerial."
+  dificultad: 2
+
+- id: go-03-q06
+  enunciado: "Según el artículo 24.1.f) de la Ley del Gobierno, cuando una disposición o resolución de los Ministros afecte a varios Departamentos, revestirá la forma de:"
+  opciones:
+    - "Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados."
+    - "Real Decreto acordado en Consejo de Ministros."
+    - "Real Decreto del Presidente del Gobierno."
+    - "Orden conjunta firmada por todos los Ministros afectados, sin intervención del Ministro de la Presidencia."
+  correcta: 0
+  explicacion: "El art. 24.1.f) dispone que, cuando la disposición o resolución afecte a varios Departamentos, revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados."
+  fuente: "LG, art. 24.1.f)"
+  cita: "Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados."
+  dificultad: 2
+
+- id: go-03-q07
+  enunciado: "Según el artículo 106.2 de la Constitución, los particulares tendrán derecho a ser indemnizados por toda lesión que sufran en sus bienes y derechos, siempre que sea consecuencia del funcionamiento de los servicios públicos, salvo en los casos de:"
+  opciones:
+    - "Funcionamiento normal de los servicios públicos."
+    - "Caso fortuito."
+    - "Daños causados por autoridades o funcionarios de otra Administración."
+    - "Fuerza mayor."
+  correcta: 3
+  explicacion: "El art. 106.2 solo excluye los casos de fuerza mayor y no distingue entre funcionamiento normal o anormal: basta que la lesión sea consecuencia del funcionamiento de los servicios públicos."
+  fuente: "CE, art. 106.2"
+  cita: "tendrán derecho a ser indemnizados por toda lesión que sufran en cualquiera de sus bienes y derechos, salvo en los casos de fuerza mayor"
+  dificultad: 2
+
+- id: go-03-q08
+  enunciado: "Según el artículo 134.3 de la Constitución, el Gobierno deberá presentar ante el Congreso de los Diputados los Presupuestos Generales del Estado:"
+  opciones:
+    - "Al menos un mes antes de la expiración de los del año anterior."
+    - "Al menos dos meses antes de la expiración de los del año anterior."
+    - "Al menos tres meses antes de la expiración de los del año anterior."
+    - "Al menos seis meses antes de la expiración de los del año anterior."
+  correcta: 2
+  explicacion: "El plazo del art. 134.3 es de al menos tres meses. Si la Ley de Presupuestos no se aprueba antes del primer día del ejercicio, se prorrogan automáticamente los del ejercicio anterior (art. 134.4)."
+  fuente: "CE, art. 134.3"
+  cita: "El Gobierno deberá presentar ante el Congreso de los Diputados los Presupuestos Generales del Estado al menos tres meses antes de la expiración de los del año anterior."
+  dificultad: 2
+
+- id: go-03-q09
+  enunciado: "Según el artículo 29.2 de la Ley del Gobierno, todos los actos y omisiones del Gobierno están sometidos al control político de:"
+  opciones:
+    - "Las Cortes Generales."
+    - "El Congreso de los Diputados, exclusivamente."
+    - "El Tribunal Constitucional."
+    - "El Consejo de Estado."
+  correcta: 0
+  explicacion: "El art. 29.2 somete todos los actos y omisiones del Gobierno al control político de las Cortes Generales. El Tribunal Constitucional ejerce un control jurídico (art. 29.4) y el Consejo de Estado es un órgano consultivo."
+  fuente: "LG, art. 29.2"
+  cita: "Todos los actos y omisiones del Gobierno están sometidos al control político de las Cortes Generales."
+  dificultad: 2
+
+- id: go-03-q10
+  enunciado: "Según el artículo 86.2 de la Constitución, los Decretos-leyes deberán ser sometidos a debate y votación de totalidad:"
+  opciones:
+    - "Por las Cortes Generales, en el plazo de los treinta días siguientes a su publicación."
+    - "Por el Congreso y el Senado sucesivamente, en el plazo de dos meses."
+    - "Por el Congreso de los Diputados, en el plazo de los quince días siguientes a su promulgación."
+    - "Por el Congreso de los Diputados, en el plazo de los treinta días siguientes a su promulgación."
+  correcta: 3
+  explicacion: "El art. 86.2 exige que los Decretos-leyes se sometan al Congreso de los Diputados, convocado al efecto si no estuviere reunido, en los treinta días siguientes a su promulgación, para su convalidación o derogación. El Senado no interviene."
+  fuente: "CE, art. 86.2"
+  cita: "Los Decretos-leyes deberán ser inmediatamente sometidos a debate y votación de totalidad al Congreso de los Diputados, convocado al efecto si no estuviere reunido, en el plazo de los treinta días siguientes a su promulgación."
+  dificultad: 3
+
+- id: go-03-q11
+  enunciado: "Según el artículo 5.1.h) de la Ley del Gobierno, el Consejo de Ministros aprueba los reglamentos para el desarrollo y la ejecución de las leyes:"
+  opciones:
+    - "Previo informe del Consejo General del Poder Judicial."
+    - "Previo dictamen del Consejo de Estado."
+    - "Previa autorización de las Cortes Generales."
+    - "Previa aprobación de la Comisión General de Secretarios de Estado y Subsecretarios."
+  correcta: 1
+  explicacion: "El art. 5.1.h) atribuye al Consejo de Ministros aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado, así como las demás disposiciones reglamentarias que procedan."
+  fuente: "LG, art. 5.1.h)"
+  cita: "Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado"
+  dificultad: 3
+
+- id: go-03-q12
+  enunciado: "Según el artículo 105.b) de la Constitución, la ley regulará el acceso de los ciudadanos a los archivos y registros administrativos, salvo en lo que afecte a:"
+  opciones:
+    - "La seguridad y defensa del Estado, el secreto profesional y la intimidad de las personas."
+    - "El orden público, la averiguación de los delitos y el honor de las personas."
+    - "La seguridad y defensa del Estado, la averiguación de los delitos y la intimidad de las personas."
+    - "La seguridad del Estado, los intereses económicos y comerciales y la intimidad de las personas."
+  correcta: 2
+  explicacion: "El art. 105.b) fija tres límites: la seguridad y defensa del Estado, la averiguación de los delitos y la intimidad de las personas."
+  fuente: "CE, art. 105.b)"
+  cita: "salvo en lo que afecte a la seguridad y defensa del Estado, la averiguación de los delitos y la intimidad de las personas."
+  dificultad: 3

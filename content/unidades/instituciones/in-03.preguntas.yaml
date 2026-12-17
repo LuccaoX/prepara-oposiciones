@@ -1,0 +1,155 @@
+- id: in-03-q01
+  enunciado: "Según el artículo 167.1 de la Constitución, los proyectos de reforma constitucional deberán ser aprobados por:"
+  opciones:
+    - "Mayoría absoluta de cada una de las Cámaras."
+    - "Una mayoría de tres quintos de cada una de las Cámaras."
+    - "Una mayoría de dos tercios de cada una de las Cámaras."
+    - "Una mayoría de tres quintos de las Cortes Generales en sesión conjunta."
+  correcta: 1
+  explicacion: "El procedimiento ordinario del art. 167 exige tres quintos de cada Cámara. Los dos tercios son la mayoría del procedimiento agravado del art. 168."
+  fuente: "CE, art. 167.1"
+  cita: "Los proyectos de reforma constitucional deberán ser aprobados por una mayoría de tres quintos de cada una de las Cámaras."
+  dificultad: 1
+
+- id: in-03-q02
+  enunciado: "Según el artículo 169 de la Constitución, no podrá iniciarse la reforma constitucional:"
+  opciones:
+    - "Durante los períodos de sesiones extraordinarias de las Cortes."
+    - "Durante el año siguiente a la celebración de elecciones generales."
+    - "En tiempo de guerra, exclusivamente."
+    - "En tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116."
+  correcta: 3
+  explicacion: "El art. 169 prohíbe iniciar la reforma en tiempo de guerra o mientras esté vigente alguno de los estados del art. 116 (alarma, excepción y sitio)."
+  fuente: "CE, art. 169"
+  cita: "No podrá iniciarse la reforma constitucional en tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116."
+  dificultad: 1
+
+- id: in-03-q03
+  enunciado: "¿Cuál de los siguientes NO puede ejercer la iniciativa de reforma constitucional?"
+  opciones:
+    - "Los ciudadanos, mediante la presentación de 500.000 firmas acreditadas."
+    - "El Gobierno."
+    - "El Senado."
+    - "Las Asambleas de las Comunidades Autónomas."
+  correcta: 0
+  explicacion: "El art. 166 remite solo a los apartados 1 y 2 del art. 87 (Gobierno, Congreso, Senado y Asambleas de las Comunidades Autónomas). La iniciativa popular está en el art. 87.3, que no se aplica a la reforma constitucional."
+  fuente: "CE, art. 166"
+  cita: "La iniciativa de reforma constitucional se ejercerá en los términos previstos en los apartados 1 y 2 del artículo 87."
+  dificultad: 2
+
+- id: in-03-q04
+  enunciado: "En el procedimiento de reforma del artículo 168, una vez aprobada la reforma por las Cortes Generales:"
+  opciones:
+    - "Se someterá a referéndum solo si lo solicita una décima parte de los miembros de cualquiera de las Cámaras."
+    - "Se remitirá al Tribunal Constitucional para su control previo."
+    - "Será sometida a referéndum para su ratificación."
+    - "Se someterá directamente a la sanción del Rey."
+  correcta: 2
+  explicacion: "En el procedimiento agravado el referéndum es obligatorio (art. 168.3). El referéndum a petición de una décima parte de los miembros de una Cámara es el del procedimiento ordinario (art. 167.3)."
+  fuente: "CE, art. 168.3"
+  cita: "Aprobada la reforma por las Cortes Generales, será sometida a referéndum para su ratificación."
+  dificultad: 1
+
+- id: in-03-q05
+  enunciado: "La reforma parcial de la Constitución que afecte a uno de los siguientes Títulos exige el procedimiento del artículo 168. ¿A cuál?"
+  opciones:
+    - "Al Título II, De la Corona."
+    - "Al Título III, De las Cortes Generales."
+    - "Al Título VIII, De la Organización Territorial del Estado."
+    - "Al Título IX, Del Tribunal Constitucional."
+  correcta: 0
+  explicacion: "El art. 168 protege el Título preliminar, la Sección primera del Capítulo segundo del Título I y el Título II (De la Corona). Los demás Títulos se reforman por el art. 167."
+  fuente: "CE, art. 168.1"
+  cita: "una parcial que afecte al Título preliminar, al Capítulo segundo, Sección primera del Título I, o al Título II"
+  dificultad: 1
+
+- id: in-03-q06
+  enunciado: "Aprobada una reforma por el procedimiento del artículo 167, será sometida a referéndum para su ratificación cuando lo soliciten:"
+  opciones:
+    - "Una décima parte de los miembros de ambas Cámaras, dentro de los treinta días siguientes a su aprobación."
+    - "Una quinta parte de los miembros de cualquiera de las Cámaras, dentro de los quince días siguientes a su aprobación."
+    - "50 Diputados o 50 Senadores, dentro de los quince días siguientes a su aprobación."
+    - "Una décima parte de los miembros de cualquiera de las Cámaras, dentro de los quince días siguientes a su aprobación."
+  correcta: 3
+  explicacion: "El art. 167.3 exige la solicitud de una décima parte de los miembros de cualquiera de las Cámaras, dentro de los quince días siguientes a la aprobación."
+  fuente: "CE, art. 167.3"
+  cita: "cuando así lo soliciten, dentro de los quince días siguientes a su aprobación, una décima parte de los miembros de cualquiera de las Cámaras."
+  dificultad: 2
+
+- id: in-03-q07
+  enunciado: "Si en el procedimiento del artículo 167 no se logra la aprobación tras la Comisión paritaria, el Congreso puede aprobar la reforma por mayoría de dos tercios siempre que el texto haya obtenido en el Senado:"
+  opciones:
+    - "La mayoría de tres quintos."
+    - "El voto favorable de la mayoría absoluta."
+    - "La mayoría simple."
+    - "La mayoría de dos tercios."
+  correcta: 1
+  explicacion: "El art. 167.2 permite que el Congreso apruebe la reforma por dos tercios si el texto obtuvo el voto favorable de la mayoría absoluta del Senado."
+  fuente: "CE, art. 167.2"
+  cita: "siempre que el texto hubiere obtenido el voto favorable de la mayoría absoluta del Senado, el Congreso, por mayoría de dos tercios, podrá aprobar la reforma."
+  dificultad: 2
+
+- id: in-03-q08
+  enunciado: "Cuando se propone la revisión total de la Constitución, el artículo 168.1 exige:"
+  opciones:
+    - "La aprobación del principio por tres quintos de cada Cámara y la disolución del Congreso."
+    - "La aprobación del principio por dos tercios del Congreso y la convocatoria de un referéndum consultivo."
+    - "La aprobación del principio por mayoría de dos tercios de cada Cámara y la disolución inmediata de las Cortes."
+    - "La aprobación del texto por mayoría absoluta de cada Cámara y la disolución inmediata de las Cortes."
+  correcta: 2
+  explicacion: "El art. 168.1 exige aprobar el principio por dos tercios de cada Cámara y disolver de inmediato las Cortes. Las Cámaras elegidas deben ratificar la decisión y aprobar el nuevo texto por dos tercios."
+  fuente: "CE, art. 168.1"
+  cita: "se procederá a la aprobación del principio por mayoría de dos tercios de cada Cámara, y a la disolución inmediata de las Cortes."
+  dificultad: 2
+
+- id: in-03-q09
+  enunciado: "Según el Reglamento del Congreso, las proposiciones de reforma constitucional presentadas en esa Cámara deben ir suscritas por:"
+  opciones:
+    - "Dos grupos parlamentarios o una quinta parte de los miembros de la Cámara."
+    - "Un grupo parlamentario o quince Diputados."
+    - "Cincuenta Diputados que no pertenezcan a un mismo grupo parlamentario."
+    - "Una décima parte de los miembros de la Cámara."
+  correcta: 0
+  explicacion: "El art. 146.1 RC exige la firma de dos grupos parlamentarios o de una quinta parte de los miembros del Congreso. La exigencia de cincuenta firmantes de distintos grupos es la del Senado (art. 152 RS)."
+  fuente: "RC, art. 146.1"
+  cita: "si bien éstas deberán ir suscritas por dos grupos parlamentarios o por una quinta parte de los miembros de la Cámara."
+  dificultad: 2
+
+- id: in-03-q10
+  enunciado: "Según el Reglamento del Senado, pueden presentar proposiciones articuladas de reforma constitucional en esa Cámara:"
+  opciones:
+    - "Veinticinco Senadores."
+    - "Un Grupo parlamentario."
+    - "Una quinta parte de los Senadores."
+    - "Cincuenta Senadores que no pertenezcan a un mismo Grupo parlamentario."
+  correcta: 3
+  explicacion: "El art. 152 RS exige cincuenta Senadores que no pertenezcan a un mismo Grupo parlamentario."
+  fuente: "RS, art. 152"
+  cita: "Cincuenta Senadores que no pertenezcan a un mismo Grupo parlamentario podrán presentar proposiciones articuladas de reforma constitucional."
+  dificultad: 3
+
+- id: in-03-q11
+  enunciado: "En el procedimiento del artículo 168, las Cámaras elegidas tras la disolución deben ratificar la decisión y estudiar el nuevo texto constitucional, que deberá ser aprobado por:"
+  opciones:
+    - "Mayoría de tres quintos de ambas Cámaras."
+    - "Mayoría de dos tercios de ambas Cámaras."
+    - "Mayoría absoluta del Congreso y mayoría simple del Senado."
+    - "Mayoría de dos tercios del Congreso, sin intervención del Senado."
+  correcta: 1
+  explicacion: "El art. 168.2 exige que el nuevo texto se apruebe por mayoría de dos tercios de ambas Cámaras; después, el referéndum es obligatorio."
+  fuente: "CE, art. 168.2"
+  cita: "Las Cámaras elegidas deberán ratificar la decisión y proceder al estudio del nuevo texto constitucional, que deberá ser aprobado por mayoría de dos tercios de ambas Cámaras."
+  dificultad: 3
+
+- id: in-03-q12
+  enunciado: "Una reforma que solo modificara el artículo 30 de la Constitución (deber de defender a España y objeción de conciencia) se tramitaría:"
+  opciones:
+    - "Por el procedimiento del artículo 168, porque afecta al Título I."
+    - "Por el procedimiento del artículo 168, porque el artículo 30 es susceptible de amparo."
+    - "Por el procedimiento del artículo 167, porque el artículo 30 está en la Sección segunda del Capítulo segundo del Título I."
+    - "Mediante ley orgánica, porque afecta a un derecho fundamental."
+  correcta: 2
+  explicacion: "El art. 168 solo protege del Título I la Sección primera del Capítulo segundo (arts. 15-29). El art. 30 está en la Sección segunda, así que su reforma sigue el art. 167, aunque la objeción de conciencia tenga protección de amparo."
+  fuente: "CE, arts. 167 y 168.1"
+  cita: "al Capítulo segundo, Sección primera del Título I"
+  dificultad: 3

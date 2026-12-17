@@ -1,0 +1,153 @@
+- id: of-05-q01
+  enunciado: "Según el Real Decreto 1708/2011, los archivos del Sistema de Archivos de la Administración General del Estado se clasifican, atendiendo al ciclo vital de los documentos, en:"
+  opciones:
+    - "Archivos de oficina o de gestión, generales o centrales, intermedio e históricos."
+    - "Archivos activos, semiactivos e inactivos, según la fase de los documentos."
+    - "Archivos públicos, privados y mixtos, según la titularidad de sus fondos."
+    - "Archivos de gestión, administrativos y de conservación permanente."
+  correcta: 0
+  explicacion: "El art. 8 enumera cuatro clases: de oficina o de gestión; generales o centrales de los Ministerios y organismos; intermedio; e históricos. Actividad, semiactividad e inactividad son fases que distinguen los calendarios de conservación (art. 15.3), no clases de archivo."
+  fuente: "RD 1708/2011, art. 8"
+  cita: "atendiendo al ciclo vital de los documentos, se clasifican en"
+  dificultad: 1
+
+- id: of-05-q02
+  enunciado: "Según el Real Decreto 1708/2011, el archivo existente en todos los órganos y unidades administrativas para la custodia de los documentos en fase de tramitación o sometidos a continua utilización y consulta administrativa es el:"
+  opciones:
+    - "Archivo central."
+    - "Archivo de oficina o de gestión."
+    - "Archivo intermedio."
+    - "Archivo histórico."
+  correcta: 1
+  explicacion: "Es la definición del archivo de oficina o de gestión (art. 9). Concluida la tramitación o la etapa de consulta, sus documentos se transfieren al archivo central del Departamento."
+  fuente: "RD 1708/2011, art. 9"
+  cita: "Son aquellos archivos existentes en todos los órganos y unidades administrativas para la custodia de los documentos en fase de tramitación o sometidos a continua utilización y consulta administrativa."
+  dificultad: 1
+
+- id: of-05-q03
+  enunciado: "Según el Real Decreto 1708/2011, el archivo intermedio de la Administración General del Estado es:"
+  opciones:
+    - "El Archivo Histórico Nacional."
+    - "El archivo central de cada Ministerio."
+    - "El Archivo General de la Administración."
+    - "El Archivo General de Simancas."
+  correcta: 2
+  explicacion: "El art. 11 dice que el Archivo General de la Administración es el archivo intermedio de la AGE. El Archivo Histórico Nacional ejerce las funciones de archivo histórico (art. 12.2)."
+  fuente: "RD 1708/2011, art. 11"
+  cita: "El Archivo General de la Administración, es el archivo intermedio de la Administración General del Estado"
+  dificultad: 1
+
+- id: of-05-q04
+  enunciado: "En la ordenación de documentos, colocar los expedientes de una serie según su fecha (año, mes y día) es aplicar el criterio:"
+  opciones:
+    - "Cronológico."
+    - "Alfabético."
+    - "Numérico."
+    - "Geográfico."
+  correcta: 0
+  explicacion: "El criterio cronológico ordena por fechas, normalmente de año a mes y día. El alfabético ordena por nombres de personas, lugares o materias; el numérico, por el número asignado; y el geográfico, por lugares."
+  fuente: "Doctrina archivística: criterios de ordenación"
+  dificultad: 1
+
+- id: of-05-q05
+  enunciado: "Según el Real Decreto 1708/2011, ejerce las funciones de archivo histórico de la Administración General del Estado:"
+  opciones:
+    - "El Archivo Histórico Nacional."
+    - "El Archivo General de la Administración."
+    - "Cada archivo central ministerial."
+    - "La Comisión Superior Calificadora de Documentos Administrativos."
+  correcta: 0
+  explicacion: "El art. 12.2 atribuye esa función al Archivo Histórico Nacional, que conserva los documentos con valor histórico que le transfiere el Archivo General de la Administración (archivo intermedio)."
+  fuente: "RD 1708/2011, art. 12.2"
+  cita: "El Archivo Histórico Nacional ejerce las funciones de archivo histórico de la Administración General del Estado."
+  dificultad: 2
+
+- id: of-05-q06
+  enunciado: "Según el artículo 17 de la Ley 39/2015, cada Administración deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a:"
+  opciones:
+    - "Procedimientos en tramitación."
+    - "Procedimientos iniciados a solicitud del interesado."
+    - "Procedimientos sancionadores y de responsabilidad patrimonial."
+    - "Procedimientos finalizados."
+  correcta: 3
+  explicacion: "El art. 17.1 se refiere a los documentos electrónicos de procedimientos finalizados. Los documentos de procedimientos en tramitación forman parte del expediente electrónico en curso."
+  fuente: "Ley 39/2015, art. 17.1"
+  cita: "Cada Administración deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados"
+  dificultad: 2
+
+- id: of-05-q07
+  enunciado: "Entre las funciones que el Real Decreto 1708/2011 atribuye a los archivos de oficina o de gestión figura:"
+  opciones:
+    - "Elaborar el cuadro de clasificación del Ministerio."
+    - "Conservar los documentos transferidos desde los archivos centrales."
+    - "Eliminar los documentos de apoyo informativo antes de la transferencia al Archivo central."
+    - "Impulsar programas de difusión y gestión cultural del patrimonio documental."
+  correcta: 2
+  explicacion: "Es la función 5.ª del art. 9. Elaborar el cuadro de clasificación corresponde al archivo central (art. 10); conservar lo transferido por los archivos centrales, al archivo intermedio (art. 11); y la difusión cultural del patrimonio, al Archivo Histórico Nacional (art. 12)."
+  fuente: "RD 1708/2011, art. 9"
+  cita: "Eliminar los documentos de apoyo informativo antes de la transferencia al Archivo central."
+  dificultad: 2
+
+- id: of-05-q08
+  enunciado: "Según el Real Decreto 1708/2011, el instrumento de trabajo fruto del proceso de valoración documental en el que se recoge el plazo de permanencia de los documentos de archivo en cada una de las fases del ciclo vital se denomina:"
+  opciones:
+    - "Cuadro de clasificación."
+    - "Calendario de conservación."
+    - "Relación de entrega."
+    - "Índice electrónico."
+  correcta: 1
+  explicacion: "Es la definición de calendario de conservación (art. 2.2.f). El cuadro de clasificación lo elabora el archivo central para agrupar las series; la relación de entrega acompaña a las transferencias."
+  fuente: "RD 1708/2011, art. 2.2.f)"
+  cita: "Calendario de conservación: Es el instrumento de trabajo fruto del proceso de valoración documental"
+  dificultad: 2
+
+- id: of-05-q09
+  enunciado: "Ordenar los expedientes de personal de una unidad por el primer apellido, el segundo apellido y el nombre de cada persona es aplicar un criterio:"
+  opciones:
+    - "Alfabético toponímico."
+    - "Numérico correlativo."
+    - "Cronológico."
+    - "Alfabético onomástico."
+  correcta: 3
+  explicacion: "El criterio alfabético onomástico ordena por nombres de personas (apellidos y nombre). El toponímico ordena por nombres de lugares."
+  fuente: "Doctrina archivística: criterios de ordenación"
+  dificultad: 2
+
+- id: of-05-q10
+  enunciado: "Según el Real Decreto 1708/2011, la realización de las transferencias preceptivas y periódicas de documentos al archivo intermedio, acompañadas de su correspondiente relación de entrega, corresponde a:"
+  opciones:
+    - "Los archivos de oficina o de gestión."
+    - "El Archivo Central."
+    - "El Archivo Histórico Nacional."
+    - "La Comisión de Archivos de la Administración General del Estado."
+  correcta: 1
+  explicacion: "Es la función 6.ª del Archivo Central (art. 10.1). Los archivos de gestión transfieren al archivo central, y el archivo intermedio transfiere al archivo histórico."
+  fuente: "RD 1708/2011, art. 10.1"
+  cita: "Realizar las transferencias preceptivas y periódicas de documentos al archivo intermedio, acompañadas de su correspondiente relación de entrega."
+  dificultad: 3
+
+- id: of-05-q11
+  enunciado: "Según el artículo 46.1 de la Ley 40/2015, todos los documentos utilizados en las actuaciones administrativas:"
+  opciones:
+    - "Se conservarán en papel y, además, en soporte electrónico."
+    - "Se almacenarán por medios electrónicos solo si el interesado lo solicita."
+    - "Se almacenarán por medios electrónicos, salvo cuando no sea posible."
+    - "Se conservarán en su formato original, sin posibilidad de trasladarlos a otros formatos."
+  correcta: 2
+  explicacion: "El art. 46.1 establece el almacenamiento electrónico como regla, salvo imposibilidad. El art. 46.2 permite expresamente trasladar los datos a otros formatos y soportes que garanticen el acceso."
+  fuente: "Ley 40/2015, art. 46.1"
+  cita: "Todos los documentos utilizados en las actuaciones administrativas se almacenarán por medios electrónicos, salvo cuando no sea posible."
+  dificultad: 3
+
+- id: of-05-q12
+  enunciado: "Según el Real Decreto 1708/2011, en el ámbito de los servicios periféricos del Estado desempeñan idénticas funciones a las de los archivos intermedio e histórico:"
+  opciones:
+    - "Los archivos centrales de cada Ministerio."
+    - "Los archivos de oficina de las Subdelegaciones del Gobierno."
+    - "El Archivo General de la Administración."
+    - "Los Archivos Históricos Provinciales."
+  correcta: 3
+  explicacion: "El art. 12 dice que en los servicios periféricos del Estado desempeñan esas funciones los Archivos Históricos Provinciales o los que en el futuro se puedan crear en las Delegaciones del Gobierno."
+  fuente: "RD 1708/2011, art. 12"
+  cita: "desempeñan idénticas funciones a las de los archivos intermedio e histórico los Archivos Históricos Provinciales"
+  dificultad: 3

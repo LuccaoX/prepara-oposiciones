@@ -1,0 +1,154 @@
+- id: of-07-q01
+  enunciado: "¿Cuál es la dirección en internet del Punto de Acceso General de la Administración General del Estado?"
+  opciones:
+    - "administracion.gob.es"
+    - "ciudadano.gob.es"
+    - "tramites.es"
+    - "boe.es"
+  correcta: 0
+  explicacion: "El Punto de Acceso General de la AGE está en administracion.gob.es, desde donde se accede a su sede electrónica. boe.es es la web del Boletín Oficial del Estado."
+  fuente: "Dato práctico: Punto de Acceso General de la AGE"
+  dificultad: 1
+
+- id: of-07-q02
+  enunciado: "¿Cuál de los siguientes figura entre los canales de asistencia para el acceso a los servicios electrónicos que enumera el artículo 4 del Reglamento aprobado por el Real Decreto 203/2021?"
+  opciones:
+    - "La prensa escrita."
+    - "Las redes sociales."
+    - "El burofax."
+    - "Los tablones de anuncios municipales."
+  correcta: 1
+  explicacion: "El art. 4 enumera el canal presencial, los portales de internet y sedes electrónicas, las redes sociales, el teléfono, el correo electrónico y cualquier otro que se establezca conforme al art. 12 LPAC."
+  fuente: "RD 203/2021, art. 4.c)"
+  cita: "c) Redes sociales."
+  dificultad: 1
+
+- id: of-07-q03
+  enunciado: "Según la Ley 14/2013, de apoyo a los emprendedores y su internacionalización, los centros de ventanilla única empresarial:"
+  opciones:
+    - "Se suprimen y sus funciones pasan a las Cámaras de Comercio."
+    - "Se integran en las oficinas de asistencia en materia de registros."
+    - "Se integrarán en los Puntos de Atención al Emprendedor."
+    - "Pasan a formar parte del Punto de Acceso General de la Administración General del Estado."
+  correcta: 2
+  explicacion: "La disposición adicional segunda de la Ley 14/2013 integra en los Puntos de Atención al Emprendedor los centros de ventanilla única empresarial y la Ventanilla Única de la Directiva de Servicios (eugo.es). La forma de integración se establece reglamentariamente."
+  fuente: "Ley 14/2013, disposición adicional segunda"
+  cita: "los centros de ventanilla única empresarial y la Ventanilla Única de la Directiva de Servicios eugo.es (VUDS) del Ministerio de Hacienda y Administraciones Públicas se integrarán en los Puntos de Atención al Emprendedor"
+  dificultad: 1
+
+- id: of-07-q04
+  enunciado: "Según el Real Decreto 1112/2018, los sitios web y aplicaciones móviles del sector público deberán ser accesibles de modo que sus contenidos sean:"
+  opciones:
+    - "Gratuitos, seguros, rápidos y multilingües."
+    - "Visibles, audibles, legibles y táctiles."
+    - "Neutrales, interoperables, seguros y abiertos."
+    - "Perceptibles, operables, comprensibles y robustos."
+  correcta: 3
+  explicacion: "El art. 5.1 exige que los contenidos sean perceptibles, operables, comprensibles y robustos, en particular para las personas mayores y las personas con discapacidad. El art. 4 define cada uno de estos principios."
+  fuente: "RD 1112/2018, art. 5.1"
+  cita: "de modo que sus contenidos sean perceptibles, operables, comprensibles y robustos"
+  dificultad: 1
+
+- id: of-07-q05
+  enunciado: "Según el artículo 43 de la Ley 39/2015, cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada cuando, sin que se acceda a su contenido, hayan transcurrido:"
+  opciones:
+    - "Diez días hábiles desde la puesta a disposición de la notificación."
+    - "Diez días naturales desde la puesta a disposición de la notificación."
+    - "Quince días naturales desde el envío del aviso."
+    - "Cinco días hábiles desde el envío del aviso."
+  correcta: 1
+  explicacion: "El art. 43.2 fija diez días naturales desde la puesta a disposición. Es un error frecuente pensar que son hábiles."
+  fuente: "Ley 39/2015, art. 43.2"
+  cita: "se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido"
+  dificultad: 2
+
+- id: of-07-q06
+  enunciado: "Según el artículo 40 del Reglamento aprobado por el Real Decreto 203/2021, las Oficinas de asistencia en materia de registros de la Administración General del Estado digitalizan y anotan en el registro las solicitudes, escritos y comunicaciones en papel que se presenten en ellas y que se dirijan a:"
+  opciones:
+    - "Cualquier órgano, organismo público o entidad de derecho público de cualquier Administración Pública."
+    - "Únicamente órganos y organismos de la Administración General del Estado."
+    - "Únicamente órganos del Ministerio del que dependa la oficina de asistencia."
+    - "Únicamente órganos de la Comunidad Autónoma en cuyo territorio radique la oficina."
+  correcta: 0
+  explicacion: "El art. 40.3.a) se refiere a escritos dirigidos a cualquier órgano, organismo o entidad de cualquier Administración Pública. Por eso estas oficinas funcionan como oficinas integradas o de ventanilla única en materia de registro."
+  fuente: "RD 203/2021, art. 40.3.a)"
+  cita: "se dirijan a cualquier órgano, organismo público o entidad de derecho público de cualquier Administración Pública"
+  dificultad: 2
+
+- id: of-07-q07
+  enunciado: "Según la Ley 14/2013, los Puntos de Atención al Emprendedor utilizan el sistema de tramitación telemática denominado:"
+  opciones:
+    - "SIR (Sistema de Interconexión de Registros)."
+    - "DEHú (Dirección Electrónica Habilitada única)."
+    - "CIRCE (Centro de Información y Red de Creación de Empresas)."
+    - "Cl@ve (plataforma de identificación con claves concertadas)."
+  correcta: 2
+  explicacion: "El art. 13.3 dice que los PAE utilizarán el sistema CIRCE y que en ellos se iniciará la tramitación del Documento Único Electrónico (DUE). El SIR interconecta registros y la DEHú es el sistema de notificaciones electrónicas."
+  fuente: "Ley 14/2013, art. 13.3"
+  cita: "Los Puntos de Atención al Emprendedor utilizarán el sistema de tramitación telemática del Centro de Información y Red de Creación de Empresas (CIRCE)"
+  dificultad: 2
+
+- id: of-07-q08
+  enunciado: "Según el Real Decreto 1112/2018, en el caso de los sitios web, la declaración de accesibilidad estará disponible desde todas las páginas del sitio mediante un enlace denominado:"
+  opciones:
+    - "«Aviso legal»."
+    - "«Contacto»."
+    - "«Mapa web»."
+    - "«Accesibilidad»."
+  correcta: 3
+  explicacion: "El art. 15.1 exige un enlace denominado «Accesibilidad» o su equivalente en el idioma en que esté la página, y que la declaración se actualice como mínimo una vez al año."
+  fuente: "RD 1112/2018, art. 15.1"
+  cita: "estando disponible su acceso desde todas las páginas del sitio web con un enlace denominado «Accesibilidad»"
+  dificultad: 2
+
+- id: of-07-q09
+  enunciado: "Entre los servicios que, como mínimo, deben ofrecer las sedes electrónicas según el artículo 11.2 del Reglamento aprobado por el Real Decreto 203/2021, se encuentra:"
+  opciones:
+    - "Un servicio para comprobar la autenticidad e integridad de los documentos con código seguro de verificación."
+    - "Un servicio de asesoramiento jurídico personalizado sobre los procedimientos de la sede."
+    - "Un servicio de cita previa con el titular del órgano responsable de la sede."
+    - "Un chat atendido por personal durante las veinticuatro horas de todos los días."
+  correcta: 0
+  explicacion: "El art. 11.2.f) incluye ese servicio de comprobación. Otros servicios mínimos son el enlace para sugerencias y quejas, la verificación de certificados y sellos y el directorio de oficinas de asistencia en materia de registros."
+  fuente: "RD 203/2021, art. 11.2.f)"
+  cita: "Un servicio de comprobación de la autenticidad e integridad de los documentos emitidos por los órganos"
+  dificultad: 2
+
+- id: of-07-q10
+  enunciado: "Según el Real Decreto 1112/2018, recibida una reclamación en materia de accesibilidad de un sitio web, la Unidad responsable de atenderla deberá responder en el plazo máximo de:"
+  opciones:
+    - "Veinte días hábiles."
+    - "Un mes."
+    - "Dos meses."
+    - "Tres meses."
+  correcta: 2
+  explicacion: "El art. 13.4 fija dos meses para responder a la reclamación. Los veinte días hábiles son el plazo para responder a las solicitudes de información accesible y a las quejas previas (art. 12.3)."
+  fuente: "RD 1112/2018, art. 13.4"
+  cita: "deberá responder a la persona interesada en el plazo máximo de dos meses"
+  dificultad: 3
+
+- id: of-07-q11
+  enunciado: "Según la Ley 14/2013, los Puntos de Asesoramiento e Inicio de Tramitación (PAIT):"
+  opciones:
+    - "Quedan suprimidos y sus funciones pasan a las notarías."
+    - "Pasan a denominarse Puntos de Atención al Emprendedor (PAE)."
+    - "Se integran en las oficinas de asistencia en materia de registros."
+    - "Pasan a denominarse Ventanillas Únicas Empresariales."
+  correcta: 1
+  explicacion: "La disposición adicional segunda.1 dice que los PAIT pasarán a denominarse PAE. Son los centros de ventanilla única empresarial los que se integran en los PAE, y no al revés."
+  fuente: "Ley 14/2013, disposición adicional segunda.1"
+  cita: "Los Puntos de Asesoramiento e Inicio de Tramitación (PAIT) pasarán a denominarse Puntos de Atención al Emprendedor (PAE)."
+  dificultad: 3
+
+- id: of-07-q12
+  enunciado: "Según el artículo 43.1 de la Ley 39/2015, las notificaciones por medios electrónicos se practicarán:"
+  opciones:
+    - "Exclusivamente por correo electrónico, a la dirección facilitada por el interesado al iniciar el procedimiento."
+    - "Mediante mensaje de texto al teléfono móvil que el interesado haya comunicado a la Administración."
+    - "Exclusivamente a través de la Carpeta Ciudadana del sector público estatal."
+    - "Mediante comparecencia en la sede electrónica, a través de la dirección electrónica habilitada única o mediante ambos sistemas."
+  correcta: 3
+  explicacion: "El art. 43.1 prevé comparecencia en sede, Dirección Electrónica Habilitada única o ambos sistemas. La comparecencia en sede es el acceso del interesado o su representante, debidamente identificado, al contenido de la notificación."
+  fuente: "Ley 39/2015, art. 43.1"
+  cita: "Las notificaciones por medios electrónicos se practicarán mediante comparecencia en la sede electrónica de la Administración u Organismo actuante, a través de la dirección electrónica habilitada única o mediante ambos sistemas, según disponga cada Administración u Organismo."
+  dificultad: 3

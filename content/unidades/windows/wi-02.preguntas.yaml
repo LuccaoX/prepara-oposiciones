@@ -1,0 +1,143 @@
+- id: wi-02-q01
+  enunciado: "¿Qué combinación de teclas abre el Explorador de archivos?"
+  opciones:
+    - "Win+D"
+    - "Win+I"
+    - "Win+E"
+    - "Win+L"
+  correcta: 2
+  explicacion: "Win+E abre el Explorador de archivos. Win+D muestra el escritorio, Win+I abre Configuración y Win+L bloquea el equipo."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: wi-02-q02
+  enunciado: "Se selecciona un archivo guardado en el disco interno C: y se pulsa la tecla Supr. ¿Qué ocurre con el archivo?"
+  opciones:
+    - "Se envía a la Papelera de reciclaje."
+    - "Se elimina definitivamente."
+    - "Se mueve a la carpeta Descargas."
+    - "Se comprime en un archivo ZIP."
+  correcta: 0
+  explicacion: "Supr envía el elemento a la Papelera de reciclaje, desde donde puede restaurarse. Para eliminarlo definitivamente sin pasar por la Papelera se usa Mayús+Supr."
+  fuente: "Windows 11: eliminar archivos"
+  dificultad: 1
+
+- id: wi-02-q03
+  enunciado: "¿Qué tecla permite cambiar el nombre del archivo o carpeta seleccionado en el Explorador?"
+  opciones:
+    - "F5"
+    - "F2"
+    - "F3"
+    - "F1"
+  correcta: 1
+  explicacion: "F2 cambia el nombre del elemento seleccionado. F5 actualiza la ventana, F3 lleva al cuadro de búsqueda y F1 abre la ayuda."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: wi-02-q04
+  enunciado: "¿Qué muestra principalmente «Este equipo» en el Explorador de archivos?"
+  opciones:
+    - "Los archivos abiertos recientemente."
+    - "Las carpetas ancladas por el usuario."
+    - "Los equipos conectados a la red local."
+    - "Las unidades y dispositivos de almacenamiento del equipo, con su espacio libre."
+  correcta: 3
+  explicacion: "Este equipo muestra las unidades (disco local C:, memorias USB, unidades de DVD, unidades de red conectadas) y su espacio libre. Las carpetas ancladas están en Acceso rápido, los equipos de la red en Red y los archivos recientes en Inicio."
+  fuente: "Windows 11: Explorador de archivos, Este equipo"
+  dificultad: 1
+
+- id: wi-02-q05
+  enunciado: "¿Qué combinación de teclas elimina el archivo seleccionado de forma permanente, sin enviarlo a la Papelera de reciclaje?"
+  opciones:
+    - "Ctrl+Supr"
+    - "Alt+Supr"
+    - "Mayús+Supr"
+    - "Ctrl+Alt+Supr"
+  correcta: 2
+  explicacion: "Mayús+Supr elimina permanentemente el elemento, tras pedir confirmación. Ctrl+Alt+Supr abre la pantalla de opciones de seguridad (bloquear, cambiar de usuario, cerrar sesión, Administrador de tareas)."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 2
+
+- id: wi-02-q06
+  enunciado: "¿Cuál de estos nombres NO es válido para un archivo en Windows?"
+  opciones:
+    - "Informe-abril.docx"
+    - "Informe_abril (2).docx"
+    - "Informe abril v2.docx"
+    - "Informe: abril.docx"
+  correcta: 3
+  explicacion: "Los nombres de archivo no pueden contener \\ / : * ? \" < > |. Los dos puntos hacen inválido «Informe: abril.docx». Los guiones, guiones bajos, espacios y paréntesis sí se admiten."
+  fuente: "Windows 11: nombres de archivo"
+  dificultad: 2
+
+- id: wi-02-q07
+  enunciado: "Se restaura un archivo desde la Papelera de reciclaje. ¿Dónde queda?"
+  opciones:
+    - "En el escritorio."
+    - "En la carpeta Documentos."
+    - "En la carpeta en la que estaba antes de eliminarlo."
+    - "En la carpeta Descargas."
+  correcta: 2
+  explicacion: "Restaurar devuelve el elemento a su ubicación original, la carpeta desde la que se eliminó."
+  fuente: "Windows 11: Papelera de reciclaje"
+  dificultad: 2
+
+- id: wi-02-q08
+  enunciado: "Para que una carpeta aparezca siempre en Acceso rápido, ¿qué opción del menú contextual se utiliza?"
+  opciones:
+    - "Anclar a Acceso rápido."
+    - "Anclar a Inicio."
+    - "Crear acceso directo."
+    - "Propiedades."
+  correcta: 0
+  explicacion: "Anclar a Acceso rápido fija la carpeta en esa sección del Explorador; se quita con Desanclar de Acceso rápido. Anclar a Inicio la fija en el menú Inicio, no en el Explorador."
+  fuente: "Windows 11: Explorador de archivos, Acceso rápido"
+  dificultad: 2
+
+- id: wi-02-q09
+  enunciado: "Al arrastrar con el ratón un archivo a otra unidad, Windows lo copia. ¿Qué tecla hay que mantener pulsada mientras se arrastra para moverlo en lugar de copiarlo?"
+  opciones:
+    - "Ctrl"
+    - "Alt"
+    - "Tab"
+    - "Mayús"
+  correcta: 3
+  explicacion: "Mayús+arrastrar mueve el archivo. Ctrl+arrastrar lo copia y Alt+arrastrar crea un acceso directo. Sin teclas, dentro de la misma unidad se mueve y a otra unidad se copia."
+  fuente: "Windows 11: copiar y mover archivos"
+  dificultad: 3
+
+- id: wi-02-q10
+  enunciado: "Se borra con la tecla Supr un archivo guardado en una memoria USB. ¿Qué ocurre?"
+  opciones:
+    - "Se elimina definitivamente: los archivos de una memoria USB no pasan por la Papelera de reciclaje."
+    - "Se envía a la Papelera de reciclaje del equipo."
+    - "Se mueve a la carpeta Descargas del equipo."
+    - "Queda oculto en la memoria USB hasta que se vacíe la Papelera."
+  correcta: 0
+  explicacion: "Los archivos eliminados de memorias USB y de unidades de red no van a la Papelera de reciclaje: se borran definitivamente, por lo que Windows pide confirmación."
+  fuente: "Windows 11: Papelera de reciclaje"
+  dificultad: 3
+
+- id: wi-02-q11
+  enunciado: "¿Qué se escribe en el cuadro de búsqueda del Explorador para encontrar todos los archivos PDF de la carpeta actual y de sus subcarpetas?"
+  opciones:
+    - "%.pdf"
+    - "*.pdf"
+    - "#.pdf"
+    - "$.pdf"
+  correcta: 1
+  explicacion: "El asterisco sustituye a cualquier grupo de caracteres, así que *.pdf encuentra todos los archivos con esa extensión. La búsqueda del Explorador incluye la carpeta actual y todas sus subcarpetas."
+  fuente: "Windows 11: búsqueda en el Explorador de archivos"
+  dificultad: 3
+
+- id: wi-02-q12
+  enunciado: "El Explorador de archivos no muestra la extensión de los archivos (.docx, .pdf...). ¿Dónde se activa?"
+  opciones:
+    - "En Ordenar > Tipo."
+    - "En Ver > Mostrar > Extensiones de nombre de archivo."
+    - "En las Propiedades del archivo, marcando el atributo Solo lectura."
+    - "En Configuración > Personalización > Temas."
+  correcta: 1
+  explicacion: "Por defecto el Explorador oculta las extensiones de los tipos de archivo conocidos; se muestran activando Ver > Mostrar > Extensiones de nombre de archivo. Ordenar por tipo solo cambia el orden de la lista."
+  fuente: "Windows 11: Explorador de archivos, vistas"
+  dificultad: 3

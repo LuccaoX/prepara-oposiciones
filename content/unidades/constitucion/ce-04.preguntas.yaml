@@ -1,0 +1,155 @@
+- id: ce-04-q01
+  enunciado: "Según el artículo 30.1, defender a España es para los españoles:"
+  opciones:
+    - "Solo un deber."
+    - "Solo un derecho."
+    - "Un derecho y un deber."
+    - "Un deber exclusivo de los miembros de las Fuerzas Armadas."
+  correcta: 2
+  explicacion: "El art. 30.1 dice que los españoles tienen el derecho y el deber de defender a España."
+  fuente: "CE, art. 30.1"
+  cita: "Los españoles tienen el derecho y el deber de defender a España."
+  dificultad: 1
+
+- id: ce-04-q02
+  enunciado: "Según el artículo 31.1, el sistema tributario justo se inspirará en los principios de:"
+  opciones:
+    - "Igualdad y progresividad."
+    - "Eficiencia y economía."
+    - "Igualdad y proporcionalidad."
+    - "Legalidad y seguridad jurídica."
+  correcta: 0
+  explicacion: "El art. 31.1 habla de un sistema tributario justo inspirado en los principios de igualdad y progresividad, que en ningún caso tendrá alcance confiscatorio. Eficiencia y economía son los criterios del gasto público (art. 31.2)."
+  fuente: "CE, art. 31.1"
+  cita: "mediante un sistema tributario justo inspirado en los principios de igualdad y progresividad"
+  dificultad: 1
+
+- id: ce-04-q03
+  enunciado: "Según el artículo 47, todos los españoles tienen derecho a disfrutar de una vivienda:"
+  opciones:
+    - "Digna y asequible."
+    - "Adecuada y accesible."
+    - "Digna y suficiente."
+    - "Digna y adecuada."
+  correcta: 3
+  explicacion: "La expresión literal del art. 47 es «vivienda digna y adecuada»."
+  fuente: "CE, art. 47"
+  cita: "Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada."
+  dificultad: 1
+
+- id: ce-04-q04
+  enunciado: "Según el artículo 38, se reconoce la libertad de empresa:"
+  opciones:
+    - "En el marco de la economía social."
+    - "En el marco de la economía de mercado."
+    - "Siempre que cuente con autorización administrativa previa."
+    - "En el marco de la libre competencia europea."
+  correcta: 1
+  explicacion: "El art. 38 reconoce la libertad de empresa en el marco de la economía de mercado; los poderes públicos garantizan y protegen su ejercicio y la defensa de la productividad."
+  fuente: "CE, art. 38"
+  cita: "Se reconoce la libertad de empresa en el marco de la economía de mercado."
+  dificultad: 1
+
+- id: ce-04-q05
+  enunciado: "Según el artículo 33.3, nadie podrá ser privado de sus bienes y derechos sino:"
+  opciones:
+    - "Por causa justificada de utilidad pública o interés social, sin indemnización cuando así lo exija la función social de la propiedad."
+    - "Por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes."
+    - "Por resolución judicial firme y mediante la correspondiente indemnización."
+    - "Por causa de interés general apreciada por el Gobierno, mediante el justiprecio que este fije."
+  correcta: 1
+  explicacion: "El art. 33.3 exige tres cosas: causa justificada de utilidad pública o interés social, la correspondiente indemnización y que se haga de conformidad con las leyes. La función social delimita el contenido de la propiedad (art. 33.2), pero no elimina la indemnización."
+  fuente: "CE, art. 33.3"
+  cita: "Nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes."
+  dificultad: 2
+
+- id: ce-04-q06
+  enunciado: "Según el artículo 50, los poderes públicos garantizarán la suficiencia económica a los ciudadanos durante la tercera edad mediante pensiones:"
+  opciones:
+    - "Suficientes y anualmente revalorizadas."
+    - "Dignas y periódicamente revisadas."
+    - "Contributivas y no contributivas."
+    - "Adecuadas y periódicamente actualizadas."
+  correcta: 3
+  explicacion: "La fórmula literal del art. 50 es «pensiones adecuadas y periódicamente actualizadas». Además, los poderes públicos promoverán el bienestar de las personas mayores mediante un sistema de servicios sociales."
+  fuente: "CE, art. 50"
+  cita: "mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad."
+  dificultad: 2
+
+- id: ce-04-q07
+  enunciado: "Según la redacción vigente del artículo 49.1, las personas con discapacidad:"
+  opciones:
+    - "Ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas."
+    - "Gozarán de los derechos previstos en este Título una vez reconocida legalmente su discapacidad."
+    - "Serán objeto de una política de previsión, tratamiento, rehabilitación e integración por los poderes públicos."
+    - "Ejercen los derechos previstos en este Título en los términos que establezcan los tratados y la ley."
+  correcta: 0
+  explicacion: "Es el texto literal del art. 49.1 tras la reforma de 15 de febrero de 2024, que añade que se regulará por ley la protección especial necesaria para dicho ejercicio. La fórmula «en los términos que establezcan los tratados y la ley» corresponde a los extranjeros (art. 13.1)."
+  fuente: "CE, art. 49.1"
+  cita: "Las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas."
+  dificultad: 2
+
+- id: ce-04-q08
+  enunciado: "Según el artículo 41, el régimen público de Seguridad Social garantizará la asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de:"
+  opciones:
+    - "Jubilación."
+    - "Enfermedad."
+    - "Desempleo."
+    - "Incapacidad permanente."
+  correcta: 2
+  explicacion: "El art. 41 destaca expresamente el desempleo. También dice que la asistencia y prestaciones complementarias serán libres."
+  fuente: "CE, art. 41"
+  cita: "garantice la asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de desempleo."
+  dificultad: 2
+
+- id: ce-04-q09
+  enunciado: "Según el artículo 39.2, en relación con la filiación, la ley:"
+  opciones:
+    - "Limitará la investigación de la paternidad a los hijos habidos fuera del matrimonio."
+    - "Establecerá diferencias entre los hijos según su filiación."
+    - "Reservará la protección integral a los hijos nacidos dentro del matrimonio."
+    - "Posibilitará la investigación de la paternidad."
+  correcta: 3
+  explicacion: "El art. 39.2 asegura la protección integral de los hijos, iguales ante la ley con independencia de su filiación, y dispone que la ley posibilitará la investigación de la paternidad."
+  fuente: "CE, art. 39.2"
+  cita: "La ley posibilitará la investigación de la paternidad."
+  dificultad: 2
+
+- id: ce-04-q10
+  enunciado: "Según el artículo 34.2, rige también para las fundaciones lo dispuesto en:"
+  opciones:
+    - "Los apartados 3 y 5 del artículo 22."
+    - "Los apartados 2 y 4 del artículo 22."
+    - "Los apartados 1 y 3 del artículo 22."
+    - "Los apartados 2 y 4 del artículo 21."
+  correcta: 1
+  explicacion: "El art. 34.2 remite a los apartados 2 y 4 del art. 22 (asociaciones): son ilegales las que persigan fines o utilicen medios tipificados como delito, y solo pueden ser disueltas o suspendidas por resolución judicial motivada."
+  fuente: "CE, art. 34.2"
+  cita: "Regirá también para las fundaciones lo dispuesto en los apartados 2 y 4 del artículo 22."
+  dificultad: 3
+
+- id: ce-04-q11
+  enunciado: "Según el artículo 31.2, la programación y ejecución del gasto público responderán a los criterios de:"
+  opciones:
+    - "Igualdad y progresividad."
+    - "Eficacia y equidad."
+    - "Eficiencia y economía."
+    - "Objetividad y transparencia."
+  correcta: 2
+  explicacion: "El art. 31.2 exige una asignación equitativa de los recursos públicos y que la programación y ejecución del gasto respondan a los criterios de eficiencia y economía. Igualdad y progresividad son los principios del sistema tributario (art. 31.1)."
+  fuente: "CE, art. 31.2"
+  cita: "su programación y ejecución responderán a los criterios de eficiencia y economía."
+  dificultad: 3
+
+- id: ce-04-q12
+  enunciado: "Según el artículo 40.2, los poderes públicos garantizarán el descanso necesario mediante:"
+  opciones:
+    - "La limitación de la jornada laboral, las vacaciones periódicas retribuidas y la promoción de centros adecuados."
+    - "La limitación de la jornada laboral, el descanso semanal y las vacaciones anuales de treinta días."
+    - "Un régimen público de Seguridad Social y la promoción de centros de ocio."
+    - "La negociación colectiva laboral y la fuerza vinculante de los convenios."
+  correcta: 0
+  explicacion: "Es la fórmula literal del art. 40.2. La negociación colectiva y la fuerza vinculante de los convenios se recogen en el art. 37.1, y el régimen público de Seguridad Social en el art. 41."
+  fuente: "CE, art. 40.2"
+  cita: "garantizarán el descanso necesario, mediante la limitación de la jornada laboral, las vacaciones periódicas retribuidas y la promoción de centros adecuados."
+  dificultad: 3

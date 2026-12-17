@@ -1,0 +1,155 @@
+- id: in-02-q01
+  enunciado: "Según el artículo 162.1.a) de la Constitución, está legitimado para interponer el recurso de inconstitucionalidad:"
+  opciones:
+    - "El Defensor del Pueblo."
+    - "El Ministerio Fiscal."
+    - "El Consejo General del Poder Judicial."
+    - "Cualquier persona que invoque un interés legítimo."
+  correcta: 0
+  explicacion: "Están legitimados el Presidente del Gobierno, el Defensor del Pueblo, 50 Diputados, 50 Senadores, los órganos colegiados ejecutivos de las Comunidades Autónomas y, en su caso, sus Asambleas. El Ministerio Fiscal y las personas con interés legítimo pueden interponer amparo, no recurso de inconstitucionalidad."
+  fuente: "CE, art. 162.1.a)"
+  cita: "el Presidente del Gobierno, el Defensor del Pueblo, 50 Diputados, 50 Senadores, los órganos colegiados ejecutivos de las Comunidades Autónomas y, en su caso, las Asambleas de las mismas."
+  dificultad: 1
+
+- id: in-02-q02
+  enunciado: "Con carácter general, el recurso de inconstitucionalidad debe interponerse dentro del plazo de:"
+  opciones:
+    - "Dos meses desde la publicación de la ley."
+    - "Treinta días desde la entrada en vigor de la ley."
+    - "Tres meses desde la publicación de la ley."
+    - "Nueve meses desde la publicación de la ley."
+  correcta: 2
+  explicacion: "El art. 33.1 LOTC fija tres meses desde la publicación. El plazo de nueve meses es excepcional: solo para el Presidente del Gobierno y los órganos ejecutivos autonómicos cuando se reúne la Comisión Bilateral de Cooperación (art. 33.2 LOTC)."
+  fuente: "LOTC, art. 33.1"
+  cita: "El recurso de inconstitucionalidad se formulará dentro del plazo de tres meses a partir de la publicación de la Ley"
+  dificultad: 1
+
+- id: in-02-q03
+  enunciado: "Según el artículo 163 de la Constitución, la cuestión de inconstitucionalidad la plantea:"
+  opciones:
+    - "El Defensor del Pueblo, a petición de un ciudadano."
+    - "Un órgano judicial, cuando considere que una norma con rango de ley aplicable al caso puede ser contraria a la Constitución."
+    - "El Ministerio Fiscal, en cualquier proceso."
+    - "El Gobierno, respecto de leyes de las Comunidades Autónomas."
+  correcta: 1
+  explicacion: "La cuestión la plantea un órgano judicial cuando una norma con rango de ley, aplicable al caso y de cuya validez dependa el fallo, pueda ser contraria a la Constitución."
+  fuente: "CE, art. 163"
+  cita: "Cuando un órgano judicial considere, en algún proceso, que una norma con rango de ley, aplicable al caso, de cuya validez dependa el fallo, pueda ser contraria a la Constitución, planteará la cuestión ante el Tribunal Constitucional"
+  dificultad: 1
+
+- id: in-02-q04
+  enunciado: "Según el artículo 41.1 de la LOTC, son susceptibles de amparo constitucional:"
+  opciones:
+    - "Todos los derechos reconocidos en el Título I de la Constitución."
+    - "Los derechos de los artículos 15 a 29 de la Constitución, exclusivamente."
+    - "Los derechos de los artículos 14 a 38 de la Constitución."
+    - "Los derechos de los artículos 14 a 29 de la Constitución y la objeción de conciencia del artículo 30."
+  correcta: 3
+  explicacion: "El amparo protege los derechos y libertades de los arts. 14 a 29 y, además, la objeción de conciencia reconocida en el art. 30."
+  fuente: "LOTC, art. 41.1"
+  cita: "Los derechos y libertades reconocidos en los artículos catorce a veintinueve de la Constitución serán susceptibles de amparo constitucional"
+  dificultad: 1
+
+- id: in-02-q05
+  enunciado: "Según el artículo 162.1.b) de la Constitución, están legitimados para interponer el recurso de amparo:"
+  opciones:
+    - "Toda persona natural o jurídica que invoque un interés legítimo, así como el Defensor del Pueblo y el Presidente del Gobierno."
+    - "Solo las personas físicas directamente afectadas y el Ministerio Fiscal."
+    - "Toda persona natural o jurídica que invoque un interés legítimo, así como el Defensor del Pueblo y el Ministerio Fiscal."
+    - "Toda persona natural o jurídica que invoque un interés legítimo, así como 50 Diputados o 50 Senadores."
+  correcta: 2
+  explicacion: "El art. 162.1.b) CE legitima a toda persona natural o jurídica que invoque un interés legítimo, al Defensor del Pueblo y al Ministerio Fiscal."
+  fuente: "CE, art. 162.1.b)"
+  cita: "Para interponer el recurso de amparo, toda persona natural o jurídica que invoque un interés legítimo, así como el Defensor del Pueblo y el Ministerio Fiscal."
+  dificultad: 2
+
+- id: in-02-q06
+  enunciado: "Según el artículo 164.1 de la Constitución, las sentencias del Tribunal Constitucional tienen el valor de cosa juzgada:"
+  opciones:
+    - "A partir del día siguiente de su publicación, y no cabe recurso alguno contra ellas."
+    - "Desde la fecha en que se dictan, y cabe contra ellas recurso de súplica."
+    - "A partir de su publicación, y cabe contra ellas recurso ante el Pleno si las dicta una Sala."
+    - "Desde su notificación a las partes, y no cabe recurso alguno contra ellas."
+  correcta: 0
+  explicacion: "Las sentencias se publican en el BOE con los votos particulares, tienen valor de cosa juzgada a partir del día siguiente de su publicación y no cabe recurso alguno contra ellas."
+  fuente: "CE, art. 164.1"
+  cita: "Tienen el valor de cosa juzgada a partir del día siguiente de su publicación y no cabe recurso alguno contra ellas."
+  dificultad: 2
+
+- id: in-02-q07
+  enunciado: "Cuando el Gobierno impugna ante el Tribunal Constitucional disposiciones y resoluciones de las Comunidades Autónomas (art. 161.2 CE), la impugnación produce su suspensión, que el Tribunal debe ratificar o levantar en un plazo no superior a:"
+  opciones:
+    - "Tres meses."
+    - "Cinco meses."
+    - "Seis meses."
+    - "Dos meses."
+  correcta: 1
+  explicacion: "El art. 161.2 CE dispone que la impugnación produce la suspensión de la disposición o resolución recurrida, pero el Tribunal debe ratificarla o levantarla en un plazo no superior a cinco meses."
+  fuente: "CE, art. 161.2"
+  cita: "La impugnación producirá la suspensión de la disposición o resolución recurrida, pero el Tribunal, en su caso, deberá ratificarla o levantarla en un plazo no superior a cinco meses."
+  dificultad: 2
+
+- id: in-02-q08
+  enunciado: "El recurso de amparo contra violaciones de derechos que tengan su origen inmediato y directo en un acto u omisión de un órgano judicial debe interponerse en el plazo de:"
+  opciones:
+    - "Veinte días desde la notificación de la resolución."
+    - "Tres meses desde que la resolución sea firme."
+    - "Quince días desde la notificación de la resolución."
+    - "Treinta días desde la notificación de la resolución recaída en el proceso judicial."
+  correcta: 3
+  explicacion: "El art. 44.2 LOTC fija 30 días. Los veinte días son el plazo del amparo contra actos del Gobierno y de las Administraciones (art. 43.2 LOTC), y los tres meses, el de los actos sin valor de ley de las Cámaras (art. 42 LOTC)."
+  fuente: "LOTC, art. 44.2"
+  cita: "El plazo para interponer el recurso de amparo será de 30 días, a partir de la notificación de la resolución recaída en el proceso judicial."
+  dificultad: 2
+
+- id: in-02-q09
+  enunciado: "Según el artículo 35.2 de la LOTC, el órgano judicial solo podrá plantear la cuestión de inconstitucionalidad:"
+  opciones:
+    - "Al inicio del proceso, antes de admitir la demanda."
+    - "Una vez dictada sentencia firme."
+    - "Una vez concluso el procedimiento y dentro del plazo para dictar sentencia."
+    - "En cualquier momento del proceso, a instancia del Ministerio Fiscal."
+  correcta: 2
+  explicacion: "La cuestión se plantea una vez concluso el procedimiento y dentro del plazo para dictar sentencia, tras oír a las partes y al Ministerio Fiscal por diez días."
+  fuente: "LOTC, art. 35.2"
+  cita: "El órgano judicial sólo podrá plantear la cuestión una vez concluso el procedimiento y dentro del plazo para dictar sentencia"
+  dificultad: 2
+
+- id: in-02-q10
+  enunciado: "Las decisiones o actos sin valor de ley de las Cortes o de sus órganos que violen derechos susceptibles de amparo pueden recurrirse en amparo dentro del plazo de:"
+  opciones:
+    - "Veinte días desde su notificación."
+    - "Tres meses desde que, con arreglo a las normas internas de las Cámaras, sean firmes."
+    - "Treinta días desde su publicación en el Boletín Oficial de las Cortes Generales."
+    - "Dos meses desde su adopción."
+  correcta: 1
+  explicacion: "El art. 42 LOTC fija un plazo de tres meses, que se cuenta desde que la decisión o el acto parlamentario sea firme según las normas internas de la Cámara o Asamblea."
+  fuente: "LOTC, art. 42"
+  cita: "podrán ser recurridos dentro del plazo de tres meses desde que, con arreglo a las normas internas de las Cámaras o Asambleas, sean firmes."
+  dificultad: 3
+
+- id: in-02-q11
+  enunciado: "Para plantear un conflicto en defensa de la autonomía local, además del municipio destinatario único de la ley, están legitimados los municipios que supongan al menos:"
+  opciones:
+    - "Un séptimo de los existentes en el ámbito territorial de aplicación de la norma y representen como mínimo un sexto de la población oficial."
+    - "Un sexto de los existentes en el ámbito territorial de aplicación de la norma y representen como mínimo un séptimo de la población oficial."
+    - "La mitad de los existentes en el ámbito territorial de aplicación de la norma y representen como mínimo la mitad de la población oficial."
+    - "Un quinto de los existentes en el ámbito territorial de aplicación de la norma y representen como mínimo un cuarto de la población oficial."
+  correcta: 0
+  explicacion: "El art. 75 ter LOTC exige un séptimo de los municipios y un sexto de la población. La regla de la mitad de las entidades y la mitad de la población se aplica a las provincias."
+  fuente: "LOTC, art. 75 ter.1.b)"
+  cita: "Un número de municipios que supongan al menos un séptimo de los existentes en el ámbito territorial de aplicación de la disposición con rango de ley, y representen como mínimo un sexto de la población oficial"
+  dificultad: 3
+
+- id: in-02-q12
+  enunciado: "¿Quién puede requerir al Tribunal Constitucional para que se pronuncie sobre la contradicción entre la Constitución y un tratado internacional al que aún no se ha prestado el consentimiento del Estado?"
+  opciones:
+    - "El Presidente del Gobierno, el Defensor del Pueblo, 50 Diputados o 50 Senadores."
+    - "El Consejo de Estado, en su dictamen preceptivo."
+    - "El Congreso de los Diputados, exclusivamente."
+    - "El Gobierno o cualquiera de ambas Cámaras."
+  correcta: 3
+  explicacion: "El art. 78.1 LOTC, que desarrolla el art. 95.2 CE, legitima al Gobierno y a cualquiera de las dos Cámaras. La declaración del Tribunal tiene carácter vinculante."
+  fuente: "LOTC, art. 78.1"
+  cita: "El Gobierno o cualquiera de ambas Cámaras podrán requerir al Tribunal Constitucional para que se pronuncie sobre la existencia o inexistencia de contradicción entre la Constitución y las estipulaciones de un tratado internacional"
+  dificultad: 3

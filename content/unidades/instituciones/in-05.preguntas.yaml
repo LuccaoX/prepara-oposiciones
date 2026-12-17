@@ -1,0 +1,155 @@
+- id: in-05-q01
+  enunciado: "Según el artículo 57.1 de la Constitución, la Corona de España es hereditaria en los sucesores de:"
+  opciones:
+    - "S. M. Don Felipe VI de Borbón."
+    - "S. M. Don Juan Carlos I de Borbón, legítimo heredero de la dinastía histórica."
+    - "S. M. Don Alfonso XIII de Borbón, legítimo heredero de la dinastía histórica."
+    - "Don Juan de Borbón, Conde de Barcelona."
+  correcta: 1
+  explicacion: "El art. 57.1 vincula la Corona a los sucesores de S. M. Don Juan Carlos I de Borbón, legítimo heredero de la dinastía histórica."
+  fuente: "CE, art. 57.1"
+  cita: "La Corona de España es hereditaria en los sucesores de S. M. Don Juan Carlos I de Borbón, legítimo heredero de la dinastía histórica."
+  dificultad: 1
+
+- id: in-05-q02
+  enunciado: "Según el artículo 57.2 de la Constitución, el Príncipe heredero tendrá la dignidad de:"
+  opciones:
+    - "Príncipe de España."
+    - "Infante de España."
+    - "Príncipe de la Corona."
+    - "Príncipe de Asturias."
+  correcta: 3
+  explicacion: "Desde su nacimiento o desde que se produzca el hecho que origine el llamamiento, el heredero tiene la dignidad de Príncipe de Asturias y los demás títulos vinculados tradicionalmente al sucesor de la Corona."
+  fuente: "CE, art. 57.2"
+  cita: "tendrá la dignidad de Príncipe de Asturias y los demás títulos vinculados tradicionalmente al sucesor de la Corona de España."
+  dificultad: 1
+
+- id: in-05-q03
+  enunciado: "Si no hubiere ninguna persona a quien corresponda la Regencia, ésta será nombrada por las Cortes Generales y se compondrá de:"
+  opciones:
+    - "Una, tres o cinco personas."
+    - "Una o tres personas."
+    - "Tres o cinco personas."
+    - "Una, dos o tres personas."
+  correcta: 0
+  explicacion: "El art. 59.3 prevé una Regencia de una, tres o cinco personas, nombrada por las Cortes Generales."
+  fuente: "CE, art. 59.3"
+  cita: "Si no hubiere ninguna persona a quien corresponda la Regencia, ésta será nombrada por las Cortes Generales, y se compondrá de una, tres o cinco personas."
+  dificultad: 1
+
+- id: in-05-q04
+  enunciado: "Según el artículo 59.4 de la Constitución, para ejercer la Regencia es preciso:"
+  opciones:
+    - "Ser español de nacimiento y mayor de edad."
+    - "Ser miembro de la Familia Real y mayor de edad."
+    - "Ser español y mayor de edad."
+    - "Ser español y haber cumplido veinticinco años."
+  correcta: 2
+  explicacion: "Basta ser español y mayor de edad. La exigencia de ser español de nacimiento corresponde al tutor nombrado en el testamento del Rey difunto (art. 60.1)."
+  fuente: "CE, art. 59.4"
+  cita: "Para ejercer la Regencia es preciso ser español y mayor de edad."
+  dificultad: 1
+
+- id: in-05-q05
+  enunciado: "En el orden de sucesión al trono del artículo 57.1, la regla que se aplica «en la misma línea» es que se prefiere:"
+  opciones:
+    - "El grado más próximo al más remoto."
+    - "La línea anterior a las posteriores."
+    - "La persona de menos edad a la de más."
+    - "El grado más remoto al más próximo."
+  correcta: 0
+  explicacion: "El art. 57.1 dispone: preferida siempre la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de más edad a la de menos."
+  fuente: "CE, art. 57.1"
+  cita: "en la misma línea, el grado más próximo al más remoto"
+  dificultad: 2
+
+- id: in-05-q06
+  enunciado: "Según el artículo 57.3 de la Constitución, extinguidas todas las líneas llamadas en Derecho, proveerán a la sucesión en la Corona:"
+  opciones:
+    - "El Congreso de los Diputados, por mayoría absoluta."
+    - "Las Cortes Generales, en la forma que más convenga a los intereses de España."
+    - "El pueblo español mediante referéndum."
+    - "El Gobierno, mediante real decreto aprobado en Consejo de Ministros."
+  correcta: 1
+  explicacion: "El art. 57.3 atribuye esta decisión a las Cortes Generales, que proveerán a la sucesión en la forma que más convenga a los intereses de España."
+  fuente: "CE, art. 57.3"
+  cita: "Extinguidas todas las líneas llamadas en Derecho, las Cortes Generales proveerán a la sucesión en la Corona en la forma que más convenga a los intereses de España."
+  dificultad: 2
+
+- id: in-05-q07
+  enunciado: "Según el artículo 57.5 de la Constitución, las abdicaciones y renuncias y cualquier duda de hecho o de derecho en el orden de sucesión a la Corona se resolverán:"
+  opciones:
+    - "Por las Cortes Generales en sesión conjunta, por mayoría simple."
+    - "Por el Tribunal Constitucional."
+    - "Por real decreto refrendado por el Presidente del Gobierno."
+    - "Por una ley orgánica."
+  correcta: 3
+  explicacion: "El art. 57.5 exige una ley orgánica para resolver las abdicaciones, las renuncias y las dudas en el orden de sucesión."
+  fuente: "CE, art. 57.5"
+  cita: "Las abdicaciones y renuncias y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán por una ley orgánica."
+  dificultad: 2
+
+- id: in-05-q08
+  enunciado: "Quedarán excluidas de la sucesión a la Corona, por sí y sus descendientes, las personas con derecho a la sucesión que contrajeren matrimonio contra la expresa prohibición:"
+  opciones:
+    - "Del Rey o del Gobierno."
+    - "Del Rey, exclusivamente."
+    - "Del Rey y de las Cortes Generales."
+    - "De las Cortes Generales, exclusivamente."
+  correcta: 2
+  explicacion: "El art. 57.4 exige la expresa prohibición del Rey y de las Cortes Generales, y la exclusión alcanza a la persona y a sus descendientes."
+  fuente: "CE, art. 57.4"
+  cita: "contrajeren matrimonio contra la expresa prohibición del Rey y de las Cortes Generales, quedarán excluidas en la sucesión a la Corona por sí y sus descendientes."
+  dificultad: 2
+
+- id: in-05-q09
+  enunciado: "Según el artículo 58 de la Constitución, la Reina consorte o el consorte de la Reina:"
+  opciones:
+    - "No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia."
+    - "Podrán asumir funciones constitucionales por delegación del Rey."
+    - "No podrán asumir funciones constitucionales, salvo la tutela del Rey menor."
+    - "No podrán asumir en ningún caso funciones constitucionales."
+  correcta: 0
+  explicacion: "El art. 58 excluye al consorte de las funciones constitucionales con una sola salvedad: lo dispuesto para la Regencia."
+  fuente: "CE, art. 58"
+  cita: "La Reina consorte o el consorte de la Reina no podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia."
+  dificultad: 2
+
+- id: in-05-q10
+  enunciado: "Si el Rey se inhabilitare para el ejercicio de su autoridad y la imposibilidad fuere reconocida por las Cortes Generales, entrará a ejercer inmediatamente la Regencia:"
+  opciones:
+    - "El padre o la madre del Rey."
+    - "La persona o personas que nombren las Cortes Generales."
+    - "El Presidente del Gobierno, de forma interina."
+    - "El Príncipe heredero de la Corona, si fuere mayor de edad."
+  correcta: 3
+  explicacion: "En caso de inhabilitación, la Regencia corresponde al Príncipe heredero si es mayor de edad. Si no lo es, se aplica la regla de la minoría de edad (padre o madre, o pariente más próximo) hasta que alcance la mayoría de edad."
+  fuente: "CE, art. 59.2"
+  cita: "entrará a ejercer inmediatamente la Regencia el Príncipe heredero de la Corona, si fuere mayor de edad."
+  dificultad: 3
+
+- id: in-05-q11
+  enunciado: "Si el Rey difunto no hubiese nombrado tutor del Rey menor en su testamento, será tutor:"
+  opciones:
+    - "La persona que nombren las Cortes Generales."
+    - "El padre o la madre, mientras permanezcan viudos."
+    - "El Regente, en todo caso."
+    - "El pariente mayor de edad más próximo a suceder en la Corona."
+  correcta: 1
+  explicacion: "El art. 60.1 establece el orden: el nombrado en el testamento del Rey difunto; si no lo hubiese, el padre o la madre mientras permanezcan viudos; en su defecto, el que nombren las Cortes Generales."
+  fuente: "CE, art. 60.1"
+  cita: "si no lo hubiese nombrado, será tutor el padre o la madre mientras permanezcan viudos."
+  dificultad: 3
+
+- id: in-05-q12
+  enunciado: "Según el artículo 60.1 de la Constitución, los cargos de Regente y de tutor del Rey menor solo pueden acumularse en:"
+  opciones:
+    - "El pariente mayor de edad más próximo a suceder en la Corona."
+    - "La persona nombrada por las Cortes Generales."
+    - "El padre, madre o ascendientes directos del Rey."
+    - "El Príncipe heredero, si fuere mayor de edad."
+  correcta: 2
+  explicacion: "La regla es que no pueden acumularse ambos cargos, salvo en el padre, la madre o los ascendientes directos del Rey."
+  fuente: "CE, art. 60.1"
+  cita: "no podrán acumularse los cargos de Regente y de tutor sino en el padre, madre o ascendientes directos del Rey."
+  dificultad: 3

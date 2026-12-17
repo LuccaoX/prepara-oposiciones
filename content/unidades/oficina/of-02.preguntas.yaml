@@ -1,0 +1,155 @@
+- id: of-02-q01
+  enunciado: "Según el Real Decreto 208/1996, la información general se facilitará a los ciudadanos:"
+  opciones:
+    - "Obligatoriamente, sin exigir para ello la acreditación de legitimación alguna."
+    - "Solo a quienes acrediten la condición de interesados."
+    - "Previa solicitud por escrito y acreditación de su identidad."
+    - "Únicamente a los grupos sociales o instituciones interesados en su conocimiento."
+  correcta: 0
+  explicacion: "El art. 2.2 dice que la información general se facilitará obligatoriamente, sin exigir la acreditación de legitimación alguna. Ofrecerla a grupos sociales o instituciones es una vía adicional cuando convenga una mayor difusión (art. 2.3), no una limitación."
+  fuente: "RD 208/1996, art. 2.2"
+  cita: "La información general se facilitará obligatoriamente a los ciudadanos, sin exigir para ello la acreditación de legitimación alguna."
+  dificultad: 1
+
+- id: of-02-q02
+  enunciado: "Según el Real Decreto 208/1996, la información particular sobre el estado o contenido de los procedimientos en tramitación solo podrá facilitarse a:"
+  opciones:
+    - "Cualquier ciudadano que la solicite, sin necesidad de acreditar legitimación alguna."
+    - "Los grupos sociales o instituciones que estén interesados en su conocimiento."
+    - "Los empleados públicos destinados en las unidades de información administrativa."
+    - "Los interesados en cada procedimiento o a sus representantes legales."
+  correcta: 3
+  explicacion: "El art. 3.1 reserva la información particular a los interesados en cada procedimiento o a sus representantes legales. Sin acreditar legitimación solo se facilita la información general."
+  fuente: "RD 208/1996, art. 3.1"
+  cita: "Esta información sólo podrá ser facilitada a las personas que tengan la condición de interesados en cada procedimiento o a sus representantes legales"
+  dificultad: 1
+
+- id: of-02-q03
+  enunciado: "Según el artículo 1 del Real Decreto 208/1996, la información encomendada a las unidades y oficinas de información administrativa podrá ser:"
+  opciones:
+    - "Pública o reservada."
+    - "General o particular."
+    - "Verbal o escrita."
+    - "Presencial o telemática."
+  correcta: 1
+  explicacion: "El art. 1 dice que la información encomendada a las unidades y oficinas del capítulo II podrá ser general o particular, que se regulan en los arts. 2 y 3."
+  fuente: "RD 208/1996, art. 1"
+  cita: "podrá ser general o particular"
+  dificultad: 1
+
+- id: of-02-q04
+  enunciado: "Según el Real Decreto 208/1996, en cada Ministerio la jefatura de la unidad departamental de información administrativa corresponde a:"
+  opciones:
+    - "El Subsecretario del Departamento, como jefe de sus servicios comunes."
+    - "El titular de la Subdirección General competente en información administrativa."
+    - "El Secretario General Técnico del Departamento, en todo caso."
+    - "El director del Centro de Información Administrativa de la Administración General del Estado."
+  correcta: 1
+  explicacion: "El art. 5.1 atribuye la jefatura de la unidad departamental al titular de la Subdirección General que tenga encomendada la competencia sobre la información administrativa."
+  fuente: "RD 208/1996, art. 5.1"
+  cita: "el titular de la Subdirección General que tenga encomendada la competencia sobre la información administrativa ostentará la jefatura de la unidad departamental de información administrativa"
+  dificultad: 2
+
+- id: of-02-q05
+  enunciado: "¿Cuál de las siguientes es información general según el Real Decreto 208/1996?"
+  opciones:
+    - "La relativa a la localización de organismos y unidades administrativas."
+    - "La relativa al estado de tramitación de un procedimiento concreto."
+    - "La identificación del funcionario bajo cuya responsabilidad se tramita un expediente."
+    - "La relativa a los datos personales que afectan a la intimidad de una persona."
+  correcta: 0
+  explicacion: "El art. 2.1 incluye en la información general la identificación, fines, competencia, estructura, funcionamiento y localización de organismos y unidades administrativas. El estado de un procedimiento, la identificación de su responsable y los datos personales son información particular (art. 3)."
+  fuente: "RD 208/1996, art. 2.1"
+  cita: "Es la información administrativa relativa a la identificación, fines, competencia, estructura, funcionamiento y localización de organismos y unidades administrativas"
+  dificultad: 1
+
+- id: of-02-q06
+  enunciado: "Según el Real Decreto 208/1996, la información particular será aportada por:"
+  opciones:
+    - "Las oficinas de información y atención al ciudadano."
+    - "El Centro de Información Administrativa."
+    - "Las unidades de gestión de la Administración General del Estado."
+    - "Las unidades departamentales de información administrativa."
+  correcta: 2
+  explicacion: "El art. 3.3 atribuye la información particular a las unidades de gestión. Para agilizar la respuesta pueden estar conectadas con las unidades y oficinas de información, que colaborarán con ellas cuando así se establezca."
+  fuente: "RD 208/1996, art. 3.3"
+  cita: "Esta información será aportada por las unidades de gestión de la Administración General del Estado."
+  dificultad: 2
+
+- id: of-02-q07
+  enunciado: "Según el Real Decreto 208/1996, el sistema de información administrativa al ciudadano sobre los servicios públicos y trámites de toda la Administración General del Estado que sostiene el Centro de Información Administrativa es:"
+  opciones:
+    - "Eminentemente presencial."
+    - "Eminentemente telefónico."
+    - "Exclusivamente telemático."
+    - "Exclusivamente escrito."
+  correcta: 1
+  explicacion: "El art. 6.2.b) encomienda al Centro de Información Administrativa sostener un sistema de información administrativa al ciudadano «eminentemente telefónico»."
+  fuente: "RD 208/1996, art. 6.2.b)"
+  cita: "Sostener un sistema de información administrativa al ciudadano, eminentemente telefónico"
+  dificultad: 2
+
+- id: of-02-q08
+  enunciado: "Según el artículo 10 del Real Decreto 208/1996, la creación de oficinas integradas de información con participación de varias Administraciones públicas podrá acordarse mediante:"
+  opciones:
+    - "Real decreto aprobado en Consejo de Ministros."
+    - "Orden del Ministro competente en materia de Administraciones públicas."
+    - "Convenio de colaboración suscrito por distintas Administraciones públicas."
+    - "Acuerdo de la Comisión Interministerial de Información Administrativa."
+  correcta: 2
+  explicacion: "El art. 10 prevé el convenio de colaboración entre Administraciones, tanto para ofrecer desde las oficinas de una la información de las otras como para crear oficinas integradas. La Comisión Interministerial de Información Administrativa fue suprimida por el RD 776/2011."
+  fuente: "RD 208/1996, art. 10"
+  cita: "Mediante convenio de colaboración, suscrito por distintas Administraciones públicas, podrá acordarse"
+  dificultad: 2
+
+- id: of-02-q09
+  enunciado: "Según el artículo 8 del Real Decreto 208/1996, las oficinas centrales de información y atención al ciudadano de los servicios centrales radicarán, salvo que circunstancias singulares aconsejen otro emplazamiento:"
+  opciones:
+    - "En la sede de cada Departamento ministerial."
+    - "En cada Delegación del Gobierno en las Comunidades Autónomas."
+    - "En el Centro de Información Administrativa."
+    - "En cada Subdirección General del Departamento."
+  correcta: 0
+  explicacion: "El art. 8.a) sitúa las oficinas centrales en la sede de cada Departamento ministerial; pueden tener oficinas delegadas o puntos de información en otros edificios. Las de las Delegaciones del Gobierno son oficinas territoriales (art. 9)."
+  fuente: "RD 208/1996, art. 8.a)"
+  cita: "que radicarán en la sede de cada Departamento ministerial, salvo que circunstancias singulares aconsejen otro emplazamiento"
+  dificultad: 2
+
+- id: of-02-q10
+  enunciado: "Según el Real Decreto 208/1996, las oficinas de información y atención al ciudadano que pueden existir en los servicios y dependencias provinciales de los Departamentos ministeriales, cuando el volumen y la especialidad de la demanda informativa lo justifiquen, tienen carácter de:"
+  opciones:
+    - "Oficinas centrales."
+    - "Oficinas delegadas."
+    - "Oficinas integradas."
+    - "Oficinas sectoriales."
+  correcta: 3
+  explicacion: "El art. 9.2 las califica de oficinas sectoriales. Tienen carácter de oficinas centrales las que dependen de las Delegaciones del Gobierno en las Comunidades Autónomas, de los Gobiernos Civiles y de las Delegaciones Insulares (art. 9.1)."
+  fuente: "RD 208/1996, art. 9.2"
+  cita: "Podrán existir también, con carácter de oficinas sectoriales, en los servicios y dependencias provinciales de los Departamentos ministeriales"
+  dificultad: 3
+
+- id: of-02-q11
+  enunciado: "Según el Real Decreto 208/1996, la información sobre documentos que contengan datos de carácter personal que afecten a la intimidad o privacidad de las personas físicas estará reservada a:"
+  opciones:
+    - "Los interesados en el procedimiento y sus representantes legales, sin limitación alguna."
+    - "Las unidades departamentales de información administrativa."
+    - "Las personas a que se refieran, con las limitaciones y en los términos legalmente establecidos."
+    - "Quien acredite un interés legítimo, personal y directo."
+  correcta: 2
+  explicacion: "El art. 3.2 reserva esa información a las personas a que se refieran los datos, con las limitaciones y en los términos de la legislación de protección de datos y de procedimiento administrativo."
+  fuente: "RD 208/1996, art. 3.2"
+  cita: "La información sobre documentos que contengan datos de esta naturaleza estará reservada a las personas a que se refieran"
+  dificultad: 3
+
+- id: of-02-q12
+  enunciado: "Según el Real Decreto 208/1996, la información referida a los requisitos jurídicos o técnicos que las disposiciones impongan a los proyectos, actuaciones o solicitudes que los ciudadanos se propongan realizar es:"
+  opciones:
+    - "Información particular, reservada a los interesados."
+    - "Una consideración jurídica excluida de la función informativa."
+    - "Información particular que aportan las unidades de gestión."
+    - "Información general."
+  correcta: 3
+  explicacion: "El art. 2.1 la incluye expresamente en la información general, que se facilita a cualquier ciudadano. La Ley 39/2015 recoge también el derecho a obtener información y orientación sobre esos requisitos (art. 53.1.f)."
+  fuente: "RD 208/1996, art. 2.1"
+  cita: "la referida a los requisitos jurídicos o técnicos que las disposiciones impongan a los proyectos, actuaciones o solicitudes que los ciudadanos se propongan realizar"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: in-08-q01
+  enunciado: "Según la Ley Orgánica 3/1981, el Defensor del Pueblo será elegido por las Cortes Generales para un período de:"
+  opciones:
+    - "Cuatro años."
+    - "Seis años."
+    - "Cinco años."
+    - "Nueve años."
+  correcta: 2
+  explicacion: "El art. 2.1 LODP fija un mandato de cinco años, que no coincide con la legislatura de cuatro años."
+  fuente: "LODP, art. 2.1"
+  cita: "El Defensor del Pueblo será elegido por las Cortes Generales para un periodo de cinco años"
+  dificultad: 1
+
+- id: in-08-q02
+  enunciado: "Las quejas ante el Defensor del Pueblo deben presentarse en el plazo máximo de:"
+  opciones:
+    - "Un año, contado a partir del momento en que se tuviera conocimiento de los hechos."
+    - "Tres meses, contados desde que se produjeron los hechos."
+    - "Seis meses, contados a partir del momento en que se tuviera conocimiento de los hechos."
+    - "Dos años, contados desde que se produjeron los hechos."
+  correcta: 0
+  explicacion: "El art. 15.1 LODP exige presentar la queja firmada, en escrito razonado en papel común, en el plazo máximo de un año desde que se conocieron los hechos."
+  fuente: "LODP, art. 15.1"
+  cita: "en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma."
+  dificultad: 1
+
+- id: in-08-q03
+  enunciado: "Según el artículo 17.3 de la LODP, ante una queja anónima el Defensor del Pueblo:"
+  opciones:
+    - "La tramitará si está fundada."
+    - "La remitirá al Ministerio Fiscal."
+    - "Requerirá al autor para que se identifique en diez días."
+    - "La rechazará."
+  correcta: 3
+  explicacion: "El art. 17.3 LODP obliga a rechazar las quejas anónimas. Además, puede rechazar las de mala fe, sin fundamento o sin pretensión, y sus decisiones no son recurribles."
+  fuente: "LODP, art. 17.3"
+  cita: "El Defensor del Pueblo rechazará las quejas anónimas"
+  dificultad: 1
+
+- id: in-08-q04
+  enunciado: "Según el artículo 3 de la LODP, podrá ser elegido Defensor del Pueblo:"
+  opciones:
+    - "Cualquier jurista de reconocida competencia con más de quince años de ejercicio profesional."
+    - "Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos."
+    - "Cualquier Diputado o Senador con al menos una legislatura de antigüedad."
+    - "Cualquier español de nacimiento mayor de treinta años."
+  correcta: 1
+  explicacion: "La LODP solo exige ser español, mayor de edad y estar en el pleno disfrute de los derechos civiles y políticos. Los quince años de ejercicio profesional son un requisito de los magistrados del Tribunal Constitucional."
+  fuente: "LODP, art. 3"
+  cita: "Podrá ser elegido Defensor del Pueblo cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos."
+  dificultad: 1
+
+- id: in-08-q05
+  enunciado: "En la primera propuesta, queda designado Defensor del Pueblo quien obtenga:"
+  opciones:
+    - "La mayoría absoluta de cada una de las Cámaras."
+    - "Las tres quintas partes de los miembros del Congreso y, en un máximo de veinte días, la ratificación por la misma mayoría del Senado."
+    - "Las tres quintas partes de las Cortes Generales reunidas en sesión conjunta."
+    - "Los dos tercios de los miembros del Congreso y la mayoría absoluta del Senado."
+  correcta: 1
+  explicacion: "El art. 2.4 LODP exige tres quintos de los miembros del Congreso y la ratificación posterior por la misma mayoría del Senado en un plazo máximo de veinte días."
+  fuente: "LODP, art. 2.4"
+  cita: "Será designado quien obtuviese una votación favorable de las tres quintas partes de los miembros del Congreso y posteriormente, en un plazo máximo de veinte días, fuese ratificado por esta misma mayoría del Senado."
+  dificultad: 2
+
+- id: in-08-q06
+  enunciado: "Respecto de los actos y resoluciones de la Administración pública, el Defensor del Pueblo:"
+  opciones:
+    - "Puede anularlos cuando sean nulos de pleno derecho."
+    - "Puede suspender su ejecución mientras dura la investigación."
+    - "Puede modificarlos si vulneran derechos del Título I."
+    - "No es competente para modificarlos o anularlos, pero puede sugerir la modificación de los criterios utilizados para producirlos."
+  correcta: 3
+  explicacion: "El art. 28.1 LODP le niega la competencia para modificar o anular actos y resoluciones, pero le permite sugerir la modificación de los criterios utilizados para producirlos."
+  fuente: "LODP, art. 28.1"
+  cita: "aun no siendo competente para modificar o anular los actos y resoluciones de la Administración Pública, podrá, sin embargo, sugerir la modificación de los criterios utilizados para la producción de aquéllos."
+  dificultad: 2
+
+- id: in-08-q07
+  enunciado: "Cuando el Defensor del Pueblo recibe quejas referidas al funcionamiento de la Administración de Justicia, debe:"
+  opciones:
+    - "Dirigirlas al Ministerio Fiscal o darles traslado al Consejo General del Poder Judicial, según el tipo de reclamación."
+    - "Investigarlas directamente y dar cuenta al Ministerio de Justicia."
+    - "Remitirlas al Tribunal Supremo."
+    - "Rechazarlas, porque no puede supervisar a los órganos judiciales."
+  correcta: 0
+  explicacion: "El art. 13 LODP le obliga a dirigirlas al Ministerio Fiscal o trasladarlas al CGPJ, según el tipo de reclamación, sin perjuicio de referirse al tema en su informe general a las Cortes."
+  fuente: "LODP, art. 13"
+  cita: "deberá dirigirlas al Ministerio Fiscal para que éste investigue su realidad y adopte las medidas oportunas con arreglo a la ley, o bien dé traslado de las mismas al Consejo General del Poder Judicial"
+  dificultad: 2
+
+- id: in-08-q08
+  enunciado: "Las autoridades y funcionarios a quienes el Defensor del Pueblo formule advertencias, recomendaciones, recordatorios o sugerencias están obligados a responder por escrito en un término no superior a:"
+  opciones:
+    - "Quince días."
+    - "Diez días."
+    - "Un mes."
+    - "Tres meses."
+  correcta: 2
+  explicacion: "El art. 30.1 LODP obliga a responder por escrito en un término no superior a un mes. Los quince días son el plazo del informe inicial que se pide al organismo afectado al admitir la queja (art. 18.1)."
+  fuente: "LODP, art. 30.1"
+  cita: "las autoridades y los funcionarios vendrán obligados a responder por escrito en término no superior al de un mes."
+  dificultad: 2
+
+- id: in-08-q09
+  enunciado: "Según el artículo 8.2 de la LODP, los Adjuntos del Defensor del Pueblo son nombrados y separados:"
+  opciones:
+    - "Por las Cortes Generales, a propuesta del Defensor, por mayoría de tres quintos."
+    - "Por el Presidente del Congreso, oída la Mesa."
+    - "Por el Gobierno, a propuesta del Defensor."
+    - "Por el Defensor del Pueblo, previa conformidad de las Cámaras."
+  correcta: 3
+  explicacion: "El propio Defensor nombra y separa a sus Adjuntos, previa conformidad de las Cámaras. Esa conformidad la otorga la Comisión Mixta Congreso-Senado (art. 2.6 LODP)."
+  fuente: "LODP, art. 8.2"
+  cita: "El Defensor del Pueblo nombrará y separará a sus Adjuntos previa conformidad de las Cámaras"
+  dificultad: 2
+
+- id: in-08-q10
+  enunciado: "Si en la primera propuesta no se alcanzan las mayorías exigidas, en las propuestas sucesivas, una vez conseguida la mayoría de tres quintos en el Congreso, la designación del Defensor del Pueblo queda realizada al alcanzarse:"
+  opciones:
+    - "La mayoría absoluta del Senado."
+    - "La mayoría simple del Senado."
+    - "La mayoría de tres quintos del Senado."
+    - "La mayoría absoluta de la Comisión Mixta Congreso-Senado."
+  correcta: 0
+  explicacion: "El art. 2.5 LODP rebaja la exigencia en el Senado: tras los tres quintos del Congreso, basta la mayoría absoluta del Senado."
+  fuente: "LODP, art. 2.5"
+  cita: "una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado."
+  dificultad: 3
+
+- id: in-08-q11
+  enunciado: "Cuando el Defensor del Pueblo cesa por actuar con notoria negligencia en el cumplimiento de sus obligaciones, la vacante se decide:"
+  opciones:
+    - "Por el Presidente del Congreso."
+    - "Por la Comisión Mixta Congreso-Senado, por mayoría simple."
+    - "Por mayoría de las tres quintas partes de los componentes de cada Cámara, mediante debate y previa audiencia del interesado."
+    - "Por mayoría absoluta del Congreso, sin intervención del Senado."
+  correcta: 2
+  explicacion: "El Presidente del Congreso declara la vacante solo en los casos de muerte, renuncia y expiración del mandato. En los demás, entre ellos la notoria negligencia, deciden las Cámaras por tres quintos de cada una, con debate y audiencia del interesado."
+  fuente: "LODP, art. 5.2"
+  cita: "En los demás casos se decidirá, por mayoría de las tres quintas partes de los componentes de cada Cámara, mediante debate y previa audiencia del interesado."
+  dificultad: 3
+
+- id: in-08-q12
+  enunciado: "Si el Defensor del Pueblo solicita documentos clasificados como secretos, la no remisión de dichos documentos deberá ser acordada por:"
+  opciones:
+    - "El Ministro del departamento afectado."
+    - "El Consejo de Ministros."
+    - "El Presidente del Gobierno."
+    - "La Comisión Mixta Congreso-Senado."
+  correcta: 1
+  explicacion: "El art. 22.1 LODP exige acuerdo del Consejo de Ministros, acompañado de una certificación del acuerdo denegatorio."
+  fuente: "LODP, art. 22.1"
+  cita: "En este último supuesto la no remisión de dichos documentos deberá ser acordada por el Consejo de Ministros"
+  dificultad: 3

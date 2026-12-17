@@ -1,0 +1,155 @@
+- id: tr-03-q01
+  enunciado: "Según su artículo 1, la Ley 19/2013 tiene por objeto, entre otros fines:"
+  opciones:
+    - "Ampliar y reforzar la transparencia de la actividad pública."
+    - "Regular el procedimiento administrativo común de las Administraciones Públicas."
+    - "Garantizar la protección de los datos personales y los derechos digitales."
+    - "Regular la organización y el funcionamiento del sector público institucional."
+  correcta: 0
+  explicacion: "El art. 1 fija tres fines: ampliar y reforzar la transparencia de la actividad pública, regular y garantizar el derecho de acceso a la información y establecer las obligaciones de buen gobierno de los responsables públicos. Las demás opciones corresponden a otras leyes (procedimiento administrativo común, protección de datos y régimen jurídico del sector público)."
+  fuente: "LTBG, art. 1"
+  cita: "Esta Ley tiene por objeto ampliar y reforzar la transparencia de la actividad pública"
+  dificultad: 1
+
+- id: tr-03-q02
+  enunciado: "Según el artículo 3, están sujetas a las obligaciones de publicidad activa las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas en una cuantía superior a:"
+  opciones:
+    - "50.000 euros."
+    - "60.000 euros."
+    - "150.000 euros."
+    - "100.000 euros."
+  correcta: 3
+  explicacion: "El umbral es de más de 100.000 euros al año. También quedan sujetas si al menos el 40 % de sus ingresos anuales son ayudas o subvenciones públicas, con un mínimo de 5.000 euros. Los 50.000 euros del art. 5.4 son el presupuesto por debajo del cual las entidades sin ánimo de lucro pueden usar los medios electrónicos de la Administración."
+  fuente: "LTBG, art. 3.b)"
+  cita: "perciban durante el período de un año ayudas o subvenciones públicas en una cuantía superior a 100.000 euros"
+  dificultad: 1
+
+- id: tr-03-q03
+  enunciado: "Según el artículo 3, a los partidos políticos, organizaciones sindicales y organizaciones empresariales se les aplican:"
+  opciones:
+    - "Todas las disposiciones del título I, incluido el derecho de acceso a la información pública."
+    - "Las disposiciones del capítulo II del título I, sobre publicidad activa."
+    - "Únicamente las disposiciones del título II, sobre buen gobierno."
+    - "Las disposiciones del título III, sobre el Consejo de Transparencia y Buen Gobierno."
+  correcta: 1
+  explicacion: "El art. 3 extiende a estos sujetos solo el capítulo II del título I, es decir, las obligaciones de publicidad activa."
+  fuente: "LTBG, art. 3.a)"
+  cita: "Las disposiciones del capítulo II de este título serán también aplicables a: a) Los partidos políticos, organizaciones sindicales y organizaciones empresariales."
+  dificultad: 1
+
+- id: tr-03-q04
+  enunciado: "Según el artículo 10, el Portal de la Transparencia lo desarrollará:"
+  opciones:
+    - "El Consejo de Transparencia y Buen Gobierno."
+    - "Cada Comunidad Autónoma, en coordinación con el Estado."
+    - "La Administración General del Estado."
+    - "Las Cortes Generales."
+  correcta: 2
+  explicacion: "El art. 10.1 encarga a la Administración General del Estado el desarrollo del Portal de la Transparencia, «dependiente del Ministerio de la Presidencia» según el texto de la ley."
+  fuente: "LTBG, art. 10.1"
+  cita: "La Administración General del Estado desarrollará un Portal de la Transparencia"
+  dificultad: 1
+
+- id: tr-03-q05
+  enunciado: "Según el artículo 2.1.g), las sociedades mercantiles están incluidas en el ámbito subjetivo del título I cuando la participación, directa o indirecta, de las entidades del artículo 2 en su capital social sea:"
+  opciones:
+    - "Superior al 50 por 100."
+    - "Igual o superior al 50 por 100."
+    - "Superior al 40 por 100."
+    - "Superior al 25 por 100."
+  correcta: 0
+  explicacion: "La ley exige una participación superior al 50 por 100. El 40 % aparece en el art. 3.b), referido a la proporción de ingresos de entidades privadas que proceden de ayudas públicas."
+  fuente: "LTBG, art. 2.1.g)"
+  cita: "Las sociedades mercantiles en cuyo capital social la participación, directa o indirecta, de las entidades previstas en este artículo sea superior al 50 por 100."
+  dificultad: 2
+
+- id: tr-03-q06
+  enunciado: "A los efectos del título I de la Ley 19/2013, se entiende por Administraciones Públicas los organismos y entidades incluidos en:"
+  opciones:
+    - "Las letras a) a c) del artículo 2.1."
+    - "Las letras a) a f) del artículo 2.1."
+    - "Las letras a) a d) del artículo 2.1."
+    - "La letra a) del artículo 2.1, exclusivamente."
+  correcta: 2
+  explicacion: "El art. 2.2 considera Administraciones Públicas a las entidades de las letras a) a d): Administraciones territoriales, entidades de la Seguridad Social, organismos autónomos y agencias, y entidades de Derecho Público vinculadas, incluidas las Universidades públicas."
+  fuente: "LTBG, art. 2.2"
+  cita: "se entiende por Administraciones Públicas los organismos y entidades incluidos en las letras a) a d) del apartado anterior."
+  dificultad: 2
+
+- id: tr-03-q07
+  enunciado: "Según el artículo 8.1.a), la publicación de la información relativa a los contratos menores podrá realizarse:"
+  opciones:
+    - "Mensualmente."
+    - "Trimestralmente."
+    - "Semestralmente."
+    - "Anualmente."
+  correcta: 1
+  explicacion: "Los contratos menores pueden publicarse trimestralmente. La publicación semestral se prevé para la información estadística sobre la participación de las pymes en los contratos."
+  fuente: "LTBG, art. 8.1.a)"
+  cita: "La publicación de la información relativa a los contratos menores podrá realizarse trimestralmente."
+  dificultad: 2
+
+- id: tr-03-q08
+  enunciado: "Según el artículo 9.3, el incumplimiento reiterado de las obligaciones de publicidad activa tendrá, a efectos del régimen disciplinario de sus responsables, la consideración de:"
+  opciones:
+    - "Infracción leve."
+    - "Infracción muy grave."
+    - "Falta de carácter meramente formal, sin efectos disciplinarios."
+    - "Infracción grave."
+  correcta: 3
+  explicacion: "El art. 9.3 califica el incumplimiento reiterado de la publicidad activa como infracción grave a efectos disciplinarios. Lo mismo dice el art. 20.6 del incumplimiento reiterado de la obligación de resolver en plazo las solicitudes de acceso."
+  fuente: "LTBG, art. 9.3"
+  cita: "El incumplimiento reiterado de las obligaciones de publicidad activa reguladas en este capítulo tendrá la consideración de infracción grave"
+  dificultad: 2
+
+- id: tr-03-q09
+  enunciado: "Según el artículo 5.4, la información sujeta a las obligaciones de transparencia se publicará en las sedes electrónicas o páginas web:"
+  opciones:
+    - "De una manera clara, estructurada y entendible para los interesados y, en todo caso, en formatos reutilizables."
+    - "De forma resumida, previa solicitud de los interesados y en formatos accesibles."
+    - "De una manera clara, estructurada y entendible para los interesados y, preferiblemente, en formatos reutilizables."
+    - "De manera íntegra y literal y, preferiblemente, en formato papel en el diario oficial correspondiente."
+  correcta: 2
+  explicacion: "La ley dice «preferiblemente» en formatos reutilizables, no «en todo caso». Además, la publicidad activa no depende de una solicitud."
+  fuente: "LTBG, art. 5.4"
+  cita: "de una manera clara, estructurada y entendible para los interesados y, preferiblemente, en formatos reutilizables."
+  dificultad: 2
+
+- id: tr-03-q10
+  enunciado: "La Casa de Su Majestad el Rey, el Congreso de los Diputados, el Senado, el Tribunal Constitucional y el Consejo General del Poder Judicial están sujetos al título I de la Ley 19/2013:"
+  opciones:
+    - "En relación con sus actividades sujetas a Derecho Administrativo."
+    - "En la totalidad de su actividad, sin excepción."
+    - "Solo en lo relativo a la publicidad activa, pero no al derecho de acceso."
+    - "De ninguna manera, porque la ley solo se aplica a las Administraciones Públicas."
+  correcta: 0
+  explicacion: "El art. 2.1.f) los incluye, junto con el Banco de España, el Consejo de Estado, el Defensor del Pueblo, el Tribunal de Cuentas, el Consejo Económico y Social y las instituciones autonómicas análogas, en relación con sus actividades sujetas a Derecho Administrativo."
+  fuente: "LTBG, art. 2.1.f)"
+  cita: "en relación con sus actividades sujetas a Derecho Administrativo."
+  dificultad: 3
+
+- id: tr-03-q11
+  enunciado: "Según el artículo 3.b), una entidad privada que no supere el umbral de ayudas de 100.000 euros anuales también queda sujeta a la publicidad activa cuando al menos un determinado porcentaje de sus ingresos anuales tenga carácter de ayuda o subvención pública, siempre que alcance un mínimo. ¿Cuáles son ese porcentaje y ese mínimo?"
+  opciones:
+    - "El 50 % y 5.000 euros."
+    - "El 40 % y 5.000 euros."
+    - "El 40 % y 50.000 euros."
+    - "El 25 % y 10.000 euros."
+  correcta: 1
+  explicacion: "El art. 3.b) exige que al menos el 40 % del total de sus ingresos anuales sean ayudas o subvenciones públicas y que alcancen como mínimo 5.000 euros."
+  fuente: "LTBG, art. 3.b)"
+  cita: "cuando al menos el 40 % del total de sus ingresos anuales tengan carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de 5.000 euros."
+  dificultad: 3
+
+- id: tr-03-q12
+  enunciado: "Según el artículo 6.2, en el ámbito de la Administración General del Estado la evaluación del cumplimiento de los planes y programas anuales y plurianuales corresponde a:"
+  opciones:
+    - "El Consejo de Transparencia y Buen Gobierno."
+    - "La Intervención General de la Administración del Estado."
+    - "El Tribunal de Cuentas."
+    - "Las inspecciones generales de servicios."
+  correcta: 3
+  explicacion: "El art. 6.2 atribuye a las inspecciones generales de servicios la evaluación del cumplimiento de los planes y programas en la AGE. El Consejo de Transparencia y Buen Gobierno controla el cumplimiento de la publicidad activa (art. 9), no evalúa los planes."
+  fuente: "LTBG, art. 6.2"
+  cita: "En el ámbito de la Administración General del Estado corresponde a las inspecciones generales de servicios la evaluación del cumplimiento de estos planes y programas."
+  dificultad: 3

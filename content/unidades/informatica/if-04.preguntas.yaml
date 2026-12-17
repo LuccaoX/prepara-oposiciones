@@ -1,0 +1,149 @@
+- id: if-04-q01
+  enunciado: "¿Cómo se denomina el programa malicioso que cifra los archivos del usuario y exige un pago para recuperarlos?"
+  opciones:
+    - "Spyware."
+    - "Adware."
+    - "Ransomware."
+    - "Keylogger."
+  correcta: 2
+  explicacion: "El ransomware cifra los archivos y pide un rescate. El spyware espía la actividad del usuario, el adware muestra publicidad y el keylogger registra las pulsaciones del teclado."
+  fuente: "Seguridad de la información: tipos de malware"
+  dificultad: 1
+
+- id: if-04-q02
+  enunciado: "Un correo que aparenta venir de un banco pide pulsar un enlace e introducir las credenciales en una página falsa. ¿Qué tipo de ataque es?"
+  opciones:
+    - "Phishing."
+    - "Ataque de fuerza bruta."
+    - "Denegación de servicio."
+    - "Gusano."
+  correcta: 0
+  explicacion: "El phishing es una técnica de ingeniería social: suplanta a una entidad de confianza para robar credenciales o datos. La fuerza bruta prueba contraseñas, la denegación de servicio satura un servidor y el gusano es un malware que se propaga solo."
+  fuente: "Seguridad de la información: ingeniería social"
+  dificultad: 1
+
+- id: if-04-q03
+  enunciado: "¿Qué combinación de teclas bloquea el equipo con Windows al levantarse del puesto?"
+  opciones:
+    - "Win+D"
+    - "Win+E"
+    - "Alt+Tab"
+    - "Win+L"
+  correcta: 3
+  explicacion: "Win+L bloquea el equipo: para volver hay que identificarse de nuevo. Win+D muestra el escritorio, Win+E abre el Explorador de archivos y Alt+Tab cambia de ventana, pero ninguna impide que otra persona use el equipo."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: if-04-q04
+  enunciado: "¿Qué tipo de malware se presenta como un programa legítimo o útil, pero oculta una función maliciosa, como abrir una puerta trasera?"
+  opciones:
+    - "Gusano."
+    - "Troyano."
+    - "Adware."
+    - "Spam."
+  correcta: 1
+  explicacion: "El troyano se disfraza de programa legítimo para que el usuario lo instale. El gusano se copia por sí mismo a través de la red, el adware muestra publicidad y el spam es correo masivo no solicitado, no un programa."
+  fuente: "Seguridad de la información: tipos de malware"
+  dificultad: 1
+
+- id: if-04-q05
+  enunciado: "¿Qué tipo de malware se propaga por sí mismo a otros equipos a través de la red, sin que el usuario tenga que abrir ningún archivo?"
+  opciones:
+    - "Virus."
+    - "Troyano."
+    - "Spyware."
+    - "Gusano."
+  correcta: 3
+  explicacion: "El gusano se copia solo de un equipo a otro aprovechando la red. El virus se adjunta a un archivo o programa y se propaga cuando este se ejecuta; el troyano necesita que el usuario lo instale creyendo que es legítimo."
+  fuente: "Seguridad de la información: tipos de malware"
+  dificultad: 2
+
+- id: if-04-q06
+  enunciado: "Un ataque de denegación de servicio deja inaccesible la sede electrónica de un organismo. Según las definiciones del ENS, ¿qué dimensión de la seguridad se ve afectada?"
+  opciones:
+    - "La disponibilidad."
+    - "La confidencialidad."
+    - "La integridad."
+    - "La trazabilidad."
+  correcta: 0
+  explicacion: "La disponibilidad es la propiedad de que las entidades o procesos autorizados tienen acceso a los activos cuando lo requieren; una denegación de servicio lo impide. No se revela información (confidencialidad) ni se altera (integridad)."
+  fuente: "ENS, anexo IV (glosario)"
+  cita: "Disponibilidad: propiedad o característica de los activos consistente en que las entidades o procesos autorizados tienen acceso a los mismos cuando lo requieren."
+  dificultad: 2
+
+- id: if-04-q07
+  enunciado: "Según el glosario del ENS, ¿cuál de estos es un factor de autenticación del tipo «algo que se tiene»?"
+  opciones:
+    - "Una contraseña."
+    - "Un PIN."
+    - "Un dispositivo de autenticación (token)."
+    - "La huella dactilar."
+  correcta: 2
+  explicacion: "El ENS distingue tres factores: algo que se sabe (un secreto, como la contraseña o el PIN), algo que se tiene (un autenticador, como un token) y algo que se es (biometría, como la huella)."
+  fuente: "ENS, anexo IV (glosario)"
+  cita: "(2) algo que se tiene, un autenticador"
+  dificultad: 2
+
+- id: if-04-q08
+  enunciado: "¿Qué medida permite recuperar los archivos tras un ataque de ransomware sin pagar el rescate?"
+  opciones:
+    - "Cambiar la contraseña de la cuenta de usuario."
+    - "Restaurarlos desde una copia de seguridad reciente guardada desconectada del equipo."
+    - "Copiarlos a otra carpeta del mismo disco."
+    - "Formatear el disco y reinstalar Windows."
+  correcta: 1
+  explicacion: "Una copia de seguridad desconectada no queda al alcance del ransomware y permite recuperar los archivos. Cambiar la contraseña no descifra nada, una copia en el mismo disco también puede quedar cifrada y formatear elimina el malware pero también los datos."
+  fuente: "Seguridad de la información: copias de seguridad y ransomware"
+  dificultad: 2
+
+- id: if-04-q09
+  enunciado: "Según el glosario del ENS, la autenticación multifactor exige:"
+  opciones:
+    - "Dos contraseñas distintas."
+    - "Una contraseña de al menos doce caracteres."
+    - "Un certificado electrónico cualificado."
+    - "Dos o más factores de autenticación."
+  correcta: 3
+  explicacion: "La autenticación multifactor es la exigencia de dos o más factores de autenticación. Dos contraseñas son el mismo factor (algo que se sabe), por lo que no cumplen la definición."
+  fuente: "ENS, anexo IV (glosario)"
+  cita: "Autenticación multifactor: exigencia de dos o más factores de autenticación para ratificar una autenticación como válida."
+  dificultad: 3
+
+- id: if-04-q10
+  enunciado: "Un sistema de información tiene la integridad en nivel MEDIO, la confidencialidad en nivel BAJO y ninguna dimensión en nivel ALTO. Según el anexo I del ENS, su categoría de seguridad es:"
+  opciones:
+    - "BÁSICA."
+    - "MEDIA."
+    - "ALTA."
+    - "INTERMEDIA."
+  correcta: 1
+  explicacion: "La categoría la marca el nivel más alto de las dimensiones: es MEDIA si alguna dimensión alcanza el nivel MEDIO y ninguna uno superior. Las categorías del ENS son solo tres: BÁSICA, MEDIA y ALTA."
+  fuente: "ENS, anexo I"
+  cita: "Un sistema de información será de categoría MEDIA si alguna de sus dimensiones de seguridad alcanza el nivel de seguridad MEDIO, y ninguna alcanza un nivel de seguridad superior."
+  dificultad: 3
+
+- id: if-04-q11
+  enunciado: "Según el artículo 13.3 del ENS, el responsable de la seguridad será distinto del:"
+  opciones:
+    - "Responsable de la información."
+    - "Responsable del servicio."
+    - "Responsable del sistema."
+    - "Delegado de protección de datos."
+  correcta: 2
+  explicacion: "El ENS separa la seguridad de la explotación de los sistemas: el responsable de la seguridad será distinto del responsable del sistema, sin dependencia jerárquica entre ambos."
+  fuente: "ENS, art. 13.3"
+  cita: "El responsable de la seguridad será distinto del responsable del sistema, no debiendo existir dependencia jerárquica entre ambos."
+  dificultad: 3
+
+- id: if-04-q12
+  enunciado: "¿Cuál de estos es uno de los principios básicos del Esquema Nacional de Seguridad enumerados en su artículo 5?"
+  opciones:
+    - "Existencia de líneas de defensa."
+    - "Mínimo privilegio."
+    - "Gestión de personal."
+    - "Profesionalidad."
+  correcta: 0
+  explicacion: "El art. 5 enumera siete principios básicos, entre ellos la existencia de líneas de defensa. Mínimo privilegio, gestión de personal y profesionalidad son requisitos mínimos del art. 12.6, no principios básicos."
+  fuente: "ENS, art. 5"
+  cita: "d) Existencia de líneas de defensa."
+  dificultad: 3

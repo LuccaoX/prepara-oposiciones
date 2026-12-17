@@ -1,0 +1,155 @@
+- id: ce-01-q01
+  enunciado: "¿Cuántos artículos tiene la Constitución Española de 1978?"
+  opciones:
+    - "168 artículos."
+    - "166 artículos."
+    - "169 artículos."
+    - "159 artículos."
+  correcta: 2
+  explicacion: "El último artículo es el 169, que cierra el Título X (De la reforma constitucional); después solo vienen las disposiciones adicionales, transitorias, derogatoria y final. El 166 es el primer artículo del Título X y el 159 el primero del Título IX."
+  fuente: "CE, art. 169"
+  cita: "Artículo 169 No podrá iniciarse la reforma constitucional en tiempo de guerra"
+  dificultad: 1
+
+- id: ce-01-q02
+  enunciado: "Según su disposición final, la Constitución entró en vigor:"
+  opciones:
+    - "El mismo día de la publicación de su texto oficial en el Boletín Oficial del Estado."
+    - "A los veinte días de su completa publicación en el Boletín Oficial del Estado."
+    - "El día siguiente al de su publicación en el Boletín Oficial del Estado."
+    - "El mismo día de su ratificación en referéndum por el pueblo español."
+  correcta: 0
+  explicacion: "La disposición final dispone que la Constitución entrará en vigor el mismo día de la publicación de su texto oficial en el BOE. Se publicó el 29 de diciembre de 1978, que es por tanto la fecha de su entrada en vigor."
+  fuente: "CE, disposición final"
+  cita: "Esta Constitución entrará en vigor el mismo día de la publicación de su texto oficial en el boletín oficial del Estado."
+  dificultad: 1
+
+- id: ce-01-q03
+  enunciado: "Además del Título preliminar, ¿cuántos títulos numerados tiene la Constitución?"
+  opciones:
+    - "Nueve."
+    - "Once."
+    - "Ocho."
+    - "Diez."
+  correcta: 3
+  explicacion: "Tras el Título preliminar vienen los títulos I a X; el último es el Título X, De la reforma constitucional. Con el preliminar serían once divisiones, pero títulos numerados hay diez."
+  fuente: "CE, Título X"
+  cita: "TÍTULO X De la reforma constitucional"
+  dificultad: 1
+
+- id: ce-01-q04
+  enunciado: "Según la fórmula con la que el Rey promulga la Constitución, esta ha sido:"
+  opciones:
+    - "Aprobada por el pueblo español y ratificada por las Cortes."
+    - "Aprobada por las Cortes y ratificada por el pueblo español."
+    - "Aprobada por el Congreso de los Diputados y ratificada por el Senado."
+    - "Aprobada por las Cortes y ratificada por el Rey."
+  correcta: 1
+  explicacion: "La fórmula de promulgación dice que las Cortes han aprobado y el pueblo español ratificado la Constitución. El Preámbulo lo repite: «las Cortes aprueban y el pueblo español ratifica»."
+  fuente: "CE, fórmula de promulgación"
+  cita: "SABED: QUE LAS CORTES HAN APROBADO Y EL PUEBLO ESPAÑOL RATIFICADO LA SIGUIENTE CONSTITUCIÓN"
+  dificultad: 1
+
+- id: ce-01-q05
+  enunciado: "¿Cuántas disposiciones transitorias contiene la Constitución?"
+  opciones:
+    - "Cuatro."
+    - "Nueve."
+    - "Ocho."
+    - "Diez."
+  correcta: 1
+  explicacion: "La última disposición transitoria es la novena. Cuatro es el número de disposiciones adicionales; derogatoria y final hay una de cada."
+  fuente: "CE, disposición transitoria novena"
+  cita: "Disposición transitoria novena."
+  dificultad: 2
+
+- id: ce-01-q06
+  enunciado: "Según el Preámbulo, ¿qué tipo de sociedad quiere establecer la Nación española?"
+  opciones:
+    - "Una sociedad libre, justa y solidaria."
+    - "Una sociedad democrática y participativa."
+    - "Una sociedad plural y avanzada."
+    - "Una sociedad democrática avanzada."
+  correcta: 3
+  explicacion: "Entre los fines que proclama el Preámbulo está «Establecer una sociedad democrática avanzada». Las demás fórmulas no aparecen en el texto."
+  fuente: "CE, Preámbulo"
+  cita: "Establecer una sociedad democrática avanzada"
+  dificultad: 2
+
+- id: ce-01-q07
+  enunciado: "¿En qué título de la Constitución se regula el Tribunal Constitucional?"
+  opciones:
+    - "En el Título IX."
+    - "En el Título VI."
+    - "En el Título X."
+    - "En el Título V."
+  correcta: 0
+  explicacion: "El Título IX (arts. 159-165) se titula «Del Tribunal Constitucional». El Título VI regula el Poder Judicial y el Título X la reforma constitucional."
+  fuente: "CE, Título IX"
+  cita: "TÍTULO IX Del Tribunal Constitucional"
+  dificultad: 2
+
+- id: ce-01-q08
+  enunciado: "En su fórmula final, el Rey manda a todos los españoles, particulares y autoridades, que guarden y hagan guardar la Constitución como:"
+  opciones:
+    - "Norma suprema del ordenamiento jurídico."
+    - "Ley fundamental del Reino."
+    - "Norma fundamental del Estado."
+    - "Norma suprema de la Nación española."
+  correcta: 2
+  explicacion: "La fórmula final dice literalmente «QUE GUARDEN Y HAGAN GUARDAR ESTA CONSTITUCIÓN COMO NORMA FUNDAMENTAL DEL ESTADO». Las otras expresiones no figuran en el texto."
+  fuente: "CE, fórmula final"
+  cita: "QUE GUARDEN Y HAGAN GUARDAR ESTA CONSTITUCIÓN COMO NORMA FUNDAMENTAL DEL ESTADO"
+  dificultad: 2
+
+- id: ce-01-q09
+  enunciado: "La disposición derogatoria deroga expresamente la Ley 1/1977, de 4 de enero:"
+  opciones:
+    - "De Principios del Movimiento Nacional."
+    - "Orgánica del Estado."
+    - "De Sucesión en la Jefatura del Estado."
+    - "Para la Reforma Política."
+  correcta: 3
+  explicacion: "La Ley 1/1977, de 4 de enero, es la Ley para la Reforma Política. Las otras leyes también quedan derogadas, pero son de otras fechas: Principios del Movimiento Nacional (17 de mayo de 1958), Orgánica del Estado (10 de enero de 1967) y Sucesión en la Jefatura del Estado (26 de julio de 1947)."
+  fuente: "CE, disposición derogatoria, apartado 1"
+  cita: "Queda derogada la Ley 1/1977, de 4 de enero, para la Reforma Política"
+  dificultad: 2
+
+- id: ce-01-q10
+  enunciado: "¿Qué fecha figura al pie del texto de la Constitución, junto a la mención «Palacio de las Cortes»?"
+  opciones:
+    - "6 de diciembre de 1978."
+    - "27 de diciembre de 1978."
+    - "29 de diciembre de 1978."
+    - "31 de octubre de 1978."
+  correcta: 1
+  explicacion: "El texto está fechado en el Palacio de las Cortes a veintisiete de diciembre de 1978, día de la sanción real. El 31 de octubre la aprobaron las Cortes, el 6 de diciembre se celebró el referéndum y el 29 de diciembre se publicó en el BOE."
+  fuente: "CE, fórmula final"
+  cita: "PALACIO DE LAS CORTES, A VEINTISIETE DE DICIEMBRE DE MIL NOVECIENTOS SETENTA Y OCHO."
+  dificultad: 3
+
+- id: ce-01-q11
+  enunciado: "Según el artículo 168, debe seguirse el procedimiento agravado de reforma cuando se proponga una revisión parcial que afecte:"
+  opciones:
+    - "Al Título III."
+    - "Al Capítulo tercero del Título I."
+    - "Al Título II."
+    - "Al Título VIII."
+  correcta: 2
+  explicacion: "El art. 168 se aplica a la revisión total y a la parcial que afecte al Título preliminar, a la Sección primera del Capítulo segundo del Título I o al Título II (De la Corona). Los Títulos III y VIII y el Capítulo tercero del Título I se reforman por el art. 167."
+  fuente: "CE, art. 168.1"
+  cita: "o una parcial que afecte al Título preliminar, al Capítulo segundo, Sección primera del Título I, o al Título II"
+  dificultad: 3
+
+- id: ce-01-q12
+  enunciado: "Según el Preámbulo, la Nación española proclama su voluntad de consolidar un Estado de Derecho que asegure:"
+  opciones:
+    - "El imperio de la ley como expresión de la voluntad popular."
+    - "La soberanía nacional como expresión de la voluntad popular."
+    - "El imperio de la ley como garantía de la seguridad jurídica."
+    - "La primacía de la Constitución como norma suprema del Estado."
+  correcta: 0
+  explicacion: "El Preámbulo dice literalmente «Consolidar un Estado de Derecho que asegure el imperio de la ley como expresión de la voluntad popular». La soberanía nacional aparece en el art. 1.2 y la seguridad jurídica en el art. 9.3."
+  fuente: "CE, Preámbulo"
+  cita: "Consolidar un Estado de Derecho que asegure el imperio de la ley como expresión de la voluntad popular."
+  dificultad: 3

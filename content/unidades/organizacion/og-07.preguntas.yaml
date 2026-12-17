@@ -1,0 +1,155 @@
+- id: og-07-q01
+  enunciado: "¿Cuál de las siguientes materias es de competencia exclusiva del Estado según el artículo 149.1 de la Constitución?"
+  opciones:
+    - "La asistencia social."
+    - "La artesanía."
+    - "Las relaciones internacionales."
+    - "La promoción y ordenación del turismo en su ámbito territorial."
+  correcta: 2
+  explicacion: "Las relaciones internacionales son la materia 3.ª del art. 149.1. Asistencia social, artesanía y turismo figuran en el art. 148.1 entre las que pueden asumir las Comunidades Autónomas."
+  fuente: "CE, art. 149.1.3.ª"
+  cita: "3.ª Relaciones internacionales."
+  dificultad: 1
+
+- id: og-07-q02
+  enunciado: "Según el artículo 148.1 de la Constitución, las Comunidades Autónomas podrán asumir competencias en:"
+  opciones:
+    - "La artesanía."
+    - "El sistema monetario."
+    - "La legislación penal."
+    - "La Defensa y las Fuerzas Armadas."
+  correcta: 0
+  explicacion: "La artesanía es la materia 14.ª del art. 148.1. Sistema monetario, legislación penal y Defensa son competencias exclusivas del Estado (art. 149.1.11.ª, 6.ª y 4.ª)."
+  fuente: "CE, art. 148.1.14.ª"
+  cita: "14.ª La artesanía."
+  dificultad: 1
+
+- id: og-07-q03
+  enunciado: "Según el artículo 155 de la Constitución, para adoptar las medidas necesarias para obligar a una Comunidad Autónoma al cumplimiento forzoso de sus obligaciones, el Gobierno necesita, si no es atendido el requerimiento previo a su Presidente:"
+  opciones:
+    - "La aprobación por mayoría absoluta del Congreso de los Diputados."
+    - "La aprobación por mayoría absoluta del Senado."
+    - "La aprobación por mayoría de dos tercios del Senado."
+    - "El dictamen favorable del Tribunal Constitucional."
+  correcta: 1
+  explicacion: "El art. 155.1 exige requerimiento previo al Presidente de la Comunidad y, si no es atendido, la aprobación por mayoría absoluta del Senado."
+  fuente: "CE, art. 155.1"
+  cita: "con la aprobación por mayoría absoluta del Senado"
+  dificultad: 1
+
+- id: og-07-q04
+  enunciado: "Según el artículo 149.3 de la Constitución, el derecho estatal será, en todo caso:"
+  opciones:
+    - "Prevalente sobre el derecho de las Comunidades Autónomas."
+    - "De aplicación preferente en las materias compartidas."
+    - "Complementario del derecho foral o especial."
+    - "Supletorio del derecho de las Comunidades Autónomas."
+  correcta: 3
+  explicacion: "El último inciso del art. 149.3 dice que el derecho estatal será, en todo caso, supletorio del autonómico. La prevalencia de las normas estatales opera solo en caso de conflicto y en lo no atribuido en exclusiva a las Comunidades."
+  fuente: "CE, art. 149.3"
+  cita: "El derecho estatal será, en todo caso, supletorio del derecho de las Comunidades Autónomas."
+  dificultad: 1
+
+- id: og-07-q05
+  enunciado: "Según el artículo 148.2 de la Constitución, las Comunidades Autónomas podrán ampliar sucesivamente sus competencias dentro del marco del artículo 149:"
+  opciones:
+    - "Transcurridos tres años, mediante ley orgánica de transferencia."
+    - "Transcurridos cinco años, mediante la reforma de sus Estatutos."
+    - "Transcurridos cinco años, mediante una ley marco de las Cortes Generales."
+    - "En cualquier momento, mediante acuerdo de su Asamblea Legislativa."
+  correcta: 1
+  explicacion: "El art. 148.2 exige que transcurran cinco años y que la ampliación se haga mediante la reforma de los Estatutos. Las leyes marco y las de transferencia o delegación son otros instrumentos (art. 150.1 y 150.2)."
+  fuente: "CE, art. 148.2"
+  cita: "Transcurridos cinco años, y mediante la reforma de sus Estatutos, las Comunidades Autónomas podrán ampliar sucesivamente sus competencias dentro del marco establecido en el artículo 149."
+  dificultad: 2
+
+- id: og-07-q06
+  enunciado: "Según el artículo 150.3 de la Constitución, la necesidad de dictar leyes que establezcan los principios necesarios para armonizar las disposiciones normativas de las Comunidades Autónomas la aprecian:"
+  opciones:
+    - "Las Cortes Generales, por mayoría absoluta de cada Cámara."
+    - "El Gobierno, previo dictamen del Consejo de Estado."
+    - "El Congreso de los Diputados, por mayoría de tres quintos."
+    - "El Tribunal Constitucional, a instancia del Gobierno."
+  correcta: 0
+  explicacion: "Corresponde a las Cortes Generales, por mayoría absoluta de cada Cámara, apreciar la necesidad de una ley de armonización, que puede dictarse incluso en materias atribuidas a la competencia de las Comunidades cuando lo exija el interés general."
+  fuente: "CE, art. 150.3"
+  cita: "Corresponde a las Cortes Generales, por mayoría absoluta de cada Cámara, la apreciación de esta necesidad."
+  dificultad: 2
+
+- id: og-07-q07
+  enunciado: "En materia laboral, según el artículo 149.1.7.ª de la Constitución, corresponde al Estado:"
+  opciones:
+    - "Solo la legislación básica, correspondiendo el desarrollo legislativo a las Comunidades Autónomas."
+    - "Las bases y la coordinación general."
+    - "La legislación y la ejecución en todo el territorio."
+    - "La legislación, sin perjuicio de su ejecución por los órganos de las Comunidades Autónomas."
+  correcta: 3
+  explicacion: "La materia 7.ª reserva al Estado toda la legislación laboral, pero no su ejecución, que pueden asumir las Comunidades Autónomas (por ejemplo, el art. 29 del Estatuto de Galicia)."
+  fuente: "CE, art. 149.1.7.ª"
+  cita: "7.ª Legislación laboral; sin perjuicio de su ejecución por los órganos de las Comunidades Autónomas."
+  dificultad: 2
+
+- id: og-07-q08
+  enunciado: "Según el artículo 150.2 de la Constitución, el Estado podrá transferir o delegar en las Comunidades Autónomas facultades correspondientes a materias de titularidad estatal mediante:"
+  opciones:
+    - "Ley marco."
+    - "Ley de armonización."
+    - "Ley orgánica."
+    - "Real Decreto del Consejo de Ministros."
+  correcta: 2
+  explicacion: "El art. 150.2 exige ley orgánica, que debe prever la transferencia de medios financieros y las formas de control que se reserve el Estado. La ley marco es el instrumento del art. 150.1 y la de armonización, el del art. 150.3."
+  fuente: "CE, art. 150.2"
+  cita: "El Estado podrá transferir o delegar en las Comunidades Autónomas, mediante ley orgánica, facultades correspondientes a materia de titularidad estatal"
+  dificultad: 2
+
+- id: og-07-q09
+  enunciado: "Según el artículo 153 de la Constitución, el control de la administración autónoma y de sus normas reglamentarias se ejercerá por:"
+  opciones:
+    - "El Tribunal Constitucional."
+    - "La jurisdicción contencioso-administrativa."
+    - "El Gobierno, previo dictamen del Consejo de Estado."
+    - "El Tribunal de Cuentas."
+  correcta: 1
+  explicacion: "El art. 153.c) atribuye este control a la jurisdicción contencioso-administrativa. El Tribunal Constitucional controla las disposiciones con fuerza de ley; el Gobierno, las funciones delegadas; el Tribunal de Cuentas, el control económico y presupuestario."
+  fuente: "CE, art. 153.c)"
+  cita: "c) Por la jurisdicción contencioso-administrativa, el de la administración autónoma y sus normas reglamentarias."
+  dificultad: 2
+
+- id: og-07-q10
+  enunciado: "La atribución a las Comunidades Autónomas, en materias de competencia estatal, de la facultad de dictar para sí mismas normas legislativas en el marco de los principios, bases y directrices fijados por una ley estatal se realiza mediante:"
+  opciones:
+    - "Leyes marco del artículo 150.1."
+    - "Leyes orgánicas de transferencia o delegación del artículo 150.2."
+    - "Leyes de armonización del artículo 150.3."
+    - "La reforma de los Estatutos prevista en el artículo 148.2."
+  correcta: 0
+  explicacion: "Es la ley marco del art. 150.1: las Cortes atribuyen la facultad legislativa en el marco de principios, bases y directrices estatales, y cada ley marco establece la modalidad de control de las Cortes sobre esas normas autonómicas."
+  fuente: "CE, art. 150.1"
+  cita: "podrán atribuir a todas o a alguna de las Comunidades Autónomas la facultad de dictar, para sí mismas, normas legislativas en el marco de los principios, bases y directrices fijados por una ley estatal"
+  dificultad: 3
+
+- id: og-07-q11
+  enunciado: "Según el artículo 149.3 de la Constitución, la competencia sobre las materias que no se hayan asumido por los Estatutos de Autonomía corresponderá:"
+  opciones:
+    - "A las Comunidades Autónomas que la soliciten mediante ley orgánica."
+    - "A las entidades locales, en virtud del principio de proximidad."
+    - "Al Estado."
+    - "A las Cortes Generales, mediante ley de armonización."
+  correcta: 2
+  explicacion: "Es la cláusula residual del art. 149.3: lo no asumido por los Estatutos corresponde al Estado. Antes, el mismo apartado dice que las materias no atribuidas expresamente al Estado por la Constitución podrán corresponder a las Comunidades si sus Estatutos las asumen."
+  fuente: "CE, art. 149.3"
+  cita: "La competencia sobre las materias que no se hayan asumido por los Estatutos de Autonomía corresponderá al Estado"
+  dificultad: 3
+
+- id: og-07-q12
+  enunciado: "Según el Estatuto de Autonomía para Galicia, la promoción y la enseñanza de la lengua gallega es una competencia de la Comunidad Autónoma de carácter:"
+  opciones:
+    - "De desarrollo legislativo y ejecución de la legislación del Estado."
+    - "De ejecución de la legislación del Estado."
+    - "Delegada por el Estado mediante ley orgánica."
+    - "Exclusivo."
+  correcta: 3
+  explicacion: "La promoción y la enseñanza de la lengua gallega figuran en el art. 27.Veinte, que enumera las competencias exclusivas de Galicia. El desarrollo legislativo y la ejecución están en el art. 28 y la mera ejecución, en el art. 29."
+  fuente: "EAG, art. 27"
+  cita: "Veinte. La promoción y la enseñanza de la lengua gallega."
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: tr-05-q01
+  enunciado: "Según el artículo 30.1 de la Ley 19/2013, las infracciones leves en materia de buen gobierno se sancionan con:"
+  opciones:
+    - "Una amonestación."
+    - "La declaración del incumplimiento y su publicación en el «Boletín Oficial del Estado»."
+    - "La destitución del cargo."
+    - "Una multa de hasta 6.000 euros."
+  correcta: 0
+  explicacion: "Las infracciones leves se sancionan con una amonestación. La declaración y publicación del incumplimiento es una de las sanciones de las infracciones graves, y la destitución corresponde a las muy graves. La ley no prevé multas en este título."
+  fuente: "LTBG, art. 30.1"
+  cita: "Las infracciones leves serán sancionadas con una amonestación."
+  dificultad: 1
+
+- id: tr-05-q02
+  enunciado: "El Presidente del Consejo de Transparencia y Buen Gobierno es nombrado por un período de:"
+  opciones:
+    - "Cinco años, renovable por una sola vez."
+    - "Cinco años, no renovable."
+    - "Cuatro años, renovable por una sola vez."
+    - "Seis años, no renovable."
+  correcta: 1
+  explicacion: "El art. 37.1 fija un período no renovable de cinco años; el nombramiento se hace mediante Real Decreto y debe refrendarlo el Congreso."
+  fuente: "LTBG, art. 37.1"
+  cita: "será nombrado por un período no renovable de cinco años mediante Real Decreto"
+  dificultad: 1
+
+- id: tr-05-q03
+  enunciado: "Según el artículo 32.1, el plazo de prescripción de las infracciones graves previstas en el título II es de:"
+  opciones:
+    - "Un año."
+    - "Dos años."
+    - "Tres años."
+    - "Cinco años."
+  correcta: 2
+  explicacion: "Las infracciones muy graves prescriben a los cinco años, las graves a los tres y las leves al año. Las sanciones siguen los mismos plazos (art. 32.2)."
+  fuente: "LTBG, art. 32.1"
+  cita: "cinco años para las infracciones muy graves, tres años para las graves y un año para las leves."
+  dificultad: 1
+
+- id: tr-05-q04
+  enunciado: "Según el artículo 35, el Consejo de Transparencia y Buen Gobierno está compuesto por los siguientes órganos:"
+  opciones:
+    - "El Pleno, la Comisión Permanente y el Secretario General."
+    - "El Consejo Rector y el Director."
+    - "El Presidente, el Vicepresidente y el Consejo Consultivo."
+    - "La Comisión de Transparencia y Buen Gobierno y el Presidente, que lo es también de la Comisión."
+  correcta: 3
+  explicacion: "El Consejo tiene dos órganos: la Comisión de Transparencia y Buen Gobierno y el Presidente del Consejo, que preside también la Comisión."
+  fuente: "LTBG, art. 35"
+  cita: "a) La Comisión de Transparencia y Buen Gobierno. b) El Presidente del Consejo de Transparencia y Buen Gobierno que lo será también de su Comisión."
+  dificultad: 1
+
+- id: tr-05-q05
+  enunciado: "Los sancionados por una infracción muy grave del título II no podrán ser nombrados para ningún puesto de alto cargo o asimilado durante un período de:"
+  opciones:
+    - "Entre cinco y diez años."
+    - "Entre dos y cinco años."
+    - "Entre tres y seis años."
+    - "Entre diez y quince años."
+  correcta: 0
+  explicacion: "El art. 30.4 prevé la destitución (salvo que ya hubieran cesado) y la prohibición de nombramiento como alto cargo o asimilado durante un período de entre cinco y diez años."
+  fuente: "LTBG, art. 30.4"
+  cita: "no podrán ser nombrados para ocupar ningún puesto de alto cargo o asimilado durante un periodo de entre cinco y diez años"
+  dificultad: 2
+
+- id: tr-05-q06
+  enunciado: "Según el artículo 37.1, el nombramiento del Presidente del Consejo de Transparencia y Buen Gobierno debe ser refrendado por:"
+  opciones:
+    - "El Senado, en Pleno, por mayoría de tres quintos."
+    - "El Congreso de los Diputados, a través de la Comisión competente, por mayoría absoluta."
+    - "El Congreso de los Diputados, en Pleno, por mayoría simple."
+    - "Las Cortes Generales en sesión conjunta, por mayoría absoluta."
+  correcta: 1
+  explicacion: "Tras la comparecencia del candidato, el Congreso, a través de la Comisión competente y por mayoría absoluta, debe refrendar el nombramiento en el plazo de un mes natural desde que recibe la comunicación."
+  fuente: "LTBG, art. 37.1"
+  cita: "El Congreso, a través de la Comisión competente y por acuerdo adoptado por mayoría absoluta, deberá refrendar el nombramiento del candidato propuesto"
+  dificultad: 2
+
+- id: tr-05-q07
+  enunciado: "¿Cuál de las siguientes es una de las sanciones que el artículo 30.2 prevé para las infracciones graves?"
+  opciones:
+    - "La amonestación."
+    - "La destitución del cargo que ocupe el infractor."
+    - "La declaración del incumplimiento y su publicación en el «Boletín Oficial del Estado» o diario oficial que corresponda."
+    - "La suspensión de funciones por un período de hasta seis meses."
+  correcta: 2
+  explicacion: "Por una infracción grave se impone alguna de estas sanciones: la declaración del incumplimiento y su publicación en el BOE o diario oficial, o la no percepción de la indemnización por cese. La amonestación es para las leves y la destitución, para las muy graves."
+  fuente: "LTBG, art. 30.2"
+  cita: "La declaración del incumplimiento y su publicación en el «Boletín Oficial del Estado» o diario oficial que corresponda."
+  dificultad: 2
+
+- id: tr-05-q08
+  enunciado: "Cuando el procedimiento sancionador del título II se dirige contra un alto cargo de la Administración General del Estado, la instrucción corresponde a:"
+  opciones:
+    - "El Consejo de Transparencia y Buen Gobierno."
+    - "La Intervención General de la Administración del Estado."
+    - "El Tribunal de Cuentas."
+    - "La Oficina de Conflictos de Intereses."
+  correcta: 3
+  explicacion: "En los supuestos del art. 31.2.a) y b) instruye la Oficina de Conflictos de Intereses. El Presidente del Consejo de Transparencia y Buen Gobierno solo puede instar el inicio del procedimiento (art. 38.2.e). Al Tribunal de Cuentas se le da conocimiento de los hechos por si procede la responsabilidad contable."
+  fuente: "LTBG, art. 31.3"
+  cita: "la instrucción de los correspondientes procedimientos corresponderá a la Oficina de Conflictos de Intereses."
+  dificultad: 2
+
+- id: tr-05-q09
+  enunciado: "¿Cuál de los siguientes forma parte de la Comisión de Transparencia y Buen Gobierno según el artículo 36.2?"
+  opciones:
+    - "Un representante de la Agencia Española de Protección de Datos."
+    - "Un representante del Consejo General del Poder Judicial."
+    - "Un representante del Consejo de Estado."
+    - "Un representante de la Federación Española de Municipios y Provincias."
+  correcta: 0
+  explicacion: "La Comisión la forman el Presidente, un Diputado, un Senador y representantes del Tribunal de Cuentas, del Defensor del Pueblo, de la Agencia Española de Protección de Datos, de la Secretaría de Estado de Administraciones Públicas y de la Autoridad Independiente de Responsabilidad Fiscal. A un representante de la FEMP solo se le puede convocar a la reunión anual con los órganos autonómicos (art. 36.4)."
+  fuente: "LTBG, art. 36.2"
+  cita: "Un representante de la Agencia Española de Protección de Datos."
+  dificultad: 2
+
+- id: tr-05-q10
+  enunciado: "Según el artículo 28, la omisión del trámite de intervención previa de los gastos, obligaciones o pagos, cuando sea preceptiva, constituye:"
+  opciones:
+    - "Una infracción grave en todo caso."
+    - "Una infracción muy grave, cuando la conducta sea culpable."
+    - "Una infracción leve, salvo que haya reiteración."
+    - "Una infracción disciplinaria grave, sancionada con amonestación."
+  correcta: 1
+  explicacion: "Todas las conductas del art. 28 (gestión económico-presupuestaria) son infracciones muy graves cuando son culpables. Llevan además la obligación de restituir lo indebidamente percibido o satisfecho y de indemnizar a la Hacienda Pública (art. 30.8)."
+  fuente: "LTBG, art. 28.d)"
+  cita: "Constituyen infracciones muy graves las siguientes conductas cuando sean culpables"
+  dificultad: 3
+
+- id: tr-05-q11
+  enunciado: "Según la disposición final novena de la Ley 19/2013, las disposiciones del título II (buen gobierno) entraron en vigor:"
+  opciones:
+    - "Al año de su publicación en el «Boletín Oficial del Estado»."
+    - "A los dos años de su publicación en el «Boletín Oficial del Estado»."
+    - "Al día siguiente de su publicación en el «Boletín Oficial del Estado»."
+    - "A los veinte días de su publicación en el «Boletín Oficial del Estado»."
+  correcta: 2
+  explicacion: "El título II entró en vigor al día siguiente de su publicación. El título preliminar y los títulos I y III, al año; las Comunidades Autónomas y Entidades Locales tuvieron un plazo máximo de dos años para adaptarse."
+  fuente: "LTBG, disposición final novena"
+  cita: "Las disposiciones previstas en el título II entrarán en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado»."
+  dificultad: 3
+
+- id: tr-05-q12
+  enunciado: "Según el artículo 38.2, corresponde al Presidente del Consejo de Transparencia y Buen Gobierno:"
+  opciones:
+    - "Aprobar mediante Real Decreto el Estatuto del Consejo de Transparencia y Buen Gobierno."
+    - "Imponer las sanciones del título II a los altos cargos de la Administración General del Estado."
+    - "Resolver los recursos de alzada contra las resoluciones de acceso dictadas por la Administración General del Estado."
+    - "Conocer de las reclamaciones que se presenten en aplicación del artículo 24 de la Ley."
+  correcta: 3
+  explicacion: "El Presidente conoce de las reclamaciones del art. 24. El Estatuto lo aprueba el Consejo de Ministros (art. 39.2); las sanciones a altos cargos de la AGE las impone el Ministro competente o el Consejo de Ministros (art. 31.4); y no hay recurso de alzada, porque la reclamación sustituye a los recursos administrativos (art. 23.1)."
+  fuente: "LTBG, art. 38.2.c)"
+  cita: "Conocer de las reclamaciones que se presenten en aplicación del artículo 24 de esta Ley."
+  dificultad: 3

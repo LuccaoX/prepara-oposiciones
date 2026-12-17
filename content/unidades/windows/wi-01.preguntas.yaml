@@ -1,0 +1,143 @@
+- id: wi-01-q01
+  enunciado: "¿Qué combinación de teclas muestra el escritorio y, si se repite, vuelve a mostrar las ventanas?"
+  opciones:
+    - "Win+E"
+    - "Win+D"
+    - "Win+L"
+    - "Alt+Tab"
+  correcta: 1
+  explicacion: "Win+D muestra y oculta el escritorio. Win+E abre el Explorador de archivos, Win+L bloquea el equipo y Alt+Tab cambia entre las ventanas abiertas."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: wi-01-q02
+  enunciado: "Al hacer clic con el botón secundario del ratón sobre un archivo, se abre:"
+  opciones:
+    - "El menú Inicio."
+    - "La Vista de tareas."
+    - "El menú contextual del archivo."
+    - "El panel de notificaciones."
+  correcta: 2
+  explicacion: "El clic con el botón secundario (clic derecho) abre el menú contextual, que ofrece las acciones disponibles para el elemento sobre el que se pulsa. También se abre con Mayús+F10."
+  fuente: "Windows 11: menús contextuales"
+  dificultad: 1
+
+- id: wi-01-q03
+  enunciado: "¿Cómo se reconoce un acceso directo en el escritorio de Windows?"
+  opciones:
+    - "Su icono tiene una pequeña flecha en la esquina inferior izquierda."
+    - "Su nombre aparece en cursiva."
+    - "Su icono aparece semitransparente."
+    - "Su icono lleva un candado."
+  correcta: 0
+  explicacion: "Los accesos directos llevan una pequeña flecha en la esquina inferior izquierda del icono. Los iconos semitransparentes corresponden a elementos ocultos cuando se ha elegido mostrarlos."
+  fuente: "Windows 11: iconos y accesos directos"
+  dificultad: 1
+
+- id: wi-01-q04
+  enunciado: "¿Dónde se encuentran la fecha y la hora, los iconos de red y volumen y la flecha que muestra los iconos ocultos?"
+  opciones:
+    - "En la sección Recomendado del menú Inicio."
+    - "En la Vista de tareas."
+    - "En la barra de título de cada ventana."
+    - "En el área de notificación, en el extremo derecho de la barra de tareas."
+  correcta: 3
+  explicacion: "El área de notificación, en la esquina inferior derecha, reúne la fecha y la hora, los iconos de red, volumen y batería y la flecha de iconos ocultos."
+  fuente: "Windows 11: barra de tareas"
+  dificultad: 1
+
+- id: wi-01-q05
+  enunciado: "Se elimina del escritorio un acceso directo a un documento. ¿Qué ocurre con el documento?"
+  opciones:
+    - "Se envía también a la Papelera de reciclaje."
+    - "No se ve afectado: sigue en su ubicación original."
+    - "Se elimina definitivamente."
+    - "Se mueve al escritorio."
+  correcta: 1
+  explicacion: "Un acceso directo es solo un enlace al elemento original. Al eliminarlo se borra el enlace, pero el documento sigue donde estaba."
+  fuente: "Windows 11: iconos y accesos directos"
+  dificultad: 2
+
+- id: wi-01-q06
+  enunciado: "En un cuadro de diálogo, ¿qué control permite activar varias opciones independientes a la vez?"
+  opciones:
+    - "Las casillas de verificación."
+    - "Los botones de opción."
+    - "Los botones de comando."
+    - "Las pestañas."
+  correcta: 0
+  explicacion: "Las casillas de verificación son independientes: se pueden marcar varias. Los botones de opción solo permiten elegir una alternativa de cada grupo; los botones de comando ejecutan una acción y las pestañas separan las opciones en páginas."
+  fuente: "Windows 11: cuadros de diálogo"
+  dificultad: 2
+
+- id: wi-01-q07
+  enunciado: "En un cuadro de diálogo con los botones Aceptar, Cancelar y Aplicar, ¿qué hace el botón Aplicar?"
+  opciones:
+    - "Aplica los cambios y cierra el cuadro de diálogo."
+    - "Cierra el cuadro de diálogo sin aplicar los cambios."
+    - "Restablece los valores predeterminados."
+    - "Aplica los cambios sin cerrar el cuadro de diálogo."
+  correcta: 3
+  explicacion: "Aplicar hace efectivos los cambios y deja abierto el cuadro para seguir modificando opciones. Aceptar aplica y cierra, y Cancelar cierra sin aplicar lo que no se haya aplicado ya."
+  fuente: "Windows 11: cuadros de diálogo"
+  dificultad: 2
+
+- id: wi-01-q08
+  enunciado: "¿Qué hace la combinación Win+flecha izquierda sobre la ventana activa?"
+  opciones:
+    - "La minimiza."
+    - "La mueve a otro escritorio virtual."
+    - "La acopla a la mitad izquierda de la pantalla."
+    - "Cambia a la ventana abierta anteriormente."
+  correcta: 2
+  explicacion: "Win+flecha izquierda o derecha acopla la ventana a ese lado de la pantalla. Para cambiar de ventana se usa Alt+Tab; los escritorios virtuales se gestionan desde la Vista de tareas (Win+Tab)."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 2
+
+- id: wi-01-q09
+  enunciado: "Tras una instalación nueva de Windows 11, ¿qué icono del sistema aparece en el escritorio?"
+  opciones:
+    - "Este equipo."
+    - "Panel de control."
+    - "Papelera de reciclaje."
+    - "Red."
+  correcta: 2
+  explicacion: "La Papelera de reciclaje es el único icono del sistema visible por defecto. Este equipo, Red, Panel de control y la carpeta del usuario se activan en Configuración > Personalización > Temas > Configuración de iconos de escritorio."
+  fuente: "Windows 11: escritorio"
+  dificultad: 3
+
+- id: wi-01-q10
+  enunciado: "¿Qué se abre al hacer clic con el botón secundario sobre el botón Inicio, o al pulsar Win+X?"
+  opciones:
+    - "El menú Vínculo rápido, con accesos a herramientas como el Administrador de tareas o la Administración de discos."
+    - "El menú Inicio, con las aplicaciones ancladas."
+    - "La Vista de tareas, con las ventanas abiertas."
+    - "El panel de notificaciones y el calendario."
+  correcta: 0
+  explicacion: "El clic derecho en el botón Inicio y Win+X abren el menú Vínculo rápido, con accesos a herramientas del sistema. El menú Inicio se abre con clic normal o con la tecla Windows; la Vista de tareas, con Win+Tab, y las notificaciones, con Win+N."
+  fuente: "Windows 11: menú Vínculo rápido"
+  dificultad: 3
+
+- id: wi-01-q11
+  enunciado: "¿Desde dónde se ven todas las ventanas abiertas y se crean y cambian los escritorios virtuales?"
+  opciones:
+    - "Desde el área de notificación."
+    - "Desde la Vista de tareas (Win+Tab)."
+    - "Desde el menú contextual del escritorio."
+    - "Desde la sección Recomendado del menú Inicio."
+  correcta: 1
+  explicacion: "La Vista de tareas, que se abre con su botón de la barra de tareas o con Win+Tab, muestra las ventanas abiertas y los escritorios virtuales. Ctrl+Win+D crea un escritorio virtual nuevo."
+  fuente: "Windows 11: Vista de tareas y escritorios virtuales"
+  dificultad: 3
+
+- id: wi-01-q12
+  enunciado: "Con todas las ventanas cerradas y el escritorio seleccionado, se pulsa Alt+F4. ¿Qué ocurre?"
+  opciones:
+    - "Se abre el Administrador de tareas."
+    - "Se abre el menú Inicio."
+    - "Se bloquea el equipo."
+    - "Se abre el cuadro de diálogo para apagar el equipo."
+  correcta: 3
+  explicacion: "Alt+F4 cierra la ventana activa; si no hay ninguna abierta, abre el cuadro para apagar Windows, con opciones como Apagar, Reiniciar o Cerrar sesión. El Administrador de tareas se abre con Ctrl+Mayús+Esc y el equipo se bloquea con Win+L."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 3

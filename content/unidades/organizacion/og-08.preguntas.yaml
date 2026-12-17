@@ -1,0 +1,155 @@
+- id: og-08-q01
+  enunciado: "Según el artículo 3.1 de la Ley 7/1985, Reguladora de las Bases del Régimen Local, son Entidades Locales territoriales:"
+  opciones:
+    - "El Municipio, la Provincia y la Comarca."
+    - "El Municipio, la Provincia y la Comunidad Autónoma."
+    - "El Municipio, la Provincia y el Área Metropolitana."
+    - "El Municipio, la Provincia y la Isla en los archipiélagos balear y canario."
+  correcta: 3
+  explicacion: "El art. 3.1 enumera como territoriales al Municipio, la Provincia y la Isla en los archipiélagos balear y canario. Comarcas, Áreas Metropolitanas y Mancomunidades son entidades locales del art. 3.2, pero no territoriales; la Comunidad Autónoma no es entidad local."
+  fuente: "LBRL, art. 3.1"
+  cita: "a) El Municipio. b) La Provincia. c) La Isla en los archipiélagos balear y canario."
+  dificultad: 1
+
+- id: og-08-q02
+  enunciado: "Según el artículo 15 de la Ley 7/1985, la condición de vecino de un municipio se adquiere:"
+  opciones:
+    - "En el mismo momento de la inscripción en el Padrón."
+    - "Tras seis meses de residencia habitual en el municipio."
+    - "Al quedar inscrito en el censo electoral del municipio."
+    - "Cuando el Pleno del Ayuntamiento aprueba la revisión anual del Padrón."
+  correcta: 0
+  explicacion: "El art. 15 dice que los inscritos en el Padrón son los vecinos y que la condición de vecino se adquiere en el mismo momento de su inscripción."
+  fuente: "LBRL, art. 15"
+  cita: "La condición de vecino se adquiere en el mismo momento de su inscripción en el Padrón."
+  dificultad: 1
+
+- id: og-08-q03
+  enunciado: "Según el artículo 140 de la Constitución, los Alcaldes serán elegidos:"
+  opciones:
+    - "Por los Concejales, en todo caso."
+    - "Directamente por los vecinos, en todo caso."
+    - "Por los Concejales o por los vecinos."
+    - "Por el Pleno de la Diputación Provincial."
+  correcta: 2
+  explicacion: "El art. 140 CE admite las dos fórmulas: los Alcaldes serán elegidos por los Concejales o por los vecinos. Los Concejales sí los eligen siempre los vecinos por sufragio universal, igual, libre, directo y secreto."
+  fuente: "CE, art. 140"
+  cita: "Los Alcaldes serán elegidos por los Concejales o por los vecinos."
+  dificultad: 1
+
+- id: og-08-q04
+  enunciado: "Según el artículo 26.1 de la Ley 7/1985, ¿cuál de estos servicios deben prestar todos los municipios, cualquiera que sea su población?"
+  opciones:
+    - "Biblioteca pública."
+    - "Alumbrado público."
+    - "Instalaciones deportivas de uso público."
+    - "Transporte colectivo urbano de viajeros."
+  correcta: 1
+  explicacion: "El alumbrado público es obligatorio en todos los municipios (art. 26.1.a). La biblioteca pública lo es a partir de 5.000 habitantes, las instalaciones deportivas a partir de 20.000 y el transporte colectivo urbano a partir de 50.000."
+  fuente: "LBRL, art. 26.1.a)"
+  cita: "a) En todos los Municipios: alumbrado público, cementerio, recogida de residuos, limpieza viaria"
+  dificultad: 1
+
+- id: og-08-q05
+  enunciado: "Según el artículo 20.1 de la Ley 7/1985, la Junta de Gobierno Local existe en todos los municipios con población superior a:"
+  opciones:
+    - "5.000 habitantes."
+    - "20.000 habitantes."
+    - "2.000 habitantes."
+    - "50.000 habitantes."
+  correcta: 0
+  explicacion: "La Junta de Gobierno Local existe en todos los municipios de más de 5.000 habitantes y, en los de menos, cuando lo disponga su reglamento orgánico o lo acuerde el Pleno. Alcalde, Tenientes de Alcalde y Pleno existen en todos."
+  fuente: "LBRL, art. 20.1.b)"
+  cita: "La Junta de Gobierno Local existe en todos los municipios con población superior a 5.000 habitantes"
+  dificultad: 2
+
+- id: og-08-q06
+  enunciado: "Según el artículo 23.1 de la Ley 7/1985, la Junta de Gobierno Local se integra por el Alcalde y un número de Concejales:"
+  opciones:
+    - "No superior a la mitad del número legal de los mismos, elegidos por el Pleno."
+    - "No superior a la cuarta parte del número legal de los mismos, nombrados por el Alcalde."
+    - "No superior al tercio del número legal de los mismos, nombrados y separados libremente por el Alcalde."
+    - "Igual al de Tenientes de Alcalde, designados por los grupos políticos."
+  correcta: 2
+  explicacion: "El art. 23.1 limita los Concejales de la Junta de Gobierno Local al tercio del número legal y atribuye su nombramiento y separación al Alcalde, que da cuenta al Pleno."
+  fuente: "LBRL, art. 23.1"
+  cita: "La Junta de Gobierno Local se integra por el Alcalde y un número de Concejales no superior al tercio del número legal de los mismos, nombrados y separados libremente por aquél, dando cuenta al Pleno."
+  dificultad: 2
+
+- id: og-08-q07
+  enunciado: "Según el artículo 13.2 de la Ley 7/1985, en su redacción vigente, la creación de nuevos municipios solo podrá realizarse sobre la base de núcleos de población territorialmente diferenciados de al menos:"
+  opciones:
+    - "5.000 habitantes."
+    - "2.000 habitantes."
+    - "10.000 habitantes."
+    - "4.000 habitantes."
+  correcta: 3
+  explicacion: "El art. 13.2, modificado por el Real Decreto-ley 6/2023, exige al menos 4.000 habitantes, además de que los municipios resultantes sean financieramente sostenibles y no disminuya la calidad de los servicios."
+  fuente: "LBRL, art. 13.2"
+  cita: "La creación de nuevos municipios solo podrá realizarse sobre la base de núcleos de población territorialmente diferenciados, de al menos 4.000 habitantes"
+  dificultad: 2
+
+- id: og-08-q08
+  enunciado: "Según el artículo 11.2 de la Ley 7/1985, son elementos del Municipio:"
+  opciones:
+    - "El territorio, la población y la organización."
+    - "El territorio, la población y el Ayuntamiento."
+    - "El término municipal, el Padrón y el Alcalde."
+    - "El territorio, los vecinos y la Hacienda local."
+  correcta: 0
+  explicacion: "El art. 11.2 enumera tres elementos: el territorio, la población y la organización. Las otras opciones mezclan conceptos relacionados (Padrón, Ayuntamiento, Hacienda) que no son los elementos legales."
+  fuente: "LBRL, art. 11.2"
+  cita: "Son elementos del Municipio el territorio, la población y la organización."
+  dificultad: 2
+
+- id: og-08-q09
+  enunciado: "Según el artículo 26.1 de la Ley 7/1985, el transporte colectivo urbano de viajeros es un servicio obligatorio en los municipios con población superior a:"
+  opciones:
+    - "20.000 habitantes."
+    - "50.000 habitantes."
+    - "75.000 habitantes."
+    - "5.000 habitantes."
+  correcta: 1
+  explicacion: "El art. 26.1.d) añade, en los municipios de más de 50.000 habitantes, el transporte colectivo urbano de viajeros y el medio ambiente urbano."
+  fuente: "LBRL, art. 26.1.d)"
+  cita: "d) En los Municipios con población superior a 50.000 habitantes, además: transporte colectivo urbano de viajeros y medio ambiente urbano."
+  dificultad: 2
+
+- id: og-08-q10
+  enunciado: "Según el artículo 29.3 de la Ley 7/1985, en el régimen de Concejo Abierto el gobierno y la administración municipales corresponden a:"
+  opciones:
+    - "Un Alcalde y los Concejales elegidos por los vecinos."
+    - "Una asamblea vecinal presidida por el vecino de mayor edad."
+    - "Un Alcalde y una Junta vecinal de tres miembros."
+    - "Un Alcalde y una asamblea vecinal de la que forman parte todos los electores."
+  correcta: 3
+  explicacion: "En Concejo Abierto no hay Concejales: gobiernan un Alcalde y una asamblea vecinal integrada por todos los electores, que ajustan su funcionamiento a los usos, costumbres y tradiciones locales."
+  fuente: "LBRL, art. 29.3"
+  cita: "En el régimen de Concejo Abierto, el gobierno y la administración municipales corresponden a un Alcalde y una asamblea vecinal de la que forman parte todos los electores."
+  dificultad: 3
+
+- id: og-08-q11
+  enunciado: "Según el artículo 16.1 de la Ley 7/1985, la inscripción en el Padrón de los extranjeros sin autorización de residencia de larga duración que no sean nacionales de la Unión Europea, del Espacio Económico Europeo o de Estados asimilados debe renovarse:"
+  opciones:
+    - "Cada año."
+    - "Cada cinco años."
+    - "Cada dos años."
+    - "Cada cuatro años."
+  correcta: 2
+  explicacion: "El art. 16.1 exige la renovación periódica cada dos años en ese caso; si no se renueva, puede declararse la caducidad de la inscripción sin audiencia previa del interesado."
+  fuente: "LBRL, art. 16.1"
+  cita: "deberá ser objeto de renovación periódica cada dos años cuando se trate de la inscripción de extranjeros sin autorización de residencia de larga duración"
+  dificultad: 3
+
+- id: og-08-q12
+  enunciado: "Según el artículo 121 de la Ley 7/1985, ¿a qué municipios se aplica el régimen de municipios de gran población sin necesidad de que lo decida la Asamblea Legislativa autonómica?"
+  opciones:
+    - "A los municipios que sean capitales autonómicas o sedes de las instituciones autonómicas."
+    - "A los municipios cuya población supere los 250.000 habitantes."
+    - "A los municipios de más de 75.000 habitantes con circunstancias económicas, sociales, históricas o culturales especiales."
+    - "A los municipios cuya población supere los 100.000 habitantes."
+  correcta: 1
+  explicacion: "Se aplica directamente a los municipios de más de 250.000 habitantes y a las capitales de provincia de más de 175.000. Para las capitales de provincia o autonómicas, las sedes de instituciones autonómicas y los de más de 75.000 con circunstancias especiales, debe decidirlo la Asamblea Legislativa a iniciativa del ayuntamiento."
+  fuente: "LBRL, art. 121.1"
+  cita: "a) A los municipios cuya población supere los 250.000 habitantes."
+  dificultad: 3

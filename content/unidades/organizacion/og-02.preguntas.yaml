@@ -1,0 +1,155 @@
+- id: og-02-q01
+  enunciado: "Según el artículo 58.2 de la Ley 40/2015, los Ministerios contarán, en todo caso, con:"
+  opciones:
+    - "Una Secretaría de Estado y una Subsecretaría."
+    - "Una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica."
+    - "Una Secretaría General y, dependiendo de ella, una Secretaría General Técnica."
+    - "Una Subsecretaría y, dependiendo de ella, una Secretaría General."
+  correcta: 1
+  explicacion: "El art. 58.2 exige en todo Ministerio una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica para la gestión de los servicios comunes. Las Secretarías de Estado y las Secretarías Generales pueden existir o no (art. 58.1)."
+  fuente: "LRJSP, art. 58.2"
+  cita: "Los Ministerios contarán, en todo caso, con una Subsecretaría, y dependiendo de ella una Secretaría General Técnica"
+  dificultad: 1
+
+- id: og-02-q02
+  enunciado: "Según el artículo 63.1 de la Ley 40/2015, ¿quién ostenta la representación ordinaria del Ministerio?"
+  opciones:
+    - "El Secretario de Estado."
+    - "El Secretario General Técnico."
+    - "El Subsecretario."
+    - "El Director general de mayor antigüedad."
+  correcta: 2
+  explicacion: "El art. 63.1 dice que los Subsecretarios ostentan la representación ordinaria del Ministerio y dirigen los servicios comunes."
+  fuente: "LRJSP, art. 63.1"
+  cita: "Los Subsecretarios ostentan la representación ordinaria del Ministerio, dirigen los servicios comunes"
+  dificultad: 1
+
+- id: og-02-q03
+  enunciado: "Según el artículo 65.1 de la Ley 40/2015, los Secretarios generales técnicos tendrán en todo caso las competencias relativas a:"
+  opciones:
+    - "Producción normativa, asistencia jurídica y publicaciones."
+    - "Jefatura superior de todo el personal del Departamento."
+    - "Gestión de una o varias áreas funcionalmente homogéneas."
+    - "Representación ordinaria del Ministerio y relaciones con las Comunidades Autónomas."
+  correcta: 0
+  explicacion: "El art. 65.1 atribuye a los Secretarios generales técnicos, en todo caso, la producción normativa, la asistencia jurídica y las publicaciones. La jefatura del personal y la representación ordinaria son del Subsecretario; la gestión de áreas homogéneas, de los Directores generales."
+  fuente: "LRJSP, art. 65.1"
+  cita: "en todo caso, las relativas a producción normativa, asistencia jurídica y publicaciones"
+  dificultad: 1
+
+- id: og-02-q04
+  enunciado: "Según la Ley 40/2015, ¿qué órganos son directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica?"
+  opciones:
+    - "Los Subsecretarios."
+    - "Los Directores generales."
+    - "Los Secretarios generales."
+    - "Los Secretarios de Estado."
+  correcta: 3
+  explicacion: "Es la definición literal del art. 62.1: los Secretarios de Estado son directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica."
+  fuente: "LRJSP, art. 62.1"
+  cita: "Los Secretarios de Estado son directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica."
+  dificultad: 1
+
+- id: og-02-q05
+  enunciado: "Según el artículo 67.2 de la Ley 40/2015, los Subdirectores generales son nombrados y cesados por:"
+  opciones:
+    - "El Consejo de Ministros, mediante Real Decreto."
+    - "El Director general del que dependan."
+    - "El Ministro, Secretario de Estado o Subsecretario del que dependan."
+    - "El Subsecretario del Departamento, en todo caso."
+  correcta: 2
+  explicacion: "El art. 67.2 atribuye el nombramiento, respetando los principios de igualdad, mérito y capacidad, y el cese al Ministro, Secretario de Estado o Subsecretario del que dependan. No lo hace el Director general ni el Consejo de Ministros."
+  fuente: "LRJSP, art. 67.2"
+  cita: "y cesados por el Ministro, Secretario de Estado o Subsecretario del que dependan"
+  dificultad: 2
+
+- id: og-02-q06
+  enunciado: "Según el artículo 64.3 de la Ley 40/2015, el nombramiento de los Secretarios generales ha de efectuarse entre:"
+  opciones:
+    - "Funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales, pertenecientes al Subgrupo A1."
+    - "Funcionarios de carrera de la Administración General del Estado, exclusivamente."
+    - "Funcionarios de carrera de cualquier subgrupo del Grupo A."
+    - "Personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada."
+  correcta: 3
+  explicacion: "A diferencia de Subsecretarios, Secretarios generales técnicos y Directores generales, el Secretario general no tiene que ser funcionario: basta con cualificación y experiencia en puestos de responsabilidad en la gestión pública o privada, además de la idoneidad exigida por la Ley 3/2015."
+  fuente: "LRJSP, art. 64.3"
+  cita: "Los nombramientos habrán de efectuarse entre personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada."
+  dificultad: 2
+
+- id: og-02-q07
+  enunciado: "Según la Ley 40/2015, dentro de un Ministerio, la sanción de separación del servicio por faltas muy graves corresponde:"
+  opciones:
+    - "Al Ministro."
+    - "Al Subsecretario."
+    - "Al Secretario de Estado del que dependa el funcionario."
+    - "Al Secretario General Técnico."
+  correcta: 0
+  explicacion: "El art. 61.s) atribuye al Ministro imponer la sanción de separación del servicio por faltas muy graves. El Subsecretario ejerce la potestad disciplinaria por faltas graves o muy graves, salvo precisamente la separación del servicio (art. 63.1.ñ)."
+  fuente: "LRJSP, art. 61.s)"
+  cita: "s) Imponer la sanción de separación del servicio por faltas muy graves."
+  dificultad: 2
+
+- id: og-02-q08
+  enunciado: "Según el artículo 59.2 de la Ley 40/2015, los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen:"
+  opciones:
+    - "Por Real Decreto del Consejo de Ministros."
+    - "Por orden del Ministro respectivo, previa autorización del Ministro de Hacienda y Administraciones Públicas."
+    - "A través de las relaciones de puestos de trabajo."
+    - "Por resolución del Subsecretario del Departamento."
+  correcta: 1
+  explicacion: "Según el art. 59, el Real Decreto del Consejo de Ministros se reserva para Subsecretarías, Secretarías Generales, Secretarías Generales Técnicas, Direcciones y Subdirecciones Generales. Los órganos inferiores se crean por orden del Ministro respectivo con autorización previa del Ministro competente en Administraciones Públicas (la ley conserva la denominación de 2015). Las relaciones de puestos de trabajo sirven para las unidades que no son órganos."
+  fuente: "LRJSP, art. 59.2"
+  cita: "Los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen por orden del Ministro respectivo, previa autorización del Ministro de Hacienda y Administraciones Públicas."
+  dificultad: 2
+
+- id: og-02-q09
+  enunciado: "Según el artículo 63.3 de la Ley 40/2015, los Subsecretarios son nombrados y separados:"
+  opciones:
+    - "Por Real Decreto del Presidente del Gobierno."
+    - "Por orden del titular del Ministerio."
+    - "Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno."
+    - "Por Real Decreto del Consejo de Ministros, a propuesta del titular del Ministerio."
+  correcta: 3
+  explicacion: "El art. 63.3 establece el Real Decreto del Consejo de Ministros a propuesta del titular del Ministerio. La propuesta alternativa del Presidente del Gobierno solo está prevista para Secretarios generales y Directores generales."
+  fuente: "LRJSP, art. 63.3"
+  cita: "Los Subsecretarios serán nombrados y separados por Real Decreto del Consejo de Ministros a propuesta del titular del Ministerio."
+  dificultad: 2
+
+- id: og-02-q10
+  enunciado: "Según el artículo 66.2 de la Ley 40/2015, como regla general, los Directores generales se nombran entre:"
+  opciones:
+    - "Funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales del Subgrupo A1, o personas que hubieran perdido tal condición como consecuencia de su jubilación."
+    - "Funcionarios de carrera de la Administración General del Estado del Subgrupo A1, exclusivamente."
+    - "Personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada."
+    - "Funcionarios de carrera de cualquier Administración Pública pertenecientes a los Subgrupos A1 o A2."
+  correcta: 0
+  explicacion: "El art. 66.2 exige funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales del Subgrupo A1, o personas que perdieron esa condición por jubilación. Excepcionalmente, el Real Decreto de estructura puede permitir un titular no funcionario, con memoria razonada."
+  fuente: "LRJSP, art. 66.2"
+  cita: "pertenecientes al Subgrupo A1, a que se refiere el artículo 76 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobada por Real Decreto legislativo 5/2015, de 30 de octubre, o entre personas que hubieran perdido tal condición como consecuencia de su jubilación"
+  dificultad: 3
+
+- id: og-02-q11
+  enunciado: "Según la Ley 40/2015, ¿a qué órgano corresponde desempeñar la jefatura superior de todo el personal del Departamento?"
+  opciones:
+    - "Al Ministro."
+    - "Al Secretario General Técnico."
+    - "Al Subsecretario."
+    - "Al Secretario de Estado."
+  correcta: 2
+  explicacion: "El art. 63.1.f) atribuye al Subsecretario la jefatura superior de todo el personal del Departamento. El Ministro es el «jefe superior del Departamento» (art. 60.1), que es una cosa distinta."
+  fuente: "LRJSP, art. 63.1.f)"
+  cita: "f) Desempeñar la jefatura superior de todo el personal del Departamento."
+  dificultad: 3
+
+- id: og-02-q12
+  enunciado: "Según el artículo 58.3 de la Ley 40/2015, las Direcciones Generales son los órganos de gestión de:"
+  opciones:
+    - "Uno o varios sectores funcionalmente homogéneos de actividad administrativa."
+    - "Una o varias áreas funcionalmente homogéneas."
+    - "Un sector de actividad administrativa."
+    - "Los servicios comunes del Ministerio."
+  correcta: 1
+  explicacion: "Las Direcciones Generales gestionan una o varias áreas funcionalmente homogéneas. Los «sectores funcionalmente homogéneos» definen a los Ministerios (art. 57.1); «un sector de actividad administrativa» corresponde a Secretarías de Estado y Secretarías Generales (art. 58.1); los servicios comunes dependen de la Subsecretaría (art. 58.2)."
+  fuente: "LRJSP, art. 58.3"
+  cita: "Las Direcciones Generales son los órganos de gestión de una o varias áreas funcionalmente homogéneas."
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: go-01-q01
+  enunciado: "Según el artículo 98.1 de la Constitución, el Gobierno se compone:"
+  opciones:
+    - "Del Presidente, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado."
+    - "Del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley."
+    - "Del Presidente, del Vicepresidente primero y de los Ministros con cartera."
+    - "Del Presidente y de los Ministros, que forman el Consejo de Ministros, y de los Subsecretarios."
+  correcta: 1
+  explicacion: "Es la composición literal del art. 98.1. Los Vicepresidentes existen solo «en su caso» y los Secretarios de Estado no son miembros del Gobierno: la Ley del Gobierno los regula como órganos de colaboración y apoyo."
+  fuente: "CE, art. 98.1"
+  cita: "El Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley."
+  dificultad: 1
+
+- id: go-01-q02
+  enunciado: "Según el artículo 18.1 de la Ley del Gobierno, en las reuniones del Consejo de Ministros actúa como Secretario:"
+  opciones:
+    - "El Vicepresidente primero del Gobierno."
+    - "El Director del Secretariado del Gobierno."
+    - "El Subsecretario de la Presidencia."
+    - "El Ministro de la Presidencia."
+  correcta: 3
+  explicacion: "El Presidente convoca y preside el Consejo de Ministros, actuando como Secretario el Ministro de la Presidencia. El Subsecretario de la Presidencia es el Secretario de la Comisión General de Secretarios de Estado y Subsecretarios (art. 8.3)."
+  fuente: "LG, art. 18.1"
+  cita: "El Presidente del Gobierno convoca y preside las reuniones del Consejo de Ministros, actuando como Secretario el Ministro de la Presidencia."
+  dificultad: 1
+
+- id: go-01-q03
+  enunciado: "Según el artículo 5.3 de la Ley del Gobierno, las deliberaciones del Consejo de Ministros serán:"
+  opciones:
+    - "Secretas."
+    - "Reservadas."
+    - "Públicas, salvo que el Presidente acuerde lo contrario."
+    - "Públicas en lo relativo a los acuerdos adoptados."
+  correcta: 0
+  explicacion: "Las deliberaciones del Consejo de Ministros, y también las de las Comisiones Delegadas (art. 6.5), son secretas. Las de la Comisión General de Secretarios de Estado y Subsecretarios son «reservadas» (art. 8.4)."
+  fuente: "LG, art. 5.3"
+  cita: "Las deliberaciones del Consejo de Ministros serán secretas."
+  dificultad: 2
+
+- id: go-01-q04
+  enunciado: "Según el artículo 98.2 de la Constitución:"
+  opciones:
+    - "El Consejo de Ministros dirige la acción del Gobierno y coordina las funciones de sus miembros."
+    - "El Presidente dirige la política interior y exterior, y el Vicepresidente coordina las funciones de los Ministros."
+    - "El Presidente dirige la acción del Gobierno y coordina las funciones de los demás miembros del mismo, sin perjuicio de la competencia y responsabilidad directa de éstos en su gestión."
+    - "El Presidente dirige la acción del Gobierno, y los Ministros responden de su gestión únicamente ante él."
+  correcta: 2
+  explicacion: "El art. 98.2 atribuye al Presidente la dirección de la acción del Gobierno y la coordinación de los demás miembros, sin perjuicio de la competencia y responsabilidad directa de éstos en su gestión."
+  fuente: "CE, art. 98.2"
+  cita: "El Presidente dirige la acción del Gobierno y coordina las funciones de los demás miembros del mismo, sin perjuicio de la competencia y responsabilidad directa de éstos en su gestión."
+  dificultad: 1
+
+- id: go-01-q05
+  enunciado: "Según el artículo 2.2 de la Ley del Gobierno, interponer el recurso de inconstitucionalidad corresponde:"
+  opciones:
+    - "Al Consejo de Ministros."
+    - "Al Presidente del Gobierno."
+    - "Al Ministro de Justicia."
+    - "A la Comisión General de Secretarios de Estado y Subsecretarios."
+  correcta: 1
+  explicacion: "El art. 2.2.i) LG atribuye al Presidente del Gobierno interponer el recurso de inconstitucionalidad, en coherencia con el art. 162.1.a) CE, que legitima al Presidente del Gobierno."
+  fuente: "LG, art. 2.2.i)"
+  cita: "i) Interponer el recurso de inconstitucionalidad."
+  dificultad: 1
+
+- id: go-01-q06
+  enunciado: "Según el artículo 6.1 de la Ley del Gobierno, la creación, modificación y supresión de las Comisiones Delegadas del Gobierno:"
+  opciones:
+    - "Será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno."
+    - "Corresponde al Presidente del Gobierno mediante Real Decreto, sin intervención del Consejo de Ministros."
+    - "Se aprueba por Orden del Ministro de la Presidencia."
+    - "Requiere una ley de las Cortes Generales."
+  correcta: 0
+  explicacion: "El art. 6.1 exige acuerdo del Consejo de Ministros mediante Real Decreto, a propuesta del Presidente. Es distinto de la creación de Departamentos Ministeriales, que hace el Presidente por Real Decreto (art. 2.2.j)."
+  fuente: "LG, art. 6.1"
+  cita: "La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno."
+  dificultad: 2
+
+- id: go-01-q07
+  enunciado: "Según el artículo 8 de la Ley del Gobierno, la Comisión General de Secretarios de Estado y Subsecretarios:"
+  opciones:
+    - "Puede resolver, por delegación del Consejo de Ministros, los asuntos que afecten a más de un Ministerio."
+    - "Está presidida por el Presidente del Gobierno."
+    - "En ningún caso podrá adoptar decisiones o acuerdos por delegación del Gobierno."
+    - "Está integrada por los Ministros y los Secretarios de Estado."
+  correcta: 2
+  explicacion: "El art. 8.4 dice que sus deliberaciones son reservadas y que en ningún caso podrá adoptar decisiones o acuerdos por delegación del Gobierno. La preside un Vicepresidente o, en su defecto, el Ministro de la Presidencia (art. 8.2). La integran los Secretarios de Estado y los Subsecretarios (art. 8.1). Resolver asuntos que afectan a varios Ministerios es función de las Comisiones Delegadas (art. 6.4)."
+  fuente: "LG, art. 8.4"
+  cita: "En ningún caso la Comisión podrá adoptar decisiones o acuerdos por delegación del Gobierno."
+  dificultad: 2
+
+- id: go-01-q08
+  enunciado: "Según el artículo 3.2 de la Ley del Gobierno, el Vicepresidente que asuma la titularidad de un Departamento Ministerial:"
+  opciones:
+    - "Perderá la condición de Vicepresidente."
+    - "Necesitará la autorización previa del Congreso de los Diputados."
+    - "Tendrá la condición de Ministro sin cartera."
+    - "Ostentará, además, la condición de Ministro."
+  correcta: 3
+  explicacion: "El art. 3.2 dispone que el Vicepresidente que asuma la titularidad de un Departamento Ministerial ostentará, además, la condición de Ministro."
+  fuente: "LG, art. 3.2"
+  cita: "El Vicepresidente que asuma la titularidad de un Departamento Ministerial, ostentará, además, la condición de Ministro."
+  dificultad: 2
+
+- id: go-01-q09
+  enunciado: "Según el artículo 13.1 de la Ley del Gobierno, en los casos de vacante, ausencia o enfermedad del Presidente del Gobierno, sus funciones serán asumidas por:"
+  opciones:
+    - "Los Vicepresidentes, de acuerdo con el correspondiente orden de prelación, y, en defecto de ellos, por los Ministros, según el orden de precedencia de los Departamentos."
+    - "El Ministro de la Presidencia y, en su defecto, el Ministro de mayor edad."
+    - "Los Ministros, según el orden de precedencia de los Departamentos, y, en defecto de ellos, por los Vicepresidentes."
+    - "El Presidente del Congreso de los Diputados, hasta el nombramiento de un nuevo Presidente."
+  correcta: 0
+  explicacion: "El art. 13.1 encomienda la suplencia a los Vicepresidentes por su orden de prelación y, en su defecto, a los Ministros por el orden de precedencia de los Departamentos."
+  fuente: "LG, art. 13.1"
+  cita: "las funciones del Presidente del Gobierno serán asumidas por los Vicepresidentes, de acuerdo con el correspondiente orden de prelación, y, en defecto de ellos, por los Ministros, según el orden de precedencia de los Departamentos."
+  dificultad: 2
+
+- id: go-01-q10
+  enunciado: "Según el artículo 4.2 de la Ley del Gobierno, cuando existan Ministros sin cartera, el ámbito de sus competencias, la estructura administrativa y los medios que se les adscriban se determinarán por:"
+  opciones:
+    - "Ley."
+    - "Orden del Ministro de la Presidencia."
+    - "Real Decreto."
+    - "Acuerdo de la Comisión General de Secretarios de Estado y Subsecretarios."
+  correcta: 2
+  explicacion: "El art. 4.2 LG remite a un Real Decreto la determinación del ámbito de competencias, la estructura administrativa y los medios materiales y personales de los Ministros sin cartera."
+  fuente: "LG, art. 4.2"
+  cita: "por Real Decreto se determinará el ámbito de sus competencias, la estructura administrativa, así como los medios materiales y personales que queden adscritos al mismo."
+  dificultad: 3
+
+- id: go-01-q11
+  enunciado: "Según el artículo 5.1 de la Ley del Gobierno, ¿cuál de las siguientes funciones corresponde al Consejo de Ministros?"
+  opciones:
+    - "Proponer al Rey la disolución del Congreso, del Senado o de las Cortes Generales."
+    - "Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio."
+    - "Crear, modificar y suprimir, por Real Decreto, los Departamentos Ministeriales."
+    - "Interponer el recurso de inconstitucionalidad."
+  correcta: 1
+  explicacion: "Declarar los estados de alarma y de excepción y proponer la declaración del estado de sitio es función del Consejo de Ministros (art. 5.1.f). Proponer la disolución, crear Departamentos Ministeriales e interponer el recurso de inconstitucionalidad corresponden al Presidente del Gobierno (art. 2.2)."
+  fuente: "LG, art. 5.1.f)"
+  cita: "Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio."
+  dificultad: 3
+
+- id: go-01-q12
+  enunciado: "Según el artículo 18.4 de la Ley del Gobierno, en el acta de las sesiones del Consejo de Ministros figurarán, exclusivamente:"
+  opciones:
+    - "Los acuerdos adoptados y un resumen de las deliberaciones."
+    - "La relación de asistentes, el orden del día y el sentido del voto de cada Ministro."
+    - "Las circunstancias de tiempo y lugar, los acuerdos adoptados y las opiniones discrepantes."
+    - "Las circunstancias relativas al tiempo y lugar de su celebración, la relación de asistentes, los acuerdos adoptados y los informes presentados."
+  correcta: 3
+  explicacion: "El acta recoge exclusivamente tiempo y lugar, asistentes, acuerdos adoptados e informes presentados. Las deliberaciones son secretas (art. 5.3), por lo que no se reflejan en el acta."
+  fuente: "LG, art. 18.4"
+  cita: "figurarán, exclusivamente, las circunstancias relativas al tiempo y lugar de su celebración, la relación de asistentes, los acuerdos adoptados y los informes presentados."
+  dificultad: 3

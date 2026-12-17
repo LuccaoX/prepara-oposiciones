@@ -1,0 +1,155 @@
+- id: tr-04-q01
+  enunciado: "Según el artículo 12 de la Ley 19/2013, son titulares del derecho de acceso a la información pública:"
+  opciones:
+    - "Todas las personas."
+    - "Los ciudadanos españoles mayores de edad."
+    - "Quienes tengan la condición de interesados en un procedimiento administrativo."
+    - "Los ciudadanos de la Unión Europea con residencia en España."
+  correcta: 0
+  explicacion: "El art. 12 reconoce el derecho a «todas las personas», en los términos del art. 105.b) de la Constitución. Los interesados en un procedimiento en curso acceden a sus documentos según la normativa de ese procedimiento (disposición adicional primera)."
+  fuente: "LTBG, art. 12"
+  cita: "Todas las personas tienen derecho a acceder a la información pública"
+  dificultad: 1
+
+- id: tr-04-q02
+  enunciado: "Según el artículo 20.1, la resolución que conceda o deniegue el acceso debe notificarse en el plazo máximo de:"
+  opciones:
+    - "Tres meses, ampliable por otros tres si la información es compleja."
+    - "Un mes desde la recepción de la solicitud por el órgano competente, ampliable por otro mes."
+    - "Quince días hábiles, ampliable por otros quince."
+    - "Un mes desde la presentación de la solicitud, sin posibilidad de ampliación."
+  correcta: 1
+  explicacion: "El plazo es de un mes desde la recepción de la solicitud por el órgano competente para resolver. Puede ampliarse por otro mes si el volumen o la complejidad de la información lo hacen necesario, previa notificación al solicitante."
+  fuente: "LTBG, art. 20.1"
+  cita: "en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver."
+  dificultad: 1
+
+- id: tr-04-q03
+  enunciado: "Según el artículo 20.4, si transcurre el plazo máximo para resolver una solicitud de acceso sin que se haya dictado y notificado resolución expresa:"
+  opciones:
+    - "La solicitud se entiende estimada."
+    - "La solicitud se entiende estimada, salvo que afecte a derechos de terceros."
+    - "La solicitud se entiende desestimada."
+    - "Se produce la caducidad del procedimiento."
+  correcta: 2
+  explicacion: "El silencio es negativo: la solicitud se entiende desestimada. Desde ese momento puede presentarse la reclamación ante el Consejo de Transparencia y Buen Gobierno o acudirse al contencioso-administrativo."
+  fuente: "LTBG, art. 20.4"
+  cita: "Transcurrido el plazo máximo para resolver sin que se haya dictado y notificado resolución expresa se entenderá que la solicitud ha sido desestimada."
+  dificultad: 1
+
+- id: tr-04-q04
+  enunciado: "Respecto de la motivación de la solicitud de acceso a la información pública, el artículo 17.3 establece que:"
+  opciones:
+    - "Es obligatoria, y su ausencia es causa de inadmisión."
+    - "Solo es obligatoria cuando la información contenga datos personales de terceros."
+    - "Es obligatoria cuando el solicitante sea una persona jurídica."
+    - "El solicitante no está obligado a motivarla, aunque puede exponer sus motivos."
+  correcta: 3
+  explicacion: "No hay obligación de motivar. El solicitante puede exponer sus motivos, que podrán tenerse en cuenta al resolver, pero la ausencia de motivación no es por sí sola causa de rechazo."
+  fuente: "LTBG, art. 17.3"
+  cita: "El solicitante no está obligado a motivar su solicitud de acceso a la información."
+  dificultad: 1
+
+- id: tr-04-q05
+  enunciado: "La reclamación ante el Consejo de Transparencia y Buen Gobierno se interpondrá en el plazo de:"
+  opciones:
+    - "Un mes desde el día siguiente al de la notificación del acto impugnado o al de los efectos del silencio administrativo."
+    - "Dos meses desde el día siguiente al de la notificación del acto impugnado."
+    - "Tres meses desde el día siguiente al de la notificación del acto impugnado o al de los efectos del silencio administrativo."
+    - "Quince días hábiles desde la notificación del acto impugnado."
+  correcta: 0
+  explicacion: "El art. 24.2 fija un mes, contado desde el día siguiente a la notificación o a aquel en que se produzcan los efectos del silencio. Tres meses es el plazo que tiene el Consejo para resolver la reclamación."
+  fuente: "LTBG, art. 24.2"
+  cita: "La reclamación se interpondrá en el plazo de un mes a contar desde el día siguiente al de la notificación del acto impugnado"
+  dificultad: 2
+
+- id: tr-04-q06
+  enunciado: "Según el artículo 24.4, el plazo máximo para resolver y notificar la reclamación ante el Consejo de Transparencia y Buen Gobierno es:"
+  opciones:
+    - "Un mes; transcurrido sin resolución, la reclamación se entiende desestimada."
+    - "Tres meses; transcurrido sin resolución, la reclamación se entiende desestimada."
+    - "Tres meses; transcurrido sin resolución, la reclamación se entiende estimada."
+    - "Seis meses; transcurrido sin resolución, la reclamación se entiende desestimada."
+  correcta: 1
+  explicacion: "El Consejo dispone de tres meses; si no resuelve y notifica en ese plazo, la reclamación se entiende desestimada."
+  fuente: "LTBG, art. 24.4"
+  cita: "El plazo máximo para resolver y notificar la resolución será de tres meses, transcurrido el cual, la reclamación se entenderá desestimada."
+  dificultad: 2
+
+- id: tr-04-q07
+  enunciado: "Si la información solicitada pudiera afectar a derechos o intereses de terceros debidamente identificados, el artículo 19.3 les concede para realizar alegaciones un plazo de:"
+  opciones:
+    - "Diez días."
+    - "Cinco días."
+    - "Quince días."
+    - "Un mes."
+  correcta: 2
+  explicacion: "Los terceros tienen quince días para alegar, y se suspende el plazo para resolver. Diez días es el plazo para que el solicitante concrete una solicitud que no identifica suficientemente la información (art. 19.2)."
+  fuente: "LTBG, art. 19.3"
+  cita: "se les concederá un plazo de quince días para que puedan realizar las alegaciones que estimen oportunas."
+  dificultad: 2
+
+- id: tr-04-q08
+  enunciado: "¿Cuál de las siguientes es una causa de inadmisión de las solicitudes de acceso según el artículo 18.1?"
+  opciones:
+    - "Que el solicitante no haya expuesto los motivos de su solicitud."
+    - "Que la información contenga datos meramente identificativos del personal del órgano."
+    - "Que el solicitante no tenga la nacionalidad española."
+    - "Que la solicitud se refiera a información de carácter auxiliar o de apoyo, como notas o borradores."
+  correcta: 3
+  explicacion: "El art. 18.1.b) inadmite las solicitudes de información auxiliar o de apoyo (notas, borradores, opiniones, resúmenes, informes internos). La falta de motivación no es causa de rechazo (art. 17.3), el derecho corresponde a todas las personas (art. 12) y los datos meramente identificativos relacionados con la actividad pública del órgano se dan, con carácter general (art. 15.2)."
+  fuente: "LTBG, art. 18.1.b)"
+  cita: "Referidas a información que tenga carácter auxiliar o de apoyo como la contenida en notas, borradores, opiniones, resúmenes, comunicaciones e informes internos o entre órganos o entidades administrativas."
+  dificultad: 2
+
+- id: tr-04-q09
+  enunciado: "¿Cuál de los siguientes figura entre los límites al derecho de acceso del artículo 14.1?"
+  opciones:
+    - "La salud pública."
+    - "La protección del medio ambiente."
+    - "La imagen institucional del órgano que posee la información."
+    - "El volumen de trabajo que suponga atender la solicitud."
+  correcta: 1
+  explicacion: "La protección del medio ambiente es el límite de la letra l). La lista incluye la seguridad pública, pero no la salud pública, y no contempla la imagen del órgano ni la carga de trabajo."
+  fuente: "LTBG, art. 14.1.l)"
+  cita: "La protección del medio ambiente."
+  dificultad: 2
+
+- id: tr-04-q10
+  enunciado: "Según el artículo 15.1, si la información solicitada contiene datos personales que revelen la ideología, afiliación sindical, religión o creencias, el acceso únicamente podrá autorizarse:"
+  opciones:
+    - "Con el consentimiento expreso y por escrito del afectado, salvo que este hubiese hecho manifiestamente públicos los datos antes de la solicitud."
+    - "Con el consentimiento expreso del afectado o si el acceso estuviera amparado por una norma con rango de ley."
+    - "Previa ponderación suficientemente razonada del interés público en la divulgación y de los derechos del afectado."
+    - "En ningún caso, ni siquiera con el consentimiento del afectado."
+  correcta: 0
+  explicacion: "Para estos datos se exige consentimiento expreso y por escrito, salvo que el afectado los hubiera hecho manifiestamente públicos antes. El consentimiento expreso o la norma con rango de ley es la regla para los datos de origen racial, salud, vida sexual, genéticos, biométricos o de infracciones. La ponderación se aplica a los datos no especialmente protegidos (art. 15.3)."
+  fuente: "LTBG, art. 15.1"
+  cita: "el acceso únicamente se podrá autorizar en caso de que se contase con el consentimiento expreso y por escrito del afectado, a menos que dicho afectado hubiese hecho manifiestamente públicos los datos con anterioridad a que se solicitase el acceso."
+  dificultad: 3
+
+- id: tr-04-q11
+  enunciado: "Contra las resoluciones en materia de acceso dictadas por el Congreso de los Diputados en relación con sus actividades sujetas a Derecho Administrativo cabe:"
+  opciones:
+    - "Reclamación ante el Consejo de Transparencia y Buen Gobierno, obligatoria y previa a la vía judicial."
+    - "Recurso de alzada ante la Mesa del Congreso."
+    - "Solo recurso contencioso-administrativo."
+    - "Reclamación potestativa ante el Defensor del Pueblo."
+  correcta: 2
+  explicacion: "El art. 23.2 excluye la reclamación ante el Consejo para los órganos del art. 2.1.f) (Casa del Rey, Congreso, Senado, Tribunal Constitucional, CGPJ, Banco de España, Consejo de Estado, Defensor del Pueblo, Tribunal de Cuentas, CES e instituciones autonómicas análogas): solo cabe recurso contencioso-administrativo. Además, la reclamación nunca es obligatoria, sino potestativa."
+  fuente: "LTBG, art. 23.2"
+  cita: "contra las resoluciones dictadas por los órganos previstos en el artículo 2.1.f) sólo cabrá la interposición de recurso contencioso-administrativo."
+  dificultad: 3
+
+- id: tr-04-q12
+  enunciado: "Según el artículo 22.1, cuando no pueda darse el acceso a la información en el momento de la notificación de la resolución, deberá otorgarse en un plazo no superior a:"
+  opciones:
+    - "Quince días."
+    - "Un mes."
+    - "Cinco días."
+    - "Diez días."
+  correcta: 3
+  explicacion: "El acceso, que se hará preferentemente por vía electrónica, debe otorgarse en un plazo no superior a diez días. Si hubo oposición de un tercero, se espera a que transcurra el plazo del recurso contencioso-administrativo (art. 22.2)."
+  fuente: "LTBG, art. 22.1"
+  cita: "deberá otorgarse, en cualquier caso, en un plazo no superior a diez días."
+  dificultad: 3

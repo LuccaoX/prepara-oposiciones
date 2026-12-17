@@ -1,0 +1,155 @@
+- id: of-03-q01
+  enunciado: "Según el Real Decreto 951/2005, recibida una queja o sugerencia, la unidad responsable informará al interesado de las actuaciones realizadas en el plazo de:"
+  opciones:
+    - "10 días hábiles."
+    - "15 días hábiles."
+    - "20 días hábiles."
+    - "Un mes."
+  correcta: 2
+  explicacion: "El art. 16.1 fija 20 días hábiles. Los 10 días hábiles son el plazo que se da al interesado para formular aclaraciones, durante el cual se suspende el de contestación (art. 16.2)."
+  fuente: "RD 951/2005, art. 16.1"
+  cita: "informará al interesado de las actuaciones realizadas en el plazo de 20 días hábiles"
+  dificultad: 1
+
+- id: of-03-q02
+  enunciado: "Según el Real Decreto 951/2005, las quejas formuladas conforme a lo previsto en él:"
+  opciones:
+    - "Tienen la consideración de recurso de alzada ante el superior jerárquico del órgano afectado."
+    - "Interrumpen los plazos para interponer recursos hasta que se conteste la queja."
+    - "No son recurso administrativo en ningún caso ni interrumpen los plazos establecidos."
+    - "Suspenden la tramitación del procedimiento al que se refieren hasta su contestación."
+  correcta: 2
+  explicacion: "El art. 19 dice que las quejas no tienen, en ningún caso, la calificación de recurso administrativo, que su presentación no interrumpe los plazos y que no condicionan el ejercicio de las restantes acciones o derechos."
+  fuente: "RD 951/2005, art. 19"
+  cita: "no tendrán, en ningún caso, la calificación de recurso administrativo ni su presentación interrumpirá los plazos establecidos en la normativa vigente"
+  dificultad: 1
+
+- id: of-03-q03
+  enunciado: "Según la Ley Orgánica 4/2001, reguladora del Derecho de Petición, puede ejercer el derecho de petición:"
+  opciones:
+    - "Solo los españoles mayores de edad."
+    - "Toda persona natural o jurídica, prescindiendo de su nacionalidad."
+    - "Los españoles y los extranjeros con residencia legal en España."
+    - "Solo las personas físicas, de forma individual o colectiva."
+  correcta: 1
+  explicacion: "El art. 1.1 de la LO 4/2001 reconoce el derecho a toda persona natural o jurídica, prescindiendo de su nacionalidad, individual o colectivamente. El art. 29 CE habla de «todos los españoles», pero la ley orgánica no exige nacionalidad."
+  fuente: "LO 4/2001, art. 1.1"
+  cita: "Toda persona natural o jurídica, prescindiendo de su nacionalidad, puede ejercer el derecho de petición, individual o colectivamente"
+  dificultad: 1
+
+- id: of-03-q04
+  enunciado: "Según la Ley Orgánica 4/2001, las peticiones se formularán:"
+  opciones:
+    - "Por escrito, por cualquier medio, incluso electrónico, que permita acreditar su autenticidad."
+    - "Verbalmente o por escrito, a elección del peticionario, ante cualquier oficina pública."
+    - "Exclusivamente en papel, con la firma manuscrita del peticionario o peticionarios."
+    - "Por escrito y únicamente mediante el modelo normalizado aprobado por cada Administración."
+  correcta: 0
+  explicacion: "El art. 4.1 exige la forma escrita, pero admite cualquier medio, incluso electrónico, que permita acreditar la autenticidad. Coincide con el art. 29.1 CE, que habla de petición «por escrito»."
+  fuente: "LO 4/2001, art. 4.1"
+  cita: "Las peticiones se formularán por escrito, pudiendo utilizarse cualquier medio, incluso de carácter electrónico, que permita acreditar su autenticidad"
+  dificultad: 1
+
+- id: of-03-q05
+  enunciado: "Según la Ley Orgánica 4/2001, una vez admitida a trámite una petición, la autoridad u órgano competente está obligado a contestar y a notificar la contestación en el plazo máximo de:"
+  opciones:
+    - "Cuarenta y cinco días hábiles desde su presentación."
+    - "Un mes desde su admisión a trámite."
+    - "Seis meses desde su presentación."
+    - "Tres meses a contar desde la fecha de su presentación."
+  correcta: 3
+  explicacion: "El art. 11.1 fija tres meses desde la presentación. Los cuarenta y cinco días hábiles son el plazo para acordar y notificar la inadmisibilidad (art. 9.1)."
+  fuente: "LO 4/2001, art. 11.1"
+  cita: "vendrán obligados a contestar y a notificar la contestación en el plazo máximo de tres meses a contar desde la fecha de su presentación"
+  dificultad: 2
+
+- id: of-03-q06
+  enunciado: "Según la Ley Orgánica 4/2001, si la declaración de inadmisibilidad no se acuerda y notifica al peticionario en los cuarenta y cinco días hábiles siguientes al de presentación del escrito:"
+  opciones:
+    - "Se entenderá que la petición ha sido admitida a trámite."
+    - "Se entenderá desestimada la petición."
+    - "El peticionario deberá reiterar su petición."
+    - "Se archivará la petición sin más trámite."
+  correcta: 0
+  explicacion: "El art. 9.2 dispone que, si no se declara la inadmisibilidad en ese plazo, se entenderá que la petición ha sido admitida a trámite."
+  fuente: "LO 4/2001, art. 9.2"
+  cita: "En otro caso, se entenderá que la petición ha sido admitida a trámite."
+  dificultad: 2
+
+- id: of-03-q07
+  enunciado: "Según el artículo 4 del Real Decreto 208/1996, las iniciativas o sugerencias para mejorar la calidad de los servicios pueden ser formuladas por:"
+  opciones:
+    - "Los ciudadanos o los propios empleados públicos."
+    - "Exclusivamente los ciudadanos que sean interesados en un procedimiento."
+    - "Exclusivamente las asociaciones de consumidores y usuarios."
+    - "Los ciudadanos, pero en ningún caso los empleados públicos."
+  correcta: 0
+  explicacion: "El art. 4.d) se refiere a las iniciativas o sugerencias formuladas por los ciudadanos o por los propios empleados públicos para mejorar la calidad de los servicios, incrementar el rendimiento o el ahorro del gasto público, simplificar trámites o suprimir los innecesarios."
+  fuente: "RD 208/1996, art. 4.d)"
+  cita: "iniciativas o sugerencias formuladas por los ciudadanos, o por los propios empleados públicos para mejorar la calidad de los servicios"
+  dificultad: 2
+
+- id: of-03-q08
+  enunciado: "Según el Real Decreto 951/2005, si transcurrido el plazo establecido el ciudadano no ha obtenido respuesta a su queja o sugerencia, podrá dirigirse a:"
+  opciones:
+    - "La Secretaría General para la Administración Pública."
+    - "La Inspección General de Servicios del departamento correspondiente."
+    - "El órgano superior jerárquico, mediante recurso de alzada."
+    - "El Consejo de Transparencia y Buen Gobierno."
+  correcta: 1
+  explicacion: "El art. 16.3 permite dirigirse a la Inspección General de Servicios del departamento para conocer los motivos de la falta de contestación y para que proponga, en su caso, las medidas oportunas. La queja no es un recurso (art. 19)."
+  fuente: "RD 951/2005, art. 16.3"
+  cita: "el ciudadano podrá dirigirse a la Inspección General de Servicios del departamento correspondiente"
+  dificultad: 2
+
+- id: of-03-q09
+  enunciado: "Según el artículo 29 de la Constitución, los miembros de las Fuerzas o Institutos armados o de los Cuerpos sometidos a disciplina militar podrán ejercer el derecho de petición:"
+  opciones:
+    - "Individual y colectivamente, siempre por escrito y en la forma que determine la ley."
+    - "Solo colectivamente, a través de sus asociaciones profesionales legalmente constituidas."
+    - "Sólo individualmente y con arreglo a lo dispuesto en su legislación específica."
+    - "Únicamente ante las Cortes Generales, de forma individual o colectiva."
+  correcta: 2
+  explicacion: "El art. 29.2 CE limita a estos colectivos el ejercicio del derecho de petición a la forma individual y con arreglo a su legislación específica. El resto lo ejerce de forma individual y colectiva (art. 29.1)."
+  fuente: "CE, art. 29.2"
+  cita: "podrán ejercer este derecho sólo individualmente y con arreglo a lo dispuesto en su legislación específica"
+  dificultad: 2
+
+- id: of-03-q10
+  enunciado: "Según la Ley Orgánica 4/2001, si el escrito de petición no reúne los requisitos de su artículo 4, se requerirá al peticionario para que subsane los defectos en el plazo de:"
+  opciones:
+    - "Diez días, con el apercibimiento de que, si no lo hiciera, se inadmitirá su petición."
+    - "Quince días, con el apercibimiento de que, si no lo hiciera, se le tendrá por desistido de su petición."
+    - "Diez días hábiles, con el apercibimiento de que, si no lo hiciera, se declarará la caducidad."
+    - "Un mes, con el apercibimiento de que, si no lo hiciera, se archivará sin más trámite."
+  correcta: 1
+  explicacion: "El art. 7.2 da quince días para subsanar, con el apercibimiento de tenerle por desistido; en ese caso se le notifica el archivo con expresión de la causa. Diez días es el plazo del acuse de recibo (art. 6.2), no el de subsanación."
+  fuente: "LO 4/2001, art. 7.2"
+  cita: "en el plazo de quince días con el apercibimiento de que, si así no lo hiciera, se le tendrá por desistido de su petición"
+  dificultad: 3
+
+- id: of-03-q11
+  enunciado: "Según la Ley Orgánica 4/2001, la administración, institución pública o autoridad que reciba una petición acusará recibo de la misma y lo comunicará al interesado:"
+  opciones:
+    - "Dentro de los quince días siguientes a su recepción."
+    - "Dentro de los cuarenta y cinco días hábiles siguientes a su presentación."
+    - "Dentro de las veinticuatro horas siguientes a su recepción."
+    - "Dentro de los diez días siguientes a su recepción."
+  correcta: 3
+  explicacion: "El art. 6.2 fija diez días desde la recepción para acusar recibo y comunicarlo al interesado. Los quince días son para subsanar (art. 7.2) y los cuarenta y cinco días hábiles para declarar la inadmisibilidad (art. 9.1)."
+  fuente: "LO 4/2001, art. 6.2"
+  cita: "acusará recibo de la misma y lo comunicará al interesado dentro de los diez días siguientes a su recepción"
+  dificultad: 3
+
+- id: of-03-q12
+  enunciado: "Según el Real Decreto 951/2005, las quejas y sugerencias presentadas por correo electrónico o a través de Internet:"
+  opciones:
+    - "Pueden presentarse de forma anónima."
+    - "Solo se admiten si se ratifican presencialmente en diez días."
+    - "Deben presentarse necesariamente en el Registro Electrónico General de la AGE."
+    - "Deberán estar suscritas con la firma electrónica del interesado."
+  correcta: 3
+  explicacion: "El art. 15.2 admite la presentación presencial, por correo postal y por medios telemáticos, y exige que las presentadas por correo electrónico o Internet estén suscritas con la firma electrónica del interesado."
+  fuente: "RD 951/2005, art. 15.2"
+  cita: "Las quejas y sugerencias presentadas por correo electrónico o a través de Internet deberán estar suscritas con la firma electrónica del interesado."
+  dificultad: 3

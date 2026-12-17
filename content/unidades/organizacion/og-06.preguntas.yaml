@@ -1,0 +1,155 @@
+- id: og-06-q01
+  enunciado: "Según el artículo 137 de la Constitución, el Estado se organiza territorialmente en:"
+  opciones:
+    - "Municipios, comarcas, provincias y Comunidades Autónomas."
+    - "Municipios, provincias, islas y Comunidades Autónomas."
+    - "Municipios, provincias y las Comunidades Autónomas que se constituyan."
+    - "Entidades locales y Comunidades Autónomas."
+  correcta: 2
+  explicacion: "El art. 137 menciona solo municipios, provincias y las Comunidades Autónomas que se constituyan, y reconoce a todas ellas autonomía para la gestión de sus respectivos intereses. Las islas aparecen en el art. 141.4 y las comarcas no se citan."
+  fuente: "CE, art. 137"
+  cita: "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan."
+  dificultad: 1
+
+- id: og-06-q02
+  enunciado: "Según el artículo 147.1 de la Constitución, dentro de los términos de la Constitución, los Estatutos de Autonomía serán:"
+  opciones:
+    - "La norma institucional básica de cada Comunidad Autónoma."
+    - "La ley fundamental de cada Comunidad Autónoma, de rango superior a las leyes orgánicas."
+    - "La carta de derechos de los ciudadanos de cada Comunidad Autónoma."
+    - "La ley básica de transferencia de competencias del Estado."
+  correcta: 0
+  explicacion: "El art. 147.1 define los Estatutos como la norma institucional básica de cada Comunidad Autónoma, que el Estado reconoce y ampara como parte integrante de su ordenamiento jurídico."
+  fuente: "CE, art. 147.1"
+  cita: "los Estatutos serán la norma institucional básica de cada Comunidad Autónoma"
+  dificultad: 1
+
+- id: og-06-q03
+  enunciado: "Según el artículo 145.1 de la Constitución, en ningún caso se admitirá:"
+  opciones:
+    - "La celebración de convenios entre Comunidades Autónomas."
+    - "Los acuerdos de cooperación entre Comunidades Autónomas."
+    - "La alteración de los límites provinciales."
+    - "La federación de Comunidades Autónomas."
+  correcta: 3
+  explicacion: "El art. 145.1 prohíbe la federación de Comunidades Autónomas. Los convenios y acuerdos de cooperación sí son posibles (art. 145.2) y los límites provinciales pueden alterarse por ley orgánica (art. 141.1)."
+  fuente: "CE, art. 145.1"
+  cita: "En ningún caso se admitirá la federación de Comunidades Autónomas."
+  dificultad: 1
+
+- id: og-06-q04
+  enunciado: "Según el artículo 9 del Estatuto de Autonomía para Galicia, los poderes de la Comunidad Autónoma se ejercen a través de:"
+  opciones:
+    - "El Parlamento, la Junta y el Tribunal Superior de Justicia de Galicia."
+    - "El Parlamento, la Junta y su Presidente."
+    - "La Asamblea Legislativa, el Consejo de Gobierno y el Presidente."
+    - "El Parlamento, el Presidente y el Consejo de la Cultura Gallega."
+  correcta: 1
+  explicacion: "El art. 9.Uno del Estatuto gallego dice que los poderes de la Comunidad se ejercen a través del Parlamento, de la Junta y de su Presidente. «Asamblea Legislativa» y «Consejo de Gobierno» son los términos genéricos del art. 152.1 CE."
+  fuente: "EAG, art. 9"
+  cita: "Los poderes de la Comunidad Autónoma se ejercen a través del Parlamento, de la Junta y de su Presidente."
+  dificultad: 1
+
+- id: og-06-q05
+  enunciado: "Según el artículo 143.2 de la Constitución, la iniciativa del proceso autonómico corresponde a todas las Diputaciones interesadas o al órgano interinsular correspondiente y a:"
+  opciones:
+    - "Las tres cuartas partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla."
+    - "La mayoría absoluta de los municipios de cada provincia o isla."
+    - "Las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla."
+    - "Las tres quintas partes de los municipios, cualquiera que sea su población."
+  correcta: 2
+  explicacion: "La vía del art. 143 exige dos terceras partes de los municipios que representen, al menos, la mayoría del censo electoral de cada provincia o isla. Las tres cuartas partes son el requisito reforzado del art. 151.1."
+  fuente: "CE, art. 143.2"
+  cita: "a las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla"
+  dificultad: 2
+
+- id: og-06-q06
+  enunciado: "Según el artículo 143.3 de la Constitución, la iniciativa del proceso autonómico, en caso de no prosperar:"
+  opciones:
+    - "Solamente podrá reiterarse pasados cinco años."
+    - "Solamente podrá reiterarse pasados tres años."
+    - "Podrá reiterarse transcurridos seis meses."
+    - "No podrá reiterarse hasta la siguiente legislatura de las Cortes Generales."
+  correcta: 0
+  explicacion: "El art. 143.3 fija un plazo de cinco años para reiterar la iniciativa. Los seis meses del art. 143.2 son el plazo para reunir los requisitos de la iniciativa desde el primer acuerdo."
+  fuente: "CE, art. 143.3"
+  cita: "La iniciativa, en caso de no prosperar, solamente podrá reiterarse pasados cinco años."
+  dificultad: 2
+
+- id: og-06-q07
+  enunciado: "Según el artículo 147.2 de la Constitución, los Estatutos de autonomía deberán contener:"
+  opciones:
+    - "La regulación del sistema electoral autonómico."
+    - "La relación de los municipios que integran la Comunidad."
+    - "La bandera, el himno y el escudo de la Comunidad."
+    - "La delimitación de su territorio."
+  correcta: 3
+  explicacion: "El contenido mínimo del art. 147.2 es: denominación, delimitación del territorio, denominación, organización y sede de las instituciones y competencias asumidas con las bases para el traspaso de servicios. Las demás opciones pueden figurar en un Estatuto, pero no son contenido obligatorio según ese artículo."
+  fuente: "CE, art. 147.2"
+  cita: "b) La delimitación de su territorio."
+  dificultad: 2
+
+- id: og-06-q08
+  enunciado: "Según el artículo 144 de la Constitución, las Cortes Generales, mediante ley orgánica y por motivos de interés nacional, podrán:"
+  opciones:
+    - "Admitir la federación de dos o más Comunidades Autónomas."
+    - "Sustituir la iniciativa de las Corporaciones locales a que se refiere el apartado 2 del artículo 143."
+    - "Reformar un Estatuto de autonomía sin intervención de la Comunidad Autónoma."
+    - "Suprimir una Comunidad Autónoma ya constituida."
+  correcta: 1
+  explicacion: "El art. 144.c) permite a las Cortes, por ley orgánica y por motivos de interés nacional, sustituir la iniciativa de las Corporaciones locales. La federación está prohibida (art. 145.1) y la reforma estatutaria sigue el procedimiento de cada Estatuto (art. 147.3)."
+  fuente: "CE, art. 144.c)"
+  cita: "c) Sustituir la iniciativa de las Corporaciones locales a que se refiere el apartado 2 del artículo 143."
+  dificultad: 2
+
+- id: og-06-q09
+  enunciado: "Según el artículo 152.1 de la Constitución, en los Estatutos aprobados por el procedimiento del artículo 151, el Presidente de la Comunidad Autónoma es:"
+  opciones:
+    - "Elegido directamente por los ciudadanos de la Comunidad y nombrado por el Rey."
+    - "Elegido por la Asamblea, de entre sus miembros, y nombrado por el Presidente del Gobierno."
+    - "Nombrado por el Gobierno de la Nación a propuesta de la Asamblea."
+    - "Elegido por la Asamblea, de entre sus miembros, y nombrado por el Rey."
+  correcta: 3
+  explicacion: "El art. 152.1 dice que el Presidente es elegido por la Asamblea de entre sus miembros y nombrado por el Rey; dirige el Consejo de Gobierno y ostenta la suprema representación de la Comunidad y la ordinaria del Estado en ella."
+  fuente: "CE, art. 152.1"
+  cita: "un Presidente, elegido por la Asamblea, de entre sus miembros, y nombrado por el Rey"
+  dificultad: 2
+
+- id: og-06-q10
+  enunciado: "Según el artículo 151.1 de la Constitución, la iniciativa reforzada del proceso autonómico debe ser ratificada mediante referéndum por:"
+  opciones:
+    - "El voto afirmativo de la mayoría absoluta de los electores de cada provincia."
+    - "La mayoría de los votos válidamente emitidos en el conjunto del territorio."
+    - "El voto afirmativo de las tres cuartas partes de los electores de cada provincia."
+    - "La mayoría simple de los votantes de cada provincia."
+  correcta: 0
+  explicacion: "El art. 151.1 exige el voto afirmativo de la mayoría absoluta de los electores (no de los votantes) de cada provincia. La mayoría de los votos válidamente emitidos en cada provincia es la que se exige después, para aprobar el proyecto de Estatuto (art. 151.2.4.º)."
+  fuente: "CE, art. 151.1"
+  cita: "ratificada mediante referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia"
+  dificultad: 3
+
+- id: og-06-q11
+  enunciado: "Según el artículo 56 del Estatuto de Autonomía para Galicia, la propuesta de reforma del Estatuto requerirá, en todo caso:"
+  opciones:
+    - "La aprobación del Parlamento gallego por mayoría absoluta y de las Cortes Generales mediante ley ordinaria."
+    - "La aprobación del Parlamento gallego por mayoría de tres quintos y el referéndum positivo de los electores, sin intervención de las Cortes."
+    - "La aprobación del Parlamento gallego por mayoría de dos tercios, la aprobación de las Cortes Generales mediante ley orgánica y el referéndum positivo de los electores."
+    - "La aprobación de las Cortes Generales mediante ley orgánica, sin necesidad de referéndum."
+  correcta: 2
+  explicacion: "El art. 56.Uno.b) exige tres pasos: dos tercios del Parlamento gallego, ley orgánica de las Cortes Generales y referéndum positivo. Encaja con el art. 147.3 CE (ley orgánica) y el art. 152.2 CE (referéndum)."
+  fuente: "EAG, art. 56"
+  cita: "la aprobación del Parlamento gallego por mayoría de dos tercios, la aprobación de las Cortes Generales mediante ley orgánica y, finalmente, el referéndum positivo de los electores"
+  dificultad: 3
+
+- id: og-06-q12
+  enunciado: "Según la disposición transitoria quinta de la Constitución, las ciudades de Ceuta y Melilla podrán constituirse en Comunidades Autónomas si así lo deciden:"
+  opciones:
+    - "Sus vecinos en referéndum y lo ratifica el Senado por mayoría absoluta."
+    - "Sus respectivos Ayuntamientos, mediante acuerdo adoptado por la mayoría absoluta de sus miembros, y así lo autorizan las Cortes Generales mediante una ley orgánica."
+    - "Sus respectivos Ayuntamientos por mayoría de dos tercios, sin necesidad de intervención de las Cortes."
+    - "Las Diputaciones Provinciales de Cádiz y Málaga, con la conformidad de sus Ayuntamientos."
+  correcta: 1
+  explicacion: "La DT 5.ª exige acuerdo de cada Ayuntamiento por mayoría absoluta de sus miembros y autorización de las Cortes Generales mediante ley orgánica, en los términos del art. 144."
+  fuente: "CE, disposición transitoria quinta"
+  cita: "si así lo deciden sus respectivos Ayuntamientos, mediante acuerdo adoptado por la mayoría absoluta de sus miembros y así lo autorizan las Cortes Generales, mediante una ley orgánica"
+  dificultad: 3

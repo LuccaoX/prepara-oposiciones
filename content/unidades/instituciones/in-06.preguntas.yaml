@@ -1,0 +1,155 @@
+- id: in-06-q01
+  enunciado: "Según el artículo 68.1 de la Constitución, el Congreso se compone de:"
+  opciones:
+    - "350 Diputados."
+    - "Un mínimo de 250 y un máximo de 350 Diputados."
+    - "Un mínimo de 300 y un máximo de 350 Diputados."
+    - "Un mínimo de 300 y un máximo de 400 Diputados."
+  correcta: 3
+  explicacion: "La Constitución fija una horquilla de 300 a 400 Diputados. La cifra concreta de 350 la establece la LOREG (art. 162.1), no la Constitución."
+  fuente: "CE, art. 68.1"
+  cita: "El Congreso se compone de un mínimo de 300 y un máximo de 400 Diputados"
+  dificultad: 1
+
+- id: in-06-q02
+  enunciado: "Según el artículo 68.2 de la Constitución, la circunscripción electoral para el Congreso es:"
+  opciones:
+    - "La provincia."
+    - "La Comunidad Autónoma."
+    - "Una circunscripción única nacional."
+    - "El partido judicial."
+  correcta: 0
+  explicacion: "El art. 68.2 dice que la circunscripción electoral es la provincia; Ceuta y Melilla están representadas por un Diputado cada una."
+  fuente: "CE, art. 68.2"
+  cita: "La circunscripción electoral es la provincia."
+  dificultad: 1
+
+- id: in-06-q03
+  enunciado: "Según el artículo 69.1 de la Constitución, el Senado es:"
+  opciones:
+    - "La Cámara de segunda lectura."
+    - "La Cámara de las nacionalidades y regiones."
+    - "La Cámara de representación territorial."
+    - "La Cámara de representación autonómica."
+  correcta: 2
+  explicacion: "El art. 69.1 define al Senado como la Cámara de representación territorial."
+  fuente: "CE, art. 69.1"
+  cita: "El Senado es la Cámara de representación territorial."
+  dificultad: 1
+
+- id: in-06-q04
+  enunciado: "¿Cuántos Senadores se eligen en cada provincia según el artículo 69.2 de la Constitución?"
+  opciones:
+    - "Tres."
+    - "Cuatro."
+    - "Dos."
+    - "Cinco."
+  correcta: 1
+  explicacion: "En cada provincia se eligen cuatro Senadores por sufragio universal, libre, igual, directo y secreto."
+  fuente: "CE, art. 69.2"
+  cita: "En cada provincia se elegirán cuatro Senadores por sufragio universal, libre, igual, directo y secreto"
+  dificultad: 1
+
+- id: in-06-q05
+  enunciado: "Según la Ley Orgánica del Régimen Electoral General, en las elecciones al Congreso a cada provincia le corresponde un mínimo inicial de:"
+  opciones:
+    - "Un Diputado."
+    - "Dos Diputados."
+    - "Tres Diputados."
+    - "Cuatro Diputados."
+  correcta: 1
+  explicacion: "El art. 162.2 LOREG asigna a cada provincia un mínimo inicial de dos Diputados; Ceuta y Melilla tienen uno cada una. Los 248 restantes se reparten en proporción a la población."
+  fuente: "LOREG, art. 162.2"
+  cita: "A cada provincia le corresponde un mínimo inicial de dos Diputados."
+  dificultad: 2
+
+- id: in-06-q06
+  enunciado: "En la atribución de escaños del Congreso, la LOREG no tiene en cuenta las candidaturas que no hubieran obtenido, al menos:"
+  opciones:
+    - "El 5 por 100 de los votos válidos emitidos en el conjunto de la Nación."
+    - "El 3 por 100 de los votos válidos emitidos en el conjunto de la Nación."
+    - "El 5 por 100 de los votos válidos emitidos en la circunscripción."
+    - "El 3 por 100 de los votos válidos emitidos en la circunscripción."
+  correcta: 3
+  explicacion: "El art. 163.1.a) LOREG fija la barrera en el 3 por 100 de los votos válidos emitidos en la circunscripción, no en toda España."
+  fuente: "LOREG, art. 163.1.a)"
+  cita: "No se tienen en cuenta aquellas candidaturas que no hubieran obtenido, al menos, el 3 por 100 de los votos válidos emitidos en la circunscripción."
+  dificultad: 2
+
+- id: in-06-q07
+  enunciado: "Según el artículo 69.5 de la Constitución, las Comunidades Autónomas designarán además:"
+  opciones:
+    - "Un Senador y otro más por cada millón de habitantes de su respectivo territorio."
+    - "Un Senador por cada provincia de su territorio."
+    - "Dos Senadores y otro más por cada millón de habitantes de su respectivo territorio."
+    - "Un Senador por cada quinientos mil habitantes de su respectivo territorio."
+  correcta: 0
+  explicacion: "Cada Comunidad Autónoma designa un Senador y otro más por cada millón de habitantes; la designación corresponde a la Asamblea legislativa o, en su defecto, al órgano colegiado superior, según los Estatutos."
+  fuente: "CE, art. 69.5"
+  cita: "Las Comunidades Autónomas designarán además un Senador y otro más por cada millón de habitantes de su respectivo territorio."
+  dificultad: 2
+
+- id: in-06-q08
+  enunciado: "Según el artículo 71.2 de la Constitución, durante el período de su mandato los Diputados y Senadores:"
+  opciones:
+    - "No podrán ser detenidos en ningún caso sin autorización de la Cámara respectiva."
+    - "Solo podrán ser detenidos y procesados con autorización del Tribunal Supremo."
+    - "Solo podrán ser detenidos en caso de flagrante delito y no podrán ser inculpados ni procesados sin la previa autorización de la Cámara respectiva."
+    - "Solo podrán ser detenidos en caso de flagrante delito, y podrán ser procesados sin autorización si el delito es grave."
+  correcta: 2
+  explicacion: "La inmunidad del art. 71.2 permite la detención solo en caso de flagrante delito y exige la previa autorización de la Cámara (suplicatorio) para inculpar o procesar."
+  fuente: "CE, art. 71.2"
+  cita: "sólo podrán ser detenidos en caso de flagrante delito. No podrán ser inculpados ni procesados sin la previa autorización de la Cámara respectiva."
+  dificultad: 2
+
+- id: in-06-q09
+  enunciado: "Las poblaciones de Ceuta y Melilla eligen cada una de ellas:"
+  opciones:
+    - "Un Diputado y dos Senadores."
+    - "Dos Diputados y dos Senadores."
+    - "Un Diputado y un Senador."
+    - "Dos Diputados y cuatro Senadores."
+  correcta: 0
+  explicacion: "Ceuta y Melilla están representadas cada una por un Diputado (art. 68.2) y eligen cada una dos Senadores (art. 69.4)."
+  fuente: "CE, arts. 68.2 y 69.4"
+  cita: "Las poblaciones de Ceuta y Melilla elegirán cada una de ellas dos Senadores."
+  dificultad: 2
+
+- id: in-06-q10
+  enunciado: "Según el artículo 68.6 de la Constitución, el Congreso electo deberá ser convocado dentro de:"
+  opciones:
+    - "Los quince días siguientes a la celebración de las elecciones."
+    - "Los veinticinco días siguientes a la celebración de las elecciones."
+    - "Los treinta días siguientes a la celebración de las elecciones."
+    - "Los sesenta días siguientes a la terminación del mandato anterior."
+  correcta: 1
+  explicacion: "Las elecciones se celebran entre los treinta y sesenta días desde la terminación del mandato, y el Congreso electo debe convocarse dentro de los veinticinco días siguientes a las elecciones."
+  fuente: "CE, art. 68.6"
+  cita: "El Congreso electo deberá ser convocado dentro de los veinticinco días siguientes a la celebración de las elecciones."
+  dificultad: 3
+
+- id: in-06-q11
+  enunciado: "En la elección directa de Senadores en una circunscripción provincial, cada elector puede dar su voto a un máximo de:"
+  opciones:
+    - "Cuatro candidatos."
+    - "Dos candidatos."
+    - "Un candidato."
+    - "Tres candidatos."
+  correcta: 3
+  explicacion: "Aunque cada provincia elige cuatro Senadores, el art. 166.1.a) LOREG limita el voto a tres candidatos (dos en Gran Canaria, Mallorca, Tenerife, Ceuta y Melilla, y uno en las demás islas)."
+  fuente: "LOREG, art. 166.1.a)"
+  cita: "Los electores pueden dar su voto a un máximo de tres candidatos en las circunscripciones provinciales"
+  dificultad: 3
+
+- id: in-06-q12
+  enunciado: "El artículo 70.1.b) de la Constitución obliga a la ley electoral a incluir como causa de inelegibilidad e incompatibilidad a los altos cargos de la Administración del Estado que determine la ley, con la excepción de:"
+  opciones:
+    - "Los Secretarios de Estado."
+    - "Los Delegados del Gobierno en las Comunidades Autónomas."
+    - "Los miembros del Gobierno."
+    - "Los Subsecretarios."
+  correcta: 2
+  explicacion: "El art. 70.1.b) exceptúa expresamente a los miembros del Gobierno: la Constitución no obliga a la ley electoral a declararlos inelegibles. Los demás altos cargos que determine la ley sí deben serlo."
+  fuente: "CE, art. 70.1.b)"
+  cita: "A los altos cargos de la Administración del Estado que determine la ley, con la excepción de los miembros del Gobierno."
+  dificultad: 3

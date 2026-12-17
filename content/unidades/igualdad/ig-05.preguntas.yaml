@@ -1,0 +1,155 @@
+- id: ig-05-q01
+  enunciado: "Según el artículo 4.2 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, tienen la consideración de personas con discapacidad, a los efectos de la ley, aquellas a quienes se haya reconocido un grado de discapacidad igual o superior al:"
+  opciones:
+    - "25 por ciento."
+    - "45 por ciento."
+    - "33 por ciento."
+    - "65 por ciento."
+  correcta: 2
+  explicacion: "El art. 4.2 fija el umbral en el 33 %. El 65 % aparece en la asimilación de las personas con dependencia reconocida en grado II o III."
+  fuente: "RDL 1/2013, art. 4.2"
+  cita: "aquellas a quienes se les haya reconocido un grado de discapacidad igual o superior al 33 por ciento"
+  dificultad: 1
+
+- id: ig-05-q02
+  enunciado: "Según el artículo 49.1 de la Constitución, las personas con discapacidad ejercen los derechos previstos en el Título I:"
+  opciones:
+    - "En condiciones de libertad e igualdad reales y efectivas."
+    - "Con las limitaciones que establezca la ley en atención a su grado de discapacidad."
+    - "A través de sus representantes legales cuando así lo determine una resolución judicial."
+    - "En los términos que fijen los Estatutos de Autonomía."
+  correcta: 0
+  explicacion: "El art. 49.1, en la redacción de la reforma de 2024, dice que las personas con discapacidad ejercen los derechos del Título I en condiciones de libertad e igualdad reales y efectivas, y que la ley regulará la protección especial necesaria para ese ejercicio."
+  fuente: "CE, art. 49.1"
+  cita: "Las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas."
+  dificultad: 1
+
+- id: ig-05-q03
+  enunciado: "Según el artículo 42.1 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, las empresas públicas y privadas están obligadas a que, al menos, el 2 por 100 de sus trabajadores sean trabajadores con discapacidad cuando empleen a un número de trabajadores de:"
+  opciones:
+    - "100 o más."
+    - "50 o más."
+    - "25 o más."
+    - "250 o más."
+  correcta: 1
+  explicacion: "La cuota de reserva del 2 % se aplica a las empresas de 50 o más trabajadores, computando la plantilla total. Excepcionalmente pueden quedar exentas si aplican las medidas alternativas que se determinen reglamentariamente."
+  fuente: "RDL 1/2013, art. 42.1"
+  cita: "Las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que de entre ellos, al menos, el 2 por 100 sean trabajadores con discapacidad."
+  dificultad: 1
+
+- id: ig-05-q04
+  enunciado: "Según el Texto Refundido de la Ley General de derechos de las personas con discapacidad, el órgano colegiado interministerial, de carácter consultivo, en el que se institucionaliza la colaboración del movimiento asociativo de las personas con discapacidad y sus familias y la Administración General del Estado es:"
+  opciones:
+    - "La Oficina de Atención a la Discapacidad."
+    - "El Real Patronato sobre Discapacidad."
+    - "El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia."
+    - "El Consejo Nacional de la Discapacidad."
+  correcta: 3
+  explicacion: "Es el Consejo Nacional de la Discapacidad (art. 55). La Oficina de Atención a la Discapacidad es un órgano de ese Consejo, de carácter permanente y especializado (art. 56)."
+  fuente: "RDL 1/2013, art. 55"
+  cita: "El Consejo Nacional de la Discapacidad es el órgano colegiado interministerial, de carácter consultivo"
+  dificultad: 1
+
+- id: ig-05-q05
+  enunciado: "Según el artículo 2.a) del Texto Refundido de la Ley General de derechos de las personas con discapacidad, la discapacidad es:"
+  opciones:
+    - "Una situación que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad."
+    - "La enfermedad crónica que impide de forma permanente el desempeño de una actividad laboral."
+    - "La pérdida de capacidad funcional reconocida por la Seguridad Social en un grado igual o superior al 33 por ciento."
+    - "La limitación física o psíquica que exige la atención de otra persona para realizar las actividades de la vida diaria."
+  correcta: 0
+  explicacion: "La ley define la discapacidad como resultado de la interacción entre deficiencias previsiblemente permanentes y barreras, no como una enfermedad o una limitación aislada de la persona. El 33 % es el umbral del art. 4.2 para tener la consideración legal de persona con discapacidad."
+  fuente: "RDL 1/2013, art. 2.a)"
+  cita: "es una situación que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad"
+  dificultad: 2
+
+- id: ig-05-q06
+  enunciado: "Según el artículo 2.m) del Texto Refundido de la Ley General de derechos de las personas con discapacidad, la no realización de un ajuste razonable:"
+  opciones:
+    - "No es discriminatoria si el entorno cumple las condiciones básicas de accesibilidad."
+    - "Solo es sancionable si la persona tiene reconocido un grado de discapacidad igual o superior al 65 por ciento."
+    - "Supone una discriminación por razón de discapacidad y la violación del derecho a la no discriminación."
+    - "Genera únicamente un derecho a indemnización, sin carácter discriminatorio."
+  correcta: 2
+  explicacion: "El art. 2.m) lo dice expresamente. Los ajustes razonables son adaptaciones para un caso concreto que no impongan una carga desproporcionada o indebida."
+  fuente: "RDL 1/2013, art. 2.m)"
+  cita: "La no realización de un ajuste razonable supone una discriminación por razón de discapacidad y la violación del derecho a la no discriminación."
+  dificultad: 2
+
+- id: ig-05-q07
+  enunciado: "Según el artículo 4.2 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, se considera que presentan una discapacidad del 65 por ciento las personas a las que se les haya reconocido oficialmente una situación de dependencia en:"
+  opciones:
+    - "Grado I."
+    - "Grado II y grado III."
+    - "Grado III, exclusivamente."
+    - "Cualquier grado, siempre que lo soliciten."
+  correcta: 1
+  explicacion: "La dependencia en grado I se asimila a una discapacidad del 33 % y la de grados II y III, a una del 65 %. Esta asimilación solo produce efectos en los ámbitos previstos por las normas y no se aplica en el ámbito tributario."
+  fuente: "RDL 1/2013, art. 4.2"
+  cita: "así como una discapacidad del 65 por ciento a las personas a las que se les haya reconocido oficialmente una situación de dependencia en grado II y III"
+  dificultad: 2
+
+- id: ig-05-q08
+  enunciado: "Según el artículo 37.2 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, las personas con discapacidad pueden ejercer su derecho al trabajo a través de los siguientes tipos de empleo:"
+  opciones:
+    - "Empleo público, empleo privado y empleo cooperativo."
+    - "Empleo ordinario y empleo selectivo."
+    - "Empleo protegido, únicamente, cuando el grado de discapacidad supere el 65 por ciento."
+    - "Empleo ordinario, empleo protegido y empleo autónomo."
+  correcta: 3
+  explicacion: "El art. 37.2 distingue el empleo ordinario (en empresas y Administraciones, incluidos los servicios de empleo con apoyo), el protegido (en empresas para la inclusión laboral de las personas con discapacidad y en enclaves laborales) y el autónomo."
+  fuente: "RDL 1/2013, art. 37.2"
+  cita: "Empleo protegido, en empresas para la inclusión laboral de las personas con discapacidad y en enclaves laborales."
+  dificultad: 2
+
+- id: ig-05-q09
+  enunciado: "Según el Texto Refundido de la Ley General de derechos de las personas con discapacidad, la condición que deben cumplir los entornos, procesos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible es:"
+  opciones:
+    - "La accesibilidad universal."
+    - "El diseño universal o diseño para todas las personas."
+    - "El ajuste razonable."
+    - "La normalización."
+  correcta: 0
+  explicacion: "Es la accesibilidad universal (art. 2.k). El diseño universal (art. 2.l) es la actividad de concebir desde el origen entornos y productos utilizables por todos; el ajuste razonable (art. 2.m) es la adaptación a un caso particular."
+  fuente: "RDL 1/2013, art. 2.k)"
+  cita: "para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible"
+  dificultad: 2
+
+- id: ig-05-q10
+  enunciado: "Según el artículo 43.2 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, la plantilla de las empresas para la inclusión laboral de las personas con discapacidad estará constituida por personas trabajadoras con discapacidad, en todo caso, en al menos el:"
+  opciones:
+    - "50 por ciento."
+    - "70 por ciento."
+    - "33 por ciento."
+    - "90 por ciento."
+  correcta: 1
+  explicacion: "El art. 43.2 exige el mayor número de personas trabajadoras con discapacidad que permita el proceso productivo y, en todo caso, el 70 % de la plantilla. No se computa el personal sin discapacidad dedicado a los servicios de ajuste personal y social."
+  fuente: "RDL 1/2013, art. 43.2"
+  cita: "estará constituida por el mayor número de personas trabajadoras con discapacidad que permita la naturaleza del proceso productivo y, en todo caso, por el 70 por ciento de aquélla"
+  dificultad: 3
+
+- id: ig-05-q11
+  enunciado: "Según el artículo 56 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, la Oficina de Atención a la Discapacidad es:"
+  opciones:
+    - "Una entidad de derecho público con personalidad jurídica propia, adscrita al Ministerio de Trabajo."
+    - "El órgano de cooperación entre la Administración General del Estado y las comunidades autónomas en materia de discapacidad."
+    - "Un servicio de las comunidades autónomas para el reconocimiento del grado de discapacidad."
+    - "El órgano del Consejo Nacional de la Discapacidad, de carácter permanente y especializado, encargado de promover la igualdad de oportunidades, no discriminación y accesibilidad universal."
+  correcta: 3
+  explicacion: "El art. 56 la configura como órgano del Consejo Nacional de la Discapacidad, de carácter permanente y especializado. Con ella colaboran las organizaciones más representativas de las personas con discapacidad y sus familias."
+  fuente: "RDL 1/2013, art. 56"
+  cita: "La Oficina de Atención a la Discapacidad es el órgano del Consejo Nacional de la Discapacidad, de carácter permanente y especializado"
+  dificultad: 3
+
+- id: ig-05-q12
+  enunciado: "Según el artículo 49.2 de la Constitución, se atenderán particularmente las necesidades específicas de:"
+  opciones:
+    - "Las personas mayores y las personas con discapacidad intelectual."
+    - "Las personas con discapacidad que residan en el medio rural."
+    - "Las mujeres y los menores con discapacidad."
+    - "Las familias que tengan a su cargo personas con discapacidad."
+  correcta: 2
+  explicacion: "La última frase del art. 49.2, en la redacción dada por la reforma constitucional de 2024, se refiere expresamente a las mujeres y los menores con discapacidad."
+  fuente: "CE, art. 49.2"
+  cita: "Se atenderán particularmente las necesidades específicas de las mujeres y los menores con discapacidad."
+  dificultad: 3

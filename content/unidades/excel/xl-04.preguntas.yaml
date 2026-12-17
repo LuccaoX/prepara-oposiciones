@@ -1,0 +1,119 @@
+- id: xl-04-q01
+  enunciado: "Con un rango de datos seleccionado, ¿qué tecla crea un gráfico en una hoja de gráfico nueva?"
+  opciones:
+    - "Alt+F1"
+    - "F12"
+    - "F11"
+    - "Mayús+F11"
+  correcta: 2
+  explicacion: "F11 crea un gráfico del tipo predeterminado en una hoja de gráfico nueva. Alt+F1 lo crea incrustado en la hoja actual, F12 abre Guardar como y Mayús+F11 inserta una hoja de cálculo."
+  fuente: "Excel 365: crear gráficos"
+  dificultad: 1
+
+- id: xl-04-q02
+  enunciado: "Para mostrar qué parte del total representa cada valor de una única serie de datos, el tipo de gráfico más adecuado es:"
+  opciones:
+    - "Circular."
+    - "De líneas."
+    - "De dispersión (X, Y)."
+    - "De área."
+  correcta: 0
+  explicacion: "El gráfico circular muestra la proporción de cada valor sobre el total y representa una sola serie. Los de líneas y de área muestran la evolución en el tiempo y el de dispersión, la relación entre dos variables numéricas."
+  fuente: "Excel 365: tipos de gráficos"
+  dificultad: 1
+
+- id: xl-04-q03
+  enunciado: "¿En qué pestaña de la cinta se establece el área de impresión de una hoja?"
+  opciones:
+    - "Vista."
+    - "Disposición de página."
+    - "Insertar."
+    - "Revisar."
+  correcta: 1
+  explicacion: "Disposición de página > Configurar página > Área de impresión > Establecer área de impresión. El área se guarda con el libro."
+  fuente: "Excel 365: área de impresión"
+  dificultad: 1
+
+- id: xl-04-q04
+  enunciado: "¿Cuáles son las cuatro áreas del panel Campos de tabla dinámica a las que se arrastran los campos?"
+  opciones:
+    - "Filtros, Columnas, Filas y Totales."
+    - "Encabezados, Columnas, Filas y Valores."
+    - "Criterios, Columnas, Filas y Sumas."
+    - "Filtros, Columnas, Filas y Valores."
+  correcta: 3
+  explicacion: "Los campos se arrastran a Filtros, Columnas, Filas y Valores. En Valores, un campo numérico se resume por defecto con Suma y uno de texto, con Cuenta."
+  fuente: "Excel 365: tablas dinámicas"
+  dificultad: 2
+
+- id: xl-04-q05
+  enunciado: "Antes de usar el comando Datos > Subtotal para obtener totales por departamento, hay que:"
+  opciones:
+    - "Convertir el rango en una tabla de Excel."
+    - "Ordenar los datos por la columna Departamento."
+    - "Aplicar un autofiltro a la columna Departamento."
+    - "Quitar la fila de encabezados."
+  correcta: 1
+  explicacion: "Subtotal inserta un subtotal cada vez que cambia el valor de la columna elegida, así que los datos deben estar ordenados por esa columna. No sirve convertir el rango en tabla: Subtotal no funciona dentro de una tabla de Excel."
+  fuente: "Excel 365: subtotales"
+  dificultad: 2
+
+- id: xl-04-q06
+  enunciado: "Al aplicar un autofiltro, ¿qué ocurre con las filas que no cumplen el criterio?"
+  opciones:
+    - "Se ocultan, pero siguen en la hoja."
+    - "Se eliminan de la hoja."
+    - "Se mueven al final del rango."
+    - "Se copian a una hoja nueva."
+  correcta: 0
+  explicacion: "Filtrar solo oculta las filas que no cumplen el criterio; al borrar el filtro vuelven a verse. Para eliminar registros repetidos de verdad se usa Quitar duplicados."
+  fuente: "Excel 365: filtrar datos"
+  dificultad: 2
+
+- id: xl-04-q07
+  enunciado: "¿Qué hace el comando Datos > Quitar duplicados?"
+  opciones:
+    - "Oculta los registros repetidos, que vuelven a verse al borrar el filtro."
+    - "Resalta con color los registros repetidos sin eliminarlos."
+    - "Elimina los registros repetidos y conserva la primera aparición de cada uno."
+    - "Copia los registros únicos a otra hoja y deja intacto el original."
+  correcta: 2
+  explicacion: "Quitar duplicados borra los valores repetidos según las columnas marcadas y conserva la primera aparición; después informa de cuántos ha quitado. Resaltar duplicados es una regla de formato condicional, que no borra nada."
+  fuente: "Excel 365: quitar duplicados"
+  dificultad: 2
+
+- id: xl-04-q08
+  enunciado: "Se quiere que la fila 1, con los encabezados de columna, se imprima en la parte superior de todas las páginas. ¿Qué se debe usar?"
+  opciones:
+    - "Vista > Inmovilizar > Inmovilizar fila superior."
+    - "Disposición de página > Imprimir títulos, indicando la fila 1 como fila que se repite en el extremo superior."
+    - "Disposición de página > Área de impresión > Establecer área de impresión, seleccionando la fila 1."
+    - "Insertar > Encabezado y pie de página, copiando la fila 1 en el encabezado."
+  correcta: 1
+  explicacion: "Imprimir títulos abre la pestaña Hoja de Configurar página, donde se indican las filas que se repiten en cada página ($1:$1). Inmovilizar fila superior solo afecta a la pantalla, no a la impresión."
+  fuente: "Excel 365: imprimir títulos"
+  dificultad: 3
+
+- id: xl-04-q09
+  enunciado: "En el rango de criterios de un filtro avanzado se escriben dos condiciones en la misma fila, bajo dos encabezados distintos. ¿Cómo se combinan?"
+  opciones:
+    - "Con O: basta con que se cumpla una de ellas."
+    - "Solo se aplica la condición de la primera columna."
+    - "Con Y: deben cumplirse las dos."
+    - "Solo se aplica la condición de la última columna."
+  correcta: 2
+  explicacion: "En el filtro avanzado, las condiciones escritas en la misma fila se combinan con Y; las escritas en filas distintas, con O."
+  fuente: "Excel 365: filtro avanzado"
+  dificultad: 3
+
+- id: xl-04-q10
+  enunciado: "Se ordena de forma descendente (de Z a A) una columna que contiene textos y algunas celdas en blanco. ¿Dónde quedan las celdas en blanco?"
+  opciones:
+    - "Al principio de la lista."
+    - "Al final de la lista."
+    - "En la misma posición que tenían antes de ordenar."
+    - "Entre los textos, según su posición alfabética."
+  correcta: 1
+  explicacion: "Al ordenar, las celdas en blanco quedan siempre al final, tanto en orden ascendente como descendente."
+  fuente: "Excel 365: ordenar datos"
+  dificultad: 3

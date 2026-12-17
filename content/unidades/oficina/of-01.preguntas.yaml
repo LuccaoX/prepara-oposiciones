@@ -1,0 +1,155 @@
+- id: of-01-q01
+  enunciado: "Según el artículo 4 del Real Decreto 208/1996, la función de atención al ciudadano que tiene por objeto facilitarle la orientación y ayuda que precise en el momento inicial de su visita, en particular la localización de dependencias y funcionarios, es la de:"
+  opciones:
+    - "Orientación e información."
+    - "Recepción y acogida."
+    - "Gestión."
+    - "Asistencia en el ejercicio del derecho de petición."
+  correcta: 1
+  explicacion: "El art. 4.a) define la función de recepción y acogida por referencia al momento inicial de la visita y a la localización de dependencias y funcionarios. La orientación e información (art. 4.b) consiste en aclaraciones prácticas sobre procedimientos, trámites, requisitos y documentación."
+  fuente: "RD 208/1996, art. 4.a)"
+  cita: "De recepción y acogida a los ciudadanos, al objeto de facilitarles la orientación y ayuda que precisen en el momento inicial de su visita"
+  dificultad: 1
+
+- id: of-01-q02
+  enunciado: "Según el artículo 4.2 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, tienen la consideración de personas con discapacidad aquellas a quienes se haya reconocido un grado de discapacidad igual o superior al:"
+  opciones:
+    - "25 por ciento."
+    - "45 por ciento."
+    - "33 por ciento."
+    - "65 por ciento."
+  correcta: 2
+  explicacion: "El art. 4.2 fija el umbral en el 33 por ciento. El 65 por ciento aparece en el mismo artículo, pero como grado al que se asimila una situación de dependencia de grado II o III."
+  fuente: "RDLeg 1/2013, art. 4.2"
+  cita: "aquellas a quienes se les haya reconocido un grado de discapacidad igual o superior al 33 por ciento"
+  dificultad: 1
+
+- id: of-01-q03
+  enunciado: "Según el artículo 13 de la Ley 39/2015, las personas tienen derecho a ser tratadas por las autoridades y empleados públicos:"
+  opciones:
+    - "Con respeto y deferencia."
+    - "Con preferencia y celeridad."
+    - "Con cortesía y diligencia."
+    - "Con imparcialidad y neutralidad."
+  correcta: 0
+  explicacion: "El art. 13.e) reconoce el derecho a ser tratados con respeto y deferencia por las autoridades y empleados públicos, que habrán de facilitarles el ejercicio de sus derechos y el cumplimiento de sus obligaciones."
+  fuente: "Ley 39/2015, art. 13.e)"
+  cita: "A ser tratados con respeto y deferencia por las autoridades y empleados públicos"
+  dificultad: 1
+
+- id: of-01-q04
+  enunciado: "Según el Real Decreto 366/2007, la información relevante de la señalización interior de las Oficinas de Atención al Ciudadano se dispondrá, al menos, en:"
+  opciones:
+    - "Las tres modalidades sensoriales: visual, acústica y táctil."
+    - "Dos de las tres modalidades sensoriales: visual, acústica y táctil."
+    - "La modalidad visual y, a petición de la persona interesada, en braille."
+    - "Una de las tres modalidades sensoriales, preferentemente la visual."
+  correcta: 1
+  explicacion: "El art. 7.c) exige que la información relevante figure, al menos, en dos de las tres modalidades sensoriales (visual, acústica y táctil), para que la perciban también las personas con discapacidad visual y auditiva."
+  fuente: "RD 366/2007, art. 7.c)"
+  cita: "La información relevante se dispondrá, al menos, en dos de las tres modalidades sensoriales: visual, acústica y táctil"
+  dificultad: 1
+
+- id: of-01-q05
+  enunciado: "Según el Real Decreto 208/1996, la función de orientación e información a los ciudadanos en ningún caso podrá entrañar:"
+  opciones:
+    - "La colaboración en la cumplimentación de impresos o solicitudes."
+    - "La información de opciones legales."
+    - "Una interpretación normativa ni una consideración jurídica o económica."
+    - "Una simple determinación de conceptos."
+  correcta: 2
+  explicacion: "El art. 4.b) excluye la interpretación normativa y la consideración jurídica o económica. Lo que sí comprende es una simple determinación de conceptos, la información de opciones legales o la colaboración en la cumplimentación de impresos o solicitudes."
+  fuente: "RD 208/1996, art. 4.b)"
+  cita: "en ningún caso podrá entrañar una interpretación normativa"
+  dificultad: 2
+
+- id: of-01-q06
+  enunciado: "Según el Texto Refundido de la Ley General de derechos de las personas con discapacidad, la no realización de un ajuste razonable:"
+  opciones:
+    - "Supone una discriminación por razón de discapacidad."
+    - "Carece de consecuencias si el entorno se proyectó con diseño universal."
+    - "Solo es relevante en el ámbito del empleo."
+    - "Constituye una discriminación por asociación."
+  correcta: 0
+  explicacion: "El art. 2.m), al definir los ajustes razonables, dice que su no realización supone una discriminación por razón de discapacidad. La discriminación por asociación (art. 2.e) es otra figura: el trato discriminatorio a alguien por su relación con una persona con discapacidad."
+  fuente: "RDLeg 1/2013, art. 2.m)"
+  cita: "La no realización de un ajuste razonable supone una discriminación por razón de discapacidad"
+  dificultad: 2
+
+- id: of-01-q07
+  enunciado: "Según el Real Decreto 366/2007, al menos una parte del mostrador o mesa de atención de las Oficinas de Atención al Ciudadano ha de estar:"
+  opciones:
+    - "A la altura de una mesa de trabajo."
+    - "Protegida por un vidrio que garantice la seguridad del empleado."
+    - "A una altura de entre 100 y 120 centímetros."
+    - "Reservada en exclusiva a personas usuarias de sillas de ruedas."
+  correcta: 0
+  explicacion: "El art. 8.2.a) pide que al menos una parte del mostrador esté a la altura de una mesa de trabajo, para atender a personas de distintas alturas, usuarias de sillas de ruedas o que necesiten sentarse. El art. 8.2.c) excluye los vidrios que dificulten la comunicación; la altura de 100 a 120 cm se refiere a las bandas de señalización de las puertas de vidrio (art. 5.2.h)."
+  fuente: "RD 366/2007, art. 8.2.a)"
+  cita: "Al menos una parte del mostrador o mesa de atención ha de estar a la altura de una mesa de trabajo"
+  dificultad: 2
+
+- id: of-01-q08
+  enunciado: "Según el artículo 12 del Real Decreto 366/2007, a requerimiento de la persona con discapacidad, los documentos e impresos destinados al ciudadano:"
+  opciones:
+    - "Se le enviarán por correo postal a su domicilio, en el plazo de diez días desde la solicitud."
+    - "Se sustituirán por una comparecencia personal ante el funcionario responsable del procedimiento."
+    - "Se le facilitarán en lengua de signos mediante un intérprete, previa cita en el plazo de quince días."
+    - "Se ofrecerán en formatos alternativos (tipografías grandes o ampliadas, braille) o con personal de apoyo para cumplimentarlos."
+  correcta: 3
+  explicacion: "El art. 12.2 prevé formatos alternativos (tipografías grandes o ampliadas, braille) o personal de apoyo para facilitar la cumplimentación. Además, los impresos deben estar siempre disponibles en la web en formato electrónico accesible (art. 12.3)."
+  fuente: "RD 366/2007, art. 12.2"
+  cita: "se ofrecerán en formatos alternativos utilizando tipografías grandes o ampliadas, en braille, o bien se contará con personal de apoyo para facilitar su cumplimentación"
+  dificultad: 2
+
+- id: of-01-q09
+  enunciado: "Según el artículo 12 de la Ley 39/2015, para que un funcionario público habilitado realice la identificación o firma electrónica de un interesado no obligado que carece de los medios electrónicos necesarios, es necesario que el interesado:"
+  opciones:
+    - "Acredite un grado de discapacidad o una edad superior a 65 años."
+    - "Otorgue un poder notarial a favor del funcionario."
+    - "Se identifique ante el funcionario y preste su consentimiento expreso."
+    - "Lo solicite por escrito con diez días de antelación."
+  correcta: 2
+  explicacion: "El art. 12.2 exige que el interesado se identifique ante el funcionario y preste su consentimiento expreso, del que debe quedar constancia para los casos de discrepancia o litigio. No exige ninguna condición personal ni poder notarial."
+  fuente: "Ley 39/2015, art. 12.2"
+  cita: "será necesario que el interesado que carezca de los medios electrónicos necesarios se identifique ante el funcionario y preste su consentimiento expreso"
+  dificultad: 2
+
+- id: of-01-q10
+  enunciado: "Según el Real Decreto 366/2007, el sistema alternativo de acceso a la información de las pantallas táctiles se activa pulsando un área sensible al tacto situada en:"
+  opciones:
+    - "La parte superior derecha, etiquetada con la expresión «accesible»."
+    - "La parte inferior izquierda, etiquetada con la expresión «uso fácil»."
+    - "La parte inferior derecha, etiquetada con la expresión «ayuda»."
+    - "El centro de la pantalla, etiquetada con la expresión «uso fácil»."
+  correcta: 1
+  explicacion: "El art. 9.2.j) prevé un sistema basado en la verbalización de las opciones, que se activa pulsando un área situada en la parte inferior izquierda y etiquetada «uso fácil»."
+  fuente: "RD 366/2007, art. 9.2.j)"
+  cita: "situado en la parte inferior izquierda y etiquetado con la expresión «uso fácil»"
+  dificultad: 3
+
+- id: of-01-q11
+  enunciado: "Según el Real Decreto 366/2007, los puntos con información telefónica y cualquier servicio de atención telefónica al ciudadano estarán dotados de:"
+  opciones:
+    - "Un servicio de intérpretes de lengua de signos disponible durante las veinticuatro horas del día."
+    - "Un bucle de inducción magnética y un sistema de grabación de todas las llamadas recibidas."
+    - "Sistemas de reconocimiento de voz y de mensajería instantánea a través de aplicaciones móviles."
+    - "Telefonía de texto, fax y, si técnicamente es posible, videotelefonía para facilitar la lectura labial."
+  correcta: 3
+  explicacion: "El art. 8.2.e) exige telefonía de texto y fax y, si es técnicamente posible, videotelefonía para facilitar la lectura labial; además, el personal debe estar formado en su uso. El bucle de inducción magnética se exige en los mostradores (art. 8.2.d), no como dotación telefónica."
+  fuente: "RD 366/2007, art. 8.2.e)"
+  cita: "estarán dotados con sistemas de telefonía de texto, de fax y, de permitirlo técnicamente, de videotelefonía para facilitar la lectura labial"
+  dificultad: 3
+
+- id: of-01-q12
+  enunciado: "Según el artículo 2 del Texto Refundido de la Ley General de derechos de las personas con discapacidad, la condición que deben cumplir los entornos, procesos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible se denomina:"
+  opciones:
+    - "Diseño universal o diseño para todas las personas."
+    - "Ajustes razonables."
+    - "Normalización."
+    - "Accesibilidad universal."
+  correcta: 3
+  explicacion: "Es la definición de accesibilidad universal (art. 2.k). El diseño universal (art. 2.l) es la actividad de concebir desde el origen entornos y productos utilizables por todos; los ajustes razonables (art. 2.m) son adaptaciones para un caso particular; la normalización (art. 2.i) es un principio."
+  fuente: "RDLeg 1/2013, art. 2.k)"
+  cita: "Accesibilidad universal: es la condición que deben cumplir los entornos, procesos, bienes, productos y servicios"
+  dificultad: 3

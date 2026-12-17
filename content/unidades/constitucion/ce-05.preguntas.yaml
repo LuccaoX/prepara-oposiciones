@@ -1,0 +1,155 @@
+- id: ce-05-q01
+  enunciado: "Según el artículo 53.2, cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y en:"
+  opciones:
+    - "La Sección segunda del Capítulo segundo."
+    - "El Capítulo tercero."
+    - "La Sección primera del Capítulo segundo."
+    - "El Capítulo primero."
+  correcta: 2
+  explicacion: "La protección reforzada del art. 53.2 (procedimiento preferente y sumario y recurso de amparo) alcanza al art. 14 y a la Sección primera del Capítulo segundo (arts. 15-29)."
+  fuente: "CE, art. 53.2"
+  cita: "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo"
+  dificultad: 1
+
+- id: ce-05-q02
+  enunciado: "Según el artículo 54, el Defensor del Pueblo es:"
+  opciones:
+    - "Alto comisionado de las Cortes Generales."
+    - "Alto comisionado del Gobierno."
+    - "Alto comisionado del Congreso de los Diputados."
+    - "Órgano dependiente del Consejo General del Poder Judicial."
+  correcta: 0
+  explicacion: "El art. 54 lo define como alto comisionado de las Cortes Generales, designado por éstas, a las que da cuenta de su actividad."
+  fuente: "CE, art. 54"
+  cita: "como alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en este Título"
+  dificultad: 1
+
+- id: ce-05-q03
+  enunciado: "Según el artículo 55.1, los derechos que enumera podrán ser suspendidos cuando se acuerde la declaración del estado de:"
+  opciones:
+    - "Alarma, de excepción o de sitio."
+    - "Alarma o de excepción."
+    - "Sitio, exclusivamente."
+    - "Excepción o de sitio."
+  correcta: 3
+  explicacion: "El art. 55.1 solo permite la suspensión en los estados de excepción o de sitio. El estado de alarma no habilita esta suspensión."
+  fuente: "CE, art. 55.1"
+  cita: "podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución."
+  dificultad: 1
+
+- id: ce-05-q04
+  enunciado: "Según el artículo 54, la institución del Defensor del Pueblo se regulará mediante:"
+  opciones:
+    - "Una ley ordinaria."
+    - "Una ley orgánica."
+    - "El Reglamento del Congreso de los Diputados."
+    - "Un real decreto del Gobierno."
+  correcta: 1
+  explicacion: "El art. 54 empieza: «Una ley orgánica regulará la institución del Defensor del Pueblo»."
+  fuente: "CE, art. 54"
+  cita: "Una ley orgánica regulará la institución del Defensor del Pueblo"
+  dificultad: 1
+
+- id: ce-05-q05
+  enunciado: "Según el artículo 53.2, ante los Tribunales ordinarios la tutela de los derechos del artículo 14 y de la Sección primera del Capítulo segundo se recabará por un procedimiento basado en los principios de:"
+  opciones:
+    - "Celeridad y gratuidad."
+    - "Preferencia y sumariedad."
+    - "Oralidad y concentración."
+    - "Preferencia y gratuidad."
+  correcta: 1
+  explicacion: "El art. 53.2 habla literalmente de un procedimiento basado en los principios de preferencia y sumariedad."
+  fuente: "CE, art. 53.2"
+  cita: "ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad"
+  dificultad: 2
+
+- id: ce-05-q06
+  enunciado: "Según el artículo 53.1, el ejercicio de los derechos y libertades del Capítulo segundo solo podrá regularse por ley, que en todo caso deberá respetar:"
+  opciones:
+    - "Los tratados internacionales firmados por España."
+    - "El principio de proporcionalidad."
+    - "Lo dispuesto en los Estatutos de Autonomía."
+    - "Su contenido esencial."
+  correcta: 3
+  explicacion: "La reserva de ley del art. 53.1 va acompañada del límite del contenido esencial: la ley que regule el ejercicio de estos derechos deberá respetarlo en todo caso."
+  fuente: "CE, art. 53.1"
+  cita: "Sólo por ley, que en todo caso deberá respetar su contenido esencial, podrá regularse el ejercicio de tales derechos y libertades"
+  dificultad: 2
+
+- id: ce-05-q07
+  enunciado: "Según el artículo 53.3, los principios reconocidos en el Capítulo tercero:"
+  opciones:
+    - "Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
+    - "Podrán ser alegados directamente ante el Tribunal Constitucional mediante recurso de amparo."
+    - "Se tutelarán ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad."
+    - "No podrán ser alegados en ningún caso ante los Jueces y Tribunales."
+  correcta: 0
+  explicacion: "Los principios rectores informan la legislación positiva, la práctica judicial y la actuación de los poderes públicos, y solo pueden alegarse ante la Jurisdicción ordinaria según las leyes que los desarrollen. El procedimiento preferente y sumario y el amparo son propios del art. 53.2."
+  fuente: "CE, art. 53.3"
+  cita: "Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
+  dificultad: 2
+
+- id: ce-05-q08
+  enunciado: "Según el artículo 55.2, una ley orgánica podrá prever la suspensión individual, para personas determinadas y en relación con investigaciones sobre bandas armadas o elementos terroristas, del derecho:"
+  opciones:
+    - "De reunión (art. 21)."
+    - "A expresar y difundir libremente los pensamientos, ideas y opiniones (art. 20.1.a)."
+    - "A la inviolabilidad del domicilio (art. 18.2)."
+    - "De huelga (art. 28.2)."
+  correcta: 2
+  explicacion: "La suspensión individual del art. 55.2 solo alcanza a los arts. 17.2, 18.2 y 18.3. Reunión, expresión y huelga pueden suspenderse con carácter general en los estados de excepción o de sitio (art. 55.1), pero no de forma individual."
+  fuente: "CE, art. 55.2"
+  cita: "los derechos reconocidos en los artículos 17, apartado 2, y 18, apartados 2 y 3, pueden ser suspendidos para personas determinadas"
+  dificultad: 2
+
+- id: ce-05-q09
+  enunciado: "Según el artículo 53.2, además de a los derechos del artículo 14 y de la Sección primera del Capítulo segundo, el recurso de amparo ante el Tribunal Constitucional será aplicable a:"
+  opciones:
+    - "El derecho al trabajo reconocido en el artículo 35."
+    - "El derecho a la protección de la salud reconocido en el artículo 43."
+    - "El derecho a la propiedad privada reconocido en el artículo 33."
+    - "La objeción de conciencia reconocida en el artículo 30."
+  correcta: 3
+  explicacion: "El art. 53.2 extiende expresamente el amparo a la objeción de conciencia del art. 30, aunque este artículo está en la Sección segunda. Los demás derechos citados no tienen amparo."
+  fuente: "CE, art. 53.2"
+  cita: "Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
+  dificultad: 2
+
+- id: ce-05-q10
+  enunciado: "Según el artículo 55.1, ¿qué apartado del artículo 17 se exceptúa de la suspensión en el supuesto de declaración del estado de excepción?"
+  opciones:
+    - "El apartado 2."
+    - "El apartado 3."
+    - "El apartado 4."
+    - "El apartado 1."
+  correcta: 1
+  explicacion: "En el estado de excepción no pueden suspenderse los derechos del art. 17.3: ser informado de forma inmediata de los derechos y de las razones de la detención, no ser obligado a declarar y la asistencia de abogado."
+  fuente: "CE, art. 55.1"
+  cita: "Se exceptúa de lo establecido anteriormente el apartado 3 del artículo 17 para el supuesto de declaración de estado de excepción."
+  dificultad: 3
+
+- id: ce-05-q11
+  enunciado: "Según el artículo 55.2, la suspensión individual de derechos que regule la ley orgánica debe hacerse:"
+  opciones:
+    - "Con la previa autorización del Congreso de los Diputados por mayoría absoluta."
+    - "Previa declaración del estado de excepción o de sitio."
+    - "Con la necesaria intervención judicial y el adecuado control parlamentario."
+    - "Con la autorización del Ministerio Fiscal y bajo el control del Defensor del Pueblo."
+  correcta: 2
+  explicacion: "El art. 55.2 exige que la suspensión sea individual y con la necesaria intervención judicial y el adecuado control parlamentario. No requiere declarar ningún estado excepcional."
+  fuente: "CE, art. 55.2"
+  cita: "de forma individual y con la necesaria intervención judicial y el adecuado control parlamentario"
+  dificultad: 3
+
+- id: ce-05-q12
+  enunciado: "¿Cuál de los siguientes derechos de la Sección segunda del Capítulo segundo puede suspenderse, según el artículo 55.1, cuando se declare el estado de excepción o de sitio?"
+  opciones:
+    - "El derecho a adoptar medidas de conflicto colectivo (art. 37.2)."
+    - "El derecho a la negociación colectiva laboral (art. 37.1)."
+    - "La libertad de empresa (art. 38)."
+    - "El derecho al trabajo (art. 35.1)."
+  correcta: 0
+  explicacion: "El único precepto de la Sección segunda que figura en la lista del art. 55.1 es el art. 37.2 (medidas de conflicto colectivo). La negociación colectiva (37.1) no se puede suspender."
+  fuente: "CE, art. 55.1"
+  cita: "artículos 21, 28, apartado 2, y artículo 37, apartado 2, podrán ser suspendidos"
+  dificultad: 3

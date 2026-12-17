@@ -1,0 +1,155 @@
+- id: ig-06-q01
+  enunciado: "Según el artículo 26 de la Ley 39/2006, el Grado III de dependencia se denomina:"
+  opciones:
+    - "Gran dependencia."
+    - "Dependencia severa."
+    - "Dependencia moderada."
+    - "Dependencia total."
+  correcta: 0
+  explicacion: "El art. 26.1 clasifica la dependencia en Grado I (dependencia moderada), Grado II (dependencia severa) y Grado III (gran dependencia)."
+  fuente: "Ley 39/2006, art. 26.1"
+  cita: "Grado III. Gran dependencia"
+  dificultad: 1
+
+- id: ig-06-q02
+  enunciado: "Según el artículo 28.1 de la Ley 39/2006, el plazo máximo para resolver el procedimiento de reconocimiento de la situación de dependencia es de:"
+  opciones:
+    - "Seis meses."
+    - "Tres meses."
+    - "Un mes."
+    - "Cuarenta y cinco días."
+  correcta: 1
+  explicacion: "El art. 28.1, en su redacción vigente, establece un plazo máximo de 3 meses. El procedimiento se inicia a instancia de la persona afectada o de quien ostente su representación."
+  fuente: "Ley 39/2006, art. 28.1"
+  cita: "estableciéndose un plazo máximo de 3 meses para su resolución"
+  dificultad: 1
+
+- id: ig-06-q03
+  enunciado: "Según el artículo 28.2 de la Ley 39/2006, el reconocimiento de la situación de dependencia se efectúa mediante resolución expedida por:"
+  opciones:
+    - "La Administración General del Estado, con validez en todo el territorio nacional."
+    - "El ayuntamiento de residencia, con validez en su término municipal."
+    - "La Administración autonómica correspondiente a la residencia del solicitante, con validez en todo el territorio del Estado."
+    - "El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia."
+  correcta: 2
+  explicacion: "Resuelve la Administración autonómica de la residencia del solicitante y la resolución vale en todo el territorio del Estado. Si la persona cambia de residencia, la comunidad autónoma de destino determina los servicios y prestaciones que le corresponden (art. 28.4)."
+  fuente: "Ley 39/2006, art. 28.2"
+  cita: "se efectuará mediante resolución expedida por la Administración Autonómica correspondiente a la residencia del solicitante y tendrá validez en todo el territorio del Estado"
+  dificultad: 1
+
+- id: ig-06-q04
+  enunciado: "Para garantizar el derecho a la promoción de la autonomía personal y atención a las personas en situación de dependencia, el artículo 1.1 de la Ley 39/2006 prevé la creación de:"
+  opciones:
+    - "El Sistema Nacional de Servicios Sociales."
+    - "Una agencia estatal de la dependencia."
+    - "Un fondo de garantía de prestaciones gestionado por la Seguridad Social."
+    - "El Sistema para la Autonomía y Atención a la Dependencia."
+  correcta: 3
+  explicacion: "El art. 1.1 regula el derecho mediante la creación del Sistema para la Autonomía y Atención a la Dependencia, con la colaboración de todas las Administraciones Públicas y la garantía por la AGE de un contenido mínimo común de derechos."
+  fuente: "Ley 39/2006, art. 1.1"
+  cita: "mediante la creación de un Sistema para la Autonomía y Atención a la Dependencia"
+  dificultad: 1
+
+- id: ig-06-q05
+  enunciado: "Según el artículo 2.2 de la Ley 39/2006, la situación de dependencia es:"
+  opciones:
+    - "El estado transitorio en que una persona necesita ayuda de otra durante su recuperación de una enfermedad o accidente."
+    - "La situación de toda persona que tiene reconocido un grado de discapacidad igual o superior al 33 por ciento."
+    - "El estado de carácter permanente en el que las personas, debido a dificultades que afectan a su autonomía, precisan de cuidados y apoyos de otra u otras personas o ayudas importantes para realizar actividades de la vida diaria."
+    - "La situación de las personas mayores de 65 años que viven solas y carecen de recursos suficientes."
+  correcta: 2
+  explicacion: "La ley define la dependencia como un estado de carácter permanente, no transitorio, y no la vincula a una edad ni a un grado de discapacidad concretos: puede estar asociada a la edad, la discapacidad o la enfermedad."
+  fuente: "Ley 39/2006, art. 2.2"
+  cita: "el estado de carácter permanente en el que las personas, debido a dificultades que afectan a su autonomía, precisan de cuidados y apoyos de otra u otras personas o ayudas importantes para realizar actividades de la vida diaria"
+  dificultad: 2
+
+- id: ig-06-q06
+  enunciado: "Según el artículo 5.1.c) de la Ley 39/2006, para ser titular de los derechos de la ley es necesario residir en territorio español y haberlo hecho durante:"
+  opciones:
+    - "Cinco años, de los cuales dos deberán ser inmediatamente anteriores a la fecha de presentación de la solicitud."
+    - "Diez años, de los cuales dos deberán ser inmediatamente anteriores a la fecha de presentación de la solicitud."
+    - "Cinco años, de los cuales uno deberá ser inmediatamente anterior a la fecha de presentación de la solicitud."
+    - "Los dos años inmediatamente anteriores a la fecha de presentación de la solicitud."
+  correcta: 0
+  explicacion: "El art. 5.1.c) exige cinco años de residencia, dos de ellos inmediatamente anteriores a la solicitud. Para los menores de cinco años, el periodo de residencia se exige a quien ejerza su guarda y custodia."
+  fuente: "Ley 39/2006, art. 5.1.c)"
+  cita: "Residir en territorio español y haberlo hecho durante cinco años, de los cuales dos deberán ser inmediatamente anteriores a la fecha de presentación de la solicitud."
+  dificultad: 2
+
+- id: ig-06-q07
+  enunciado: "Según el artículo 7 de la Ley 39/2006, el nivel de protección mínimo del Sistema para la Autonomía y Atención a la Dependencia lo establece:"
+  opciones:
+    - "Cada comunidad autónoma, con cargo a sus presupuestos."
+    - "El Consejo Territorial, mediante convenios con cada comunidad autónoma."
+    - "Las Entidades Locales, de acuerdo con la normativa autonómica."
+    - "La Administración General del Estado."
+  correcta: 3
+  explicacion: "Hay tres niveles: el mínimo, que establece la Administración General del Estado (art. 9); el acordado entre la AGE y cada comunidad autónoma mediante convenios (art. 10); y el adicional que puede establecer cada comunidad autónoma."
+  fuente: "Ley 39/2006, art. 7"
+  cita: "El nivel de protección mínimo establecido por la Administración General del Estado"
+  dificultad: 2
+
+- id: ig-06-q08
+  enunciado: "Según el artículo 14.4 de la Ley 39/2006, la prioridad en el acceso a los servicios viene determinada, en primer lugar, por:"
+  opciones:
+    - "La capacidad económica de la persona solicitante."
+    - "El grado de dependencia."
+    - "El tiempo de espera transcurrido desde la fecha de solicitud."
+    - "La edad de la persona solicitante."
+  correcta: 1
+  explicacion: "Primero cuenta el grado de dependencia; a igual grado, el tiempo de espera desde la solicitud; y a igual grado y tiempo de espera, la capacidad económica."
+  fuente: "Ley 39/2006, art. 14.4"
+  cita: "La prioridad en el acceso a los servicios vendrá determinada por el grado de dependencia"
+  dificultad: 2
+
+- id: ig-06-q09
+  enunciado: "Según el artículo 17.1 de la Ley 39/2006, la prestación económica vinculada al servicio se reconoce:"
+  opciones:
+    - "Únicamente cuando no sea posible el acceso a un servicio público o concertado de atención y cuidado."
+    - "Cuando la persona prefiera ser atendida por su entorno familiar."
+    - "Para contratar una asistencia personal durante un número determinado de horas."
+    - "Como complemento obligatorio del servicio de teleasistencia."
+  correcta: 0
+  explicacion: "La prestación vinculada al servicio es subsidiaria: solo procede si no es posible acceder a un servicio público o concertado, y debe destinarse a adquirir un servicio. La atención por el entorno familiar corresponde a la prestación del art. 18 y la contratación de asistencia personal, a la del art. 19."
+  fuente: "Ley 39/2006, art. 17.1"
+  cita: "únicamente cuando no sea posible el acceso a un servicio público o concertado de atención y cuidado"
+  dificultad: 2
+
+- id: ig-06-q10
+  enunciado: "Según el artículo 8.1 de la Ley 39/2006, en la composición del Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia:"
+  opciones:
+    - "Tienen mayoría los representantes de la Administración General del Estado."
+    - "La presidencia corresponde, de forma rotatoria, a las personas titulares de las consejerías autonómicas."
+    - "Tienen mayoría los representantes de las comunidades autónomas."
+    - "Las Entidades Locales tienen el mismo número de representantes que las comunidades autónomas."
+  correcta: 2
+  explicacion: "El art. 8.1 dice que tendrán mayoría los representantes de las comunidades autónomas. La presidencia corresponde a la persona titular del Ministerio competente en servicios sociales y la vicepresidencia, a una de las consejerías autonómicas."
+  fuente: "Ley 39/2006, art. 8.1"
+  cita: "En la composición del Consejo Territorial tendrán mayoría los representantes de las comunidades autónomas."
+  dificultad: 3
+
+- id: ig-06-q11
+  enunciado: "Según el artículo 27.2 de la Ley 39/2006, el baremo para determinar los grados de dependencia:"
+  opciones:
+    - "Lo aprueba cada comunidad autónoma por decreto, según sus propios criterios."
+    - "Lo aprueba el Ministerio de Sanidad por orden, tomando como referente la Clasificación Internacional de Enfermedades."
+    - "Lo fijan anualmente las Cortes Generales en la Ley de Presupuestos Generales del Estado."
+    - "Se acuerda en el Consejo Territorial y lo aprueba el Gobierno mediante real decreto; tiene entre sus referentes la Clasificación Internacional del Funcionamiento, la Discapacidad y la Salud de la OMS."
+  correcta: 3
+  explicacion: "El baremo se acuerda en el Consejo Territorial y lo aprueba el Gobierno por real decreto, con la CIF de la OMS entre sus referentes. No es posible determinar el grado por otros procedimientos. Las comunidades autónomas determinan los órganos de valoración (art. 27.1)."
+  fuente: "Ley 39/2006, art. 27.2"
+  cita: "Dicho baremo tendrá entre sus referentes la Clasificación Internacional del Funcionamiento, la Discapacidad y la Salud (CIF) adoptada por la Organización Mundial de la Salud."
+  dificultad: 3
+
+- id: ig-06-q12
+  enunciado: "Según la disposición adicional decimoséptima de la Ley 39/2006, el Grado III+ de dependencia extrema incluye a las personas que, teniendo reconocido el Grado III de dependencia, están diagnosticadas de:"
+  opciones:
+    - "Una enfermedad crónica que haya requerido hospitalización en el último año."
+    - "Esclerosis Lateral Amiotrófica en fase avanzada, u otras enfermedades o procesos de alta complejidad y curso irreversible según los criterios reglamentarios."
+    - "Una discapacidad reconocida en grado igual o superior al 75 por ciento."
+    - "Una demencia en cualquiera de sus fases."
+  correcta: 1
+  explicacion: "La disposición adicional decimoséptima crea el Grado III+ para personas con Grado III y ELA en fase avanzada, así como con otras enfermedades o procesos de alta complejidad y curso irreversible conforme al reglamento de la Ley 3/2024. Tienen asignado un nivel mínimo de protección específico garantizado por la AGE."
+  fuente: "Ley 39/2006, disposición adicional decimoséptima"
+  cita: "Se crea un nuevo Grado III+ de dependencia extrema, que incluye a las personas que, teniendo reconocido el Grado III de dependencia están diagnosticadas con Esclerosis Lateral Amiotrófica"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: og-09-q01
+  enunciado: "Según el artículo 141.1 de la Constitución, cualquier alteración de los límites provinciales habrá de ser aprobada:"
+  opciones:
+    - "Por la Comunidad Autónoma afectada, mediante ley de su Asamblea Legislativa."
+    - "Por el Gobierno, mediante real decreto, previo dictamen del Consejo de Estado."
+    - "Por las Cortes Generales mediante ley orgánica."
+    - "Por las Diputaciones Provinciales afectadas, con autorización de las Cortes Generales."
+  correcta: 2
+  explicacion: "El art. 141.1 CE reserva la alteración de los límites provinciales a las Cortes Generales mediante ley orgánica. Por eso la alteración de términos municipales, que regulan las Comunidades Autónomas, nunca puede modificar los límites provinciales (art. 13.1 LBRL)."
+  fuente: "CE, art. 141.1"
+  cita: "Cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica."
+  dificultad: 1
+
+- id: og-09-q02
+  enunciado: "Según el artículo 141.4 de la Constitución, en los archipiélagos las islas tendrán además su administración propia en forma de:"
+  opciones:
+    - "Diputaciones insulares."
+    - "Cabildos o Consejos."
+    - "Mancomunidades interinsulares."
+    - "Delegaciones insulares."
+  correcta: 1
+  explicacion: "El art. 141.4 CE habla de Cabildos o Consejos. En la LBRL son los Cabildos Insulares canarios y los Consejos Insulares de Baleares (art. 41)."
+  fuente: "CE, art. 141.4"
+  cita: "En los archipiélagos, las islas tendrán además su administración propia en forma de Cabildos o Consejos."
+  dificultad: 1
+
+- id: og-09-q03
+  enunciado: "Según el artículo 32.1 de la Ley 7/1985, existen en todas las Diputaciones:"
+  opciones:
+    - "El Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno."
+    - "El Presidente, los Tenientes de Presidente y el Pleno."
+    - "El Presidente y el Pleno; la Junta de Gobierno solo si lo acuerda el Pleno."
+    - "El Presidente, el Pleno y la Comisión Especial de Sugerencias y Reclamaciones."
+  correcta: 0
+  explicacion: "El art. 32.1 dice que el Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno existen en todas las Diputaciones. A diferencia de los municipios, la Junta de Gobierno no depende de la población."
+  fuente: "LBRL, art. 32.1"
+  cita: "El Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno existen en todas las Diputaciones."
+  dificultad: 1
+
+- id: og-09-q04
+  enunciado: "Según el artículo 31.2 de la Ley 7/1985, son fines propios y específicos de la Provincia:"
+  opciones:
+    - "Representar al Gobierno de la Nación en el territorio provincial."
+    - "Garantizar la autonomía financiera de los municipios de la provincia."
+    - "Coordinar las policías locales de los municipios de la provincia."
+    - "Garantizar los principios de solidaridad y equilibrio intermunicipales, en el marco de la política económica y social."
+  correcta: 3
+  explicacion: "El art. 31.2 fija como fines propios garantizar la solidaridad y el equilibrio intermunicipales, en particular asegurando la prestación integral y adecuada de los servicios municipales y participando en la coordinación con la Comunidad Autónoma y el Estado. Representar al Gobierno es función del Subdelegado del Gobierno, órgano de la AGE."
+  fuente: "LBRL, art. 31.2"
+  cita: "Son fines propios y específicos de la Provincia garantizar los principios de solidaridad y equilibrio intermunicipales, en el marco de la política económica y social"
+  dificultad: 1
+
+- id: og-09-q05
+  enunciado: "Según el artículo 36.1.b) de la Ley 7/1985, la Diputación garantizará en todo caso la prestación de los servicios de secretaría e intervención en los municipios de menos de:"
+  opciones:
+    - "5.000 habitantes."
+    - "20.000 habitantes."
+    - "1.000 habitantes."
+    - "500 habitantes."
+  correcta: 2
+  explicacion: "El art. 36.1.b) obliga a la Diputación a garantizar secretaría e intervención en los municipios de menos de 1.000 habitantes. Los umbrales de 5.000 y 20.000 aparecen en otras competencias del mismo artículo (residuos, incendios, administración electrónica)."
+  fuente: "LBRL, art. 36.1.b)"
+  cita: "En todo caso garantizará en los municipios de menos de 1.000 habitantes la prestación de los servicios de secretaría e intervención."
+  dificultad: 2
+
+- id: og-09-q06
+  enunciado: "Según el artículo 35.4 de la Ley 7/1985, en los casos de vacante, ausencia o enfermedad, sustituyen al Presidente de la Diputación:"
+  opciones:
+    - "Los Vicepresidentes, por el orden de su nombramiento."
+    - "Los Diputados, por orden de edad."
+    - "El Diputado que designe el Pleno por mayoría absoluta."
+    - "El Secretario de la Diputación."
+  correcta: 0
+  explicacion: "Los Vicepresidentes sustituyen al Presidente por el orden de su nombramiento; los designa libremente el Presidente entre los miembros de la Junta de Gobierno."
+  fuente: "LBRL, art. 35.4"
+  cita: "Los Vicepresidentes sustituyen, por el orden de su nombramiento y en los casos de vacante, ausencia o enfermedad, al Presidente"
+  dificultad: 2
+
+- id: og-09-q07
+  enunciado: "Según el artículo 40 de la Ley 7/1985, asumen las competencias, medios y recursos que corresponden en el régimen ordinario a las Diputaciones Provinciales:"
+  opciones:
+    - "Los órganos forales de Álava, Guipúzcoa y Vizcaya."
+    - "Las Comunidades Autónomas pluriprovinciales."
+    - "Las áreas metropolitanas de las capitales de provincia."
+    - "Las Comunidades Autónomas uniprovinciales y la Foral de Navarra."
+  correcta: 3
+  explicacion: "El art. 40 atribuye esas competencias a las Comunidades uniprovinciales y a la Foral de Navarra, con la excepción de Baleares según su Estatuto. Los órganos forales vascos conservan su régimen peculiar (art. 39)."
+  fuente: "LBRL, art. 40"
+  cita: "Las Comunidades Autónomas uniprovinciales y la Foral de Navarra asumen las competencias, medios y recursos que corresponden en el régimen ordinario a las Diputaciones Provinciales."
+  dificultad: 2
+
+- id: og-09-q08
+  enunciado: "Según el artículo 41.1 de la Ley 7/1985, los Cabildos Insulares Canarios, como órganos de gobierno, administración y representación de cada isla, se rigen supletoriamente por:"
+  opciones:
+    - "Las normas que regulan la organización y funcionamiento de los Ayuntamientos de gran población."
+    - "Las normas que regulan la organización y funcionamiento de las Diputaciones provinciales."
+    - "Las normas propias de las mancomunidades de municipios."
+    - "La legislación del Estado sobre Delegaciones del Gobierno."
+  correcta: 1
+  explicacion: "Los Cabildos se rigen por la disposición adicional decimocuarta de la LBRL y supletoriamente por las normas de las Diputaciones provinciales, cuyas competencias asumen, sin perjuicio del Estatuto de Autonomía de Canarias."
+  fuente: "LBRL, art. 41.1"
+  cita: "supletoriamente por las normas que regulan la organización y funcionamiento de las Diputaciones provinciales, asumiendo las competencias de éstas"
+  dificultad: 2
+
+- id: og-09-q09
+  enunciado: "Según el artículo 44.1 de la Ley 7/1985, el derecho de los municipios a asociarse con otros para la ejecución en común de obras y servicios determinados de su competencia da lugar a:"
+  opciones:
+    - "Las comarcas."
+    - "Las áreas metropolitanas."
+    - "Las mancomunidades."
+    - "Las entidades de ámbito territorial inferior al municipio."
+  correcta: 2
+  explicacion: "Las mancomunidades nacen de la asociación voluntaria de municipios para obras y servicios determinados, con Estatutos propios aprobados por los Plenos. Comarcas y áreas metropolitanas las crean las Comunidades Autónomas (arts. 42 y 43)."
+  fuente: "LBRL, art. 44.1"
+  cita: "Se reconoce a los municipios el derecho a asociarse con otros en mancomunidades para la ejecución en común de obras y servicios determinados de su competencia."
+  dificultad: 2
+
+- id: og-09-q10
+  enunciado: "Según el artículo 42.2 de la Ley 7/1985, no podrá crearse una comarca si a ello se oponen expresamente:"
+  opciones:
+    - "La mayoría absoluta de los Municipios que debieran agruparse en ella."
+    - "Las dos quintas partes de los Municipios que debieran agruparse en ella, siempre que representen al menos la mitad del censo electoral del territorio correspondiente."
+    - "Las dos terceras partes de los Municipios afectados, con independencia de su población."
+    - "La Diputación o Diputaciones Provinciales afectadas."
+  correcta: 1
+  explicacion: "El art. 42.2 exige un doble requisito para el veto: oposición expresa de dos quintas partes de los municipios y que estos representen al menos la mitad del censo electoral. Las Diputaciones solo emiten informe favorable cuando la comarca agrupa municipios de más de una provincia."
+  fuente: "LBRL, art. 42.2"
+  cita: "no podrá crearse la comarca si a ello se oponen expresamente las dos quintas partes de los Municipios que debieran agruparse en ella, siempre que, en este caso, tales Municipios representen al menos la mitad del censo electoral del territorio correspondiente"
+  dificultad: 3
+
+- id: og-09-q11
+  enunciado: "Según el artículo 37.2 de la Ley 7/1985, el Estado podrá delegar en las Diputaciones:"
+  opciones:
+    - "Cualquier competencia estatal, por acuerdo del Consejo de Ministros."
+    - "La gestión ordinaria de servicios de la Comunidad Autónoma, sin necesidad de consulta."
+    - "Competencias legislativas, mediante ley orgánica."
+    - "Competencias de mera ejecución, previa consulta e informe de la Comunidad Autónoma interesada, cuando el ámbito provincial sea el más idóneo."
+  correcta: 3
+  explicacion: "El Estado solo puede delegar competencias de mera ejecución, previa consulta e informe de la Comunidad Autónoma. La encomienda de la gestión ordinaria de servicios propios es una facultad de las Comunidades Autónomas (art. 37.1)."
+  fuente: "LBRL, art. 37.2"
+  cita: "El Estado podrá, asimismo, previa consulta e informe de la Comunidad Autónoma interesada, delegar en las Diputaciones competencias de mera ejecución cuando el ámbito provincial sea el más idóneo para la prestación de los correspondientes servicios."
+  dificultad: 3
+
+- id: og-09-q12
+  enunciado: "Según el artículo 27 del Estatuto de Autonomía para Galicia, la Comunidad Autónoma tiene competencia exclusiva sobre la organización y el régimen jurídico de las siguientes entidades locales propias de Galicia:"
+  opciones:
+    - "Las comarcas y parroquias rurales."
+    - "Las áreas metropolitanas y las mancomunidades."
+    - "Las provincias y los municipios."
+    - "Las pedanías y los concejos abiertos."
+  correcta: 0
+  explicacion: "El art. 27.Dos del Estatuto gallego atribuye a Galicia la competencia exclusiva sobre la organización y el régimen jurídico de las comarcas y parroquias rurales como entidades locales propias. El art. 40 permite además reconocer por ley la comarca como entidad local y dar personalidad jurídica a la parroquia rural."
+  fuente: "EAG, art. 27.Dos"
+  cita: "Organización y régimen jurídico de las comarcas y parroquias rurales como entidades locales propias de Galicia"
+  dificultad: 3

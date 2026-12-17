@@ -1,0 +1,155 @@
+- id: ce-02-q01
+  enunciado: "Según el artículo 1.3 de la Constitución, la forma política del Estado español es:"
+  opciones:
+    - "La Monarquía constitucional."
+    - "El Estado social y democrático de Derecho."
+    - "La Monarquía parlamentaria."
+    - "La Monarquía hereditaria."
+  correcta: 2
+  explicacion: "El art. 1.3 dice literalmente que la forma política del Estado español es la Monarquía parlamentaria. «Estado social y democrático de Derecho» es el tipo de Estado del art. 1.1, no la forma política."
+  fuente: "CE, art. 1.3"
+  cita: "La forma política del Estado español es la Monarquía parlamentaria."
+  dificultad: 1
+
+- id: ce-02-q02
+  enunciado: "¿Cuál de los siguientes es uno de los valores superiores del ordenamiento jurídico según el artículo 1.1?"
+  opciones:
+    - "El pluralismo político."
+    - "La seguridad jurídica."
+    - "La dignidad de la persona."
+    - "La solidaridad."
+  correcta: 0
+  explicacion: "Los valores superiores son cuatro: la libertad, la justicia, la igualdad y el pluralismo político. La seguridad jurídica es un principio del art. 9.3, la dignidad de la persona es fundamento del orden político (art. 10.1) y la solidaridad aparece en el art. 2."
+  fuente: "CE, art. 1.1"
+  cita: "propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
+  dificultad: 1
+
+- id: ce-02-q03
+  enunciado: "Según el artículo 1.2, la soberanía nacional reside en:"
+  opciones:
+    - "La Nación española."
+    - "Las Cortes Generales."
+    - "El Rey, como Jefe del Estado."
+    - "El pueblo español."
+  correcta: 3
+  explicacion: "El art. 1.2 dice que la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
+  fuente: "CE, art. 1.2"
+  cita: "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
+  dificultad: 1
+
+- id: ce-02-q04
+  enunciado: "Según el tenor literal del artículo 5, la capital del Estado es:"
+  opciones:
+    - "La ciudad de Madrid."
+    - "La villa de Madrid."
+    - "La villa y corte de Madrid."
+    - "La Comunidad de Madrid."
+  correcta: 1
+  explicacion: "El art. 5 dice exactamente: «La capital del Estado es la villa de Madrid»."
+  fuente: "CE, art. 5"
+  cita: "La capital del Estado es la villa de Madrid."
+  dificultad: 1
+
+- id: ce-02-q05
+  enunciado: "Según el artículo 1.1, España se constituye en:"
+  opciones:
+    - "Un Estado democrático y social de Derecho."
+    - "Un Estado social y democrático de Derecho."
+    - "Un Estado de Derecho social y democrático."
+    - "Un Estado social, democrático y autonómico de Derecho."
+  correcta: 1
+  explicacion: "La fórmula literal es «Estado social y democrático de Derecho». Las demás cambian el orden o añaden calificativos que no están en el texto."
+  fuente: "CE, art. 1.1"
+  cita: "España se constituye en un Estado social y democrático de Derecho"
+  dificultad: 2
+
+- id: ce-02-q06
+  enunciado: "Según el artículo 3.1, respecto del castellano, todos los españoles tienen:"
+  opciones:
+    - "El derecho a conocerla y el deber de usarla."
+    - "El deber de conocerla y de usarla."
+    - "El derecho a conocerla y a usarla."
+    - "El deber de conocerla y el derecho a usarla."
+  correcta: 3
+  explicacion: "El art. 3.1 establece un deber (conocerla) y un derecho (usarla). Es habitual que el examen invierta los términos."
+  fuente: "CE, art. 3.1"
+  cita: "Todos los españoles tienen el deber de conocerla y el derecho a usarla."
+  dificultad: 2
+
+- id: ce-02-q07
+  enunciado: "Según el artículo 2, la Constitución reconoce y garantiza el derecho a la autonomía de:"
+  opciones:
+    - "Las nacionalidades y regiones que integran la Nación española."
+    - "Las naciones y regiones que integran España."
+    - "Los territorios forales y los archipiélagos."
+    - "Las nacionalidades históricas, exclusivamente."
+  correcta: 0
+  explicacion: "El art. 2 habla de «nacionalidades y regiones» que integran la Nación española, cuya indisoluble unidad es el fundamento de la Constitución. No utiliza la palabra «naciones» en plural."
+  fuente: "CE, art. 2"
+  cita: "reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas."
+  dificultad: 2
+
+- id: ce-02-q08
+  enunciado: "Según el artículo 6, los partidos políticos:"
+  opciones:
+    - "Contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios."
+    - "Son el único cauce de participación de los ciudadanos en los asuntos públicos."
+    - "Expresan el pluralismo político y son instrumento fundamental para la participación política."
+    - "Requieren autorización previa del Gobierno para su creación."
+  correcta: 2
+  explicacion: "El art. 6 dice que los partidos expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política. La defensa de los intereses económicos y sociales propios corresponde a sindicatos y asociaciones empresariales (art. 7). Su creación es libre."
+  fuente: "CE, art. 6"
+  cita: "Los partidos políticos expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política."
+  dificultad: 2
+
+- id: ce-02-q09
+  enunciado: "Según el artículo 4.1, la bandera de España está formada por:"
+  opciones:
+    - "Tres franjas horizontales, roja, amarilla y roja, de igual anchura."
+    - "Tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de triple anchura que cada una de las rojas."
+    - "Tres franjas verticales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas."
+    - "Tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas."
+  correcta: 3
+  explicacion: "Las franjas son horizontales y la amarilla tiene doble anchura (no triple, ni igual) que cada una de las rojas."
+  fuente: "CE, art. 4.1"
+  cita: "La bandera de España está formada por tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas."
+  dificultad: 2
+
+- id: ce-02-q10
+  enunciado: "Según el artículo 9.3, la Constitución garantiza la irretroactividad de:"
+  opciones:
+    - "Las disposiciones sancionadoras, sean o no favorables."
+    - "Las disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
+    - "Las leyes penales y las normas tributarias."
+    - "Las disposiciones sancionadoras favorables a los derechos individuales."
+  correcta: 1
+  explicacion: "El art. 9.3 no prohíbe toda retroactividad: garantiza solo la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
+  fuente: "CE, art. 9.3"
+  cita: "la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales"
+  dificultad: 3
+
+- id: ce-02-q11
+  enunciado: "Según el artículo 9.2, corresponde a los poderes públicos promover las condiciones para que sean reales y efectivas:"
+  opciones:
+    - "La justicia y la igualdad de todos los ciudadanos."
+    - "La libertad y la seguridad de las personas y de los pueblos de España."
+    - "La libertad y la igualdad del individuo y de los grupos en que se integra."
+    - "La igualdad y el pluralismo de los grupos sociales y políticos."
+  correcta: 2
+  explicacion: "El art. 9.2 se refiere a la libertad y la igualdad del individuo y de los grupos en que se integra; además, los poderes públicos deben remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos."
+  fuente: "CE, art. 9.2"
+  cita: "promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas"
+  dificultad: 3
+
+- id: ce-02-q12
+  enunciado: "Según el artículo 8.1, las Fuerzas Armadas tienen como misión:"
+  opciones:
+    - "Garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional."
+    - "Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana."
+    - "Garantizar la unidad de la Nación española, defender la soberanía nacional y el orden público."
+    - "Garantizar la soberanía e independencia de España y defender el orden público y la seguridad ciudadana."
+  correcta: 0
+  explicacion: "Es la misión literal del art. 8.1. Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana es la misión de las Fuerzas y Cuerpos de seguridad (art. 104.1)."
+  fuente: "CE, art. 8.1"
+  cita: "tienen como misión garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional."
+  dificultad: 3

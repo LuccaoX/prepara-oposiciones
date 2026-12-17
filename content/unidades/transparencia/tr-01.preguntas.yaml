@@ -1,0 +1,150 @@
+- id: tr-01-q01
+  enunciado: "Según la formulación clásica del Gobierno Abierto, recogida en el Memorando sobre Transparencia y Gobierno Abierto de 2009 del presidente de EE. UU., el gobierno debe ser:"
+  opciones:
+    - "Eficaz, eficiente y económico."
+    - "Legal, imparcial y responsable."
+    - "Transparente, participativo y colaborativo."
+    - "Descentralizado, desconcentrado y coordinado."
+  correcta: 2
+  explicacion: "El Memorando de 21 de enero de 2009 resume el Gobierno Abierto en tres rasgos: transparencia, participación y colaboración. Son los tres pilares clásicos, a los que después se suman la rendición de cuentas y la integridad."
+  fuente: "Memorando sobre Transparencia y Gobierno Abierto (21-1-2009)"
+  dificultad: 1
+
+- id: tr-01-q02
+  enunciado: "¿En qué año se adhirió España a la Alianza para el Gobierno Abierto (Open Government Partnership)?"
+  opciones:
+    - "En 2009."
+    - "En 2011."
+    - "En 2013."
+    - "En 2015."
+  correcta: 1
+  explicacion: "España se adhirió a la Alianza en 2011, el mismo año en que nació la iniciativa. 2013 es el año de la Ley 19/2013 de transparencia y 2015 el de la Agenda 2030."
+  fuente: "RD 371/2026, preámbulo; Portal de la Transparencia"
+  cita: "Desde que España se adhirió en 2011 a la Alianza para el Gobierno Abierto"
+  dificultad: 1
+
+- id: tr-01-q03
+  enunciado: "La definición de Gobierno Abierto de la Recomendación del Consejo de la OCDE de 2017, que recoge el Portal de la Transparencia, lo presenta como una cultura de gobernanza que promueve los principios de:"
+  opciones:
+    - "Transparencia, integridad, rendición de cuentas y participación de las partes interesadas."
+    - "Transparencia, eficiencia, legalidad y participación ciudadana."
+    - "Publicidad, objetividad, imparcialidad y audiencia de los interesados."
+    - "Transparencia, sostenibilidad, igualdad y colaboración público-privada."
+  correcta: 0
+  explicacion: "La OCDE define el Gobierno Abierto como «una cultura de gobernanza que promueve los principios de transparencia, integridad, rendición de cuentas y participación de las partes interesadas en apoyo de la democracia y el crecimiento inclusivo»."
+  fuente: "Recomendación del Consejo de la OCDE sobre Gobierno Abierto (14-12-2017), en el Portal de la Transparencia"
+  dificultad: 2
+
+- id: tr-01-q04
+  enunciado: "Los Planes de Gobierno Abierto de España se elaboran como planes de acción en el marco de:"
+  opciones:
+    - "La Agenda 2030 para el Desarrollo Sostenible de las Naciones Unidas."
+    - "El Consejo de Europa."
+    - "La Organización para la Cooperación y el Desarrollo Económicos (OCDE)."
+    - "La Alianza para el Gobierno Abierto (Open Government Partnership)."
+  correcta: 3
+  explicacion: "Cada miembro de la Alianza para el Gobierno Abierto (OGP) elabora planes de acción con compromisos concretos y medibles. España ha aprobado cinco desde que forma parte de la Alianza."
+  fuente: "Portal de la Transparencia: Planes de Gobierno Abierto"
+  dificultad: 1
+
+- id: tr-01-q05
+  enunciado: "¿Qué Plan de Gobierno Abierto de España incorporó por primera vez la creación del Foro de Gobierno Abierto?"
+  opciones:
+    - "El I Plan (2012-2014)."
+    - "El II Plan (2014-2016)."
+    - "El III Plan (2017-2019)."
+    - "El IV Plan (2020-2024)."
+  correcta: 2
+  explicacion: "El Foro nació como compromiso del III Plan (2017-2019) y se formalizó con la Orden HFP/134/2018. El II Plan es el de la apertura del Portal de la Transparencia; el IV consolidó el Foro."
+  fuente: "RD 371/2026, preámbulo"
+  cita: "El III Plan de Gobierno Abierto (2017-2019) supuso un hito en esta evolución, al incorporar por primera vez la creación del Foro de Gobierno Abierto"
+  dificultad: 2
+
+- id: tr-01-q06
+  enunciado: "Según el Real Decreto 371/2026, el Pleno del Foro de Gobierno Abierto cuenta, además de la Presidencia y la Secretaría, con:"
+  opciones:
+    - "64 vocales: 32 en representación de las administraciones públicas y 32 en representación de la sociedad civil."
+    - "48 vocales: 24 en representación de las administraciones públicas y 24 en representación de la sociedad civil."
+    - "64 vocales: 40 en representación de las administraciones públicas y 24 en representación de la sociedad civil."
+    - "32 vocales: 16 en representación de las administraciones públicas y 16 en representación de la sociedad civil."
+  correcta: 0
+  explicacion: "El art. 6.1 fija sesenta y cuatro vocales, treinta y dos por cada bloque. La composición es paritaria."
+  fuente: "RD 371/2026, art. 6.1"
+  cita: "sesenta y cuatro vocales, treinta y dos en representación de las administraciones públicas y treinta y dos en representación de la sociedad civil"
+  dificultad: 2
+
+- id: tr-01-q07
+  enunciado: "El V Plan de Gobierno Abierto de España corresponde al período:"
+  opciones:
+    - "2024-2028."
+    - "2025-2029."
+    - "2020-2024."
+    - "2026-2030."
+  correcta: 1
+  explicacion: "El V Plan abarca 2025-2029 y se aprobó el 6 de octubre de 2025. 2020-2024 es el período del IV Plan."
+  fuente: "RD 371/2026, preámbulo; Portal de la Transparencia"
+  cita: "el V Plan de Gobierno Abierto 2025-2029"
+  dificultad: 2
+
+- id: tr-01-q08
+  enunciado: "Según el Portal de la Transparencia, ¿en qué Plan de Gobierno Abierto figura como hito la Ley de Transparencia, Acceso a la Información Pública y Buen Gobierno?"
+  opciones:
+    - "En el II Plan (2014-2016)."
+    - "En el III Plan (2017-2019)."
+    - "En el IV Plan (2020-2024)."
+    - "En el I Plan (2012-2014)."
+  correcta: 3
+  explicacion: "La Ley 19/2013 es uno de los principales hitos del I Plan (2012-2014). La apertura del Portal de la Transparencia, que desarrolla la ley, es un hito del II Plan."
+  fuente: "Portal de la Transparencia: Planes de Gobierno Abierto"
+  dificultad: 2
+
+- id: tr-01-q09
+  enunciado: "Según el artículo 2.1 del Real Decreto 371/2026, el Foro de Gobierno Abierto es:"
+  opciones:
+    - "Un órgano colegiado para la participación, con carácter paritario, de la sociedad civil en materia de gobierno abierto."
+    - "Un organismo autónomo con personalidad jurídica propia que aprueba los Planes de Gobierno Abierto."
+    - "Una autoridad independiente que resuelve las reclamaciones en materia de acceso a la información pública."
+    - "Un grupo de trabajo formado solo por los responsables de las Unidades de Información de Transparencia de los ministerios."
+  correcta: 0
+  explicacion: "El Foro es un órgano colegiado de participación paritaria de la sociedad civil. Las reclamaciones de acceso las resuelve el Consejo de Transparencia y Buen Gobierno. El grupo de responsables de las Unidades de Información es el Grupo Interministerial de Gobierno Abierto."
+  fuente: "RD 371/2026, art. 2.1"
+  cita: "para la participación, con carácter paritario, de la sociedad civil en materia de gobierno abierto"
+  dificultad: 3
+
+- id: tr-01-q10
+  enunciado: "¿Cuál de los siguientes NO figura entre los pilares del Gobierno Abierto que enumera el artículo 19.4 del Real Decreto 371/2026?"
+  opciones:
+    - "La integridad pública."
+    - "La rendición de cuentas."
+    - "La eficiencia presupuestaria."
+    - "La colaboración y cocreación."
+  correcta: 2
+  explicacion: "El art. 19.4 cita, entre otros, la transparencia, la participación ciudadana, la rendición de cuentas, la integridad pública y la colaboración y cocreación. La eficiencia presupuestaria no aparece."
+  fuente: "RD 371/2026, art. 19.4"
+  cita: "a) Transparencia. b) Participación ciudadana. c) Rendición de cuentas. d) Integridad pública. e) Colaboración y cocreación."
+  dificultad: 3
+
+- id: tr-01-q11
+  enunciado: "La IX Cumbre Global celebrada en Vitoria-Gasteiz en octubre de 2025 fue la de:"
+  opciones:
+    - "La Organización para la Cooperación y el Desarrollo Económicos (OCDE)."
+    - "El foro político de alto nivel sobre desarrollo sostenible de las Naciones Unidas."
+    - "El Consejo de Europa."
+    - "La Alianza para el Gobierno Abierto (OGP)."
+  correcta: 3
+  explicacion: "España acogió la IX Cumbre Global de la Alianza para el Gobierno Abierto en Vitoria-Gasteiz, como cierre de su copresidencia del Comité Directivo de la OGP (2023-2025)."
+  fuente: "RD 371/2026, preámbulo"
+  cita: "IX Cumbre Global de la Alianza para el Gobierno Abierto, celebrada en Vitoria-Gasteiz en octubre de 2025"
+  dificultad: 1
+
+- id: tr-01-q12
+  enunciado: "La evaluación externa de los planes de acción que los países presentan a la Alianza para el Gobierno Abierto corresponde a:"
+  opciones:
+    - "El Consejo de Transparencia y Buen Gobierno."
+    - "El Mecanismo de Revisión Independiente (IRM) de la Alianza."
+    - "El Tribunal de Cuentas."
+    - "El Comité de Expertos en Administración Pública de las Naciones Unidas."
+  correcta: 1
+  explicacion: "Los planes se evalúan internamente (autoevaluación) y externamente, por el Mecanismo de Revisión Independiente (IRM) de la OGP. El Consejo de Transparencia y Buen Gobierno controla el cumplimiento de la Ley 19/2013, no los planes de la Alianza."
+  fuente: "Portal de la Transparencia: IX Cumbre Global OGP 2025, antecedentes"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: pj-02-q01
+  enunciado: "Según el artículo 122.3 de la Constitución, los veinte miembros del Consejo General del Poder Judicial son nombrados por el Rey por un período de:"
+  opciones:
+    - "Cuatro años."
+    - "Seis años."
+    - "Cinco años."
+    - "Nueve años."
+  correcta: 2
+  explicacion: "El art. 122.3 establece un período de cinco años. Nueve años es el mandato de los miembros del Tribunal Constitucional (art. 159.3)."
+  fuente: "CE, art. 122.3"
+  cita: "por veinte miembros nombrados por el Rey por un período de cinco años."
+  dificultad: 1
+
+- id: pj-02-q02
+  enunciado: "Según el artículo 122.3 de la Constitución, el Consejo General del Poder Judicial está presidido por:"
+  opciones:
+    - "El Presidente del Tribunal Supremo."
+    - "El Ministro de Justicia."
+    - "El Presidente del Tribunal Constitucional."
+    - "El Fiscal General del Estado."
+  correcta: 0
+  explicacion: "El CGPJ está integrado por el Presidente del Tribunal Supremo, que lo presidirá, y por veinte miembros. Ambas presidencias recaen en la misma persona."
+  fuente: "CE, art. 122.3"
+  cita: "estará integrado por el Presidente del Tribunal Supremo, que lo presidirá"
+  dificultad: 1
+
+- id: pj-02-q03
+  enunciado: "Según el artículo 122.2 de la Constitución, el Consejo General del Poder Judicial es:"
+  opciones:
+    - "El órgano jurisdiccional superior en todos los órdenes."
+    - "El órgano de gobierno del Poder Judicial."
+    - "El supremo órgano consultivo del Gobierno en materia de justicia."
+    - "El intérprete supremo de la Constitución."
+  correcta: 1
+  explicacion: "El art. 122.2 define al CGPJ como el órgano de gobierno del Poder Judicial. El órgano jurisdiccional superior en todos los órdenes es el Tribunal Supremo (art. 123.1) y el supremo órgano consultivo del Gobierno es el Consejo de Estado (art. 107)."
+  fuente: "CE, art. 122.2"
+  cita: "El Consejo General del Poder Judicial es el órgano de gobierno del mismo."
+  dificultad: 1
+
+- id: pj-02-q04
+  enunciado: "Según el artículo 122.3 de la Constitución, los cuatro miembros del CGPJ propuestos por el Congreso y los cuatro propuestos por el Senado entre abogados y otros juristas son elegidos por:"
+  opciones:
+    - "Mayoría absoluta de cada Cámara."
+    - "Mayoría de dos tercios de cada Cámara."
+    - "Mayoría simple de cada Cámara."
+    - "Mayoría de tres quintos de sus miembros."
+  correcta: 3
+  explicacion: "El art. 122.3 exige en ambos casos la mayoría de tres quintos de los miembros de cada Cámara, entre abogados y otros juristas de reconocida competencia con más de quince años de ejercicio."
+  fuente: "CE, art. 122.3"
+  cita: "elegidos en ambos casos por mayoría de tres quintos de sus miembros"
+  dificultad: 1
+
+- id: pj-02-q05
+  enunciado: "Según el artículo 567.2 de la Ley Orgánica del Poder Judicial, cada una de las Cámaras elige, por mayoría de tres quintos de sus miembros:"
+  opciones:
+    - "Diez Vocales, todos ellos del turno judicial."
+    - "Diez Vocales: cuatro entre juristas de reconocida competencia y seis del turno judicial."
+    - "Diez Vocales: seis entre juristas de reconocida competencia y cuatro del turno judicial."
+    - "Cuatro Vocales entre juristas de reconocida competencia; los doce del turno judicial los eligen los propios jueces."
+  correcta: 1
+  explicacion: "Cada Cámara elige diez Vocales: cuatro juristas con más de quince años de ejercicio y seis del turno judicial. Entre las dos Cámaras suman los ocho juristas y los doce judiciales."
+  fuente: "LOPJ, art. 567.2"
+  cita: "Cada una de las Cámaras elegirá, por mayoría de tres quintos de sus miembros, a diez Vocales, cuatro entre juristas de reconocida competencia con más de quince años de ejercicio en su profesión y seis correspondientes al turno judicial"
+  dificultad: 2
+
+- id: pj-02-q06
+  enunciado: "Según el artículo 586 de la Ley Orgánica del Poder Judicial, el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial es elegido por:"
+  opciones:
+    - "El Pleno del Consejo General del Poder Judicial, por mayoría de tres quintos de sus miembros."
+    - "El Pleno del Consejo General del Poder Judicial, por mayoría absoluta de sus miembros."
+    - "El Congreso de los Diputados, por mayoría de tres quintos."
+    - "La Sala de Gobierno del Tribunal Supremo, por mayoría absoluta."
+  correcta: 0
+  explicacion: "Lo elige el Pleno del CGPJ en votación nominal por mayoría de tres quintos de sus miembros, y después lo nombra el Rey mediante Real Decreto refrendado por el Presidente del Gobierno."
+  fuente: "LOPJ, art. 586.3"
+  cita: "siendo elegido quien en votación nominal obtenga el apoyo de la mayoría de tres quintos de los miembros del Pleno."
+  dificultad: 2
+
+- id: pj-02-q07
+  enunciado: "Según el artículo 587 de la Ley Orgánica del Poder Judicial, el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial:"
+  opciones:
+    - "No podrá ser reelegido."
+    - "Podrá ser reelegido sin límite mientras conserve la condición de Magistrado del Tribunal Supremo."
+    - "Podrá ser reelegido por una sola vez, siempre que lo autorice el Congreso de los Diputados."
+    - "Podrá ser reelegido y nombrado, por una sola vez, para un nuevo mandato."
+  correcta: 3
+  explicacion: "El art. 587.2 permite su reelección y nombramiento por una sola vez. Su mandato coincide con el del Consejo que lo eligió (art. 587.1)."
+  fuente: "LOPJ, art. 587.2"
+  cita: "podrá ser reelegido y nombrado, por una sola vez, para un nuevo mandato."
+  dificultad: 2
+
+- id: pj-02-q08
+  enunciado: "Según el artículo 595.2 de la Ley Orgánica del Poder Judicial, ¿cuál de las siguientes es una de las Comisiones del Consejo General del Poder Judicial?"
+  opciones:
+    - "La Comisión de Nombramientos."
+    - "La Comisión de Inspección de Tribunales."
+    - "La Comisión de Asuntos Económicos."
+    - "La Comisión de Reglamento."
+  correcta: 2
+  explicacion: "Las Comisiones son: Permanente, de Calificación, Disciplinaria, de Asuntos Económicos, de Igualdad y de Supervisión y Control de Protección de Datos. La Comisión de nombramientos ante la que comparecen los candidatos a Vocal es de las Cámaras (art. 567.2), y la inspección corresponde a un Servicio, no a una Comisión."
+  fuente: "LOPJ, art. 595.2"
+  cita: "En el Consejo General del Poder Judicial existirán las siguientes Comisiones: Permanente, de Calificación, Disciplinaria, de Asuntos Económicos, de Igualdad y de Supervisión y Control de Protección de Datos."
+  dificultad: 2
+
+- id: pj-02-q09
+  enunciado: "Según el artículo 601.2 de la Ley Orgánica del Poder Judicial, la Comisión Permanente está compuesta por:"
+  opciones:
+    - "El Presidente y otros siete Vocales: cuatro del turno judicial y tres del turno de juristas de reconocida competencia."
+    - "El Presidente y otros siete Vocales: cuatro del turno de juristas de reconocida competencia y tres del turno judicial."
+    - "Siete Vocales, sin el Presidente: cuatro del turno judicial y tres del turno de juristas."
+    - "El Presidente y otros cinco Vocales: tres del turno judicial y dos del turno de juristas."
+  correcta: 0
+  explicacion: "La Comisión Permanente la forman el Presidente, que la preside, y siete Vocales (cuatro judiciales y tres juristas). Siete Vocales sin el Presidente es la Comisión Disciplinaria (art. 603.2); cinco Vocales (tres y dos) es la Comisión de Calificación (art. 610 bis)."
+  fuente: "LOPJ, art. 601.2"
+  cita: "La Comisión Permanente estará compuesta por el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, que la presidirá, y otros siete Vocales: cuatro de los nombrados por el turno judicial y tres de los designados por el turno de juristas de reconocida competencia."
+  dificultad: 2
+
+- id: pj-02-q10
+  enunciado: "Según el artículo 578.3 de la Ley Orgánica del Poder Judicial, la designación de los doce Vocales del turno judicial deberá respetar, como mínimo, la siguiente proporción:"
+  opciones:
+    - "Tres Magistrados del Tribunal Supremo; tres Magistrados con más de quince años de antigüedad en la carrera judicial y seis Jueces o Magistrados sin sujeción a antigüedad."
+    - "Cuatro Magistrados del Tribunal Supremo; cuatro Magistrados con más de veinticinco años de antigüedad y cuatro Jueces o Magistrados sin sujeción a antigüedad."
+    - "Dos Magistrados del Tribunal Supremo; cuatro Magistrados con más de veinticinco años de antigüedad y seis Jueces o Magistrados sin sujeción a antigüedad."
+    - "Tres Magistrados del Tribunal Supremo; tres Magistrados con más de veinticinco años de antigüedad en la carrera judicial y seis Jueces o Magistrados sin sujeción a antigüedad."
+  correcta: 3
+  explicacion: "El art. 578.3 exige como mínimo tres Magistrados del Tribunal Supremo, tres Magistrados con más de veinticinco años de antigüedad en la carrera judicial y seis Jueces o Magistrados sin sujeción a antigüedad."
+  fuente: "LOPJ, art. 578.3"
+  cita: "tres Magistrados del Tribunal Supremo; tres Magistrados con más de veinticinco años de antigüedad en la carrera judicial y seis Jueces o Magistrados sin sujeción a antigüedad."
+  dificultad: 3
+
+- id: pj-02-q11
+  enunciado: "¿Qué órgano del Consejo General del Poder Judicial resuelve los expedientes disciplinarios en los que la propuesta de sanción consiste en la separación de la carrera judicial?"
+  opciones:
+    - "La Comisión Disciplinaria."
+    - "El Pleno."
+    - "La Comisión Permanente."
+    - "El Promotor de la Acción Disciplinaria."
+  correcta: 1
+  explicacion: "El art. 599.1.10.ª atribuye al Pleno esta resolución. La Comisión Disciplinaria resuelve los expedientes por infracciones graves y muy graves, con la sola excepción de los supuestos en que la sanción propuesta fuere de separación del servicio (art. 604.1). El Promotor inicia e instruye, pero no resuelve."
+  fuente: "LOPJ, arts. 599.1.10.ª y 604.1"
+  cita: "La resolución de aquellos expedientes disciplinarios en los que la propuesta de sanción consista en la separación de la carrera judicial."
+  dificultad: 3
+
+- id: pj-02-q12
+  enunciado: "Según el artículo 561.2 de la Ley Orgánica del Poder Judicial, el Consejo General del Poder Judicial emitirá su informe sobre los anteproyectos de ley que se le sometan en el plazo de:"
+  opciones:
+    - "Diez días, o cinco si en la orden de remisión se hace constar la urgencia."
+    - "Veinte días, o diez si en la orden de remisión se hace constar la urgencia."
+    - "Treinta días, o quince si en la orden de remisión se hace constar la urgencia."
+    - "Cuarenta y cinco días, o treinta si en la orden de remisión se hace constar la urgencia."
+  correcta: 2
+  explicacion: "El plazo general es de treinta días y de quince si se hace constar la urgencia. Si no se emite el informe en plazo, se tiene por cumplido el trámite (art. 561.3)."
+  fuente: "LOPJ, art. 561.2"
+  cita: "El Consejo General del Poder Judicial emitirá su informe en el plazo improrrogable de treinta días. Si en la orden de remisión se hiciere constar la urgencia del informe, el plazo será de quince días."
+  dificultad: 3

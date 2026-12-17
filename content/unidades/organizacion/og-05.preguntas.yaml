@@ -1,0 +1,155 @@
+- id: og-05-q01
+  enunciado: "Según el artículo 55.5 de la Ley 40/2015, en la Administración General del Estado en el exterior son órganos directivos:"
+  opciones:
+    - "Los cónsules generales y los cónsules honorarios."
+    - "Los embajadores y representantes permanentes ante Organizaciones internacionales."
+    - "Los Encargados de Negocios y los Consejeros sectoriales."
+    - "Los Jefes de las Cancillerías Diplomáticas."
+  correcta: 1
+  explicacion: "El art. 55.5 LRJSP solo considera órganos directivos en el exterior a los embajadores y a los representantes permanentes ante Organizaciones internacionales."
+  fuente: "LRJSP, art. 55.5"
+  cita: "En la Administración General del Estado en el exterior son órganos directivos los embajadores y representantes permanentes ante Organizaciones internacionales."
+  dificultad: 1
+
+- id: og-05-q02
+  enunciado: "Según la Ley 2/2014, de la Acción y del Servicio Exterior del Estado, ¿qué órganos de la Administración General del Estado se encargan especialmente de prestar asistencia y protección a los españoles en el exterior?"
+  opciones:
+    - "Las Representaciones Permanentes."
+    - "Las Misiones Diplomáticas Especiales."
+    - "Las Oficinas Consulares."
+    - "Las Oficinas Económicas y Comerciales."
+  correcta: 2
+  explicacion: "El art. 47.1 define las Oficinas Consulares como los órganos encargados de las funciones consulares y especialmente de prestar asistencia y protección a los españoles en el exterior."
+  fuente: "Ley 2/2014, art. 47.1"
+  cita: "Las Oficinas Consulares son los órganos de la Administración General del Estado encargados del ejercicio de las funciones consulares y especialmente de prestar asistencia y protección a los españoles en el exterior."
+  dificultad: 1
+
+- id: og-05-q03
+  enunciado: "Según el artículo 6.1 de la Ley 2/2014, la Política Exterior la dirige:"
+  opciones:
+    - "El Gobierno."
+    - "El Rey."
+    - "El Ministro de Asuntos Exteriores."
+    - "Las Cortes Generales."
+  correcta: 0
+  explicacion: "El art. 6.1 dice que el Gobierno dirige la Política Exterior (también lo dice el art. 97 CE). El Ministro de Asuntos Exteriores la planifica y ejecuta (art. 6.5) y el Rey asume la más alta representación de España (art. 4)."
+  fuente: "Ley 2/2014, art. 6.1"
+  cita: "El Gobierno dirige la Política Exterior"
+  dificultad: 1
+
+- id: og-05-q04
+  enunciado: "Según el artículo 35.4 de la Ley 2/2014, la Estrategia de Acción Exterior se aprueba por acuerdo del Consejo de Ministros y, con carácter general, tendrá una vigencia de:"
+  opciones:
+    - "Dos años."
+    - "Cinco años."
+    - "Un año."
+    - "Cuatro años."
+  correcta: 3
+  explicacion: "La Estrategia de Acción Exterior tiene una vigencia de cuatro años, aunque el Gobierno puede aprobarla por un periodo inferior cuando las circunstancias lo aconsejen. Se aprueba previo informe del Consejo de Política Exterior."
+  fuente: "Ley 2/2014, art. 35.4"
+  cita: "y tendrá una vigencia de cuatro años"
+  dificultad: 1
+
+- id: og-05-q05
+  enunciado: "Según el artículo 44.1 de la Ley 2/2014, el Rey acredita a los Jefes de Misión Diplomática y Representación Permanente mediante:"
+  opciones:
+    - "Cartas de gabinete."
+    - "Cartas credenciales."
+    - "Carta patente."
+    - "Plenipotencia."
+  correcta: 1
+  explicacion: "Los Jefes de Misión se acreditan con cartas credenciales del Rey. Las cartas de gabinete, firmadas por el Ministro de Asuntos Exteriores, acreditan a los Encargados de Negocios; la carta patente se otorga a los Jefes de Oficina Consular de carrera (art. 48.2)."
+  fuente: "Ley 2/2014, art. 44.1"
+  cita: "El Rey acreditará, mediante las correspondientes cartas credenciales, a los Jefes de Misión Diplomática y Representación Permanente."
+  dificultad: 2
+
+- id: og-05-q06
+  enunciado: "Según el artículo 42.2 de la Ley 2/2014, las Representaciones Permanentes tendrán el carácter de Representaciones de Observación:"
+  opciones:
+    - "Cuando España no fuera parte de la organización ante la que se acreditan."
+    - "Cuando representen a España ante varios Estados a la vez."
+    - "Cuando tengan carácter temporal y un cometido concreto."
+    - "Cuando estén a cargo de un Encargado de Negocios."
+  correcta: 0
+  explicacion: "El art. 42.2 reserva el carácter de Representación de Observación al caso en que España no es parte de la organización. La representación ante varios Estados es la acreditación múltiple (art. 42.1) y la temporal es la Misión Diplomática Especial (art. 46)."
+  fuente: "Ley 2/2014, art. 42.2"
+  cita: "Tendrán el carácter de Representaciones de Observación cuando España no fuera parte de la organización ante la que se acreditan."
+  dificultad: 2
+
+- id: og-05-q07
+  enunciado: "Según el artículo 44.4 de la Ley 2/2014, los Embajadores serán designados y cesarán:"
+  opciones:
+    - "Por Orden del Ministro de Asuntos Exteriores."
+    - "Por real decreto del Presidente del Gobierno."
+    - "Por real decreto acordado en Consejo de Ministros a propuesta del Ministro de Asuntos Exteriores."
+    - "Por el Rey, previa autorización de la Comisión de Asuntos Exteriores del Congreso."
+  correcta: 2
+  explicacion: "El art. 44.4 exige real decreto acordado en Consejo de Ministros a propuesta del Ministro de Asuntos Exteriores (la ley dice «y de Cooperación»). Por Orden del Ministro se designan los Encargados de Negocios con cartas de gabinete. Al Congreso solo se le comunica la designación."
+  fuente: "Ley 2/2014, art. 44.4"
+  cita: "Los Embajadores serán designados y cesarán por real decreto acordado en Consejo de Ministros a propuesta del Ministro de Asuntos Exteriores y de Cooperación."
+  dificultad: 2
+
+- id: og-05-q08
+  enunciado: "Según el artículo 48.1 de la Ley 2/2014, las Oficinas Consulares honorarias podrán ser:"
+  opciones:
+    - "Consulados Generales o Consulados."
+    - "Agencias consulares o secciones consulares."
+    - "Consulados Generales Honorarios o Consulados Honorarios."
+    - "Consulados Honorarios o Viceconsulados Honorarios."
+  correcta: 3
+  explicacion: "Las honorarias, a cargo de cónsules honorarios, pueden ser Consulados Honorarios o Viceconsulados Honorarios y se crean por Orden del Ministro. Consulado General y Consulado son las categorías de las Oficinas de carrera."
+  fuente: "Ley 2/2014, art. 48.1"
+  cita: "Las segundas estarán a cargo de cónsules honorarios y podrán ser Consulados Honorarios o Viceconsulados Honorarios."
+  dificultad: 2
+
+- id: og-05-q09
+  enunciado: "Según el artículo 3.2 de la Ley 2/2014, la ordenación y coordinación de las actividades realizadas en el exterior con el objeto de garantizar la consecución de los objetivos de la Política Exterior del Gobierno y la mejor defensa de los intereses de España es el principio de:"
+  opciones:
+    - "Lealtad institucional."
+    - "Unidad de acción en el exterior."
+    - "Planificación."
+    - "Eficacia y especialización."
+  correcta: 1
+  explicacion: "Es la definición literal del principio de unidad de acción en el exterior (art. 3.2.a). La lealtad institucional se refiere al respeto a la competencia exclusiva del Estado en relaciones internacionales."
+  fuente: "Ley 2/2014, art. 3.2.a)"
+  cita: "Se entiende por unidad de acción en el exterior la ordenación y coordinación de las actividades realizadas en el exterior"
+  dificultad: 2
+
+- id: og-05-q10
+  enunciado: "Según el artículo 41.1 de la Ley 2/2014, los órganos y unidades de la Administración General del Estado que actúan en el exterior se encuentran:"
+  opciones:
+    - "Bajo la dependencia jerárquica del Embajador y orgánica y funcional de los respectivos Departamentos ministeriales."
+    - "Bajo la dependencia orgánica del Embajador y jerárquica y funcional del Ministerio de Asuntos Exteriores."
+    - "Bajo la dependencia jerárquica, orgánica y funcional del Ministerio de Asuntos Exteriores."
+    - "Bajo la dependencia funcional del Embajador y jerárquica de los respectivos Departamentos ministeriales."
+  correcta: 0
+  explicacion: "El art. 41.1 combina la dependencia jerárquica del Embajador con la dependencia orgánica y funcional del Ministerio del que depende cada órgano. Así, una Consejería sectorial obedece al Embajador, pero pertenece a su Ministerio."
+  fuente: "Ley 2/2014, art. 41.1"
+  cita: "bajo la dependencia jerárquica del Embajador y orgánica y funcional de los respectivos Departamentos ministeriales"
+  dificultad: 3
+
+- id: og-05-q11
+  enunciado: "Según el artículo 11 de la Ley 2/2014, las actuaciones en el exterior de las Comunidades Autónomas:"
+  opciones:
+    - "Pueden incluir la celebración de tratados internacionales en materias de su competencia exclusiva."
+    - "Requieren autorización previa del Consejo de Ministros en todo caso."
+    - "No pueden comportar en ningún caso la celebración de tratados internacionales con otros Estados u organizaciones internacionales."
+    - "No pueden incluir acuerdos no normativos con órganos análogos de otros sujetos de derecho internacional."
+  correcta: 2
+  explicacion: "El art. 11.3 prohíbe que la Acción Exterior autonómica comporte la representación del Estado, la celebración de tratados o la generación de obligaciones internacionales para el Estado. En cambio, el art. 11.4 sí permite acuerdos internacionales administrativos en ejecución de un tratado y acuerdos no normativos."
+  fuente: "Ley 2/2014, art. 11.3"
+  cita: "la celebración de tratados internacionales con otros Estados u organizaciones internacionales"
+  dificultad: 3
+
+- id: og-05-q12
+  enunciado: "Según el artículo 38.1 de la Ley 2/2014, el Consejo de Política Exterior es el órgano colegiado de apoyo y asesoramiento:"
+  opciones:
+    - "Al Ministro de Asuntos Exteriores en la planificación de la Política Exterior."
+    - "A las Cortes Generales en el control de la Acción Exterior."
+    - "Al Rey en el ejercicio de la más alta representación del Estado."
+    - "Al Presidente del Gobierno en el desempeño de su función de dirección y coordinación de la Política Exterior."
+  correcta: 3
+  explicacion: "El art. 38.1 lo configura como órgano colegiado de apoyo y asesoramiento al Presidente del Gobierno. En su seno se constituye el Consejo Ejecutivo de Política Exterior (art. 39)."
+  fuente: "Ley 2/2014, art. 38.1"
+  cita: "El Consejo de Política Exterior es el órgano colegiado de apoyo y asesoramiento al Presidente del Gobierno en el desempeño de su función de dirección y coordinación de la Política Exterior."
+  dificultad: 3

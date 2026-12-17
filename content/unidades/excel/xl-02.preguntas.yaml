@@ -1,0 +1,119 @@
+- id: xl-02-q01
+  enunciado: "¿Qué tecla pone la celda activa en modo de edición para modificar su contenido sin borrarlo?"
+  opciones:
+    - "F4"
+    - "F2"
+    - "F7"
+    - "F9"
+  correcta: 1
+  explicacion: "F2 abre la celda activa para modificarla, con el cursor al final de su contenido. F4 cambia el tipo de referencia en una fórmula, F7 revisa la ortografía y F9 recalcula las fórmulas."
+  fuente: "Excel 365: modificar el contenido de una celda"
+  dificultad: 1
+
+- id: xl-02-q02
+  enunciado: "Mientras se escribe en una celda, ¿cómo se inserta un salto de línea dentro de esa misma celda?"
+  opciones:
+    - "Alt+Entrar"
+    - "Ctrl+Entrar"
+    - "Mayús+Entrar"
+    - "Tab"
+  correcta: 0
+  explicacion: "Alt+Entrar inserta un salto de línea dentro de la celda. Ctrl+Entrar escribe la misma entrada en todas las celdas seleccionadas, Mayús+Entrar confirma y sube a la celda de arriba y Tab confirma y pasa a la celda de la derecha."
+  fuente: "Excel 365: introducción de datos"
+  dificultad: 1
+
+- id: xl-02-q03
+  enunciado: "En A1 se escribe «Lunes» y se arrastra el controlador de relleno hasta A3. ¿Qué contiene A3?"
+  opciones:
+    - "Lunes"
+    - "Martes"
+    - "Miércoles"
+    - "Jueves"
+  correcta: 2
+  explicacion: "Los días de la semana son una lista integrada: al arrastrar desde Lunes, A2 recibe Martes y A3 recibe Miércoles."
+  fuente: "Excel 365: series y controlador de relleno"
+  dificultad: 1
+
+- id: xl-02-q04
+  enunciado: "Una celda contiene el valor 0,25 y se le aplica el formato Porcentaje sin decimales. ¿Qué se muestra en la celda?"
+  opciones:
+    - "0,25%"
+    - "2,5%"
+    - "25%"
+    - "250%"
+  correcta: 2
+  explicacion: "El formato Porcentaje multiplica el valor por 100 al mostrarlo y añade el símbolo %: 0,25 se ve como 25%. El valor guardado sigue siendo 0,25."
+  fuente: "Excel 365: formatos de número"
+  dificultad: 2
+
+- id: xl-02-q05
+  enunciado: "¿Cómo almacena Excel para Windows las fechas?"
+  opciones:
+    - "Como números de serie en los que el 1 corresponde al 1 de enero de 1900."
+    - "Como texto con el formato dd/mm/aaaa."
+    - "Como números de serie en los que el 1 corresponde al 1 de enero de 1970."
+    - "Como números de serie en los que el 1 corresponde al 1 de enero de 2000."
+  correcta: 0
+  explicacion: "Excel guarda cada fecha como un número de serie: el 1 es el 1 de enero de 1900 y cada día suma 1. Por eso se pueden restar fechas para obtener días y una fecha con formato General se ve como un número."
+  fuente: "Excel 365: fechas como números de serie"
+  dificultad: 2
+
+- id: xl-02-q06
+  enunciado: "En la validación de datos, ¿qué estilo de mensaje de error impide introducir un valor no válido en la celda?"
+  opciones:
+    - "Advertencia"
+    - "Información"
+    - "Detener"
+    - "Mensaje de entrada"
+  correcta: 2
+  explicacion: "Solo el estilo Detener impide introducir el dato no válido. Advertencia e Información avisan, pero permiten aceptar el valor. El Mensaje de entrada no es un estilo de error: es el aviso que aparece al seleccionar la celda."
+  fuente: "Excel 365: validación de datos"
+  dificultad: 2
+
+- id: xl-02-q07
+  enunciado: "Una celda contiene un número con formato Moneda y relleno amarillo. Se selecciona y se pulsa la tecla Supr. ¿Qué ocurre?"
+  opciones:
+    - "Se borran el número, el formato Moneda y el relleno amarillo."
+    - "Se borra el número y se mantienen el formato Moneda y el relleno amarillo."
+    - "Se borra el formato y se mantiene el número."
+    - "Se elimina la celda y las celdas de debajo suben una posición."
+  correcta: 1
+  explicacion: "Supr borra solo el contenido de la celda; el formato se conserva. Para borrar también el formato se usa Inicio > Edición > Borrar > Borrar todo. Eliminar la celda desplazando las demás es otra orden distinta (Inicio > Celdas > Eliminar)."
+  fuente: "Excel 365: borrar el contenido de las celdas"
+  dificultad: 2
+
+- id: xl-02-q08
+  enunciado: "La celda A1 contiene el número 1 y las celdas de debajo están vacías. Se selecciona solo A1 y se arrastra el controlador de relleno hasta A4 sin pulsar ninguna tecla. ¿Qué contiene A4?"
+  opciones:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+  correcta: 0
+  explicacion: "Al arrastrar una sola celda con un número, Excel lo copia: A2, A3 y A4 contienen 1. Para obtener la serie 1, 2, 3, 4 hay que arrastrar con Ctrl pulsado, elegir Rellenar serie en Opciones de autorrelleno o partir de dos celdas con 1 y 2."
+  fuente: "Excel 365: series y controlador de relleno"
+  dificultad: 3
+
+- id: xl-02-q09
+  enunciado: "A1 contiene 7,456 con formato Número de dos decimales, por lo que se ve 7,46. ¿Qué valor calcula la fórmula =A1*1000?"
+  opciones:
+    - "7460"
+    - "7456"
+    - "7450"
+    - "746"
+  correcta: 1
+  explicacion: "El formato solo cambia cómo se ve el valor, no el valor guardado. A1 sigue valiendo 7,456, así que =A1*1000 da 7456. El resultado 7460 se obtendría si antes se redondeara el valor, por ejemplo con REDONDEAR."
+  fuente: "Excel 365: formatos de número"
+  dificultad: 3
+
+- id: xl-02-q10
+  enunciado: "Las celdas A1, B1 y C1 contienen datos y se seleccionan para aplicar Combinar y centrar. ¿Qué ocurre con su contenido?"
+  opciones:
+    - "Se conservan los tres valores, separados por espacios, en la celda combinada."
+    - "Solo se conserva el valor de la última celda (C1)."
+    - "Excel no permite combinar celdas que contienen datos."
+    - "Solo se conserva el valor de la celda superior izquierda (A1); los demás se pierden."
+  correcta: 3
+  explicacion: "Al combinar celdas, Excel avisa de que solo se conservará el valor de la celda superior izquierda y descarta los demás valores."
+  fuente: "Excel 365: combinar celdas"
+  dificultad: 3

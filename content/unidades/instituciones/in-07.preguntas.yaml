@@ -1,0 +1,155 @@
+- id: in-07-q01
+  enunciado: "Según el artículo 73.1 de la Constitución, las Cámaras se reunirán anualmente en dos períodos ordinarios de sesiones:"
+  opciones:
+    - "De septiembre a diciembre y de febrero a junio."
+    - "De septiembre a diciembre y de enero a junio."
+    - "De octubre a diciembre y de febrero a julio."
+    - "De septiembre a enero y de marzo a junio."
+  correcta: 0
+  explicacion: "El primer período va de septiembre a diciembre y el segundo, de febrero a junio. Enero, julio y agosto quedan fuera de los períodos ordinarios."
+  fuente: "CE, art. 73.1"
+  cita: "Las Cámaras se reunirán anualmente en dos períodos ordinarios de sesiones: el primero, de septiembre a diciembre, y el segundo, de febrero a junio."
+  dificultad: 1
+
+- id: in-07-q02
+  enunciado: "Según el artículo 78.1 de la Constitución, la Diputación Permanente de cada Cámara está compuesta por:"
+  opciones:
+    - "Un mínimo de quince miembros."
+    - "Un máximo de veintiún miembros."
+    - "Un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica."
+    - "Los miembros de la Mesa y los Portavoces de los grupos parlamentarios."
+  correcta: 2
+  explicacion: "El art. 78.1 fija un mínimo de veintiún miembros, que representan a los grupos parlamentarios en proporción a su importancia numérica. La preside el Presidente de la Cámara."
+  fuente: "CE, art. 78.1"
+  cita: "En cada Cámara habrá una Diputación Permanente compuesta por un mínimo de veintiún miembros, que representarán a los grupos parlamentarios, en proporción a su importancia numérica."
+  dificultad: 1
+
+- id: in-07-q03
+  enunciado: "Según el artículo 72.2 de la Constitución, las sesiones conjuntas de ambas Cámaras serán presididas por:"
+  opciones:
+    - "El Presidente del Senado."
+    - "El Presidente del Congreso."
+    - "El Rey."
+    - "Alternativamente, por los Presidentes de ambas Cámaras."
+  correcta: 1
+  explicacion: "Las sesiones conjuntas las preside el Presidente del Congreso y se rigen por un Reglamento de las Cortes Generales aprobado por mayoría absoluta de cada Cámara."
+  fuente: "CE, art. 72.2"
+  cita: "Las sesiones conjuntas serán presididas por el Presidente del Congreso"
+  dificultad: 1
+
+- id: in-07-q04
+  enunciado: "Según el artículo 79.3 de la Constitución, el voto de Senadores y Diputados es:"
+  opciones:
+    - "Personal y delegable en el Portavoz de su grupo."
+    - "Secreto e indelegable."
+    - "Personal y secreto."
+    - "Personal e indelegable."
+  correcta: 3
+  explicacion: "El art. 79.3 dice literalmente que el voto de Senadores y Diputados es personal e indelegable."
+  fuente: "CE, art. 79.3"
+  cita: "El voto de Senadores y Diputados es personal e indelegable."
+  dificultad: 1
+
+- id: in-07-q05
+  enunciado: "Según el artículo 73.2 de la Constitución, las Cámaras podrán reunirse en sesiones extraordinarias a petición:"
+  opciones:
+    - "Del Rey, del Gobierno o de la Diputación Permanente."
+    - "Del Gobierno, de dos grupos parlamentarios o de una quinta parte de los miembros de cualquiera de las Cámaras."
+    - "Del Gobierno o de la mayoría absoluta de los miembros de ambas Cámaras."
+    - "Del Gobierno, de la Diputación Permanente o de la mayoría absoluta de los miembros de cualquiera de las Cámaras."
+  correcta: 3
+  explicacion: "Pueden pedirlas el Gobierno, la Diputación Permanente o la mayoría absoluta de los miembros de cualquiera de las Cámaras. Se convocan sobre un orden del día determinado y se clausuran al agotarlo."
+  fuente: "CE, art. 73.2"
+  cita: "Las Cámaras podrán reunirse en sesiones extraordinarias a petición del Gobierno, de la Diputación Permanente o de la mayoría absoluta de los miembros de cualquiera de las Cámaras."
+  dificultad: 2
+
+- id: in-07-q06
+  enunciado: "Según el artículo 79.2 de la Constitución, como regla general, los acuerdos de las Cámaras, para ser válidos, deberán ser aprobados por:"
+  opciones:
+    - "La mayoría de los miembros presentes."
+    - "La mayoría absoluta de sus miembros."
+    - "La mayoría de tres quintos de los miembros presentes."
+    - "La mayoría de los miembros presentes, siempre que voten al menos dos tercios de la Cámara."
+  correcta: 0
+  explicacion: "La regla general es la mayoría de los miembros presentes, sin perjuicio de las mayorías especiales. Para adoptar acuerdos, además, la Cámara debe estar reunida reglamentariamente y con asistencia de la mayoría de sus miembros (art. 79.1)."
+  fuente: "CE, art. 79.2"
+  cita: "Dichos acuerdos, para ser válidos, deberán ser aprobados por la mayoría de los miembros presentes"
+  dificultad: 2
+
+- id: in-07-q07
+  enunciado: "Según el Reglamento del Congreso, la Mesa del Congreso está compuesta por:"
+  opciones:
+    - "La Presidencia, dos Vicepresidencias y cuatro Secretarías."
+    - "La Presidencia, cuatro Vicepresidencias y dos Secretarías."
+    - "La Presidencia, cuatro Vicepresidencias y cuatro Secretarías."
+    - "La Presidencia, tres Vicepresidencias y tres Secretarías."
+  correcta: 2
+  explicacion: "El art. 30.2 RC compone la Mesa del Congreso con la Presidencia, cuatro Vicepresidencias y cuatro Secretarías. La del Senado tiene un Presidente, dos Vicepresidentes y cuatro Secretarios (art. 5.1 RS)."
+  fuente: "RC, art. 30.2"
+  cita: "La Mesa estará compuesta por la Presidencia del Congreso, cuatro Vicepresidencias y cuatro Secretarías."
+  dificultad: 2
+
+- id: in-07-q08
+  enunciado: "Según el artículo 75.3 de la Constitución, las Cámaras NO pueden delegar en las Comisiones Legislativas Permanentes la aprobación de:"
+  opciones:
+    - "Los proyectos de ley ordinaria declarados urgentes."
+    - "Las leyes de bases."
+    - "Las proposiciones de ley ordinaria tomadas en consideración."
+    - "Los proyectos de ley ordinaria que modifiquen otras leyes ordinarias."
+  correcta: 1
+  explicacion: "El art. 75.3 excluye de la delegación la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado. Los proyectos y proposiciones de ley ordinaria sí pueden delegarse."
+  fuente: "CE, art. 75.3"
+  cita: "Quedan exceptuados de lo dispuesto en el apartado anterior la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado."
+  dificultad: 2
+
+- id: in-07-q09
+  enunciado: "Según el Reglamento del Senado, cada Grupo parlamentario de esa Cámara estará compuesto, al menos, de:"
+  opciones:
+    - "Quince Senadores."
+    - "Cinco Senadores."
+    - "Seis Senadores."
+    - "Diez Senadores."
+  correcta: 3
+  explicacion: "El art. 27.1 RS exige al menos diez Senadores. Si durante la legislatura el grupo baja de seis, se disuelve al final del período de sesiones. En el Congreso el mínimo general es de quince Diputados."
+  fuente: "RS, art. 27.1"
+  cita: "Cada Grupo parlamentario estará compuesto, al menos, de diez Senadores."
+  dificultad: 2
+
+- id: in-07-q10
+  enunciado: "En las decisiones de las Cortes Generales del artículo 74.2 de la Constitución (por ejemplo, la autorización de tratados del artículo 94.1), si no se aprueba el texto de la Comisión Mixta, decide:"
+  opciones:
+    - "El Congreso, por mayoría absoluta."
+    - "El Senado, por mayoría absoluta."
+    - "Las Cortes Generales en sesión conjunta, por mayoría simple."
+    - "El Congreso, por mayoría de tres quintos."
+  correcta: 0
+  explicacion: "El art. 74.2 dispone que, si no hay acuerdo y el texto de la Comisión Mixta no se aprueba, decide el Congreso por mayoría absoluta."
+  fuente: "CE, art. 74.2"
+  cita: "Si no se aprueba en la forma establecida, decidirá el Congreso por mayoría absoluta."
+  dificultad: 3
+
+- id: in-07-q11
+  enunciado: "Si el Senado opone su veto a un proyecto de ley, el proyecto no podrá ser sometido al Rey para sanción sin que el Congreso ratifique el texto inicial:"
+  opciones:
+    - "Por mayoría de tres quintos, o por mayoría absoluta una vez transcurridos dos meses."
+    - "Por mayoría absoluta, en todo caso."
+    - "Por mayoría absoluta, o por mayoría simple una vez transcurridos dos meses desde la interposición del veto."
+    - "Por mayoría simple, de forma inmediata."
+  correcta: 2
+  explicacion: "El art. 90.2 permite al Congreso levantar el veto por mayoría absoluta o, pasados dos meses desde su interposición, por mayoría simple."
+  fuente: "CE, art. 90.2"
+  cita: "sin que el Congreso ratifique por mayoría absoluta, en caso de veto, el texto inicial, o por mayoría simple, una vez transcurridos dos meses desde la interposición del mismo"
+  dificultad: 3
+
+- id: in-07-q12
+  enunciado: "Según el artículo 72.1 de la Constitución, los Reglamentos de las Cámaras y su reforma serán sometidos a una votación final sobre su totalidad, que requerirá:"
+  opciones:
+    - "La mayoría simple."
+    - "La mayoría absoluta."
+    - "La mayoría de tres quintos."
+    - "La mayoría de dos tercios."
+  correcta: 1
+  explicacion: "El art. 72.1 exige la mayoría absoluta en la votación final sobre la totalidad de los Reglamentos y de su reforma."
+  fuente: "CE, art. 72.1"
+  cita: "Los Reglamentos y su reforma serán sometidos a una votación final sobre su totalidad, que requerirá la mayoría absoluta."
+  dificultad: 3

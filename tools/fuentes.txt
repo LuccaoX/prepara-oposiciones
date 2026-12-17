@@ -1,0 +1,51 @@
+# KEY      BOE-ID              fragment that must appear in the official title
+CE         BOE-A-1978-31229    Constitución Española
+LOTC       BOE-A-1979-23709    del Tribunal Constitucional
+LODP       BOE-A-1981-10325    del Defensor del Pueblo
+LOPJ       BOE-A-1985-12666    del Poder Judicial
+LOREG      BOE-A-1985-11672    del Régimen Electoral General
+RC         BOE-A-1982-5196     Reglamento del Congreso
+RS         BOE-A-1994-10830    Reglamento del Senado
+LG         BOE-A-1997-25336    del Gobierno
+LTBG       BOE-A-2013-12887    transparencia
+LPAC       BOE-A-2015-10565    Procedimiento Administrativo Común
+LRJSP      BOE-A-2015-10566    Régimen Jurídico del Sector Público
+LJCA       BOE-A-1998-16718    Jurisdicción Contencioso-administrativa
+LOPDGDD    BOE-A-2018-16673    Protección de Datos Personales
+TREBEP     BOE-A-2015-11719    Estatuto Básico del Empleado Público
+LMRFP      BOE-A-1984-17387    Reforma de la Función Pública
+RGI        BOE-A-1995-8729     Reglamento General de Ingreso
+RSA        BOE-A-1995-8730     Situaciones Administrativas
+RRD        BOE-A-1986-1216     Régimen Disciplinario
+LINC       BOE-A-1985-151      Incompatibilidades
+LGP        BOE-A-2003-21614    General Presupuestaria
+LCSP       BOE-A-2017-12902    Contratos del Sector Público
+LGS        BOE-A-2003-20977    General de Subvenciones
+LBRL       BOE-A-1985-5392     Bases del Régimen Local
+EAG        BOE-A-1981-9564     Estatuto de Autonomía para Galicia
+LOIEMH     BOE-A-2007-6115     igualdad efectiva de mujeres y hombres
+LOVG       BOE-A-2004-21760    Violencia de Género
+LTRANS     BOE-A-2023-5366     personas trans
+LIT        BOE-A-2022-11589    igualdad de trato y la no discriminación
+LGDPD      BOE-A-2013-12632    derechos de las personas con discapacidad
+LDEP       BOE-A-2006-21990    situación de dependencia
+RDME       BOE-A-2021-5032     por medios electrónicos
+LGSS       BOE-A-2015-11724    General de la Seguridad Social
+ET         BOE-A-2015-11430    Estatuto de los Trabajadores
+LOEPSF     BOE-A-2012-5730     Estabilidad Presupuestaria
+RDACF      BOE-A-1989-14441    anticipos de Caja fija
+RDIRS      BOE-A-2002-10337    indemnizaciones por razón del servicio
+LCP        BOE-A-1987-12636    Clases Pasivas del Estado
+MUFACE     BOE-A-2000-12140    Seguridad Social de los Funcionarios Civiles
+CONV4      BOE-A-2019-7414     IV Convenio colectivo único
+RDIA       BOE-A-1996-4997     servicios de información administrativa
+RDCAL      BOE-A-2005-14836    mejora de la calidad
+RDSEA      BOE-A-2011-18541    Sistema Español de Archivos
+RDACC      BOE-A-2018-12699    accesibilidad de los sitios web
+RGPD       DOUE-L-2016-80807   Reglamento general de protección de datos
+ENS        BOE-A-2022-7191     Esquema Nacional de Seguridad
+LODPET     BOE-A-2001-21090    reguladora del Derecho de Petición
+RDADIS     BOE-A-2007-6239     condiciones básicas de accesibilidad
+LEMP       BOE-A-2013-10074    apoyo a los emprendedores
+LASEE      BOE-A-2014-3248     Acción y del Servicio Exterior
+RDFGA      BOE-A-2026-9880     Foro de Gobierno Abierto

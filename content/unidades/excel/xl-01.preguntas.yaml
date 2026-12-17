@@ -1,0 +1,119 @@
+- id: xl-01-q01
+  enunciado: "¿Cuántas filas tiene una hoja de cálculo de Excel para Microsoft 365?"
+  opciones:
+    - "65.536"
+    - "1.048.576"
+    - "16.384"
+    - "1.000.000"
+  correcta: 1
+  explicacion: "Cada hoja tiene 1.048.576 filas y 16.384 columnas. 65.536 filas era el límite de Excel 97-2003 (.xls) y 16.384 es el número de columnas, no de filas."
+  fuente: "Excel 365: límites de la hoja de cálculo"
+  dificultad: 1
+
+- id: xl-01-q02
+  enunciado: "¿Cuál es la última columna de una hoja de cálculo de Excel para Microsoft 365?"
+  opciones:
+    - "IV"
+    - "ZZZ"
+    - "XFD"
+    - "XFZ"
+  correcta: 2
+  explicacion: "Las columnas van de la A a la XFD, 16.384 en total. IV era la última columna de Excel 97-2003, que tenía 256 columnas."
+  fuente: "Excel 365: límites de la hoja de cálculo"
+  dificultad: 1
+
+- id: xl-01-q03
+  enunciado: "La vista Backstage, que reúne opciones como Abrir, Guardar como, Imprimir o Exportar, se abre desde:"
+  opciones:
+    - "La pestaña Archivo."
+    - "La pestaña Vista."
+    - "La pestaña Inicio."
+    - "La barra de estado."
+  correcta: 0
+  explicacion: "Al pulsar la pestaña Archivo se abre la vista Backstage, con las operaciones que afectan al archivo completo: Nuevo, Abrir, Guardar, Guardar como, Imprimir, Exportar, Opciones, etc."
+  fuente: "Excel 365: vista Backstage"
+  dificultad: 1
+
+- id: xl-01-q04
+  enunciado: "Un libro contiene macros de VBA que se quieren conservar. ¿Con qué extensión debe guardarse?"
+  opciones:
+    - ".xlsx"
+    - ".xlsm"
+    - ".xltx"
+    - ".csv"
+  correcta: 1
+  explicacion: ".xlsm es el Libro de Excel habilitado para macros. El formato predeterminado .xlsx no puede guardar macros; .xltx es una plantilla sin macros y .csv es texto delimitado."
+  fuente: "Excel 365: formatos de archivo"
+  dificultad: 2
+
+- id: xl-01-q05
+  enunciado: "Con la celda C3 seleccionada se elige Vista > Inmovilizar > Inmovilizar paneles. ¿Qué queda fijo al desplazarse por la hoja?"
+  opciones:
+    - "Las tres primeras filas y las tres primeras columnas."
+    - "Solo la fila 3 y la columna C."
+    - "Las dos primeras filas, pero ninguna columna."
+    - "Las dos primeras filas y las dos primeras columnas."
+  correcta: 3
+  explicacion: "Inmovilizar paneles fija las filas situadas por encima de la celda activa y las columnas situadas a su izquierda. Con C3 activa quedan fijas las filas 1 y 2 y las columnas A y B, es decir, las dos primeras filas y las dos primeras columnas."
+  fuente: "Excel 365: inmovilizar paneles"
+  dificultad: 2
+
+- id: xl-01-q06
+  enunciado: "¿Qué tecla abre directamente el cuadro de diálogo Guardar como?"
+  opciones:
+    - "F2"
+    - "F4"
+    - "F11"
+    - "F12"
+  correcta: 3
+  explicacion: "F12 abre Guardar como. F2 sirve para modificar la celda activa, F4 cambia el tipo de referencia mientras se edita una fórmula y F11 crea un gráfico en una hoja de gráfico nueva."
+  fuente: "Excel 365: métodos abreviados de teclado"
+  dificultad: 2
+
+- id: xl-01-q07
+  enunciado: "Un libro tiene tres hojas con datos y se guarda con el tipo CSV. ¿Qué contiene el archivo CSV resultante?"
+  opciones:
+    - "Solo los datos de la hoja activa."
+    - "Los datos de las tres hojas, una detrás de otra."
+    - "Los datos de las tres hojas, cada una en un archivo CSV distinto."
+    - "Solo los datos de la primera hoja del libro, sea cual sea la activa."
+  correcta: 0
+  explicacion: "El formato CSV es texto y solo admite una hoja: Excel guarda únicamente la hoja activa, con sus textos y valores tal como se muestran. Las demás hojas, las fórmulas y el formato de las celdas no se guardan."
+  fuente: "Excel 365: formatos de archivo"
+  dificultad: 2
+
+- id: xl-01-q08
+  enunciado: "¿Qué combinación de teclas inserta una nueva hoja de cálculo en el libro activo?"
+  opciones:
+    - "F11"
+    - "Mayús+F11"
+    - "Alt+F1"
+    - "Ctrl+F12"
+  correcta: 1
+  explicacion: "Mayús+F11 inserta una hoja de cálculo nueva. F11 crea un gráfico en una hoja de gráfico nueva (no una hoja de cálculo), Alt+F1 crea un gráfico incrustado en la hoja actual y Ctrl+F12 abre el cuadro Abrir."
+  fuente: "Excel 365: métodos abreviados de teclado"
+  dificultad: 3
+
+- id: xl-01-q09
+  enunciado: "¿Cuál de estos nombres NO se puede asignar a una hoja de un libro de Excel?"
+  opciones:
+    - "Ventas 2027"
+    - "Gastos_1T"
+    - "Resumen/2027"
+    - "Informe-final"
+  correcta: 2
+  explicacion: "El nombre de una hoja tiene como máximo 31 caracteres y no puede contener ninguno de estos caracteres: \\ / ? * : [ ]. Por eso «Resumen/2027» no es válido. Los espacios, los guiones y los guiones bajos sí se admiten."
+  fuente: "Excel 365: nombres de hojas"
+  dificultad: 3
+
+- id: xl-01-q10
+  enunciado: "¿A qué celda lleva la combinación de teclas Ctrl+Fin?"
+  opciones:
+    - "A la última celda de la hoja, XFD1048576."
+    - "A la última celda con datos de la columna activa."
+    - "A la última celda con datos de la fila activa."
+    - "A la última celda utilizada de la hoja: la intersección de la última fila y la última columna usadas."
+  correcta: 3
+  explicacion: "Ctrl+Fin va a la última celda utilizada de la hoja, en la última fila y la última columna usadas. Para llegar al final de los datos de una fila o una columna se usa Ctrl+flecha; Ctrl+Inicio vuelve a A1."
+  fuente: "Excel 365: desplazamiento con el teclado"
+  dificultad: 3

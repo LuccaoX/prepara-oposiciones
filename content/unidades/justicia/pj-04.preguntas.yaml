@@ -1,0 +1,155 @@
+- id: pj-04-q01
+  enunciado: "Según el artículo 30 de la Ley Orgánica del Poder Judicial, el Estado se organiza territorialmente, a efectos judiciales, en:"
+  opciones:
+    - "Municipios, Partidos, Provincias y Comunidades Autónomas."
+    - "Municipios, Comarcas, Provincias y Comunidades Autónomas."
+    - "Partidos, Distritos, Provincias y Comunidades Autónomas."
+    - "Municipios, Partidos, Provincias y Circunscripciones judiciales."
+  correcta: 0
+  explicacion: "El art. 30 enumera cuatro niveles: Municipios, Partidos, Provincias y Comunidades Autónomas. El partido es la unidad integrada por uno o más municipios limítrofes de una misma provincia (art. 32.1)."
+  fuente: "LOPJ, art. 30"
+  cita: "El Estado se organiza territorialmente, a efectos judiciales, en Municipios, Partidos, Provincias y Comunidades Autónomas."
+  dificultad: 1
+
+- id: pj-04-q02
+  enunciado: "Según el artículo 84.1 de la Ley Orgánica del Poder Judicial, habrá un Tribunal de Instancia:"
+  opciones:
+    - "En cada municipio, con sede en su capital."
+    - "En cada provincia, con sede en su capital."
+    - "En cada Comunidad Autónoma, con sede en su capital."
+    - "En cada partido judicial, con sede en su capital."
+  correcta: 3
+  explicacion: "El art. 84.1 establece un Tribunal de Instancia en cada partido judicial, con sede en su capital, de la que tomará su nombre. En los municipios donde no exista Tribunal de Instancia hay un juez o jueza de paz (art. 99)."
+  fuente: "LOPJ, art. 84.1"
+  cita: "Habrá un Tribunal de Instancia en cada partido judicial, con sede en su capital, de la que tomará su nombre."
+  dificultad: 1
+
+- id: pj-04-q03
+  enunciado: "Según el artículo 34 de la Ley Orgánica del Poder Judicial, la Comunidad Autónoma es el ámbito territorial de:"
+  opciones:
+    - "Las Audiencias Provinciales."
+    - "Los Tribunales Superiores de Justicia."
+    - "Los Tribunales de Instancia."
+    - "El Tribunal Central de Instancia."
+  correcta: 1
+  explicacion: "La Comunidad Autónoma es el ámbito territorial de los Tribunales Superiores de Justicia, que toman su nombre y culminan en ella la organización judicial, sin perjuicio de la jurisdicción del Tribunal Supremo."
+  fuente: "LOPJ, art. 34"
+  cita: "La Comunidad Autónoma será el ámbito territorial de los Tribunales Superiores de Justicia."
+  dificultad: 1
+
+- id: pj-04-q04
+  enunciado: "Según el artículo 9.2 de la Ley Orgánica del Poder Judicial, ¿qué orden jurisdiccional conoce, además de las materias que le son propias, de todas aquellas que no estén atribuidas a otro orden jurisdiccional?"
+  opciones:
+    - "El contencioso-administrativo."
+    - "El social."
+    - "El civil."
+    - "El penal."
+  correcta: 2
+  explicacion: "El orden civil es el orden residual: conoce de sus materias propias y de todas las no atribuidas a otro orden jurisdiccional."
+  fuente: "LOPJ, art. 9.2"
+  cita: "Los jueces y juezas, así como los Tribunales del orden civil conocerán, además de las materias que les son propias, de todas aquellas que no estén atribuidas a otro orden jurisdiccional."
+  dificultad: 1
+
+- id: pj-04-q05
+  enunciado: "Según el artículo 64.1 de la Ley Orgánica del Poder Judicial, ¿cuál de las siguientes Salas no forma parte de la Audiencia Nacional?"
+  opciones:
+    - "La Sala de Apelación."
+    - "La Sala de lo Social."
+    - "La Sala de lo Civil."
+    - "La Sala de lo Contencioso-Administrativo."
+  correcta: 2
+  explicacion: "La Audiencia Nacional tiene cuatro Salas: de Apelación, de lo Penal, de lo Contencioso-Administrativo y de lo Social. No tiene Sala de lo Civil."
+  fuente: "LOPJ, art. 64.1"
+  cita: "La Audiencia Nacional estará integrada por las siguientes Salas: De Apelación. De lo Penal. De lo Contencioso-Administrativo. De lo Social."
+  dificultad: 2
+
+- id: pj-04-q06
+  enunciado: "Según el artículo 72.2 de la Ley Orgánica del Poder Judicial, el Presidente del Tribunal Superior de Justicia:"
+  opciones:
+    - "Lo es también de su Sala de lo Civil y Penal, y tiene la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo."
+    - "Lo es también de su Sala de lo Contencioso-Administrativo, y tiene la consideración de Presidente de Sala del Tribunal Supremo."
+    - "Es el Presidente nato de todas sus Salas y tiene la consideración de Presidente de Sala del Tribunal Supremo."
+    - "Lo es también de la Audiencia Provincial de la capital de la Comunidad Autónoma."
+  correcta: 0
+  explicacion: "El Presidente del TSJ preside también la Sala de lo Civil y Penal y tiene la consideración de Magistrado del Tribunal Supremo. Ser Presidente nato de todas las Salas y tener la consideración de Presidente de Sala del Tribunal Supremo corresponde al Presidente de la Audiencia Nacional (art. 63.2)."
+  fuente: "LOPJ, art. 72.2"
+  cita: "Se compondrá de un Presidente, que lo será también de su Sala de lo Civil y Penal, y tendrá la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo"
+  dificultad: 2
+
+- id: pj-04-q07
+  enunciado: "Según el artículo 101 de la Ley Orgánica del Poder Judicial, los Jueces de Paz y sus sustitutos son nombrados:"
+  opciones:
+    - "Para un período de cuatro años por el Pleno del Ayuntamiento."
+    - "Para un período de cinco años por el Consejo General del Poder Judicial."
+    - "Para un período de seis años por el Presidente de la Audiencia Provincial."
+    - "Para un período de cuatro años por la Sala de Gobierno del Tribunal Superior de Justicia correspondiente."
+  correcta: 3
+  explicacion: "Los nombra la Sala de Gobierno del TSJ para cuatro años. El Pleno del Ayuntamiento los elige, por mayoría absoluta, pero no los nombra."
+  fuente: "LOPJ, art. 101.1"
+  cita: "Los Jueces de Paz y sus sustitutos serán nombrados para un periodo de cuatro años por la Sala de Gobierno del Tribunal Superior de Justicia correspondiente."
+  dificultad: 2
+
+- id: pj-04-q08
+  enunciado: "Según el artículo 95 de la Ley Orgánica del Poder Judicial, el Tribunal Central de Instancia:"
+  opciones:
+    - "Existe en la capital de cada provincia, con jurisdicción en toda ella."
+    - "Tiene su sede en la villa de Madrid y jurisdicción en todo el territorio nacional."
+    - "Tiene su sede en Madrid y jurisdicción limitada a la Comunidad de Madrid."
+    - "Es una Sala de la Audiencia Nacional con sede en Madrid."
+  correcta: 1
+  explicacion: "El art. 95 sitúa el Tribunal Central de Instancia en la villa de Madrid, con jurisdicción en todo el territorio nacional, y lo organiza en Secciones (Instrucción, Penal, Menores, Vigilancia Penitenciaria y Contencioso-Administrativo). No es una Sala de la Audiencia Nacional: el art. 26 los enumera como tribunales distintos."
+  fuente: "LOPJ, art. 95"
+  cita: "En la Villa de Madrid y con jurisdicción en todo el territorio nacional existirá un Tribunal Central de Instancia"
+  dificultad: 2
+
+- id: pj-04-q09
+  enunciado: "Según el artículo 44 de la Ley Orgánica del Poder Judicial, ¿qué orden jurisdiccional es siempre preferente?"
+  opciones:
+    - "El penal."
+    - "El civil."
+    - "El contencioso-administrativo."
+    - "El social."
+  correcta: 0
+  explicacion: "El art. 44 declara que el orden jurisdiccional penal es siempre preferente y que ningún Juez o Tribunal podrá plantear conflicto de competencia a los órganos de dicho orden."
+  fuente: "LOPJ, art. 44"
+  cita: "El orden jurisdiccional penal es siempre preferente."
+  dificultad: 2
+
+- id: pj-04-q10
+  enunciado: "Según el artículo 84.2 de la Ley Orgánica del Poder Judicial, salvo en los supuestos que determine la Ley de Demarcación y de Planta Judicial, los Tribunales de Instancia están integrados por:"
+  opciones:
+    - "Una Sección Civil y una Sección Penal."
+    - "Tantas Secciones como órdenes jurisdiccionales existan en el partido judicial."
+    - "Una Sección Única de lo Penal y de lo Social."
+    - "Una Sección Única, de Civil y de Instrucción."
+  correcta: 3
+  explicacion: "El art. 84.2 integra los Tribunales de Instancia por una Sección Única, de Civil y de Instrucción. Solo en los supuestos de la Ley 38/1988, de Demarcación y de Planta Judicial, hay una Sección Civil y otra de Instrucción. Las demás Secciones (Penal, Social, Mercantil...) son posibles, no obligatorias."
+  fuente: "LOPJ, art. 84.2"
+  cita: "Los Tribunales de Instancia estarán integrados por una Sección Única, de Civil y de Instrucción."
+  dificultad: 3
+
+- id: pj-04-q11
+  enunciado: "Según el artículo 9.4 de la Ley Orgánica del Poder Judicial, las pretensiones relativas a la responsabilidad patrimonial de las Administraciones públicas corresponden al orden jurisdiccional:"
+  opciones:
+    - "Civil, cuando la Administración haya actuado en relaciones de Derecho privado."
+    - "Contencioso-administrativo, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que se derive."
+    - "Social, cuando el daño se haya causado a un empleado público."
+    - "Civil, si a la producción del daño han concurrido sujetos privados."
+  correcta: 1
+  explicacion: "El art. 9.4 atribuye al orden contencioso-administrativo la responsabilidad patrimonial de las Administraciones públicas y de su personal, cualquiera que sea la naturaleza de la actividad o el tipo de relación. Si concurren sujetos privados, el demandante deduce también frente a ellos su pretensión ante este mismo orden."
+  fuente: "LOPJ, art. 9.4"
+  cita: "con la responsabilidad patrimonial de las Administraciones públicas y del personal a su servicio, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que se derive."
+  dificultad: 3
+
+- id: pj-04-q12
+  enunciado: "Según el artículo 65 de la Ley Orgánica del Poder Judicial, ¿cuál de los siguientes delitos enjuicia la Sala de lo Penal de la Audiencia Nacional, salvo que corresponda en primera instancia a la Sección de lo Penal del Tribunal Central de Instancia?"
+  opciones:
+    - "Los cometidos por Diputados y Senadores."
+    - "Los cometidos por jueces y magistrados en el ejercicio de su cargo en una Comunidad Autónoma."
+    - "Los cometidos fuera del territorio nacional, cuando conforme a las leyes o a los tratados corresponda su enjuiciamiento a los Tribunales españoles."
+    - "El tráfico de drogas cometido por una sola persona con efectos en una única provincia."
+  correcta: 2
+  explicacion: "El art. 65.1.º.e) incluye los delitos cometidos fuera del territorio nacional. Las causas contra Diputados y Senadores son de la Sala de lo Penal del Tribunal Supremo (art. 57); las de jueces por delitos en el ejercicio del cargo, de la Sala de lo Civil y Penal del TSJ si no corresponden al Supremo (art. 73.3); y el tráfico de drogas solo va a la Audiencia Nacional si lo cometen bandas o grupos organizados con efectos en distintas Audiencias."
+  fuente: "LOPJ, art. 65"
+  cita: "Delitos cometidos fuera del territorio nacional, cuando conforme a las leyes o a los tratados corresponda su enjuiciamiento a los Tribunales españoles."
+  dificultad: 3

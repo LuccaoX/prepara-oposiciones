@@ -1,0 +1,155 @@
+- id: go-02-q01
+  enunciado: "Según el artículo 99.3 de la Constitución, en la primera votación de investidura el candidato a Presidente del Gobierno necesita obtener:"
+  opciones:
+    - "La mayoría simple del Congreso de los Diputados."
+    - "La mayoría de tres quintos del Congreso de los Diputados."
+    - "La mayoría absoluta de los miembros del Congreso de los Diputados."
+    - "La mayoría absoluta de los miembros de ambas Cámaras."
+  correcta: 2
+  explicacion: "En la primera votación se exige la mayoría absoluta de los miembros del Congreso. Si no se alcanza, se vota de nuevo cuarenta y ocho horas después y basta la mayoría simple. El Senado no interviene en la investidura."
+  fuente: "CE, art. 99.3"
+  cita: "Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato, el Rey le nombrará Presidente."
+  dificultad: 1
+
+- id: go-02-q02
+  enunciado: "Según el artículo 101.1 de la Constitución, el Gobierno cesa:"
+  opciones:
+    - "Tras la celebración de elecciones generales, en los casos de pérdida de la confianza parlamentaria previstos en la Constitución, o por dimisión o fallecimiento de su Presidente."
+    - "Tras la celebración de elecciones generales o por dimisión de la mayoría de sus Ministros."
+    - "Al cumplirse cuatro años desde su nombramiento, aunque no se hayan celebrado elecciones."
+    - "Por pérdida de la confianza parlamentaria o por incapacidad de su Presidente declarada por el Tribunal Supremo."
+  correcta: 0
+  explicacion: "El art. 101.1 enumera las causas de cese: celebración de elecciones generales, pérdida de la confianza parlamentaria en los casos previstos en la Constitución y dimisión o fallecimiento del Presidente."
+  fuente: "CE, art. 101.1"
+  cita: "El Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de la confianza parlamentaria previstos en la Constitución, o por dimisión o fallecimiento de su Presidente."
+  dificultad: 1
+
+- id: go-02-q03
+  enunciado: "Según el artículo 100 de la Constitución, los demás miembros del Gobierno serán nombrados y separados:"
+  opciones:
+    - "Por el Presidente del Gobierno, mediante Real Decreto."
+    - "Por el Rey, a propuesta del Congreso de los Diputados."
+    - "Por el Rey, a propuesta del Consejo de Ministros."
+    - "Por el Rey, a propuesta de su Presidente."
+  correcta: 3
+  explicacion: "El art. 100 dice que los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente. El Congreso solo interviene en la investidura del Presidente."
+  fuente: "CE, art. 100"
+  cita: "Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente."
+  dificultad: 1
+
+- id: go-02-q04
+  enunciado: "Según el artículo 102.1 de la Constitución, la responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible ante:"
+  opciones:
+    - "La Sala de lo Penal de la Audiencia Nacional."
+    - "La Sala de lo Penal del Tribunal Supremo."
+    - "El Tribunal Constitucional."
+    - "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de Madrid."
+  correcta: 1
+  explicacion: "El art. 102.1 atribuye la exigencia de la responsabilidad criminal de los miembros del Gobierno a la Sala de lo Penal del Tribunal Supremo."
+  fuente: "CE, art. 102.1"
+  cita: "La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible, en su caso, ante la Sala de lo Penal del Tribunal Supremo."
+  dificultad: 1
+
+- id: go-02-q05
+  enunciado: "Según el artículo 99.5 de la Constitución, si transcurrido el plazo de dos meses a partir de la primera votación de investidura ningún candidato hubiere obtenido la confianza del Congreso:"
+  opciones:
+    - "El Rey disolverá el Congreso de los Diputados y convocará nuevas elecciones con el refrendo del Presidente del Gobierno en funciones."
+    - "El Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso."
+    - "El Presidente del Congreso propondrá un nuevo candidato, que quedará investido por mayoría simple."
+    - "El Gobierno en funciones continuará hasta el final de la legislatura."
+  correcta: 1
+  explicacion: "El art. 99.5 prevé la disolución de ambas Cámaras (no solo del Congreso) y la convocatoria de elecciones, con el refrendo del Presidente del Congreso."
+  fuente: "CE, art. 99.5"
+  cita: "el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso."
+  dificultad: 2
+
+- id: go-02-q06
+  enunciado: "Según el artículo 102.2 de la Constitución, si la acusación contra un miembro del Gobierno fuere por traición o por cualquier delito contra la seguridad del Estado en el ejercicio de sus funciones, sólo podrá ser planteada:"
+  opciones:
+    - "Por iniciativa de la décima parte de los miembros del Congreso y con la aprobación de la mayoría absoluta del mismo."
+    - "Por iniciativa de la cuarta parte de los miembros del Congreso y con la aprobación de tres quintos del mismo."
+    - "Por iniciativa del Fiscal General del Estado y con la autorización del Congreso por mayoría simple."
+    - "Por iniciativa de la cuarta parte de los miembros del Congreso y con la aprobación de la mayoría absoluta del mismo."
+  correcta: 3
+  explicacion: "El art. 102.2 exige iniciativa de la cuarta parte de los miembros del Congreso y aprobación por mayoría absoluta. La décima parte de los Diputados es el número exigido para proponer una moción de censura (art. 113.2)."
+  fuente: "CE, art. 102.2"
+  cita: "sólo podrá ser planteada por iniciativa de la cuarta parte de los miembros del Congreso, y con la aprobación de la mayoría absoluta del mismo."
+  dificultad: 3
+
+- id: go-02-q07
+  enunciado: "Según el artículo 21.4 de la Ley del Gobierno, ¿cuál de las siguientes facultades no podrá ejercer el Presidente del Gobierno en funciones?"
+  opciones:
+    - "Proponer al Rey la convocatoria de un referéndum consultivo."
+    - "Convocar y presidir las reuniones del Consejo de Ministros."
+    - "Representar al Gobierno."
+    - "Resolver los conflictos de atribuciones entre Ministerios."
+  correcta: 0
+  explicacion: "El art. 21.4 prohíbe al Presidente en funciones proponer la disolución de las Cámaras, plantear la cuestión de confianza y proponer la convocatoria de un referéndum consultivo. Las demás facultades no figuran en esa lista."
+  fuente: "LG, art. 21.4"
+  cita: "c) Proponer al Rey la convocatoria de un referéndum consultivo."
+  dificultad: 2
+
+- id: go-02-q08
+  enunciado: "Según el artículo 21.5 de la Ley del Gobierno, el Gobierno en funciones no podrá:"
+  opciones:
+    - "Despachar los asuntos públicos ordinarios."
+    - "Adoptar medidas en casos de urgencia debidamente acreditados."
+    - "Presentar proyectos de ley al Congreso de los Diputados o, en su caso, al Senado."
+    - "Facilitar el traspaso de poderes al nuevo Gobierno."
+  correcta: 2
+  explicacion: "El Gobierno en funciones no puede aprobar el Proyecto de Ley de Presupuestos Generales del Estado ni presentar proyectos de ley (art. 21.5). Despachar los asuntos ordinarios y facilitar el traspaso de poderes son precisamente sus cometidos, y puede adoptar otras medidas en casos de urgencia debidamente acreditados (art. 21.3)."
+  fuente: "LG, art. 21.5"
+  cita: "b) Presentar proyectos de ley al Congreso de los Diputados o, en su caso, al Senado."
+  dificultad: 2
+
+- id: go-02-q09
+  enunciado: "Según el artículo 12.2 bis de la Ley del Gobierno, en el nombramiento de las personas titulares de las Vicepresidencias y los Ministerios se garantizará la presencia equilibrada de mujeres y hombres, de forma que cada uno de los sexos suponga como mínimo:"
+  opciones:
+    - "El cincuenta por ciento en su conjunto."
+    - "El treinta por ciento en su conjunto."
+    - "El cuarenta por ciento de los Ministerios, sin contar las Vicepresidencias."
+    - "El cuarenta por ciento en su conjunto."
+  correcta: 3
+  explicacion: "El art. 12.2 bis exige que cada sexo suponga como mínimo el cuarenta por ciento del conjunto de Vicepresidencias y Ministerios."
+  fuente: "LG, art. 12.2 bis"
+  cita: "de forma que cada uno de los sexos suponga como mínimo el cuarenta por ciento en su conjunto."
+  dificultad: 2
+
+- id: go-02-q10
+  enunciado: "Según el artículo 64.1 de la Constitución, la propuesta y el nombramiento del Presidente del Gobierno serán refrendados por:"
+  opciones:
+    - "El Presidente del Congreso."
+    - "El Presidente del Gobierno saliente."
+    - "El Ministro de la Presidencia."
+    - "El Presidente del Senado."
+  correcta: 0
+  explicacion: "El art. 64.1 establece que la propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el art. 99, serán refrendados por el Presidente del Congreso."
+  fuente: "CE, art. 64.1"
+  cita: "La propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99, serán refrendados por el Presidente del Congreso."
+  dificultad: 3
+
+- id: go-02-q11
+  enunciado: "Según el artículo 11 de la Ley del Gobierno, para ser miembro del Gobierno se requiere, entre otros requisitos:"
+  opciones:
+    - "Ser Diputado o Senador."
+    - "Ser español, mayor de edad y disfrutar de los derechos de sufragio activo y pasivo."
+    - "Ser español de origen y haber cumplido veinticinco años."
+    - "Ser funcionario de carrera o tener titulación universitaria superior."
+  correcta: 1
+  explicacion: "El art. 11 exige ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo, no estar inhabilitado por sentencia judicial firme y reunir los requisitos de idoneidad de la Ley 3/2015. No exige ser parlamentario."
+  fuente: "LG, art. 11"
+  cita: "Para ser miembro del Gobierno se requiere ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo"
+  dificultad: 2
+
+- id: go-02-q12
+  enunciado: "Según el artículo 21.6 de la Ley del Gobierno, las delegaciones legislativas otorgadas por las Cortes Generales, cuando el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales:"
+  opciones:
+    - "Se extinguen y deberán otorgarse de nuevo por las nuevas Cortes."
+    - "Pueden seguir ejerciéndose, pero los Decretos Legislativos requieren convalidación del Congreso."
+    - "Quedan en suspenso durante todo el tiempo que el Gobierno esté en funciones."
+    - "Solo pueden ejercerse en casos de urgencia debidamente acreditados."
+  correcta: 2
+  explicacion: "El art. 21.6 dispone que las delegaciones legislativas quedan en suspenso durante todo el tiempo que el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales."
+  fuente: "LG, art. 21.6"
+  cita: "Las delegaciones legislativas otorgadas por las Cortes Generales quedarán en suspenso durante todo el tiempo que el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales."
+  dificultad: 3

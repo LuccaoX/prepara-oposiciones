@@ -1,0 +1,9 @@
+{
+  "name": "prepara-oposiciones",
+  "private": true,
+  "type": "module",
+  "description": "Development scripts only: the app itself has no npm dependencies.",
+  "scripts": {
+    "test": "node --test tests/js/"
+  }
+}

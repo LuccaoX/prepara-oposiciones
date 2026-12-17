@@ -1,0 +1,155 @@
+- id: in-04-q01
+  enunciado: "Según el artículo 56.1 de la Constitución, el Rey es el Jefe del Estado, símbolo de:"
+  opciones:
+    - "Su unidad y soberanía."
+    - "La unidad de la Nación y de su independencia."
+    - "Su unidad y permanencia."
+    - "Su soberanía e independencia."
+  correcta: 2
+  explicacion: "El art. 56.1 define al Rey como Jefe del Estado, símbolo de su unidad y permanencia."
+  fuente: "CE, art. 56.1"
+  cita: "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia"
+  dificultad: 1
+
+- id: in-04-q02
+  enunciado: "Según el artículo 56.2 de la Constitución, el título del Rey es el de:"
+  opciones:
+    - "Rey de España, y podrá utilizar los demás que correspondan a la Corona."
+    - "Rey de los españoles, sin otros títulos."
+    - "Rey de España, sin que pueda utilizar otros títulos."
+    - "Rey de España y Jefe Supremo de las Fuerzas Armadas."
+  correcta: 0
+  explicacion: "El art. 56.2 dice que su título es el de Rey de España y que podrá utilizar los demás que correspondan a la Corona."
+  fuente: "CE, art. 56.2"
+  cita: "Su título es el de Rey de España y podrá utilizar los demás que correspondan a la Corona."
+  dificultad: 1
+
+- id: in-04-q03
+  enunciado: "Según el artículo 64.1 de la Constitución, como regla general, los actos del Rey serán refrendados por:"
+  opciones:
+    - "El Presidente del Congreso de los Diputados."
+    - "El Consejo de Ministros."
+    - "El Presidente del Gobierno y el Presidente del Senado."
+    - "El Presidente del Gobierno y, en su caso, por los Ministros competentes."
+  correcta: 3
+  explicacion: "La regla general es el refrendo del Presidente del Gobierno y, en su caso, de los Ministros competentes. El Presidente del Congreso solo refrenda la propuesta y el nombramiento del Presidente del Gobierno y la disolución del art. 99."
+  fuente: "CE, art. 64.1"
+  cita: "Los actos del Rey serán refrendados por el Presidente del Gobierno y, en su caso, por los Ministros competentes."
+  dificultad: 1
+
+- id: in-04-q04
+  enunciado: "Según el artículo 62 de la Constitución, el mando supremo de las Fuerzas Armadas corresponde:"
+  opciones:
+    - "Al Presidente del Gobierno."
+    - "Al Rey."
+    - "Al Ministro de Defensa."
+    - "A las Cortes Generales."
+  correcta: 1
+  explicacion: "El art. 62.h) atribuye al Rey el mando supremo de las Fuerzas Armadas."
+  fuente: "CE, art. 62.h)"
+  cita: "h) El mando supremo de las Fuerzas Armadas."
+  dificultad: 1
+
+- id: in-04-q05
+  enunciado: "¿Cuál de los siguientes actos del Rey refrenda el Presidente del Congreso de los Diputados?"
+  opciones:
+    - "La propuesta de candidato a Presidente del Gobierno."
+    - "El nombramiento de los Ministros."
+    - "La sanción de las leyes."
+    - "La disolución anticipada de las Cortes a propuesta del Presidente del Gobierno."
+  correcta: 0
+  explicacion: "El art. 64.1 reserva al Presidente del Congreso el refrendo de la propuesta y el nombramiento del Presidente del Gobierno y de la disolución del art. 99. Los demás actos los refrendan el Presidente del Gobierno y, en su caso, los Ministros."
+  fuente: "CE, art. 64.1"
+  cita: "La propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99, serán refrendados por el Presidente del Congreso."
+  dificultad: 2
+
+- id: in-04-q06
+  enunciado: "Según el artículo 62.i) de la Constitución, corresponde al Rey ejercer el derecho de gracia:"
+  opciones:
+    - "Con arreglo a la ley, que podrá autorizar indultos generales con la aprobación de las Cortes."
+    - "A propuesta del Consejo General del Poder Judicial."
+    - "Con arreglo a la ley, que no podrá autorizar indultos generales."
+    - "Libremente y sin necesidad de refrendo."
+  correcta: 2
+  explicacion: "El Rey ejerce el derecho de gracia con arreglo a la ley, y la ley no puede autorizar indultos generales."
+  fuente: "CE, art. 62.i)"
+  cita: "Ejercer el derecho de gracia con arreglo a la ley, que no podrá autorizar indultos generales."
+  dificultad: 2
+
+- id: in-04-q07
+  enunciado: "Según el artículo 63.3 de la Constitución, al Rey corresponde declarar la guerra y hacer la paz:"
+  opciones:
+    - "Previa autorización del Congreso de los Diputados."
+    - "Previa deliberación del Consejo de Ministros."
+    - "A propuesta del Presidente del Gobierno, oído el Consejo de Estado."
+    - "Previa autorización de las Cortes Generales."
+  correcta: 3
+  explicacion: "El art. 63.3 exige la previa autorización de las Cortes Generales, no solo del Congreso."
+  fuente: "CE, art. 63.3"
+  cita: "Al Rey corresponde, previa autorización de las Cortes Generales, declarar la guerra y hacer la paz."
+  dificultad: 2
+
+- id: in-04-q08
+  enunciado: "Según el artículo 91 de la Constitución, el Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:"
+  opciones:
+    - "Diez días."
+    - "Quince días."
+    - "Treinta días."
+    - "Un mes."
+  correcta: 1
+  explicacion: "El Rey sanciona las leyes en el plazo de quince días, las promulga y ordena su inmediata publicación."
+  fuente: "CE, art. 91"
+  cita: "El Rey sancionará en el plazo de quince días las leyes aprobadas por las Cortes Generales"
+  dificultad: 2
+
+- id: in-04-q09
+  enunciado: "Según el artículo 64.2 de la Constitución, de los actos del Rey serán responsables:"
+  opciones:
+    - "Las personas que los refrenden."
+    - "El Rey, ante las Cortes Generales."
+    - "El Gobierno en su conjunto, de forma solidaria."
+    - "El Jefe de la Casa del Rey."
+  correcta: 0
+  explicacion: "La persona del Rey es inviolable y no está sujeta a responsabilidad (art. 56.3); por eso responden de sus actos las personas que los refrendan."
+  fuente: "CE, art. 64.2"
+  cita: "De los actos del Rey serán responsables las personas que los refrenden."
+  dificultad: 2
+
+- id: in-04-q10
+  enunciado: "¿Cuál de los siguientes actos del Rey no necesita refrendo según los artículos 56.3 y 65.2 de la Constitución?"
+  opciones:
+    - "Nombrar y separar a los miembros del Gobierno."
+    - "Conferir los empleos civiles y militares."
+    - "Conceder honores y distinciones con arreglo a las leyes."
+    - "Nombrar y relevar a los miembros civiles y militares de su Casa."
+  correcta: 3
+  explicacion: "El art. 56.3 exceptúa del refrendo lo dispuesto en el art. 65.2: el Rey nombra y releva libremente a los miembros civiles y militares de su Casa. Las demás funciones del art. 62 requieren refrendo."
+  fuente: "CE, art. 65.2"
+  cita: "El Rey nombra y releva libremente a los miembros civiles y militares de su Casa."
+  dificultad: 3
+
+- id: in-04-q11
+  enunciado: "Según el artículo 62.g) de la Constitución, el Rey preside las sesiones del Consejo de Ministros:"
+  opciones:
+    - "Siempre que lo estime oportuno, sin necesidad de petición."
+    - "Cuando lo solicite la mayoría de los Ministros."
+    - "A efectos de ser informado de los asuntos de Estado, cuando lo estime oportuno, a petición del Presidente del Gobierno."
+    - "Solo en los casos de declaración de los estados de excepción y de sitio."
+  correcta: 2
+  explicacion: "El Rey tiene derecho a ser informado de los asuntos de Estado y, a estos efectos, preside el Consejo de Ministros cuando lo estime oportuno, a petición del Presidente del Gobierno."
+  fuente: "CE, art. 62.g)"
+  cita: "presidir, a estos efectos, las sesiones del Consejo de Ministros, cuando lo estime oportuno, a petición del Presidente del Gobierno."
+  dificultad: 3
+
+- id: in-04-q12
+  enunciado: "Según el artículo 56.1 de la Constitución, el Rey asume la más alta representación del Estado español en las relaciones internacionales, especialmente con:"
+  opciones:
+    - "Los Estados miembros de la Unión Europea."
+    - "Las naciones de su comunidad histórica."
+    - "Las naciones con las que España haya celebrado tratados de amistad."
+    - "Los organismos internacionales de los que España forme parte."
+  correcta: 1
+  explicacion: "El art. 56.1 menciona expresamente a las naciones de su comunidad histórica."
+  fuente: "CE, art. 56.1"
+  cita: "asume la más alta representación del Estado español en las relaciones internacionales, especialmente con las naciones de su comunidad histórica"
+  dificultad: 3

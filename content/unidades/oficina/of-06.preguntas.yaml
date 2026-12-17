@@ -1,0 +1,155 @@
+- id: of-06-q01
+  enunciado: "Según el artículo 13 de la Ley 39/2015, las personas tienen derecho a comunicarse con las Administraciones Públicas a través de:"
+  opciones:
+    - "Un Punto de Acceso General electrónico de la Administración."
+    - "La Carpeta Ciudadana, con carácter exclusivo."
+    - "La dirección de correo electrónico de cualquier empleado público."
+    - "El Portal de la Transparencia."
+  correcta: 0
+  explicacion: "El art. 13.a) reconoce el derecho a comunicarse con las Administraciones a través de un Punto de Acceso General electrónico. La Carpeta Ciudadana es el área personalizada de la sede del PAGe de la AGE (art. 8 RD 203/2021), no un canal exclusivo."
+  fuente: "Ley 39/2015, art. 13.a)"
+  cita: "A comunicarse con las Administraciones Públicas a través de un Punto de Acceso General electrónico de la Administración."
+  dificultad: 1
+
+- id: of-06-q02
+  enunciado: "¿Cuál de los siguientes sujetos está obligado, en todo caso, a relacionarse a través de medios electrónicos con las Administraciones Públicas según el artículo 14.2 de la Ley 39/2015?"
+  opciones:
+    - "Las personas físicas mayores de edad."
+    - "Los pensionistas de la Seguridad Social."
+    - "Las personas jurídicas."
+    - "Los extranjeros residentes en España."
+  correcta: 2
+  explicacion: "El art. 14.2 obliga, al menos, a las personas jurídicas, a las entidades sin personalidad jurídica, a los profesionales con colegiación obligatoria en el ejercicio de su actividad, a quienes representen a un obligado y a los empleados públicos por razón de su condición. Las personas físicas, en general, pueden elegir (art. 14.1)."
+  fuente: "Ley 39/2015, art. 14.2.a)"
+  cita: "estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo, al menos, los siguientes sujetos: a) Las personas jurídicas."
+  dificultad: 1
+
+- id: of-06-q03
+  enunciado: "Según la Ley 40/2015, el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo público o entidad de Derecho Público que permite el acceso a través de internet a la información publicada y, en su caso, a la sede electrónica correspondiente se denomina:"
+  opciones:
+    - "Sede electrónica."
+    - "Portal de internet."
+    - "Registro electrónico."
+    - "Dirección electrónica habilitada única."
+  correcta: 1
+  explicacion: "Es la definición de portal de internet del art. 39. La sede electrónica (art. 38) es la dirección electrónica a través de la cual se realizan las actuaciones y trámites que requieren identificación."
+  fuente: "Ley 40/2015, art. 39"
+  cita: "Se entiende por portal de internet el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública"
+  dificultad: 1
+
+- id: of-06-q04
+  enunciado: "Según el Real Decreto 203/2021, en el ámbito estatal, la dirección electrónica de un nuevo portal de internet deberá incluir el nombre de dominio de segundo nivel:"
+  opciones:
+    - "«.es»."
+    - "«.gov.es»."
+    - "«.admin.es»."
+    - "«.gob.es»."
+  correcta: 3
+  explicacion: "El art. 6.2 del Reglamento exige que la dirección electrónica del nuevo portal incluya el nombre de dominio de segundo nivel «.gob.es»."
+  fuente: "RD 203/2021, art. 6.2"
+  cita: "que deberá incluir el nombre de dominio de segundo nivel «.gob.es»"
+  dificultad: 1
+
+- id: of-06-q05
+  enunciado: "Según el artículo 11.2 de la Ley 39/2015, las Administraciones Públicas solo requerirán a los interesados el uso obligatorio de firma para, entre otros supuestos:"
+  opciones:
+    - "Consultar el estado de tramitación de un procedimiento."
+    - "Interponer recursos."
+    - "Acceder al contenido de una notificación."
+    - "Obtener información general sobre un trámite."
+  correcta: 1
+  explicacion: "El art. 11.2 limita la firma obligatoria a formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para las demás actuaciones basta con acreditar la identidad (art. 11.1)."
+  fuente: "Ley 39/2015, art. 11.2"
+  cita: "Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para"
+  dificultad: 2
+
+- id: of-06-q06
+  enunciado: "Según el artículo 38.3 de la Ley 40/2015, en todo caso deberá garantizarse en la sede electrónica:"
+  opciones:
+    - "La identificación del órgano titular de la sede y los medios para formular sugerencias y quejas."
+    - "La posibilidad de pagar las tasas con tarjeta bancaria en todos los trámites."
+    - "Un servicio de atención telefónica durante las veinticuatro horas del día."
+    - "El acceso sin identificación previa a todos los procedimientos de la sede."
+  correcta: 0
+  explicacion: "El art. 38.3 exige garantizar en todo caso la identificación del órgano titular de la sede y los medios para formular sugerencias y quejas. El art. 11.2.b) del RD 203/2021 lo concreta en un enlace para sugerencias y quejas."
+  fuente: "Ley 40/2015, art. 38.3"
+  cita: "En todo caso deberá garantizarse la identificación del órgano titular de la sede, así como los medios disponibles para la formulación de sugerencias y quejas."
+  dificultad: 2
+
+- id: of-06-q07
+  enunciado: "Según el Real Decreto 203/2021, la Dirección Electrónica Habilitada única está alojada en:"
+  opciones:
+    - "La Carpeta Ciudadana del sector público estatal."
+    - "La sede electrónica de cada Ministerio que notifique."
+    - "La sede electrónica del PAGe de la Administración General del Estado."
+    - "El portal de internet de cada organismo público emisor."
+  correcta: 2
+  explicacion: "El art. 7.4 del Reglamento dice que en la sede electrónica del PAGe de la AGE está alojada la Dirección Electrónica Habilitada única; el art. 44.2 lo repite."
+  fuente: "RD 203/2021, arts. 7.4 y 44.2"
+  cita: "la Dirección Electrónica Habilitada única se aloja en la sede electrónica del PAGe de la Administración General del Estado"
+  dificultad: 2
+
+- id: of-06-q08
+  enunciado: "Según el Real Decreto 203/2021, la Carpeta Ciudadana del sector público estatal es:"
+  opciones:
+    - "El registro en el que constan los funcionarios habilitados para identificar y firmar por los interesados."
+    - "El sistema de información para la notificación electrónica de la Administración General del Estado."
+    - "El archivo electrónico único de la Administración General del Estado."
+    - "El área personalizada de las personas interesadas en su relación con el sector público estatal."
+  correcta: 3
+  explicacion: "El art. 8.1 define la Carpeta Ciudadana como el área personalizada a que se refiere el art. 7.3, accesible a través de la sede del PAGe de la AGE. El sistema de notificación electrónica es la Dirección Electrónica Habilitada única (art. 44)."
+  fuente: "RD 203/2021, art. 8.1"
+  cita: "La Carpeta Ciudadana es el área personalizada de las personas interesadas a que se refiere el artículo 7.3 en su relación con el sector público estatal."
+  dificultad: 2
+
+- id: of-06-q09
+  enunciado: "Según el artículo 14.1 de la Ley 39/2015, el medio elegido por una persona física no obligada para comunicarse con las Administraciones Públicas:"
+  opciones:
+    - "Podrá ser modificado por aquella en cualquier momento."
+    - "Solo podrá modificarse al iniciar un nuevo procedimiento."
+    - "Es irrevocable una vez elegido el medio electrónico."
+    - "Solo podrá modificarse con autorización del órgano instructor."
+  correcta: 0
+  explicacion: "El art. 14.1 permite a las personas físicas elegir en todo momento y dice expresamente que el medio elegido podrá ser modificado por aquella en cualquier momento."
+  fuente: "Ley 39/2015, art. 14.1"
+  cita: "El medio elegido por la persona para comunicarse con las Administraciones Públicas podrá ser modificado por aquella en cualquier momento."
+  dificultad: 2
+
+- id: of-06-q10
+  enunciado: "Según el Real Decreto 203/2021, la comunicación por la que una persona física no obligada decide relacionarse electrónicamente en un procedimiento, o dejar de hacerlo, produce efectos:"
+  opciones:
+    - "Desde el mismo día en que se presenta la comunicación en cualquier registro."
+    - "A partir del quinto día hábil siguiente a aquel en que el órgano competente tenga constancia de ella."
+    - "A partir del décimo día natural siguiente a la fecha de la comunicación."
+    - "Desde el inicio del siguiente procedimiento que tramite ese mismo órgano."
+  correcta: 1
+  explicacion: "El art. 3.2 del Reglamento fija los efectos a partir del quinto día hábil siguiente a aquel en que el órgano competente haya tenido constancia de la comunicación."
+  fuente: "RD 203/2021, art. 3.2"
+  cita: "los efectos de la comunicación se producirán a partir del quinto día hábil siguiente a aquel en que el órgano competente para tramitar el procedimiento haya tenido constancia de la misma"
+  dificultad: 3
+
+- id: of-06-q11
+  enunciado: "Según el artículo 38.3 de la Ley 40/2015, cada Administración determinará las condiciones e instrumentos de creación de las sedes electrónicas, con sujeción a los principios de:"
+  opciones:
+    - "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley."
+    - "Legalidad, jerarquía normativa, publicidad, irretroactividad y seguridad jurídica."
+    - "Transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad."
+    - "Gratuidad, celeridad, simplicidad, proporcionalidad, eficiencia y economía."
+  correcta: 2
+  explicacion: "Son los nueve principios del art. 38.3 LRJSP. Eficacia, jerarquía, descentralización, desconcentración y coordinación son los principios de la Administración del art. 103.1 CE; legalidad, jerarquía normativa, publicidad, irretroactividad y seguridad jurídica están entre las garantías del art. 9.3 CE."
+  fuente: "Ley 40/2015, art. 38.3"
+  cita: "con sujeción a los principios de transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad"
+  dificultad: 3
+
+- id: of-06-q12
+  enunciado: "Según el artículo 2 del Reglamento aprobado por el Real Decreto 203/2021, el principio en cuya virtud las Administraciones, partiendo del conocimiento adquirido del usuario final del servicio, proporcionan servicios precumplimentados y se anticipan a sus posibles necesidades es el de:"
+  opciones:
+    - "Facilidad de uso."
+    - "Proporcionalidad."
+    - "Interoperabilidad."
+    - "Personalización y proactividad."
+  correcta: 3
+  explicacion: "Es la definición del principio de personalización y proactividad (art. 2.f). La facilidad de uso centra el diseño en las personas usuarias; la proporcionalidad exige solo las garantías adecuadas; la interoperabilidad es la capacidad de los sistemas de compartir datos."
+  fuente: "RD 203/2021, art. 2.f)"
+  cita: "El principio de personalización y proactividad, entendido como la capacidad de las Administraciones Públicas para que, partiendo del conocimiento adquirido del usuario final del servicio, proporcione servicios precumplimentados"
+  dificultad: 3

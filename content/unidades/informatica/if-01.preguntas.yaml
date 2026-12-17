@@ -1,0 +1,143 @@
+- id: if-01-q01
+  enunciado: "¿Cuántos bits forman un byte?"
+  opciones:
+    - "4"
+    - "16"
+    - "8"
+    - "1024"
+  correcta: 2
+  explicacion: "Un byte son 8 bits. Con 8 bits se pueden formar 2⁸ = 256 combinaciones distintas. 1024 es el factor que, en el convenio que usa Windows, relaciona una unidad con la siguiente (1 KB = 1024 bytes)."
+  fuente: "Informática básica: unidades de medida de la información"
+  dificultad: 1
+
+- id: if-01-q02
+  enunciado: "¿Cuál de estos dispositivos es un periférico de salida?"
+  opciones:
+    - "La impresora."
+    - "El escáner."
+    - "El micrófono."
+    - "El lector de código de barras."
+  correcta: 0
+  explicacion: "La impresora saca información del ordenador al papel: es un periférico de salida. El escáner, el micrófono y el lector de código de barras introducen datos en el equipo: son periféricos de entrada."
+  fuente: "Informática básica: periféricos"
+  dificultad: 1
+
+- id: if-01-q03
+  enunciado: "¿Qué memoria guarda los programas en ejecución y pierde su contenido al apagar el equipo?"
+  opciones:
+    - "La memoria ROM."
+    - "La memoria RAM."
+    - "La unidad SSD."
+    - "La memoria USB."
+  correcta: 1
+  explicacion: "La RAM es la memoria principal: guarda los programas que se están ejecutando y sus datos, y es volátil, por lo que se borra al apagar. La ROM es de solo lectura y no volátil, y la unidad SSD y la memoria USB son almacenamiento secundario, que conserva los datos sin corriente."
+  fuente: "Informática básica: memoria"
+  dificultad: 1
+
+- id: if-01-q04
+  enunciado: "La parte física del ordenador, formada por los componentes que se pueden tocar, se denomina:"
+  opciones:
+    - "Software."
+    - "Firmware."
+    - "Sistema operativo."
+    - "Hardware."
+  correcta: 3
+  explicacion: "El hardware es la parte física del equipo. El software es la parte lógica (programas y datos); el firmware es software grabado en un chip del hardware y el sistema operativo es un tipo de software."
+  fuente: "Informática básica: hardware y software"
+  dificultad: 1
+
+- id: if-01-q05
+  enunciado: "¿Qué parte del procesador realiza las operaciones aritméticas y las comparaciones lógicas?"
+  opciones:
+    - "La unidad de control."
+    - "La memoria caché."
+    - "La unidad aritmético-lógica (ALU)."
+    - "El bus de datos."
+  correcta: 2
+  explicacion: "La ALU hace los cálculos aritméticos y las operaciones lógicas. La unidad de control lee e interpreta las instrucciones y coordina los componentes; la caché es una memoria rápida y el bus de datos es una línea de comunicación."
+  fuente: "Informática básica: procesador"
+  dificultad: 2
+
+- id: if-01-q06
+  enunciado: "Una pantalla táctil es un periférico de:"
+  opciones:
+    - "Entrada/salida."
+    - "Solo entrada."
+    - "Solo salida."
+    - "Almacenamiento."
+  correcta: 0
+  explicacion: "La pantalla táctil muestra información (salida) y recibe las órdenes del usuario al tocarla (entrada), por lo que es un periférico de entrada/salida, igual que la impresora multifunción."
+  fuente: "Informática básica: periféricos"
+  dificultad: 2
+
+- id: if-01-q07
+  enunciado: "Con el convenio de potencias de 1024, el que usa Windows para mostrar tamaños, un terabyte (TB) equivale a 1024:"
+  opciones:
+    - "Megabytes (MB)."
+    - "Gigabytes (GB)."
+    - "Kilobytes (KB)."
+    - "Petabytes (PB)."
+  correcta: 1
+  explicacion: "Cada unidad equivale a 1024 de la inmediatamente inferior: 1 TB = 1024 GB, 1 GB = 1024 MB y 1 MB = 1024 KB. El petabyte es mayor que el terabyte: 1 PB = 1024 TB."
+  fuente: "Informática básica: unidades de medida de la información"
+  dificultad: 2
+
+- id: if-01-q08
+  enunciado: "¿En qué unidad se expresa la velocidad de reloj de un procesador actual?"
+  opciones:
+    - "En gigabytes (GB)."
+    - "En megabits por segundo (Mbps)."
+    - "En puntos por pulgada (ppp)."
+    - "En gigahercios (GHz)."
+  correcta: 3
+  explicacion: "La frecuencia de reloj se mide en hercios; los procesadores actuales trabajan a varios gigahercios. Los gigabytes miden capacidad, los Mbps velocidad de transmisión y los ppp la resolución de impresión."
+  fuente: "Informática básica: procesador"
+  dificultad: 2
+
+- id: if-01-q09
+  enunciado: "¿Qué nombre recibe el firmware moderno que sustituye a la BIOS y que Windows 11 exige compatible con Arranque seguro?"
+  opciones:
+    - "TPM"
+    - "POST"
+    - "UEFI"
+    - "Chipset"
+  correcta: 2
+  explicacion: "UEFI es el firmware de arranque que sustituye a la BIOS clásica; Windows 11 requiere UEFI compatible con Arranque seguro. El TPM (Módulo de plataforma segura) es un componente de seguridad, también exigido en su versión 2.0, pero no es el firmware de arranque; el chipset coordina la comunicación entre componentes."
+  fuente: "Windows 11: requisitos del sistema"
+  dificultad: 3
+
+- id: if-01-q10
+  enunciado: "¿Qué memoria, de poca capacidad y muy rápida, integrada en el procesador, guarda copias de los datos que este usa con más frecuencia para no tener que esperar a la RAM?"
+  opciones:
+    - "La memoria ROM."
+    - "La memoria virtual."
+    - "La memoria flash."
+    - "La memoria caché."
+  correcta: 3
+  explicacion: "La caché es una memoria pequeña y muy rápida situada en el procesador. La memoria virtual es lo contrario: espacio del disco que se usa como si fuera RAM y es mucho más lenta."
+  fuente: "Informática básica: memoria"
+  dificultad: 3
+
+- id: if-01-q11
+  enunciado: "Una conexión a Internet se anuncia con una velocidad de 100 Mbps. Eso significa:"
+  opciones:
+    - "100 megabits por segundo."
+    - "100 megabytes por segundo."
+    - "800 megabits por segundo."
+    - "100 megahercios de frecuencia."
+  correcta: 0
+  explicacion: "La b minúscula indica bits: 100 Mbps son 100 megabits por segundo, es decir, unos 12,5 megabytes por segundo, porque un byte tiene 8 bits. Los megabytes por segundo se escriben con B mayúscula (MB/s)."
+  fuente: "Informática básica: unidades de medida de la información"
+  dificultad: 3
+
+- id: if-01-q12
+  enunciado: "¿Qué conector transmite vídeo y audio digitales por el mismo cable?"
+  opciones:
+    - "VGA"
+    - "RJ-45"
+    - "HDMI"
+    - "Jack de 3,5 mm"
+  correcta: 2
+  explicacion: "HDMI lleva vídeo y audio digitales. VGA solo transmite vídeo analógico, RJ-45 es el conector de red Ethernet y el jack de 3,5 mm es una conexión de audio."
+  fuente: "Informática básica: conectores"
+  dificultad: 3

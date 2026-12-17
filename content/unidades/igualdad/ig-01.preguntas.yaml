@@ -1,0 +1,155 @@
+- id: ig-01-q01
+  enunciado: "¿Cuál de las siguientes causas de discriminación menciona expresamente el artículo 14 de la Constitución?"
+  opciones:
+    - "La edad."
+    - "La discapacidad."
+    - "La raza."
+    - "La orientación sexual."
+  correcta: 2
+  explicacion: "El art. 14 CE cita expresamente el nacimiento, la raza, el sexo, la religión y la opinión, y añade «cualquier otra condición o circunstancia personal o social». La edad, la discapacidad y la orientación sexual no aparecen nombradas: quedan dentro de esa cláusula abierta."
+  fuente: "CE, art. 14"
+  cita: "por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social"
+  dificultad: 1
+
+- id: ig-01-q02
+  enunciado: "Según la disposición adicional primera de la Ley Orgánica 3/2007, hay composición equilibrada de mujeres y hombres cuando, en el conjunto a que se refiera, las personas de cada sexo:"
+  opciones:
+    - "No superen el sesenta por ciento ni sean menos del cuarenta por ciento."
+    - "No superen el setenta por ciento ni sean menos del treinta por ciento."
+    - "Representen exactamente el cincuenta por ciento."
+    - "No superen el sesenta y cinco por ciento ni sean menos del treinta y cinco por ciento."
+  correcta: 0
+  explicacion: "La disposición adicional primera define la composición equilibrada con la horquilla 60/40: ningún sexo puede superar el 60 % ni quedar por debajo del 40 %."
+  fuente: "LO 3/2007, disposición adicional primera"
+  cita: "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+  dificultad: 1
+
+- id: ig-01-q03
+  enunciado: "Según el artículo 45.2 de la Ley Orgánica 3/2007, están obligadas a elaborar y aplicar un plan de igualdad las empresas de:"
+  opciones:
+    - "Doscientos cincuenta o más trabajadores."
+    - "Cincuenta o más trabajadores."
+    - "Más de cien trabajadores."
+    - "Veinticinco o más trabajadores."
+  correcta: 1
+  explicacion: "El art. 45.2 obliga a las empresas de cincuenta o más trabajadores. Las demás también deben hacerlo si lo exige su convenio colectivo o lo acuerda la autoridad laboral en un procedimiento sancionador; en otro caso, el plan es voluntario."
+  fuente: "LO 3/2007, art. 45.2"
+  cita: "En el caso de las empresas de cincuenta o más trabajadores, las medidas de igualdad a que se refiere el apartado anterior deberán dirigirse a la elaboración y aplicación de un plan de igualdad"
+  dificultad: 1
+
+- id: ig-01-q04
+  enunciado: "Según el artículo 64 de la Ley Orgánica 3/2007, el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado lo aprueba:"
+  opciones:
+    - "El Ministerio de Igualdad, cada cuatro años."
+    - "La Comisión Interministerial de Igualdad, cada dos años."
+    - "El Consejo de Ministros, junto con los Presupuestos Generales del Estado de cada año."
+    - "El Gobierno, al inicio de cada legislatura."
+  correcta: 3
+  explicacion: "El art. 64 dice que el Gobierno aprobará el Plan al inicio de cada legislatura. Lo que hace el Consejo de Ministros cada año es evaluar su cumplimiento."
+  fuente: "LO 3/2007, art. 64"
+  cita: "El Gobierno aprobará, al inicio de cada legislatura, un Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado"
+  dificultad: 1
+
+- id: ig-01-q05
+  enunciado: "Según la Ley Orgánica 3/2007, la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro constituye:"
+  opciones:
+    - "Discriminación directa por razón de sexo."
+    - "Discriminación indirecta por razón de sexo."
+    - "Acoso por razón de sexo."
+    - "Una acción positiva."
+  correcta: 1
+  explicacion: "Es la definición de discriminación indirecta del art. 6.2, salvo que la medida se justifique objetivamente por una finalidad legítima con medios necesarios y adecuados. La directa (art. 6.1) es tratar a una persona, en atención a su sexo, de manera menos favorable que a otra en situación comparable."
+  fuente: "LO 3/2007, art. 6.2"
+  cita: "Se considera discriminación indirecta por razón de sexo la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+  dificultad: 2
+
+- id: ig-01-q06
+  enunciado: "Según el artículo 8 de la Ley Orgánica 3/2007, todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:"
+  opciones:
+    - "Discriminación indirecta por razón de sexo."
+    - "Acoso por razón de sexo."
+    - "Una infracción laboral leve, sin carácter discriminatorio."
+    - "Discriminación directa por razón de sexo."
+  correcta: 3
+  explicacion: "El art. 8 califica expresamente este trato como discriminación directa por razón de sexo, no como indirecta."
+  fuente: "LO 3/2007, art. 8"
+  cita: "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad."
+  dificultad: 2
+
+- id: ig-01-q07
+  enunciado: "Según el artículo 11 de la Ley Orgánica 3/2007, las medidas específicas que adopten los poderes públicos en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho:"
+  opciones:
+    - "Serán aplicables en tanto subsistan dichas situaciones y habrán de ser razonables y proporcionadas."
+    - "Tendrán carácter permanente y solo podrán adoptarlas los poderes públicos."
+    - "Tendrán una duración máxima de cuatro años, prorrogable por otros cuatro."
+    - "Solo podrán adoptarse mediante convenio colectivo."
+  correcta: 0
+  explicacion: "Las acciones positivas son temporales (mientras subsista la desigualdad) y deben ser razonables y proporcionadas al objetivo. No son exclusivas de los poderes públicos: el art. 11.2 permite que también las adopten personas físicas y jurídicas privadas."
+  fuente: "LO 3/2007, art. 11"
+  cita: "Tales medidas, que serán aplicables en tanto subsistan dichas situaciones, habrán de ser razonables y proporcionadas en relación con el objetivo perseguido en cada caso."
+  dificultad: 2
+
+- id: ig-01-q08
+  enunciado: "Según el artículo 19 de la Ley Orgánica 3/2007, deben incorporar un informe sobre su impacto por razón de género:"
+  opciones:
+    - "Únicamente los anteproyectos de ley orgánica."
+    - "Todas las resoluciones administrativas que dicten los ministerios."
+    - "Los proyectos de disposiciones de carácter general y los planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros."
+    - "Los presupuestos de las comunidades autónomas y de las entidades locales."
+  correcta: 2
+  explicacion: "El art. 19 exige el informe de impacto de género para los proyectos de disposiciones de carácter general y para los planes de especial relevancia económica, social, cultural y artística que se sometan al Consejo de Ministros."
+  fuente: "LO 3/2007, art. 19"
+  cita: "Los proyectos de disposiciones de carácter general y los planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros deberán incorporar un informe sobre su impacto por razón de género."
+  dificultad: 2
+
+- id: ig-01-q09
+  enunciado: "Según el artículo 55 de la Ley Orgánica 3/2007, la aprobación de convocatorias de pruebas selectivas para el acceso al empleo público debe acompañarse de un informe de impacto de género:"
+  opciones:
+    - "Salvo que se convoquen menos de cinco plazas."
+    - "Solo en las convocatorias de cuerpos del subgrupo A1."
+    - "Salvo en los procesos de promoción interna."
+    - "Salvo en casos de urgencia."
+  correcta: 3
+  explicacion: "El art. 55 solo exceptúa los casos de urgencia, y siempre sin perjuicio de la prohibición de discriminación por razón de sexo."
+  fuente: "LO 3/2007, art. 55"
+  cita: "deberá acompañarse de un informe de impacto de género, salvo en casos de urgencia"
+  dificultad: 2
+
+- id: ig-01-q10
+  enunciado: "Según el artículo 12.3 de la Ley Orgánica 3/2007, en los litigios sobre acoso sexual y acoso por razón de sexo está legitimada:"
+  opciones:
+    - "Únicamente la persona acosada."
+    - "La persona acosada y los sindicatos con implantación en la empresa."
+    - "Cualquier persona física o jurídica con interés legítimo."
+    - "La persona acosada y el Ministerio Fiscal, de forma conjunta."
+  correcta: 0
+  explicacion: "El art. 12.3 establece que la persona acosada será la única legitimada. La legitimación amplia de las personas físicas y jurídicas con interés legítimo (art. 12.2) rige para los demás procesos sobre igualdad, no para los de acoso."
+  fuente: "LO 3/2007, art. 12.3"
+  cita: "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo."
+  dificultad: 3
+
+- id: ig-01-q11
+  enunciado: "Según el artículo 60.2 de la Ley Orgánica 3/2007, en las convocatorias de cursos de formación para facilitar el acceso de las empleadas públicas a puestos directivos de la Administración General del Estado se reservará para ellas:"
+  opciones:
+    - "Al menos el 50 % de las plazas."
+    - "Al menos el 40 % de las plazas."
+    - "Al menos el 30 % de las plazas."
+    - "El 60 % de las plazas como máximo."
+  correcta: 1
+  explicacion: "El art. 60.2 fija una reserva de al menos el 40 % de las plazas para las empleadas públicas que reúnan los requisitos."
+  fuente: "LO 3/2007, art. 60.2"
+  cita: "se reservará al menos un 40% de las plazas para su adjudicación a aquéllas que reúnan los requisitos establecidos"
+  dificultad: 3
+
+- id: ig-01-q12
+  enunciado: "Según el artículo 7 de la Ley Orgánica 3/2007, cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo, constituye:"
+  opciones:
+    - "Acoso sexual."
+    - "Discriminación indirecta por razón de sexo."
+    - "Acoso por razón de sexo."
+    - "Una represalia."
+  correcta: 2
+  explicacion: "Es la definición de acoso por razón de sexo (art. 7.2). El acoso sexual (art. 7.1) exige un comportamiento verbal o físico de naturaleza sexual. Ambos se consideran en todo caso discriminatorios."
+  fuente: "LO 3/2007, art. 7.2"
+  cita: "Constituye acoso por razón de sexo cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+  dificultad: 3

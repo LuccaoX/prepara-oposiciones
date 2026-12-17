@@ -1,0 +1,143 @@
+- id: if-02-q01
+  enunciado: "¿Qué software gestiona los recursos del equipo y hace de intermediario entre el usuario, las aplicaciones y el hardware?"
+  opciones:
+    - "Un controlador de dispositivo."
+    - "El sistema operativo."
+    - "Una suite ofimática."
+    - "Un compilador."
+  correcta: 1
+  explicacion: "El sistema operativo gestiona procesos, memoria, archivos y dispositivos y ofrece la interfaz con el usuario. Un controlador solo permite al sistema operativo usar un dispositivo concreto; la suite ofimática es software de aplicación y el compilador traduce programas."
+  fuente: "Informática básica: sistemas operativos"
+  dificultad: 1
+
+- id: if-02-q02
+  enunciado: "¿Cuál de estos sistemas operativos es software libre?"
+  opciones:
+    - "Windows 11"
+    - "macOS"
+    - "iOS"
+    - "Linux"
+  correcta: 3
+  explicacion: "Linux se distribuye con licencia libre (GPL). Windows (Microsoft), macOS e iOS (Apple) son sistemas operativos propietarios."
+  fuente: "Informática básica: sistemas operativos y licencias"
+  dificultad: 1
+
+- id: if-02-q03
+  enunciado: "¿Qué programa permite al sistema operativo comunicarse con un dispositivo concreto, como una impresora?"
+  opciones:
+    - "Un controlador (driver)."
+    - "Un intérprete."
+    - "Un compresor de archivos."
+    - "Un navegador."
+  correcta: 0
+  explicacion: "El controlador o driver es el software de sistema que hace de puente entre el sistema operativo y un dispositivo de hardware determinado."
+  fuente: "Informática básica: tipos de software"
+  dificultad: 1
+
+- id: if-02-q04
+  enunciado: "El Símbolo del sistema y PowerShell de Windows son ejemplos de interfaz:"
+  opciones:
+    - "Gráfica."
+    - "Táctil."
+    - "De línea de comandos."
+    - "De voz."
+  correcta: 2
+  explicacion: "En el Símbolo del sistema y en PowerShell el usuario escribe órdenes de texto: son interfaces de línea de comandos, como MS-DOS o el terminal de Linux. La interfaz gráfica usa ventanas, iconos y menús."
+  fuente: "Informática básica: interfaces del sistema operativo"
+  dificultad: 1
+
+- id: if-02-q05
+  enunciado: "Un programa se distribuye gratis, pero su autor conserva los derechos, no facilita el código fuente y no permite modificarlo. Se trata de:"
+  opciones:
+    - "Software libre."
+    - "Shareware."
+    - "Freeware."
+    - "Software de dominio público."
+  correcta: 2
+  explicacion: "El freeware es gratuito pero no libre: el autor conserva los derechos y normalmente no permite acceder al código ni modificarlo. El software libre sí permite estudiarlo y modificarlo, el shareware exige pagar tras el periodo de prueba y el de dominio público no tiene derechos de explotación."
+  fuente: "Informática básica: licencias de software"
+  dificultad: 2
+
+- id: if-02-q06
+  enunciado: "¿Qué afirmación sobre el software libre es correcta?"
+  opciones:
+    - "Siempre es gratuito."
+    - "Permite estudiar y modificar el programa, por lo que exige acceso al código fuente."
+    - "No puede utilizarse con fines comerciales."
+    - "Se distribuye sin ninguna licencia."
+  correcta: 1
+  explicacion: "Las libertades del software libre son usar el programa con cualquier fin, estudiarlo y modificarlo (para lo que hace falta el código fuente), copiarlo y distribuir versiones modificadas. Libre no significa gratis: puede venderse. Además se distribuye con una licencia, como la GPL."
+  fuente: "Informática básica: licencias de software"
+  dificultad: 2
+
+- id: if-02-q07
+  enunciado: "Un sistema operativo que permite ejecutar varios programas al mismo tiempo es:"
+  opciones:
+    - "Multitarea."
+    - "Multiusuario."
+    - "Monotarea."
+    - "Monousuario."
+  correcta: 0
+  explicacion: "Multitarea significa ejecutar varios programas a la vez. Multiusuario se refiere a que admite varias cuentas de usuario; MS-DOS era un ejemplo de sistema monotarea."
+  fuente: "Informática básica: clasificación de los sistemas operativos"
+  dificultad: 2
+
+- id: if-02-q08
+  enunciado: "¿Cuál de estos es un requisito mínimo para instalar Windows 11?"
+  opciones:
+    - "2 GB de memoria RAM."
+    - "Un procesador de 32 bits."
+    - "16 GB de almacenamiento."
+    - "Un Módulo de plataforma segura (TPM) versión 2.0."
+  correcta: 3
+  explicacion: "Windows 11 exige TPM versión 2.0, firmware UEFI compatible con Arranque seguro, un procesador de 64 bits de 1 GHz o más con 2 o más núcleos, 4 GB de RAM y 64 GB de almacenamiento. No existe versión de 32 bits."
+  fuente: "Windows 11: requisitos del sistema"
+  dificultad: 3
+
+- id: if-02-q09
+  enunciado: "La licencia GNU GPL exige que, si alguien distribuye una versión modificada del programa:"
+  opciones:
+    - "La distribuya gratis, sin cobrar nada."
+    - "La distribuya con la misma licencia y facilitando el código fuente."
+    - "Pida permiso por escrito al autor original."
+    - "La distribuya solo como archivo ejecutable."
+  correcta: 1
+  explicacion: "La GPL aplica el copyleft: las versiones modificadas que se distribuyan deben mantener la misma licencia y dar acceso al código fuente. La GPL permite cobrar por distribuir el programa y no exige pedir permiso al autor."
+  fuente: "Informática básica: licencias de software"
+  dificultad: 3
+
+- id: if-02-q10
+  enunciado: "¿Qué programa traduce todo el código fuente escrito en un lenguaje de alto nivel y genera un archivo ejecutable antes de ejecutarlo?"
+  opciones:
+    - "Un intérprete."
+    - "Un depurador."
+    - "Un compilador."
+    - "Un editor de código."
+  correcta: 2
+  explicacion: "El compilador traduce el programa completo y genera un ejecutable que después funciona sin el código fuente. El intérprete traduce y ejecuta instrucción a instrucción cada vez; el depurador sirve para localizar errores y el editor, para escribir el código."
+  fuente: "Informática básica: lenguajes y traductores"
+  dificultad: 3
+
+- id: if-02-q11
+  enunciado: "¿Qué sistema operativo para dispositivos móviles está basado en el núcleo Linux?"
+  opciones:
+    - "iOS"
+    - "Windows 11"
+    - "macOS"
+    - "Android"
+  correcta: 3
+  explicacion: "Android, desarrollado por Google, se basa en el núcleo Linux. iOS es el sistema propietario de Apple para el iPhone, macOS es el de los ordenadores de Apple y Windows 11 es de Microsoft."
+  fuente: "Informática básica: sistemas operativos"
+  dificultad: 3
+
+- id: if-02-q12
+  enunciado: "Un programa se puede usar gratis durante 30 días; para seguir usándolo después hay que pagar la licencia. ¿Cómo se denomina este tipo de software?"
+  opciones:
+    - "Shareware."
+    - "Freeware."
+    - "Software libre."
+    - "Software de dominio público."
+  correcta: 0
+  explicacion: "El shareware se prueba gratis durante un tiempo o con funciones limitadas y después hay que pagar. El freeware es gratuito sin límite de tiempo."
+  fuente: "Informática básica: licencias de software"
+  dificultad: 2

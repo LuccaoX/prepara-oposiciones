@@ -1,0 +1,155 @@
+- id: ig-02-q01
+  enunciado: "Según el artículo 1.1 de la Ley Orgánica 1/2004, la violencia objeto de la ley es la que se ejerce sobre las mujeres por parte de:"
+  opciones:
+    - "Quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia."
+    - "Cualquier hombre, exista o no una relación previa con la víctima."
+    - "Sus cónyuges o parejas de hecho inscritas, siempre que convivan con ellas."
+    - "Cualquier miembro de la unidad familiar con el que convivan."
+  correcta: 0
+  explicacion: "El art. 1.1 delimita el ámbito por la relación entre agresor y víctima: cónyuges o personas ligadas por relaciones similares de afectividad, actuales o pasadas, y aun sin convivencia."
+  fuente: "LO 1/2004, art. 1.1"
+  cita: "quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+  dificultad: 1
+
+- id: ig-02-q02
+  enunciado: "Según el artículo 20.1 de la Ley Orgánica 1/2004, las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito:"
+  opciones:
+    - "Solo una vez iniciado el proceso judicial."
+    - "Solo si acreditan insuficiencia de recursos para litigar."
+    - "En el momento inmediatamente previo a la interposición de la denuncia."
+    - "Únicamente en el proceso penal, no en los procedimientos administrativos."
+  correcta: 2
+  explicacion: "El art. 20.1 reconoce el asesoramiento jurídico gratuito en el momento inmediatamente previo a la denuncia, además de la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida."
+  fuente: "LO 1/2004, art. 20.1"
+  cita: "tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia"
+  dificultad: 1
+
+- id: ig-02-q03
+  enunciado: "Según la Ley Orgánica 1/2004, ¿qué órgano formula las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno y elabora la Macroencuesta de Violencia contra las Mujeres?"
+  opciones:
+    - "El Observatorio Estatal de Violencia sobre la Mujer."
+    - "La Delegación del Gobierno contra la Violencia de Género."
+    - "El Consejo General del Poder Judicial."
+    - "La Comisión Interministerial de Igualdad entre mujeres y hombres."
+  correcta: 1
+  explicacion: "Lo dice el art. 29.1. El Observatorio Estatal (art. 30) es un órgano colegiado de asesoramiento, evaluación, informes y estudios."
+  fuente: "LO 1/2004, art. 29.1"
+  cita: "formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno y elaborará la Macroencuesta de Violencia contra las Mujeres"
+  dificultad: 1
+
+- id: ig-02-q04
+  enunciado: "Según el artículo 28 de la Ley Orgánica 1/2004, las mujeres víctimas de violencia de género serán consideradas colectivos prioritarios en el acceso a:"
+  opciones:
+    - "Las plazas de las ofertas de empleo público."
+    - "Las becas y ayudas al estudio universitarias."
+    - "Los servicios de centro de día y de teleasistencia."
+    - "Las viviendas protegidas y las residencias públicas para mayores."
+  correcta: 3
+  explicacion: "El art. 28 se refiere al acceso a viviendas protegidas y residencias públicas para mayores, en los términos que determine la legislación aplicable."
+  fuente: "LO 1/2004, art. 28"
+  cita: "serán consideradas colectivos prioritarios en el acceso a viviendas protegidas y residencias públicas para mayores"
+  dificultad: 1
+
+- id: ig-02-q05
+  enunciado: "Según el artículo 1.3 de la Ley Orgánica 1/2004, la violencia de género a que se refiere la ley comprende:"
+  opciones:
+    - "Únicamente los actos de violencia física que causen lesiones."
+    - "La violencia física, pero no la psicológica."
+    - "Solo los actos que hayan dado lugar a una sentencia condenatoria firme."
+    - "Todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad."
+  correcta: 3
+  explicacion: "El art. 1.3 incluye tanto la violencia física como la psicológica, y menciona expresamente las agresiones a la libertad sexual, las amenazas, las coacciones y la privación arbitraria de libertad."
+  fuente: "LO 1/2004, art. 1.3"
+  cita: "comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+  dificultad: 2
+
+- id: ig-02-q06
+  enunciado: "Según el artículo 1.4 de la Ley Orgánica 1/2004, la violencia de género también comprende la violencia que, con el objetivo de causar perjuicio o daño a las mujeres, se ejerza sobre:"
+  opciones:
+    - "Sus familiares o allegados menores de edad."
+    - "Sus familiares mayores de edad que convivan con ellas."
+    - "Sus compañeros o compañeras de trabajo."
+    - "Cualquier persona que preste auxilio a la víctima."
+  correcta: 0
+  explicacion: "El apartado 4 del art. 1 incluye la violencia ejercida sobre familiares o allegados menores de edad por las personas indicadas en el apartado 1, con el objetivo de causar perjuicio o daño a las mujeres."
+  fuente: "LO 1/2004, art. 1.4"
+  cita: "se ejerza sobre sus familiares o allegados menores de edad por parte de las personas indicadas en el apartado primero"
+  dificultad: 2
+
+- id: ig-02-q07
+  enunciado: "Según el artículo 21.1 de la Ley Orgánica 1/2004, la trabajadora víctima de violencia de género tiene derecho, en los términos previstos en el Estatuto de los Trabajadores, a:"
+  opciones:
+    - "Una excedencia retribuida de hasta tres años."
+    - "La jubilación anticipada sin reducción de la pensión."
+    - "La reducción o la reordenación de su tiempo de trabajo, a la movilidad geográfica y al cambio de centro de trabajo."
+    - "Una indemnización a cargo de la empresa en caso de suspensión del contrato."
+  correcta: 2
+  explicacion: "El art. 21.1 reconoce la reducción o reordenación del tiempo de trabajo, la movilidad geográfica, el cambio de centro, la adaptación del puesto, la suspensión con reserva de puesto y la extinción del contrato. La suspensión y la extinción dan lugar a situación legal de desempleo."
+  fuente: "LO 1/2004, art. 21.1"
+  cita: "a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica, al cambio de centro de trabajo"
+  dificultad: 2
+
+- id: ig-02-q08
+  enunciado: "¿Cuál de los siguientes medios para acreditar las situaciones de violencia de género menciona expresamente el artículo 23 de la Ley Orgánica 1/2004?"
+  opciones:
+    - "El atestado policial que recoja la denuncia de la víctima."
+    - "La orden de protección o el informe del Ministerio Fiscal que indique la existencia de indicios de que la demandante es víctima de violencia de género."
+    - "La declaración responsable de la propia víctima ante la Administración."
+    - "El certificado de empadronamiento en el domicilio familiar."
+  correcta: 1
+  explicacion: "El art. 23 menciona la sentencia condenatoria, la orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar, el informe del Ministerio Fiscal y los informes de los servicios sociales, especializados o de acogida de la Administración competente. Otros títulos solo valen si los prevé la normativa sectorial de cada derecho."
+  fuente: "LO 1/2004, art. 23"
+  cita: "una orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima, o bien por el informe del Ministerio Fiscal"
+  dificultad: 2
+
+- id: ig-02-q09
+  enunciado: "Según el artículo 19.1 de la Ley Orgánica 1/2004, la organización por las comunidades autónomas y las Corporaciones Locales de los servicios sociales de atención a las víctimas responderá a los principios de:"
+  opciones:
+    - "Gratuidad, universalidad, confidencialidad y proximidad."
+    - "Subsidiariedad, eficacia, coordinación y descentralización."
+    - "Atención programada, cita previa, especialización y gratuidad."
+    - "Atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional."
+  correcta: 3
+  explicacion: "Son los cuatro principios que enumera el art. 19.1 para los servicios sociales de atención, emergencia, apoyo y acogida y recuperación integral."
+  fuente: "LO 1/2004, art. 19.1"
+  cita: "responderá a los principios de atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional"
+  dificultad: 2
+
+- id: ig-02-q10
+  enunciado: "Según el artículo 27.2 de la Ley Orgánica 1/2004, con carácter general, el importe de la ayuda de pago único a las víctimas de violencia de género será equivalente al de:"
+  opciones:
+    - "Doce meses de subsidio por desempleo."
+    - "Seis meses de subsidio por desempleo."
+    - "Tres mensualidades del salario mínimo interprofesional."
+    - "Dieciocho meses de subsidio por desempleo."
+  correcta: 1
+  explicacion: "La regla general son seis meses de subsidio por desempleo. Son doce meses si la víctima tiene reconocida una discapacidad igual o superior al 33 %, y con responsabilidades familiares puede alcanzar 18 o 24 meses (art. 27.4)."
+  fuente: "LO 1/2004, art. 27.2"
+  cita: "El importe de esta ayuda será equivalente al de seis meses de subsidio por desempleo."
+  dificultad: 3
+
+- id: ig-02-q11
+  enunciado: "Respecto del régimen de visitas, estancia, relación o comunicación del inculpado por violencia de género con los menores que dependan de él, el artículo 66 de la Ley Orgánica 1/2004 dispone que el Juez:"
+  opciones:
+    - "Ordenará su suspensión y, si en interés superior del menor no la acuerda, deberá pronunciarse sobre la forma en que se ejercerá."
+    - "Podrá suspenderlo solo a petición del Ministerio Fiscal."
+    - "Lo mantendrá en todo caso hasta que exista sentencia firme."
+    - "Solo podrá suspenderlo si existe una condena anterior por violencia de género."
+  correcta: 0
+  explicacion: "El art. 66 establece como regla la suspensión («ordenará»). Si no la acuerda en interés superior del menor, el Juez debe pronunciarse sobre cómo se ejercerá el régimen y adoptar medidas de seguridad y recuperación de los menores y de la mujer."
+  fuente: "LO 1/2004, art. 66"
+  cita: "El Juez ordenará la suspensión del régimen de visitas, estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan de él."
+  dificultad: 3
+
+- id: ig-02-q12
+  enunciado: "Según el artículo 30.2 de la Ley Orgánica 1/2004, el Observatorio Estatal de Violencia sobre la Mujer remitirá, con periodicidad anual, un informe sobre la evolución de la violencia ejercida sobre la mujer:"
+  opciones:
+    - "A las Cortes Generales y al Defensor del Pueblo."
+    - "Al Consejo General del Poder Judicial."
+    - "Al Gobierno y a las Comunidades Autónomas."
+    - "A la Fiscalía General del Estado."
+  correcta: 2
+  explicacion: "El art. 30.2 dice que el informe anual se remite al Gobierno y a las Comunidades Autónomas. No confundir con el informe anual de evaluación del Plan Estatal de Sensibilización, que la Delegación del Gobierno remite a las Cortes Generales (art. 3.1)."
+  fuente: "LO 1/2004, art. 30.2"
+  cita: "remitirá al Gobierno y a las Comunidades Autónomas, con periodicidad anual, un informe sobre la evolución de la violencia ejercida sobre la mujer"
+  dificultad: 3

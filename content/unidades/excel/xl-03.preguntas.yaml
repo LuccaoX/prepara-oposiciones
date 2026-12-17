@@ -1,0 +1,119 @@
+- id: xl-03-q01
+  enunciado: "En Excel en español, con la configuración regional de España, ¿qué carácter separa los argumentos de una función?"
+  opciones:
+    - "La coma (,)."
+    - "El punto y coma (;)."
+    - "Los dos puntos (:)."
+    - "El espacio."
+  correcta: 1
+  explicacion: "Como la coma es el separador decimal, los argumentos se separan con punto y coma: =SUMA(A1:A5;C1). Los dos puntos indican un rango (A1:A5) y el espacio es el operador de intersección."
+  fuente: "Excel 365: sintaxis de las funciones"
+  dificultad: 1
+
+- id: xl-03-q02
+  enunciado: "En una celda se escribe la fórmula =SUMMA(A1:A5), con el nombre de la función mal escrito. ¿Qué muestra la celda?"
+  opciones:
+    - "#¡VALOR!"
+    - "#¡REF!"
+    - "#¿NOMBRE?"
+    - "#N/D"
+  correcta: 2
+  explicacion: "#¿NOMBRE? aparece cuando Excel no reconoce un texto de la fórmula, como el nombre de una función mal escrito o un nombre de rango no definido."
+  fuente: "Excel 365: valores de error"
+  dificultad: 1
+
+- id: xl-03-q03
+  enunciado: "¿Qué función devuelve el número de celdas no vacías de un rango, sin necesidad de indicar ningún criterio?"
+  opciones:
+    - "CONTARA"
+    - "CONTAR"
+    - "CONTAR.BLANCO"
+    - "CONTAR.SI"
+  correcta: 0
+  explicacion: "CONTARA cuenta las celdas que no están vacías, sea cual sea el tipo de dato. CONTAR solo cuenta las celdas con números, CONTAR.BLANCO cuenta las vacías y CONTAR.SI exige un criterio."
+  fuente: "Excel 365: funciones CONTAR, CONTARA y CONTAR.BLANCO"
+  dificultad: 1
+
+- id: xl-03-q04
+  enunciado: "La celda C1 contiene la fórmula =A1*$B$1. Se copia C1 y se pega en C2. ¿Qué fórmula queda en C2?"
+  opciones:
+    - "=A2*$B$2"
+    - "=A1*$B$1"
+    - "=A2*$B$1"
+    - "=B2*$B$1"
+  correcta: 2
+  explicacion: "Al copiar la fórmula una fila hacia abajo, la referencia relativa A1 pasa a A2, mientras que la absoluta $B$1 no cambia. Resultado: =A2*$B$1."
+  fuente: "Excel 365: referencias relativas y absolutas"
+  dificultad: 2
+
+- id: xl-03-q05
+  enunciado: "¿Cómo se escribe la referencia a la celda B3 de otra hoja del mismo libro llamada Ventas 2027?"
+  opciones:
+    - "=Ventas 2027!B3"
+    - "=\"Ventas 2027\"!B3"
+    - "=[Ventas 2027]B3"
+    - "='Ventas 2027'!B3"
+  correcta: 3
+  explicacion: "La referencia a otra hoja es nombre de la hoja + signo de exclamación + celda. Si el nombre de la hoja contiene espacios, va entre comillas simples: ='Ventas 2027'!B3. Los corchetes se usan para el nombre de otro libro."
+  fuente: "Excel 365: referencias a otras hojas"
+  dificultad: 2
+
+- id: xl-03-q06
+  enunciado: "En la función SUMAR.SI.CONJUNTO, ¿cuál es el primer argumento?"
+  opciones:
+    - "El rango de celdas que se suma."
+    - "El primer rango en el que se evalúa un criterio."
+    - "El primer criterio."
+    - "El número de criterios que se van a evaluar."
+  correcta: 0
+  explicacion: "La sintaxis es SUMAR.SI.CONJUNTO(rango_suma;rango_criterios1;criterio1;...): el rango que se suma va primero. En SUMAR.SI, en cambio, el rango que se suma es el último argumento y es opcional."
+  fuente: "Excel 365: función SUMAR.SI.CONJUNTO"
+  dificultad: 2
+
+- id: xl-03-q07
+  enunciado: "La fórmula =BUSCARV(\"X99\";A2:C50;3;FALSO) busca el código X99, que no aparece en la columna A. ¿Qué devuelve?"
+  opciones:
+    - "#¡REF!"
+    - "#N/D"
+    - "#¡VALOR!"
+    - "0"
+  correcta: 1
+  explicacion: "Con FALSO, BUSCARV busca el valor exacto y, si no lo encuentra en la primera columna del rango, devuelve #N/D (valor no disponible). #¡REF! aparecería, por ejemplo, si se pidiera una columna mayor que el número de columnas del rango."
+  fuente: "Excel 365: función BUSCARV"
+  dificultad: 2
+
+- id: xl-03-q08
+  enunciado: "Mientras se edita una fórmula, con el cursor sobre la referencia A1, se pulsa F4 varias veces. ¿En qué orden cambia la referencia?"
+  opciones:
+    - "A1 → $A1 → A$1 → $A$1 → A1"
+    - "A1 → $A$1 → A$1 → $A1 → A1"
+    - "A1 → A$1 → $A1 → $A$1 → A1"
+    - "A1 → $A$1 → $A1 → A$1 → A1"
+  correcta: 1
+  explicacion: "F4 recorre los tipos de referencia en este orden: absoluta ($A$1), fila fija (A$1), columna fija ($A1) y de nuevo relativa (A1)."
+  fuente: "Excel 365: referencias relativas, absolutas y mixtas"
+  dificultad: 3
+
+- id: xl-03-q09
+  enunciado: "¿Qué devuelve la fórmula =ENTERO(-3,7)?"
+  opciones:
+    - "-3"
+    - "3"
+    - "-4"
+    - "#¡NUM!"
+  correcta: 2
+  explicacion: "ENTERO redondea un número hacia abajo hasta el entero inferior más próximo. Para -3,7, el entero inferior es -4. El resultado -3 es el que daría TRUNCAR, que solo quita los decimales."
+  fuente: "Excel 365: función ENTERO"
+  dificultad: 3
+
+- id: xl-03-q10
+  enunciado: "¿Qué resultado devuelve Excel para la fórmula =-2^2?"
+  opciones:
+    - "-4"
+    - "4"
+    - "-2"
+    - "#¡NUM!"
+  correcta: 1
+  explicacion: "En Excel la negación (el signo menos delante de un número) tiene más prioridad que la potencia, así que se calcula (-2)^2 = 4. Para obtener -4 habría que escribir =-(2^2)."
+  fuente: "Excel 365: prioridad de los operadores"
+  dificultad: 3

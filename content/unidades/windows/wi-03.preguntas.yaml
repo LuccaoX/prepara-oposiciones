@@ -1,0 +1,143 @@
+- id: wi-03-q01
+  enunciado: "¿Qué combinación de teclas abre directamente el Administrador de tareas?"
+  opciones:
+    - "Ctrl+Mayús+Esc"
+    - "Win+Tab"
+    - "Alt+F4"
+    - "Win+I"
+  correcta: 0
+  explicacion: "Ctrl+Mayús+Esc abre el Administrador de tareas. Win+Tab abre la Vista de tareas, Alt+F4 cierra la ventana activa y Win+I abre Configuración."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: wi-03-q02
+  enunciado: "¿Qué abre la combinación Win+I?"
+  opciones:
+    - "El Panel de control."
+    - "El Explorador de archivos."
+    - "La aplicación Configuración."
+    - "El Administrador de tareas."
+  correcta: 2
+  explicacion: "Win+I abre Configuración, la aplicación principal para ajustar Windows 11. El Panel de control es la herramienta clásica y se abre buscándolo; el Explorador se abre con Win+E y el Administrador de tareas con Ctrl+Mayús+Esc."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: wi-03-q03
+  enunciado: "¿Qué permite hacer la combinación Win+Mayús+S?"
+  opciones:
+    - "Abrir la búsqueda de Windows."
+    - "Guardar el documento abierto."
+    - "Apagar el equipo."
+    - "Seleccionar una zona de la pantalla para capturarla con Recortes."
+  correcta: 3
+  explicacion: "Win+Mayús+S abre la captura de Recortes: se selecciona una zona de la pantalla y la imagen queda en el Portapapeles."
+  fuente: "Windows 11: Recortes"
+  dificultad: 1
+
+- id: wi-03-q04
+  enunciado: "Por defecto, ¿con qué extensión guarda sus documentos el Bloc de notas?"
+  opciones:
+    - ".docx"
+    - ".txt"
+    - ".rtf"
+    - ".pdf"
+  correcta: 1
+  explicacion: "El Bloc de notas guarda por defecto archivos de texto .txt. La extensión .docx es la de Word y .rtf era la de WordPad."
+  fuente: "Windows 11: Bloc de notas"
+  dificultad: 1
+
+- id: wi-03-q05
+  enunciado: "¿Qué herramienta elimina archivos temporales, miniaturas y el contenido de la Papelera para recuperar espacio en el disco?"
+  opciones:
+    - "Desfragmentar y optimizar unidades."
+    - "Restaurar sistema."
+    - "Liberador de espacio en disco."
+    - "Administrador de tareas."
+  correcta: 2
+  explicacion: "El Liberador de espacio en disco borra archivos innecesarios para ganar espacio. Desfragmentar reorganiza los datos sin borrar nada, Restaurar sistema vuelve a un punto de restauración y el Administrador de tareas controla los programas en ejecución."
+  fuente: "Windows 11: Liberador de espacio en disco"
+  dificultad: 2
+
+- id: wi-03-q06
+  enunciado: "¿Qué modo de la Calculadora de Windows convierte números entre los sistemas binario, octal, decimal y hexadecimal?"
+  opciones:
+    - "Programador."
+    - "Científica."
+    - "Estándar."
+    - "Cálculo de fecha."
+  correcta: 0
+  explicacion: "El modo Programador trabaja con los sistemas hexadecimal, decimal, octal y binario. El modo Científica añade funciones como potencias, logaritmos o trigonometría, pero no esas conversiones."
+  fuente: "Windows 11: Calculadora"
+  dificultad: 2
+
+- id: wi-03-q07
+  enunciado: "¿Por qué desfragmentar mejora la velocidad de un disco duro magnético (HDD)?"
+  opciones:
+    - "Porque comprime los archivos y libera espacio."
+    - "Porque elimina los archivos temporales."
+    - "Porque busca y elimina programas maliciosos."
+    - "Porque reúne en posiciones contiguas los fragmentos de cada archivo, y el cabezal se desplaza menos al leerlo."
+  correcta: 3
+  explicacion: "Con el uso, los archivos quedan repartidos en fragmentos dispersos por el disco. Desfragmentar los reúne, de modo que el cabezal hace menos desplazamientos. No borra ni comprime nada: eso lo hace el Liberador de espacio en disco."
+  fuente: "Windows 11: Desfragmentar y optimizar unidades"
+  dificultad: 2
+
+- id: wi-03-q08
+  enunciado: "¿Qué función de Windows guarda periódicamente copias de los archivos de las carpetas personales en una unidad externa o de red y conserva sus versiones anteriores?"
+  opciones:
+    - "Restaurar sistema."
+    - "Historial de archivos."
+    - "Sensor de almacenamiento."
+    - "Liberador de espacio en disco."
+  correcta: 1
+  explicacion: "El Historial de archivos, que se configura en el Panel de control, copia los archivos personales a otra unidad y guarda versiones anteriores. Restaurar sistema no copia documentos, y el Sensor de almacenamiento y el Liberador borran archivos para ganar espacio."
+  fuente: "Windows 11: Historial de archivos"
+  dificultad: 2
+
+- id: wi-03-q09
+  enunciado: "¿Qué efecto tiene Restaurar sistema sobre los documentos personales del usuario?"
+  opciones:
+    - "Los devuelve a la versión que tenían en el punto de restauración."
+    - "No los modifica: solo revierte archivos del sistema, configuración, programas y controladores."
+    - "Los elimina y reinstala Windows."
+    - "Los copia a OneDrive antes de restaurar."
+  correcta: 1
+  explicacion: "Restaurar sistema devuelve los archivos del sistema, el Registro, los programas y los controladores al estado del punto de restauración, sin afectar a los archivos personales. Reinstalar Windows es lo que hace Restablecer este equipo."
+  fuente: "Windows 11: Restaurar sistema"
+  dificultad: 3
+
+- id: wi-03-q10
+  enunciado: "¿Qué hace la combinación Win+Impr Pant?"
+  opciones:
+    - "Copia al Portapapeles solo la ventana activa."
+    - "Abre Paint con una hoja en blanco."
+    - "Captura la pantalla completa y la guarda como archivo en la carpeta Imágenes > Capturas de pantalla."
+    - "Envía la pantalla a la impresora predeterminada."
+  correcta: 2
+  explicacion: "Win+Impr Pant guarda una captura de toda la pantalla como archivo en Imágenes > Capturas de pantalla. Alt+Impr Pant copia al Portapapeles solo la ventana activa, sin guardar ningún archivo."
+  fuente: "Windows 11: métodos abreviados de teclado"
+  dificultad: 3
+
+- id: wi-03-q11
+  enunciado: "En las Propiedades de una unidad (clic derecho sobre la unidad en Este equipo > Propiedades), ¿qué permite hacer la pestaña Herramientas?"
+  opciones:
+    - "Crear un punto de restauración."
+    - "Cambiar la letra de la unidad."
+    - "Activar el historial del Portapapeles."
+    - "Comprobar si la unidad tiene errores y optimizarla."
+  correcta: 3
+  explicacion: "La pestaña Herramientas ofrece la comprobación de errores del sistema de archivos y el acceso a optimizar y desfragmentar la unidad. La letra de unidad se cambia en Administración de discos y los puntos de restauración se crean en Protección del sistema."
+  fuente: "Windows 11: propiedades de unidad"
+  dificultad: 3
+
+- id: wi-03-q12
+  enunciado: "Además de cerrar aplicaciones que no responden, ¿qué permite hacer el Administrador de tareas?"
+  opciones:
+    - "Habilitar o deshabilitar las aplicaciones que se inician solas al encender el equipo."
+    - "Crear puntos de restauración del sistema."
+    - "Comprobar si una unidad tiene errores en el sistema de archivos."
+    - "Configurar las copias del Historial de archivos."
+  correcta: 0
+  explicacion: "El Administrador de tareas muestra procesos, rendimiento, usuarios y servicios, y permite habilitar o deshabilitar las aplicaciones de inicio. Los puntos de restauración se crean en Protección del sistema, la comprobación de errores está en las Propiedades de la unidad y el Historial de archivos se configura en el Panel de control."
+  fuente: "Windows 11: Administrador de tareas"
+  dificultad: 3

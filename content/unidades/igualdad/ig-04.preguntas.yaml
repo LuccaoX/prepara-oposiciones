@@ -1,0 +1,155 @@
+- id: ig-04-q01
+  enunciado: "Según el artículo 3 de la Ley 4/2023, se entiende por «persona trans»:"
+  opciones:
+    - "La persona cuya identidad sexual no se corresponde con el sexo asignado al nacer."
+    - "La persona nacida con unas características biológicas, anatómicas o fisiológicas que no se corresponden con las nociones socialmente establecidas de los cuerpos masculinos o femeninos."
+    - "La persona que siente atracción física, sexual o afectiva hacia personas de diferentes sexos."
+    - "La persona que ha modificado su apariencia corporal mediante procedimientos médicos o quirúrgicos."
+  correcta: 0
+  explicacion: "Es la definición del art. 3.k). La segunda opción corresponde a la intersexualidad (art. 3.g) y la tercera a la orientación bisexual (art. 3.h). La ley no vincula la condición de persona trans a ninguna modificación corporal."
+  fuente: "Ley 4/2023, art. 3.k)"
+  cita: "Persona trans: Persona cuya identidad sexual no se corresponde con el sexo asignado al nacer."
+  dificultad: 1
+
+- id: ig-04-q02
+  enunciado: "Según el artículo 17 de la Ley 4/2023, la práctica de métodos, programas y terapias de aversión, conversión o contracondicionamiento destinados a modificar la orientación o identidad sexual o la expresión de género de las personas:"
+  opciones:
+    - "Solo está prohibida cuando se aplica a personas menores de edad."
+    - "Está prohibida, incluso si cuenta con el consentimiento de la persona interesada o de su representante legal."
+    - "Está permitida si la realiza personal sanitario colegiado."
+    - "Está permitida con el consentimiento informado y por escrito de la persona interesada."
+  correcta: 1
+  explicacion: "El art. 17 prohíbe estas prácticas en cualquier forma y aunque haya consentimiento. Su promoción o práctica es infracción muy grave (art. 79.4.d)."
+  fuente: "Ley 4/2023, art. 17"
+  cita: "incluso si cuentan con el consentimiento de la persona interesada o de su representante legal"
+  dificultad: 1
+
+- id: ig-04-q03
+  enunciado: "Según el artículo 43.1 de la Ley 4/2023, puede solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo toda persona de nacionalidad española mayor de:"
+  opciones:
+    - "Dieciocho años."
+    - "Catorce años."
+    - "Dieciséis años."
+    - "Doce años."
+  correcta: 2
+  explicacion: "Las personas mayores de dieciséis años pueden pedirla por sí mismas. Entre catorce y dieciséis años la presentan por sí mismas, pero asistidas por sus representantes legales, y entre doce y catorce necesitan autorización judicial."
+  fuente: "Ley 4/2023, art. 43.1"
+  cita: "Toda persona de nacionalidad española mayor de dieciséis años podrá solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo."
+  dificultad: 1
+
+- id: ig-04-q04
+  enunciado: "Según el artículo 10 de la Ley 4/2023, la Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI se aprueba:"
+  opciones:
+    - "Mediante ley aprobada por las Cortes Generales."
+    - "Por orden de la persona titular del Ministerio de Igualdad, sin intervención de las comunidades autónomas."
+    - "Por el Consejo de Participación de las Personas LGTBI."
+    - "Mediante Acuerdo del Consejo de Ministros, previo informe favorable de la Conferencia Sectorial de Igualdad."
+  correcta: 3
+  explicacion: "La elabora el Ministerio de Igualdad y la aprueba el Consejo de Ministros mediante Acuerdo, previo informe favorable de la Conferencia Sectorial de Igualdad. Tiene carácter cuatrienal."
+  fuente: "Ley 4/2023, art. 10.2"
+  cita: "La aprobación de esta Estrategia se realizará mediante Acuerdo del Consejo de Ministros, previo informe favorable de la Conferencia Sectorial de Igualdad."
+  dificultad: 1
+
+- id: ig-04-q05
+  enunciado: "Según el artículo 15.1 de la Ley 4/2023, deben contar con un conjunto planificado de medidas y recursos para alcanzar la igualdad real y efectiva de las personas LGTBI, que incluya un protocolo frente al acoso o la violencia, las empresas de:"
+  opciones:
+    - "Doscientas cincuenta o más personas trabajadoras."
+    - "Más de cincuenta personas trabajadoras."
+    - "Más de cien personas trabajadoras."
+    - "Más de veinticinco personas trabajadoras."
+  correcta: 1
+  explicacion: "El art. 15.1 se refiere a las empresas de más de cincuenta personas trabajadoras. Las medidas se pactan mediante negociación colectiva con la representación legal de las personas trabajadoras."
+  fuente: "Ley 4/2023, art. 15.1"
+  cita: "Las empresas de más de cincuenta personas trabajadoras deberán contar"
+  dificultad: 2
+
+- id: ig-04-q06
+  enunciado: "Según el artículo 44.3 de la Ley 4/2023, el ejercicio del derecho a la rectificación registral de la mención relativa al sexo:"
+  opciones:
+    - "En ningún caso podrá estar condicionado a la previa exhibición de informe médico o psicológico ni a la previa modificación de la apariencia o función corporal de la persona."
+    - "Exige un informe psicológico que acredite la disconformidad con el sexo registral."
+    - "Exige acreditar un tratamiento médico previo de al menos dos años."
+    - "Requiere en todo caso autorización judicial."
+  correcta: 0
+  explicacion: "El art. 44.3 prohíbe condicionar la rectificación a informes médicos o psicológicos o a cambios corporales. La autorización judicial solo se exige a las personas de entre doce y catorce años (art. 43.4)."
+  fuente: "Ley 4/2023, art. 44.3"
+  cita: "en ningún caso podrá estar condicionado a la previa exhibición de informe médico o psicológico relativo a la disconformidad con el sexo mencionado en la inscripción de nacimiento"
+  dificultad: 2
+
+- id: ig-04-q07
+  enunciado: "Según el artículo 47 de la Ley 4/2023, quienes hayan rectificado la mención registral relativa al sexo pueden recuperar la mención que figuraba anteriormente una vez transcurridos, desde la inscripción de la rectificación:"
+  opciones:
+    - "Tres meses."
+    - "Un año."
+    - "Seis meses."
+    - "Dos años."
+  correcta: 2
+  explicacion: "El art. 47 permite la reversión transcurridos seis meses desde la inscripción, por el mismo procedimiento. Tres meses es el plazo máximo para citar a la persona a ratificar su solicitud inicial (art. 44.8)."
+  fuente: "Ley 4/2023, art. 47"
+  cita: "Transcurridos seis meses desde la inscripción en el Registro Civil de la rectificación de la mención registral relativa al sexo"
+  dificultad: 2
+
+- id: ig-04-q08
+  enunciado: "Según el artículo 9 de la Ley 4/2023, el Consejo de Participación de las Personas LGTBI es:"
+  opciones:
+    - "Una autoridad independiente con personalidad jurídica propia encargada de sancionar las infracciones de la ley."
+    - "Un órgano de cooperación entre la Administración General del Estado y las comunidades autónomas."
+    - "Una comisión mixta del Congreso de los Diputados y del Senado."
+    - "El órgano de participación ciudadana en materia de derechos y libertades de las personas LGTBI, que depende del Ministerio de Igualdad."
+  correcta: 3
+  explicacion: "El art. 9 lo define como el órgano de participación ciudadana en esta materia; es un órgano colegiado del art. 22.3 de la Ley 40/2015 y depende del Ministerio de Igualdad. La cooperación entre Administraciones se articula en la Conferencia Sectorial de Igualdad (art. 8)."
+  fuente: "Ley 4/2023, art. 9"
+  cita: "El Consejo de Participación de las Personas LGTBI es el órgano de participación ciudadana en materia de derechos y libertades de las personas LGTBI"
+  dificultad: 2
+
+- id: ig-04-q09
+  enunciado: "En relación con el acceso al empleo público, el artículo 12.2 de la Ley 4/2023 establece que las Administraciones públicas, en el ámbito de sus competencias:"
+  opciones:
+    - "Reservarán un porcentaje de las plazas de cada oferta de empleo público a personas LGTBI."
+    - "Exigirán a las personas aspirantes una declaración sobre su orientación sexual con fines estadísticos."
+    - "Eximirán a las personas trans de las pruebas físicas de acceso."
+    - "Incluirán en los programas de las pruebas selectivas formación y conocimientos sobre igualdad de trato y no discriminación de las personas LGTBI."
+  correcta: 3
+  explicacion: "El art. 12.2 obliga a incluir estos contenidos en los temarios de las pruebas selectivas. La ley no establece cupos de reserva ni exige declarar la orientación sexual."
+  fuente: "Ley 4/2023, art. 12.2"
+  cita: "incluirán en los programas de las pruebas selectivas de acceso al empleo público formación y conocimientos sobre igualdad de trato y no discriminación de las personas LGTBI"
+  dificultad: 2
+
+- id: ig-04-q10
+  enunciado: "Según el artículo 81.1 de la Ley 4/2023, las infracciones muy graves, graves y leves prescriben, respectivamente, a los:"
+  opciones:
+    - "Cuatro años, tres años y un año."
+    - "Tres años, dos años y nueve meses."
+    - "Tres años, dos años y seis meses."
+    - "Cinco años, tres años y un año."
+  correcta: 1
+  explicacion: "El art. 81.1 fija tres años para las muy graves, dos para las graves y nueve meses para las leves. Los plazos de cuatro, tres y un año son los de la Ley 15/2022 (art. 51)."
+  fuente: "Ley 4/2023, art. 81.1"
+  cita: "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los nueve meses."
+  dificultad: 3
+
+- id: ig-04-q11
+  enunciado: "Según el artículo 46.3 de la Ley 4/2023, la rectificación de la mención registral relativa al sexo, respecto del régimen jurídico que fuera aplicable a la persona antes de la inscripción a los efectos de la Ley Orgánica 1/2004, de violencia de género:"
+  opciones:
+    - "No lo altera."
+    - "Lo sustituye por el correspondiente al nuevo sexo registral desde la inscripción."
+    - "Lo deja sin efecto desde la presentación de la solicitud."
+    - "Solo lo altera cuando la rectificación es del sexo femenino al masculino."
+  correcta: 0
+  explicacion: "El art. 46.3 dispone expresamente que la rectificación y, en su caso, el cambio de nombre no alterarán ese régimen jurídico anterior a la inscripción."
+  fuente: "Ley 4/2023, art. 46.3"
+  cita: "no alterarán el régimen jurídico que, con anterioridad a la inscripción del cambio registral, fuera aplicable a la persona a los efectos de la Ley Orgánica 1/2004"
+  dificultad: 3
+
+- id: ig-04-q12
+  enunciado: "Según el artículo 43.2 de la Ley 4/2023, las personas menores de dieciséis años y mayores de catorce pueden solicitar la rectificación registral de la mención relativa al sexo:"
+  opciones:
+    - "Solo mediante autorización judicial."
+    - "Únicamente a través de sus representantes legales, sin intervenir personalmente."
+    - "Por sí mismas, asistidas en el procedimiento por sus representantes legales."
+    - "Por sí mismas, sin necesidad de asistencia alguna."
+  correcta: 2
+  explicacion: "Entre catorce y dieciséis años presentan la solicitud por sí mismas, asistidas por sus representantes legales; si hay desacuerdo, se nombra un defensor judicial. La autorización judicial se reserva a las personas de entre doce y catorce años (art. 43.4)."
+  fuente: "Ley 4/2023, art. 43.2"
+  cita: "Las personas menores de dieciséis años y mayores de catorce podrán presentar la solicitud por sí mismas, asistidas en el procedimiento por sus representantes legales."
+  dificultad: 3

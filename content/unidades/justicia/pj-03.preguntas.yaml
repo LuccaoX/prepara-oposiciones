@@ -1,0 +1,155 @@
+- id: pj-03-q01
+  enunciado: "Según el artículo 55 de la Ley Orgánica del Poder Judicial, la Sala Tercera del Tribunal Supremo es la Sala:"
+  opciones:
+    - "De lo Penal."
+    - "De lo Social."
+    - "De lo Contencioso-Administrativo."
+    - "De lo Militar."
+  correcta: 2
+  explicacion: "Las Salas del Tribunal Supremo son: Primera, de lo Civil; Segunda, de lo Penal; Tercera, de lo Contencioso-Administrativo; Cuarta, de lo Social; y Quinta, de lo Militar."
+  fuente: "LOPJ, art. 55"
+  cita: "Tercera: De lo Contencioso-Administrativo."
+  dificultad: 1
+
+- id: pj-03-q02
+  enunciado: "Según el artículo 123.1 de la Constitución, el Tribunal Supremo es el órgano jurisdiccional superior en todos los órdenes:"
+  opciones:
+    - "Sin excepción alguna."
+    - "Salvo lo dispuesto en materia de garantías constitucionales."
+    - "Salvo lo dispuesto en materia de jurisdicción militar."
+    - "Salvo en los asuntos atribuidos a los Tribunales Superiores de Justicia."
+  correcta: 1
+  explicacion: "El art. 123.1 lo configura como órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías constitucionales, que corresponde al Tribunal Constitucional. La jurisdicción militar tiene su propia Sala en el Tribunal Supremo (la Quinta)."
+  fuente: "CE, art. 123.1"
+  cita: "es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías constitucionales."
+  dificultad: 1
+
+- id: pj-03-q03
+  enunciado: "Según el artículo 123.2 de la Constitución, el Presidente del Tribunal Supremo será nombrado por el Rey a propuesta de:"
+  opciones:
+    - "El Consejo General del Poder Judicial."
+    - "El Gobierno."
+    - "El Congreso de los Diputados."
+    - "La Sala de Gobierno del Tribunal Supremo."
+  correcta: 0
+  explicacion: "El art. 123.2 dice que el Presidente del Tribunal Supremo será nombrado por el Rey, a propuesta del Consejo General del Poder Judicial, en la forma que determine la ley."
+  fuente: "CE, art. 123.2"
+  cita: "El Presidente del Tribunal Supremo será nombrado por el Rey, a propuesta del Consejo General del Poder Judicial"
+  dificultad: 1
+
+- id: pj-03-q04
+  enunciado: "Según el artículo 55 de la Ley Orgánica del Poder Judicial, ¿cuántas Salas integran el Tribunal Supremo?"
+  opciones:
+    - "Tres."
+    - "Cuatro."
+    - "Seis."
+    - "Cinco."
+  correcta: 3
+  explicacion: "El Tribunal Supremo tiene cinco Salas: Civil, Penal, Contencioso-Administrativo, Social y Militar. No confundir con la Audiencia Nacional (cuatro Salas) ni con los Tribunales Superiores de Justicia (tres Salas)."
+  fuente: "LOPJ, art. 55"
+  cita: "El Tribunal Supremo estará integrado por las siguientes Salas: Primera: De lo Civil. Segunda: De lo Penal. Tercera: De lo Contencioso-Administrativo. Cuarta: De lo Social. Quinta: De lo Militar"
+  dificultad: 1
+
+- id: pj-03-q05
+  enunciado: "Según la Ley Orgánica del Poder Judicial, la instrucción y el enjuiciamiento de las causas contra Diputados y Senadores corresponden a:"
+  opciones:
+    - "La Sala de lo Penal del Tribunal Supremo."
+    - "La Sala de lo Penal de la Audiencia Nacional."
+    - "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de Madrid."
+    - "El Pleno del Tribunal Constitucional."
+  correcta: 0
+  explicacion: "El art. 57.1.2.º LOPJ atribuye a la Sala de lo Penal del Tribunal Supremo la instrucción y enjuiciamiento de las causas contra el Presidente del Gobierno, los miembros del Gobierno, Diputados y Senadores, entre otras autoridades."
+  fuente: "LOPJ, art. 57.1.2.º"
+  cita: "De la instrucción y enjuiciamiento de las causas contra el Presidente del Gobierno, Presidentes del Congreso y del Senado, Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, Presidente del Tribunal Constitucional, miembros del Gobierno, Diputados y Senadores"
+  dificultad: 2
+
+- id: pj-03-q06
+  enunciado: "¿Qué órgano conoce, en única instancia, de los recursos contencioso-administrativos contra actos y disposiciones del Consejo de Ministros?"
+  opciones:
+    - "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional."
+    - "La Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia."
+    - "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Madrid."
+    - "La Sala de lo Contencioso-Administrativo del Tribunal Supremo."
+  correcta: 3
+  explicacion: "El art. 58 LOPJ atribuye a la Sala Tercera del Tribunal Supremo, en única instancia, los recursos contra actos y disposiciones del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y del CGPJ. La Sala de lo Contencioso-Administrativo de la Audiencia Nacional conoce de los actos de Ministros y Secretarios de Estado no atribuidos al Tribunal Central de Instancia (art. 66)."
+  fuente: "LOPJ, art. 58"
+  cita: "En única instancia, de los recursos contencioso-administrativos contra actos y disposiciones del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y del Consejo General del Poder Judicial"
+  dificultad: 2
+
+- id: pj-03-q07
+  enunciado: "Según el artículo 343 de la Ley Orgánica del Poder Judicial, de cada cinco plazas de Magistrado en las Salas del Tribunal Supremo, ¿cuántas se proveen entre Abogados y otros juristas de reconocida competencia?"
+  opciones:
+    - "Ninguna: todas se reservan a la Carrera Judicial."
+    - "Una."
+    - "Dos."
+    - "Tres."
+  correcta: 1
+  explicacion: "De cada cinco plazas, cuatro se proveen entre miembros de la Carrera Judicial con al menos diez años en la categoría de Magistrado y veinte en la Carrera, y la quinta entre Abogados y otros juristas de reconocida competencia."
+  fuente: "LOPJ, art. 343"
+  cita: "La quinta plaza se proveerá entre Abogados y otros juristas, todos ellos de reconocida competencia."
+  dificultad: 2
+
+- id: pj-03-q08
+  enunciado: "¿Qué órgano conoce de los procesos de declaración de ilegalidad y consecuente disolución de los partidos políticos?"
+  opciones:
+    - "La Sala de lo Contencioso-Administrativo del Tribunal Supremo."
+    - "El Pleno del Tribunal Constitucional."
+    - "La Sala formada por el Presidente del Tribunal Supremo, los Presidentes de Sala y el Magistrado más antiguo y el más moderno de cada una de ellas."
+    - "La Sala de lo Penal de la Audiencia Nacional."
+  correcta: 2
+  explicacion: "El art. 61.1.6.º LOPJ atribuye estos procesos a la Sala especial del art. 61, formada por el Presidente del Tribunal Supremo, los Presidentes de Sala y el Magistrado más antiguo y el más moderno de cada una de ellas."
+  fuente: "LOPJ, art. 61.1"
+  cita: "De los procesos de declaración de ilegalidad y consecuente disolución de los partidos políticos"
+  dificultad: 3
+
+- id: pj-03-q09
+  enunciado: "Según el artículo 586.4 de la Ley Orgánica del Poder Judicial, el Real Decreto por el que el Rey nombra al Presidente del Tribunal Supremo es refrendado por:"
+  opciones:
+    - "El Ministro de Justicia."
+    - "El Presidente del Gobierno."
+    - "El Presidente del Congreso de los Diputados."
+    - "El Vicepresidente del Tribunal Supremo."
+  correcta: 1
+  explicacion: "El art. 586.4 exige el refrendo del Presidente del Gobierno. El refrendo del Ministro de Justicia corresponde a los Reales Decretos de nombramiento de los demás Presidentes y Magistrados (art. 634.1)."
+  fuente: "LOPJ, art. 586.4"
+  cita: "El Presidente del Tribunal Supremo será nombrado por el Rey mediante Real Decreto refrendado por el Presidente del Gobierno."
+  dificultad: 3
+
+- id: pj-03-q10
+  enunciado: "Según el artículo 342 de la Ley Orgánica del Poder Judicial, los Presidentes de Sala del Tribunal Supremo se nombran, a propuesta del Consejo General del Poder Judicial:"
+  opciones:
+    - "Por un período de cinco años, entre Magistrados del Tribunal que cuenten con cinco años de servicios en la categoría."
+    - "Por un período de cuatro años, entre Magistrados del Tribunal que cuenten con tres años de servicios en la categoría."
+    - "Con carácter indefinido, entre los Magistrados más antiguos de cada Sala."
+    - "Por un período de cinco años, entre Magistrados del Tribunal que cuenten con tres años de servicios en la categoría."
+  correcta: 3
+  explicacion: "El art. 342 fija un período de cinco años y exige tres años de servicios en la categoría de Magistrado del Tribunal Supremo."
+  fuente: "LOPJ, art. 342"
+  cita: "Los Presidentes de Sala del Tribunal Supremo se nombrarán, por un período de cinco años, a propuesta del Consejo General del Poder Judicial, entre Magistrados de dicho Tribunal que cuenten con tres años de servicios en la categoría."
+  dificultad: 2
+
+- id: pj-03-q11
+  enunciado: "Según el artículo 38 de la Ley Orgánica del Poder Judicial, los conflictos de jurisdicción entre los Juzgados o Tribunales y la Administración se resuelven por un órgano colegiado presidido por el Presidente del Tribunal Supremo y compuesto además por:"
+  opciones:
+    - "Dos Magistrados de la Sala de lo Contencioso-Administrativo del Tribunal Supremo y tres Consejeros Permanentes de Estado."
+    - "Dos Magistrados de la Sala de lo Contencioso-Administrativo del Tribunal Supremo y dos Magistrados de la Sala de lo Militar."
+    - "Tres Magistrados de la Sala de lo Contencioso-Administrativo del Tribunal Supremo y dos Consejeros Permanentes de Estado."
+    - "Un Magistrado por cada orden jurisdiccional en conflicto, designados anualmente por la Sala de Gobierno."
+  correcta: 0
+  explicacion: "El art. 38.1 prevé cinco vocales: dos Magistrados de la Sala Tercera, designados por el Pleno del CGPJ, y tres Consejeros Permanentes de Estado. Con Magistrados de la Sala de lo Militar se forma la Sala de Conflictos de Jurisdicción (art. 39) y con un Magistrado por cada orden, la Sala de conflictos de competencia (art. 42)."
+  fuente: "LOPJ, art. 38.1"
+  cita: "de los que dos serán Magistrados de la Sala de lo Contencioso-Administrativo del Tribunal Supremo, designados por el Pleno del Consejo General del Poder Judicial, y los otros tres serán Consejeros Permanentes de Estado"
+  dificultad: 3
+
+- id: pj-03-q12
+  enunciado: "Según el artículo 55 bis de la Ley Orgánica del Poder Judicial, el enjuiciamiento de las acciones penales dirigidas contra el Rey que hubiere abdicado corresponde a:"
+  opciones:
+    - "La Sala de lo Penal de la Audiencia Nacional."
+    - "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de Madrid."
+    - "La Sala de lo Penal del Tribunal Supremo."
+    - "La Sala formada por el Presidente del Tribunal Supremo y los Presidentes de Sala."
+  correcta: 2
+  explicacion: "El art. 55 bis atribuye a las Salas de lo Civil y de lo Penal del Tribunal Supremo, respectivamente, las acciones civiles y penales contra la Reina consorte o el consorte de la Reina, la Princesa o Príncipe de Asturias y su consorte, y el Rey o Reina que hubiere abdicado y su consorte."
+  fuente: "LOPJ, art. 55 bis"
+  cita: "dichas Salas conocerán de la tramitación y enjuiciamiento de las acciones civiles y penales, respectivamente, dirigidas contra la Reina consorte o el consorte de la Reina, la Princesa o Príncipe de Asturias y su consorte, así como contra el Rey o Reina que hubiere abdicado y su consorte."
+  dificultad: 2

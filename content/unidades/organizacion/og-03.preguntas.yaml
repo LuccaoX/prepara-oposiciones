@@ -1,0 +1,155 @@
+- id: og-03-q01
+  enunciado: "Según el artículo 20.1 de la Ley 40/2015, son órganos colegiados de la Administración General del Estado los que se creen formalmente y estén integrados por:"
+  opciones:
+    - "Dos o más personas."
+    - "Más de tres personas."
+    - "Tres o más personas."
+    - "Cinco o más personas."
+  correcta: 2
+  explicacion: "El art. 20.1 exige que el órgano se cree formalmente y esté integrado por tres o más personas, con funciones de decisión, propuesta, asesoramiento, seguimiento o control."
+  fuente: "LRJSP, art. 20.1"
+  cita: "Son órganos colegiados aquellos que se creen formalmente y estén integrados por tres o más personas"
+  dificultad: 1
+
+- id: og-03-q02
+  enunciado: "Según el artículo 107 de la Constitución, el Consejo de Estado es:"
+  opciones:
+    - "El supremo órgano consultivo del Gobierno."
+    - "El supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado."
+    - "El órgano consultivo de las Cortes Generales en materia legislativa."
+    - "El órgano de gobierno de la Administración General del Estado."
+  correcta: 0
+  explicacion: "El art. 107 CE lo define como el supremo órgano consultivo del Gobierno y remite a una ley orgánica su composición y competencia. El supremo órgano fiscalizador de las cuentas es el Tribunal de Cuentas (art. 136 CE)."
+  fuente: "CE, art. 107"
+  cita: "El Consejo de Estado es el supremo órgano consultivo del Gobierno."
+  dificultad: 1
+
+- id: og-03-q03
+  enunciado: "Según el artículo 21.1 de la Ley 40/2015, un órgano colegiado de la Administración General del Estado cuyos miembros proceden de diferentes Ministerios es un órgano colegiado:"
+  opciones:
+    - "Ministerial."
+    - "Interadministrativo."
+    - "Sectorial."
+    - "Interministerial."
+  correcta: 3
+  explicacion: "Por su composición, el art. 21.1 los clasifica en interministeriales (miembros de diferentes Ministerios) y ministeriales (componentes de un solo Ministerio)."
+  fuente: "LRJSP, art. 21.1"
+  cita: "a) Órganos colegiados interministeriales, si sus miembros proceden de diferentes Ministerios."
+  dificultad: 1
+
+- id: og-03-q04
+  enunciado: "Según el artículo 19.2 de la Ley 40/2015, en los órganos colegiados de la Administración General del Estado los empates, a efectos de adoptar acuerdos, se dirimen con carácter general:"
+  opciones:
+    - "Repitiendo la votación hasta un máximo de tres veces."
+    - "Con el voto del Presidente."
+    - "Con el voto del Secretario."
+    - "Por sorteo entre las propuestas empatadas."
+  correcta: 1
+  explicacion: "Corresponde al Presidente dirimir con su voto los empates (art. 19.2.d). La excepción son los órganos del art. 15.2, en los que el voto es dirimente solo si lo establecen sus normas. El Secretario asiste con voz pero sin voto, salvo que sea miembro."
+  fuente: "LRJSP, art. 19.2.d)"
+  cita: "d) Dirimir con su voto los empates, a efectos de adoptar acuerdos"
+  dificultad: 1
+
+- id: og-03-q05
+  enunciado: "Según el artículo 5.1 de la Ley 40/2015, tienen la consideración de órganos administrativos:"
+  opciones:
+    - "Todas las unidades administrativas que figuren en las relaciones de puestos de trabajo."
+    - "Las unidades administrativas dirigidas por un funcionario del Subgrupo A1."
+    - "Las unidades administrativas a las que se les atribuyan funciones que tengan efectos jurídicos frente a terceros, o cuya actuación tenga carácter preceptivo."
+    - "Las unidades administrativas creadas por Real Decreto del Consejo de Ministros."
+  correcta: 2
+  explicacion: "El criterio del art. 5.1 es funcional: es órgano la unidad con funciones que producen efectos jurídicos frente a terceros o cuya actuación es preceptiva. No depende de quién la dirija ni de la norma que la cree."
+  fuente: "LRJSP, art. 5.1"
+  cita: "Tendrán la consideración de órganos administrativos las unidades administrativas a las que se les atribuyan funciones que tengan efectos jurídicos frente a terceros, o cuya actuación tenga carácter preceptivo."
+  dificultad: 2
+
+- id: og-03-q06
+  enunciado: "Según el artículo 22.3 de la Ley 40/2015, los órganos colegiados de la Administración General del Estado que tienen el carácter de grupos o comisiones de trabajo:"
+  opciones:
+    - "Deben crearse por Real Decreto publicado en el «Boletín Oficial del Estado»."
+    - "Adoptan acuerdos vinculantes para los Ministerios que los integran."
+    - "Solo pueden crearse por Acuerdo del Consejo de Ministros."
+    - "No pueden adoptar acuerdos con efectos directos frente a terceros."
+  correcta: 3
+  explicacion: "Los grupos o comisiones de trabajo pueden crearse por Acuerdo del Consejo de Ministros o por los Ministerios interesados, sin norma específica publicada en el BOE, y sus acuerdos no pueden tener efectos directos frente a terceros."
+  fuente: "LRJSP, art. 22.3"
+  cita: "Sus acuerdos no podrán tener efectos directos frente a terceros."
+  dificultad: 2
+
+- id: og-03-q07
+  enunciado: "Según el artículo 19.4 de la Ley 40/2015, el Secretario de un órgano colegiado de la Administración General del Estado asiste a las reuniones:"
+  opciones:
+    - "Con voz pero sin voto, y con voz y voto si la Secretaría del órgano la ostenta un miembro del mismo."
+    - "Con voz y voto en todo caso."
+    - "Sin voz ni voto, limitándose a levantar acta."
+    - "Con voto pero sin voz, salvo que el Presidente le conceda la palabra."
+  correcta: 0
+  explicacion: "El art. 19.4.a) distingue: el Secretario tiene voz pero no voto, salvo que la Secretaría la desempeñe un miembro del órgano, en cuyo caso tiene voz y voto."
+  fuente: "LRJSP, art. 19.4.a)"
+  cita: "a) Asistir a las reuniones con voz pero sin voto, y con voz y voto si la Secretaría del órgano la ostenta un miembro del mismo."
+  dificultad: 2
+
+- id: og-03-q08
+  enunciado: "Según el artículo 19.3 de la Ley 40/2015, los miembros de un órgano colegiado de la Administración General del Estado deben recibir la convocatoria con el orden del día con una antelación mínima de:"
+  opciones:
+    - "Veinticuatro horas."
+    - "Dos días."
+    - "Tres días."
+    - "Cinco días."
+  correcta: 1
+  explicacion: "El art. 19.3.a) fija una antelación mínima de dos días para la convocatoria y para que la información sobre los temas del orden del día esté a disposición de los miembros."
+  fuente: "LRJSP, art. 19.3.a)"
+  cita: "a) Recibir, con una antelación mínima de dos días, la convocatoria conteniendo el orden del día de las reuniones."
+  dificultad: 2
+
+- id: og-03-q09
+  enunciado: "Según el artículo 68.1 de la Ley 40/2015, corresponde a los servicios comunes de los Ministerios el asesoramiento, el apoyo técnico y, en su caso, la gestión directa en relación con funciones como:"
+  opciones:
+    - "La resolución de los recursos de alzada interpuestos contra los Directores generales."
+    - "La estadística para fines estatales y las publicaciones."
+    - "La potestad reglamentaria en las materias propias del Departamento."
+    - "La jefatura de las Fuerzas y Cuerpos de Seguridad del Estado."
+  correcta: 1
+  explicacion: "El art. 68.1 enumera, entre otras, la planificación y presupuestación, la organización y recursos humanos, la producción normativa, la asistencia jurídica, la gestión financiera, la estadística para fines estatales y las publicaciones. La potestad reglamentaria es del Ministro (art. 61.a)."
+  fuente: "LRJSP, art. 68.1"
+  cita: "seguimiento, control e inspección de servicios, estadística para fines estatales y publicaciones"
+  dificultad: 2
+
+- id: og-03-q10
+  enunciado: "Según el artículo 22.2 de la Ley 40/2015, cuando sea necesaria norma específica, la creación de un órgano colegiado interministerial cuyo Presidente tenga rango superior al de Director general debe revestir la forma de:"
+  opciones:
+    - "Orden ministerial conjunta."
+    - "Orden ministerial."
+    - "Acuerdo del Consejo de Ministros."
+    - "Real Decreto."
+  correcta: 3
+  explicacion: "El art. 22.2 exige Real Decreto para los interministeriales con Presidente de rango superior a Director general; orden ministerial conjunta para los restantes interministeriales, y orden ministerial para los ministeriales."
+  fuente: "LRJSP, art. 22.2"
+  cita: "la norma de creación deberá revestir la forma de Real Decreto en el caso de los órganos colegiados interministeriales cuyo Presidente tenga rango superior al de Director general"
+  dificultad: 3
+
+- id: og-03-q11
+  enunciado: "Según el artículo 19.2 de la Ley 40/2015, con carácter general, en casos de vacante, ausencia o enfermedad, el Presidente de un órgano colegiado de la Administración General del Estado será sustituido:"
+  opciones:
+    - "Por el Secretario del órgano."
+    - "Por el miembro de mayor edad y, en su defecto, por el de mayor antigüedad."
+    - "Por el Vicepresidente que corresponda y, en su defecto, por el miembro de mayor jerarquía, antigüedad y edad, por este orden."
+    - "Por el miembro que designe el propio órgano por mayoría absoluta."
+  correcta: 2
+  explicacion: "El art. 19.2 establece la sustitución por el Vicepresidente que corresponda y, en su defecto, por el miembro de mayor jerarquía, antigüedad y edad, en ese orden. Esta regla no se aplica a los órganos del art. 15.2, que deben regular su propio régimen de sustitución."
+  fuente: "LRJSP, art. 19.2"
+  cita: "el Presidente será sustituido por el Vicepresidente que corresponda, y en su defecto, por el miembro del órgano colegiado de mayor jerarquía, antigüedad y edad, por este orden."
+  dificultad: 3
+
+- id: og-03-q12
+  enunciado: "Según el artículo 7 de la Ley 40/2015, cuando la Administración consultiva se articula a través de los servicios de asistencia jurídica de la Administración activa, dichos servicios:"
+  opciones:
+    - "No podrán estar sujetos a dependencia jerárquica, orgánica o funcional, ni recibir instrucciones de los órganos que hayan elaborado las disposiciones o producido los actos objeto de consulta."
+    - "Actuarán bajo la dependencia funcional del órgano que formula la consulta."
+    - "Dependerán orgánicamente del Consejo de Estado."
+    - "Actuarán de forma unipersonal, a través del Abogado del Estado jefe."
+  correcta: 0
+  explicacion: "El art. 7 exige que esos servicios carezcan de dependencia jerárquica, orgánica o funcional, que no reciban instrucciones de los órganos autores de lo consultado y que actúen de forma colegiada para garantizar su independencia."
+  fuente: "LRJSP, art. 7"
+  cita: "dichos servicios no podrán estar sujetos a dependencia jerárquica, ya sea orgánica o funcional, ni recibir instrucciones, directrices o cualquier clase de indicación de los órganos que hayan elaborado las disposiciones o producido los actos objeto de consulta"
+  dificultad: 3

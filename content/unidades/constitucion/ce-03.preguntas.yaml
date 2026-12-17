@@ -1,0 +1,155 @@
+- id: ce-03-q01
+  enunciado: "Según el artículo 12, los españoles son mayores de edad a los:"
+  opciones:
+    - "Dieciséis años."
+    - "Veintiún años."
+    - "Dieciocho años."
+    - "Catorce años."
+  correcta: 2
+  explicacion: "El art. 12 fija la mayoría de edad de los españoles a los dieciocho años."
+  fuente: "CE, art. 12"
+  cita: "Los españoles son mayores de edad a los dieciocho años."
+  dificultad: 1
+
+- id: ce-03-q02
+  enunciado: "Según el artículo 17.2, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial, en todo caso, en el plazo máximo de:"
+  opciones:
+    - "Setenta y dos horas."
+    - "Cuarenta y ocho horas."
+    - "Veinticuatro horas."
+    - "Noventa y seis horas."
+  correcta: 0
+  explicacion: "La detención preventiva no puede durar más del tiempo estrictamente necesario y, en todo caso, el plazo máximo es de setenta y dos horas."
+  fuente: "CE, art. 17.2"
+  cita: "en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial."
+  dificultad: 1
+
+- id: ce-03-q03
+  enunciado: "Según el artículo 15, la pena de muerte:"
+  opciones:
+    - "Queda abolida en todo caso, sin excepción alguna."
+    - "Queda abolida, salvo durante la vigencia del estado de sitio."
+    - "Queda abolida, salvo para los delitos de terrorismo."
+    - "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra."
+  correcta: 3
+  explicacion: "El texto del art. 15 declara abolida la pena de muerte con una única salvedad: lo que puedan disponer las leyes penales militares para tiempos de guerra."
+  fuente: "CE, art. 15"
+  cita: "Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra."
+  dificultad: 1
+
+- id: ce-03-q04
+  enunciado: "Según el artículo 21.1, el ejercicio del derecho de reunión pacífica y sin armas:"
+  opciones:
+    - "Necesitará autorización previa de la autoridad gubernativa."
+    - "No necesitará autorización previa."
+    - "Necesitará autorización judicial previa cuando se celebre en lugares públicos."
+    - "Requerirá en todo caso comunicación previa a la autoridad."
+  correcta: 1
+  explicacion: "El art. 21.1 dice que el derecho de reunión no necesitará autorización previa. La comunicación previa a la autoridad (art. 21.2) solo se exige para reuniones en lugares de tránsito público y manifestaciones, no en todo caso."
+  fuente: "CE, art. 21.1"
+  cita: "Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de este derecho no necesitará autorización previa."
+  dificultad: 1
+
+- id: ce-03-q05
+  enunciado: "Según el artículo 11.2, no podrá ser privado de su nacionalidad:"
+  opciones:
+    - "Ningún español, cualquiera que sea el modo en que adquirió la nacionalidad."
+    - "Ningún español de origen."
+    - "Ningún español mayor de edad."
+    - "Ningún español con residencia en España."
+  correcta: 1
+  explicacion: "La garantía del art. 11.2 se refiere solo a los españoles de origen. Por lo demás, la nacionalidad se adquiere, se conserva y se pierde de acuerdo con la ley (art. 11.1)."
+  fuente: "CE, art. 11.2"
+  cita: "Ningún español de origen podrá ser privado de su nacionalidad."
+  dificultad: 2
+
+- id: ce-03-q06
+  enunciado: "Según el artículo 13.2, por tratado o ley y atendiendo a criterios de reciprocidad, podrá reconocerse a los extranjeros el derecho de sufragio activo y pasivo en:"
+  opciones:
+    - "Las elecciones municipales y autonómicas."
+    - "Las elecciones generales."
+    - "Las elecciones autonómicas."
+    - "Las elecciones municipales."
+  correcta: 3
+  explicacion: "Los derechos del art. 23 son solo de los españoles, con una única salvedad: el sufragio activo y pasivo en las elecciones municipales, por tratado o ley y con reciprocidad (redacción dada por la reforma de 27 de agosto de 1992)."
+  fuente: "CE, art. 13.2"
+  cita: "pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales."
+  dificultad: 2
+
+- id: ce-03-q07
+  enunciado: "Según el artículo 18.2, sin consentimiento del titular ni resolución judicial, solo puede entrarse o registrarse un domicilio:"
+  opciones:
+    - "En caso de flagrante delito."
+    - "Durante la vigencia del estado de alarma."
+    - "Por orden motivada de la autoridad gubernativa."
+    - "Cuando exista peligro para personas o bienes."
+  correcta: 0
+  explicacion: "El domicilio es inviolable. Ninguna entrada o registro puede hacerse sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito. El «peligro para personas o bienes» aparece en el art. 21.2, a propósito de las manifestaciones."
+  fuente: "CE, art. 18.2"
+  cita: "Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito."
+  dificultad: 2
+
+- id: ce-03-q08
+  enunciado: "¿Cuál de las siguientes causas de discriminación menciona expresamente el artículo 14?"
+  opciones:
+    - "La edad."
+    - "La lengua."
+    - "El nacimiento."
+    - "La discapacidad."
+  correcta: 2
+  explicacion: "El art. 14 enumera nacimiento, raza, sexo, religión y opinión, y cierra con «cualquier otra condición o circunstancia personal o social». La edad, la lengua o la discapacidad no se mencionan expresamente."
+  fuente: "CE, art. 14"
+  cita: "sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social."
+  dificultad: 2
+
+- id: ce-03-q09
+  enunciado: "Según el artículo 10.2, las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con:"
+  opciones:
+    - "La Declaración Universal de Derechos Humanos y la jurisprudencia del Tribunal Supremo."
+    - "La Carta de las Naciones Unidas y las leyes orgánicas que los desarrollen."
+    - "Los tratados internacionales firmados por España, aunque no hayan sido ratificados."
+    - "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España."
+  correcta: 3
+  explicacion: "El art. 10.2 remite a la Declaración Universal de Derechos Humanos y a los tratados y acuerdos internacionales sobre las mismas materias ratificados por España: no basta con que estén firmados."
+  fuente: "CE, art. 10.2"
+  cita: "se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España."
+  dificultad: 2
+
+- id: ce-03-q10
+  enunciado: "Según el artículo 25.3, la Administración civil:"
+  opciones:
+    - "Podrá imponer sanciones que impliquen privación de libertad solo con carácter subsidiario."
+    - "No podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad."
+    - "No podrá imponer sanciones económicas sin resolución judicial previa."
+    - "Podrá imponer sanciones privativas de libertad a su personal en el ámbito disciplinario."
+  correcta: 1
+  explicacion: "El art. 25.3 prohíbe a la Administración civil imponer sanciones que impliquen privación de libertad, tanto directa como subsidiariamente."
+  fuente: "CE, art. 25.3"
+  cita: "La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad."
+  dificultad: 3
+
+- id: ce-03-q11
+  enunciado: "Según el artículo 26, se prohíben los Tribunales de Honor:"
+  opciones:
+    - "En el ámbito de la Administración civil y de la Administración militar."
+    - "En el ámbito de cualquier Administración pública y de las Fuerzas Armadas."
+    - "En el ámbito de la Administración civil y de las organizaciones profesionales."
+    - "En el ámbito de las organizaciones profesionales, salvo en los Colegios Profesionales."
+  correcta: 2
+  explicacion: "El art. 26 limita la prohibición a dos ámbitos: la Administración civil y las organizaciones profesionales. No menciona la Administración militar."
+  fuente: "CE, art. 26"
+  cita: "Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales."
+  dificultad: 3
+
+- id: ce-03-q12
+  enunciado: "Según el artículo 28.1, respecto del derecho a sindicarse libremente de los funcionarios públicos, la ley:"
+  opciones:
+    - "Regulará las peculiaridades de su ejercicio."
+    - "Podrá limitar o exceptuar su ejercicio."
+    - "Lo excluirá en todo caso."
+    - "Exigirá la afiliación a un sindicato de funcionarios."
+  correcta: 0
+  explicacion: "Para los funcionarios públicos la ley solo regula las peculiaridades del ejercicio del derecho. La posibilidad de «limitar o exceptuar» se refiere a las Fuerzas o Institutos armados y a los demás Cuerpos sometidos a disciplina militar. Además, nadie puede ser obligado a afiliarse a un sindicato."
+  fuente: "CE, art. 28.1"
+  cita: "regulará las peculiaridades de su ejercicio para los funcionarios públicos."
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: og-01-q01
+  enunciado: "Según el artículo 55.3 de la Ley 40/2015, en la organización central de la Administración General del Estado son órganos superiores:"
+  opciones:
+    - "Los Ministros y los Secretarios de Estado."
+    - "Los Ministros y los Subsecretarios."
+    - "Los Ministros, los Secretarios de Estado y los Subsecretarios."
+    - "El Presidente del Gobierno y los Ministros."
+  correcta: 0
+  explicacion: "El art. 55.3.a) enumera como órganos superiores solo a los Ministros y a los Secretarios de Estado. Los Subsecretarios son órganos directivos (art. 55.3.b)."
+  fuente: "LRJSP, art. 55.3"
+  cita: "a) Órganos superiores: 1.º Los Ministros. 2.º Los Secretarios de Estado."
+  dificultad: 1
+
+- id: og-01-q02
+  enunciado: "Según el artículo 55.2 de la Ley 40/2015, la Administración General del Estado comprende:"
+  opciones:
+    - "La Organización Central, la Organización Periférica y el sector público institucional."
+    - "La Organización Central, la Organización Territorial y la Administración General del Estado en el exterior."
+    - "Los Ministerios, las Delegaciones del Gobierno y los organismos públicos."
+    - "La Organización Central, la Organización Autonómica y la Organización Local."
+  correcta: 1
+  explicacion: "El art. 55.2 distingue tres partes: la Organización Central (Ministerios y servicios comunes), la Organización Territorial y la AGE en el exterior. Las Comunidades Autónomas y las entidades locales no forman parte de la AGE."
+  fuente: "LRJSP, art. 55.2"
+  cita: "a) La Organización Central, que integra los Ministerios y los servicios comunes. b) La Organización Territorial. c) La Administración General del Estado en el exterior."
+  dificultad: 1
+
+- id: og-01-q03
+  enunciado: "¿Cuál de los siguientes es un órgano directivo de la organización central de la Administración General del Estado?"
+  opciones:
+    - "El Secretario de Estado."
+    - "El Ministro."
+    - "El Director general."
+    - "El Delegado del Gobierno en la Comunidad Autónoma."
+  correcta: 2
+  explicacion: "Los Directores generales son órganos directivos de la organización central (art. 55.3.b). Ministros y Secretarios de Estado son órganos superiores. El Delegado del Gobierno es órgano directivo, pero de la organización territorial (art. 55.4)."
+  fuente: "LRJSP, art. 55.3"
+  cita: "2.º Los Secretarios generales técnicos y Directores generales."
+  dificultad: 1
+
+- id: og-01-q04
+  enunciado: "Según el artículo 55.9 de la Ley 40/2015, corresponde a los órganos superiores:"
+  opciones:
+    - "Desarrollar y ejecutar los planes de actuación aprobados por el Consejo de Ministros."
+    - "Ejecutar los planes de actuación que les fijen los órganos directivos."
+    - "Gestionar los servicios comunes del Ministerio."
+    - "Establecer los planes de actuación de la organización situada bajo su responsabilidad."
+  correcta: 3
+  explicacion: "El art. 55.9 reparte las funciones: los órganos superiores establecen los planes de actuación y los órganos directivos se encargan de su desarrollo y ejecución."
+  fuente: "LRJSP, art. 55.9"
+  cita: "Corresponde a los órganos superiores establecer los planes de actuación de la organización situada bajo su responsabilidad y a los órganos directivos su desarrollo y ejecución."
+  dificultad: 1
+
+- id: og-01-q05
+  enunciado: "Según el artículo 55.6 de la Ley 40/2015, los órganos superiores y directivos tienen además la condición de alto cargo, excepto:"
+  opciones:
+    - "Los Secretarios generales técnicos."
+    - "Los Subdirectores generales y asimilados."
+    - "Los Secretarios generales."
+    - "Los Directores generales."
+  correcta: 1
+  explicacion: "El art. 55.6 excluye de la condición de alto cargo únicamente a los Subdirectores generales y asimilados. Secretarios generales, Secretarios generales técnicos y Directores generales sí son altos cargos."
+  fuente: "LRJSP, art. 55.6"
+  cita: "tienen además la condición de alto cargo, excepto los Subdirectores generales y asimilados"
+  dificultad: 2
+
+- id: og-01-q06
+  enunciado: "Según el artículo 55.4 de la Ley 40/2015, los Delegados del Gobierno en las Comunidades Autónomas tienen rango de:"
+  opciones:
+    - "Secretario de Estado."
+    - "Director general."
+    - "Subdirector general."
+    - "Subsecretario."
+  correcta: 3
+  explicacion: "Los Delegados del Gobierno son órganos directivos con rango de Subsecretario. El nivel de Subdirector general corresponde a los Subdelegados del Gobierno en las provincias."
+  fuente: "LRJSP, art. 55.4"
+  cita: "los Delegados del Gobierno en las Comunidades Autónomas, que tendrán rango de Subsecretario"
+  dificultad: 2
+
+- id: og-01-q07
+  enunciado: "Según el artículo 60.2 de la Ley 40/2015, los Secretarios Generales Técnicos tienen categoría de:"
+  opciones:
+    - "Subsecretario."
+    - "Director general."
+    - "Subdirector general."
+    - "Secretario general."
+  correcta: 1
+  explicacion: "El art. 60.2 equipara a los Secretarios generales con los Subsecretarios y a los Secretarios Generales Técnicos con los Directores generales. Es fácil confundir ambas figuras."
+  fuente: "LRJSP, art. 60.2"
+  cita: "los Secretarios Generales Técnicos tienen categoría de Director general"
+  dificultad: 2
+
+- id: og-01-q08
+  enunciado: "Según el artículo 55 bis de la Ley 40/2015, las personas titulares de las Secretarías de Estado y de los órganos directivos de la Administración General del Estado se nombrarán de tal manera que las personas de cada sexo:"
+  opciones:
+    - "No superen el sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial."
+    - "No superen el sesenta por ciento ni sean menos del cuarenta por ciento en el conjunto de la Administración General del Estado."
+    - "No superen el cincuenta y cinco por ciento ni sean menos del cuarenta y cinco por ciento en cada departamento ministerial."
+    - "No superen el setenta por ciento ni sean menos del treinta por ciento en el ámbito de cada departamento ministerial."
+  correcta: 0
+  explicacion: "El art. 55 bis, añadido por la Ley Orgánica 2/2024, fija la horquilla del 40-60 % y la aplica en el ámbito de cada departamento ministerial, no en el conjunto de la AGE."
+  fuente: "LRJSP, art. 55 bis"
+  cita: "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial"
+  dificultad: 2
+
+- id: og-01-q09
+  enunciado: "Según el artículo 57.3 de la Ley 40/2015, la determinación del número, la denominación y el ámbito de competencia respectivo de los Ministerios y las Secretarías de Estado se establece mediante:"
+  opciones:
+    - "Ley de las Cortes Generales."
+    - "Real Decreto del Consejo de Ministros, a propuesta del Ministro de la Presidencia."
+    - "Real Decreto del Presidente del Gobierno."
+    - "Orden del Ministro competente en materia de Administraciones Públicas."
+  correcta: 2
+  explicacion: "El art. 57.3 atribuye esta decisión al Presidente del Gobierno mediante Real Decreto. No interviene el Consejo de Ministros, que sí aprueba por Real Decreto la creación de Subsecretarías, Direcciones Generales y Subdirecciones Generales (art. 59.1)."
+  fuente: "LRJSP, art. 57.3"
+  cita: "se establecen mediante Real Decreto del Presidente del Gobierno"
+  dificultad: 2
+
+- id: og-01-q10
+  enunciado: "Según el artículo 54.1 de la Ley 40/2015, la Administración General del Estado actúa y se organiza de acuerdo con los principios del artículo 3, así como los de:"
+  opciones:
+    - "Descentralización territorial y desconcentración funcional."
+    - "Centralización funcional y desconcentración territorial."
+    - "Autonomía funcional y coordinación territorial."
+    - "Descentralización funcional y desconcentración funcional y territorial."
+  correcta: 3
+  explicacion: "El art. 54.1 añade, para la AGE, la descentralización funcional y la desconcentración funcional y territorial. La descentralización territorial no figura en ese precepto."
+  fuente: "LRJSP, art. 54.1"
+  cita: "así como los de descentralización funcional y desconcentración funcional y territorial"
+  dificultad: 3
+
+- id: og-01-q11
+  enunciado: "Según el artículo 55.1 de la Ley 40/2015, la organización de la Administración General del Estado responde a los principios de:"
+  opciones:
+    - "División funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas."
+    - "División territorial en Delegaciones del Gobierno y de gestión funcional integrada en Departamentos ministeriales."
+    - "Jerarquía en Departamentos ministeriales y de coordinación territorial a través de las Subdelegaciones del Gobierno."
+    - "División funcional en Secretarías de Estado y de gestión territorial integrada en las Comunidades Autónomas."
+  correcta: 0
+  explicacion: "El art. 55.1 combina la división funcional (Departamentos ministeriales) con la gestión territorial integrada en las Delegaciones del Gobierno en las Comunidades Autónomas, salvo las excepciones previstas por la ley."
+  fuente: "LRJSP, art. 55.1"
+  cita: "responde a los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas"
+  dificultad: 3
+
+- id: og-01-q12
+  enunciado: "Según el artículo 60.1 de la Ley 40/2015, los Ministros son superiores jerárquicos directos de:"
+  opciones:
+    - "Los Secretarios de Estado, exclusivamente."
+    - "Los Secretarios de Estado y los Directores generales."
+    - "Los Secretarios de Estado y los Subsecretarios."
+    - "Los Subsecretarios y los Secretarios generales técnicos."
+  correcta: 2
+  explicacion: "El art. 60.1 dice que los Ministros son los jefes superiores del Departamento y superiores jerárquicos directos de los Secretarios de Estado y Subsecretarios. Los demás órganos directivos dependen de alguno de ellos (art. 60.2)."
+  fuente: "LRJSP, art. 60.1"
+  cita: "Los Ministros son los jefes superiores del Departamento y superiores jerárquicos directos de los Secretarios de Estado y Subsecretarios."
+  dificultad: 3

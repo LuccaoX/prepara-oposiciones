@@ -1,0 +1,155 @@
+- id: in-01-q01
+  enunciado: "Según el artículo 159.1 de la Constitución, el Tribunal Constitucional se compone de:"
+  opciones:
+    - "12 miembros nombrados por las Cortes Generales."
+    - "15 miembros nombrados por el Rey."
+    - "12 miembros nombrados por el Rey."
+    - "10 miembros nombrados por el Rey."
+  correcta: 2
+  explicacion: "El art. 159.1 CE fija doce miembros, todos nombrados por el Rey. Las Cámaras, el Gobierno y el CGPJ solo los proponen."
+  fuente: "CE, art. 159.1"
+  cita: "El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey"
+  dificultad: 1
+
+- id: in-01-q02
+  enunciado: "¿Cuántos magistrados del Tribunal Constitucional se nombran a propuesta del Gobierno?"
+  opciones:
+    - "Dos."
+    - "Cuatro."
+    - "Tres."
+    - "Uno."
+  correcta: 0
+  explicacion: "El Gobierno propone dos magistrados, igual que el Consejo General del Poder Judicial. Congreso y Senado proponen cuatro cada uno."
+  fuente: "CE, art. 159.1"
+  cita: "dos a propuesta del Gobierno, y dos a propuesta del Consejo General del Poder Judicial"
+  dificultad: 1
+
+- id: in-01-q03
+  enunciado: "Los miembros del Tribunal Constitucional son designados por un período de:"
+  opciones:
+    - "Doce años, y se renuevan por mitades cada seis."
+    - "Nueve años, y se renuevan por terceras partes cada tres."
+    - "Nueve años, y se renuevan íntegramente al final del mandato."
+    - "Seis años, y se renuevan por terceras partes cada dos."
+  correcta: 1
+  explicacion: "El art. 159.3 CE establece un mandato de nueve años con renovación por terceras partes cada tres años."
+  fuente: "CE, art. 159.3"
+  cita: "serán designados por un período de nueve años y se renovarán por terceras partes cada tres."
+  dificultad: 1
+
+- id: in-01-q04
+  enunciado: "Según el artículo 160 de la Constitución, el Presidente del Tribunal Constitucional es nombrado:"
+  opciones:
+    - "Por el Rey, a propuesta del Gobierno, por un período de tres años."
+    - "Por el Congreso de los Diputados, entre los magistrados, por un período de nueve años."
+    - "Por el Rey, a propuesta del Consejo General del Poder Judicial, por un período de cuatro años."
+    - "Por el Rey, entre sus miembros, a propuesta del mismo Tribunal en pleno, por un período de tres años."
+  correcta: 3
+  explicacion: "El Presidente lo propone el propio Tribunal en pleno, entre sus miembros, y lo nombra el Rey por tres años."
+  fuente: "CE, art. 160"
+  cita: "El Presidente del Tribunal Constitucional será nombrado entre sus miembros por el Rey, a propuesta del mismo Tribunal en pleno y por un período de tres años."
+  dificultad: 1
+
+- id: in-01-q05
+  enunciado: "Para proponer a los cuatro magistrados que le corresponden, el Congreso de los Diputados necesita:"
+  opciones:
+    - "La mayoría absoluta de sus miembros."
+    - "La mayoría de tres quintos de sus miembros."
+    - "La mayoría de dos tercios de sus miembros."
+    - "La mayoría de tres quintos de los Diputados presentes."
+  correcta: 1
+  explicacion: "El art. 159.1 CE exige tres quintos de los miembros del Congreso, y la misma mayoría al Senado. Se cuenta sobre los miembros de la Cámara, no sobre los presentes."
+  fuente: "CE, art. 159.1"
+  cita: "cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros"
+  dificultad: 2
+
+- id: in-01-q06
+  enunciado: "Según el artículo 159.2 de la Constitución, los miembros del Tribunal Constitucional deben ser juristas de reconocida competencia con:"
+  opciones:
+    - "Más de diez años de ejercicio profesional."
+    - "Más de veinte años de ejercicio profesional."
+    - "Más de veinticinco años de ejercicio profesional."
+    - "Más de quince años de ejercicio profesional."
+  correcta: 3
+  explicacion: "Se nombran entre Magistrados y Fiscales, Profesores de Universidad, funcionarios públicos y Abogados, todos ellos juristas de reconocida competencia con más de quince años de ejercicio profesional."
+  fuente: "CE, art. 159.2"
+  cita: "todos ellos juristas de reconocida competencia con más de quince años de ejercicio profesional."
+  dificultad: 2
+
+- id: in-01-q07
+  enunciado: "Según la Ley Orgánica del Tribunal Constitucional, los magistrados propuestos por el Senado son elegidos entre las candidaturas presentadas por:"
+  opciones:
+    - "Las Asambleas Legislativas de las Comunidades Autónomas."
+    - "Los Consejos de Gobierno de las Comunidades Autónomas."
+    - "Los grupos parlamentarios del Congreso de los Diputados."
+    - "El Consejo General del Poder Judicial."
+  correcta: 0
+  explicacion: "El art. 16.1 LOTC dispone que el Senado elige a sus magistrados entre las candidaturas presentadas por las Asambleas Legislativas de las Comunidades Autónomas, en los términos del Reglamento del Senado."
+  fuente: "LOTC, art. 16.1"
+  cita: "Los Magistrados y Magistradas propuestos por el Senado serán elegidos entre las candidaturas presentadas por las Asambleas Legislativas de las comunidades autónomas"
+  dificultad: 2
+
+- id: in-01-q08
+  enunciado: "Según el artículo 7 de la LOTC, el Tribunal Constitucional consta de:"
+  opciones:
+    - "Tres Salas, compuestas cada una por cuatro magistrados."
+    - "Dos Salas, compuestas por seis magistrados nombrados por el Rey."
+    - "Dos Salas, compuestas cada una por seis magistrados nombrados por el Tribunal en Pleno."
+    - "Dos Salas, compuestas cada una por seis magistrados elegidos por sorteo."
+  correcta: 2
+  explicacion: "El Tribunal tiene dos Salas de seis magistrados, que nombra el propio Tribunal en Pleno. El Presidente preside la Sala Primera y el Vicepresidente, la Segunda."
+  fuente: "LOTC, art. 7"
+  cita: "El Tribunal Constitucional consta de dos Salas. Cada Sala está compuesta por seis Magistrados nombrados por el Tribunal en Pleno."
+  dificultad: 2
+
+- id: in-01-q09
+  enunciado: "Expirado su mandato de tres años, el Presidente del Tribunal Constitucional:"
+  opciones:
+    - "Podrá ser reelegido por una sola vez."
+    - "No podrá ser reelegido."
+    - "Podrá ser reelegido indefinidamente mientras sea magistrado."
+    - "Podrá ser reelegido por dos veces."
+  correcta: 0
+  explicacion: "El art. 9.3 LOTC dispone que, expirado el período de tres años, el Presidente podrá ser reelegido por una sola vez."
+  fuente: "LOTC, art. 9.3"
+  cita: "El nombre del elegido se elevará al Rey para su nombramiento por un período de tres años, expirado el cual podrá ser reelegido por una sola vez."
+  dificultad: 2
+
+- id: in-01-q10
+  enunciado: "Según el artículo 16.4 de la LOTC, un magistrado del Tribunal Constitucional puede ser propuesto al Rey para otro período inmediato:"
+  opciones:
+    - "En ningún caso."
+    - "Una sola vez, si lo propone el mismo órgano."
+    - "Si ha ocupado el cargo por un plazo no superior a seis años."
+    - "Si ha ocupado el cargo por un plazo no superior a tres años."
+  correcta: 3
+  explicacion: "La regla general prohíbe la propuesta para un período inmediato, salvo que el magistrado hubiera ocupado el cargo por un plazo no superior a tres años (por ejemplo, quien cubrió una vacante por el tiempo que restaba)."
+  fuente: "LOTC, art. 16.4"
+  cita: "Ningún Magistrado podrá ser propuesto al Rey para otro período inmediato, salvo que hubiera ocupado el cargo por un plazo no superior a tres años."
+  dificultad: 3
+
+- id: in-01-q11
+  enunciado: "El cese de un magistrado del Tribunal Constitucional por dejar de atender con diligencia los deberes de su cargo lo decide:"
+  opciones:
+    - "El Presidente del Tribunal."
+    - "El Pleno, por mayoría simple."
+    - "El Pleno, por mayoría de las tres cuartas partes de sus miembros."
+    - "La Sala de lo Penal del Tribunal Supremo."
+  correcta: 2
+  explicacion: "El art. 23 LOTC reserva al Presidente la renuncia, la expiración del plazo y el fallecimiento; el Pleno decide por mayoría simple la incapacidad y la incompatibilidad sobrevenida (causas tercera y cuarta), y por tres cuartas partes los demás casos, entre ellos la falta de diligencia (causa quinta)."
+  fuente: "LOTC, art. 23.2"
+  cita: "por mayoría simple en los casos tercero y cuarto y por mayoría de las tres cuartas partes de sus miembros en los demás casos."
+  dificultad: 3
+
+- id: in-01-q12
+  enunciado: "Según el artículo 14 de la LOTC, el Tribunal en Pleno puede adoptar acuerdos cuando estén presentes, al menos:"
+  opciones:
+    - "La mayoría absoluta de sus miembros."
+    - "Dos tercios de los miembros que en cada momento lo compongan."
+    - "Tres cuartas partes de sus miembros."
+    - "Nueve magistrados, incluido el Presidente."
+  correcta: 1
+  explicacion: "El Pleno, y también las Salas, necesitan la presencia de dos tercios de los miembros que en cada momento los compongan. En las Secciones basta la de dos miembros, salvo discrepancia."
+  fuente: "LOTC, art. 14"
+  cita: "El Tribunal en Pleno puede adoptar acuerdos cuando estén presentes, al menos, dos tercios de los miembros que en cada momento lo compongan."
+  dificultad: 3

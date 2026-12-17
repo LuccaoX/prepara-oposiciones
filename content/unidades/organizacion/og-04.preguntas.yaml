@@ -1,0 +1,155 @@
+- id: og-04-q01
+  enunciado: "Según el artículo 69.1 de la Ley 40/2015, existirá una Delegación del Gobierno:"
+  opciones:
+    - "En cada una de las provincias."
+    - "En cada una de las Comunidades Autónomas pluriprovinciales."
+    - "En cada capital de provincia y en cada isla."
+    - "En cada una de las Comunidades Autónomas."
+  correcta: 3
+  explicacion: "El art. 69.1 prevé una Delegación del Gobierno en cada Comunidad Autónoma. En las provincias de las Comunidades pluriprovinciales hay Subdelegados (art. 69.4)."
+  fuente: "LRJSP, art. 69.1"
+  cita: "Existirá una Delegación del Gobierno en cada una de las Comunidades Autónomas."
+  dificultad: 1
+
+- id: og-04-q02
+  enunciado: "Según el artículo 74 de la Ley 40/2015, el Subdelegado del Gobierno en la provincia es nombrado por:"
+  opciones:
+    - "El Delegado del Gobierno, mediante el procedimiento de libre designación."
+    - "El Consejo de Ministros, mediante Real Decreto."
+    - "El Presidente del Gobierno, a propuesta del Delegado."
+    - "El Ministro del Interior, por concurso de méritos."
+  correcta: 0
+  explicacion: "El Subdelegado lo nombra el Delegado del Gobierno por libre designación entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades Locales del Subgrupo A1."
+  fuente: "LRJSP, art. 74"
+  cita: "que será nombrado por aquél mediante el procedimiento de libre designación entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades Locales"
+  dificultad: 1
+
+- id: og-04-q03
+  enunciado: "Según el artículo 74 de la Ley 40/2015, el Subdelegado del Gobierno en cada provincia tiene nivel de:"
+  opciones:
+    - "Subsecretario."
+    - "Director General."
+    - "Subdirector General."
+    - "Secretario General."
+  correcta: 2
+  explicacion: "El Subdelegado tiene nivel de Subdirector General (arts. 55.4 y 74). El rango de Subsecretario corresponde al Delegado del Gobierno."
+  fuente: "LRJSP, art. 74"
+  cita: "existirá un Subdelegado del Gobierno, con nivel de Subdirector General"
+  dificultad: 1
+
+- id: og-04-q04
+  enunciado: "Según el artículo 75 de la Ley 40/2015, dirigir y coordinar la protección civil en el ámbito de la provincia corresponde:"
+  opciones:
+    - "Al Delegado del Gobierno en la Comunidad Autónoma."
+    - "Al Subdelegado del Gobierno en la provincia."
+    - "Al Secretario General de la Subdelegación."
+    - "A la Comisión de asistencia al Subdelegado del Gobierno."
+  correcta: 1
+  explicacion: "El art. 75.c) atribuye a los Subdelegados del Gobierno dirigir y coordinar la protección civil en el ámbito de la provincia."
+  fuente: "LRJSP, art. 75.c)"
+  cita: "c) Dirigir y coordinar la protección civil en el ámbito de la provincia."
+  dificultad: 1
+
+- id: og-04-q05
+  enunciado: "Según el artículo 72.1 de la Ley 40/2015, los Delegados del Gobierno:"
+  opciones:
+    - "Ostentan la representación ordinaria del Estado en la Comunidad Autónoma."
+    - "Representan a la Comunidad Autónoma ante el Gobierno de la Nación."
+    - "Representan al Gobierno de la Nación en el territorio de la respectiva Comunidad Autónoma."
+    - "Representan al Rey en el territorio de la Comunidad Autónoma."
+  correcta: 2
+  explicacion: "El Delegado representa al Gobierno de la Nación en la Comunidad, sin perjuicio de la representación ordinaria del Estado, que corresponde a los Presidentes de las Comunidades Autónomas."
+  fuente: "LRJSP, art. 72.1"
+  cita: "Los Delegados del Gobierno representan al Gobierno de la Nación en el territorio de la respectiva Comunidad Autónoma, sin perjuicio de la representación ordinaria del Estado en las mismas a través de sus respectivos Presidentes."
+  dificultad: 2
+
+- id: og-04-q06
+  enunciado: "Según el artículo 72.4 de la Ley 40/2015, los Delegados del Gobierno son nombrados y separados:"
+  opciones:
+    - "Por Real Decreto del Presidente del Gobierno."
+    - "Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno."
+    - "Por Real Decreto del Consejo de Ministros, a propuesta del Ministro del Interior."
+    - "Por el Presidente de la Comunidad Autónoma, a propuesta del Gobierno de la Nación."
+  correcta: 1
+  explicacion: "El art. 72.4 exige Real Decreto del Consejo de Ministros a propuesta del Presidente del Gobierno, atendiendo a criterios de competencia profesional y experiencia."
+  fuente: "LRJSP, art. 72.4"
+  cita: "Los Delegados del Gobierno serán nombrados y separados por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno."
+  dificultad: 2
+
+- id: og-04-q07
+  enunciado: "Según el artículo 69.2 de la Ley 40/2015, las Delegaciones del Gobierno tendrán su sede:"
+  opciones:
+    - "En la localidad donde radique el Consejo de Gobierno de la Comunidad Autónoma, salvo que el Consejo de Ministros acuerde ubicarla en otra distinta."
+    - "En la capital de la provincia más poblada de la Comunidad Autónoma."
+    - "En la localidad donde tenga su sede el Tribunal Superior de Justicia de la Comunidad Autónoma."
+    - "En la localidad que determine el Parlamento autonómico mediante ley."
+  correcta: 0
+  explicacion: "La regla es la localidad donde radique el Consejo de Gobierno autonómico, salvo acuerdo del Consejo de Ministros para otra y sin perjuicio de lo que disponga expresamente el Estatuto de Autonomía."
+  fuente: "LRJSP, art. 69.2"
+  cita: "Las Delegaciones del Gobierno tendrán su sede en la localidad donde radique el Consejo de Gobierno de la Comunidad Autónoma, salvo que el Consejo de Ministros acuerde ubicarla en otra distinta"
+  dificultad: 2
+
+- id: og-04-q08
+  enunciado: "Según el artículo 72.5 de la Ley 40/2015, en caso de ausencia, vacante o enfermedad del Delegado del Gobierno en una Comunidad Autónoma pluriprovincial, será suplido por:"
+  opciones:
+    - "El Secretario General de la Delegación del Gobierno."
+    - "El Subdelegado del Gobierno de mayor antigüedad en el cargo."
+    - "El Subdirector General que designe el Ministerio competente."
+    - "El Subdelegado del Gobierno que el Delegado designe y, en su defecto, el de la provincia en que tenga su sede."
+  correcta: 3
+  explicacion: "El art. 72.5 prevé la suplencia por el Subdelegado que designe el Delegado y, en su defecto, por el de la provincia de la sede. El Secretario General suple solo en las uniprovinciales sin Subdelegado."
+  fuente: "LRJSP, art. 72.5"
+  cita: "será suplido por el Subdelegado del Gobierno que el Delegado designe y, en su defecto, al de la provincia en que tenga su sede."
+  dificultad: 2
+
+- id: og-04-q09
+  enunciado: "Según el artículo 70 de la Ley 40/2015, los Directores Insulares de la Administración General del Estado ejercen en su ámbito territorial las competencias atribuidas por esta ley a:"
+  opciones:
+    - "Los Delegados del Gobierno en las Comunidades Autónomas."
+    - "Los Cabildos y Consejos Insulares."
+    - "Los Subdelegados del Gobierno en las provincias."
+    - "Los Secretarios Generales de las Delegaciones del Gobierno."
+  correcta: 2
+  explicacion: "El art. 70 dispone que los Directores Insulares, nombrados por el Delegado del Gobierno, ejercen en su isla las competencias de los Subdelegados del Gobierno en las provincias. Cabildos y Consejos Insulares son entidades locales, no órganos de la AGE."
+  fuente: "LRJSP, art. 70"
+  cita: "ejercen, en su ámbito territorial, las competencias atribuidas por esta Ley a los Subdelegados del Gobierno en las provincias."
+  dificultad: 2
+
+- id: og-04-q10
+  enunciado: "Según el artículo 72.3 de la Ley 40/2015, los Delegados del Gobierno dependen:"
+  opciones:
+    - "Orgánica y funcionalmente del Presidente del Gobierno."
+    - "Orgánicamente del Ministerio del Interior y funcionalmente del Presidente del Gobierno."
+    - "Orgánicamente del Ministerio competente por razón de la materia y funcionalmente del Presidente del Gobierno."
+    - "Orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por razón de la materia."
+  correcta: 3
+  explicacion: "Los Delegados dependen orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por razón de la materia. No hay que confundirlo con la adscripción orgánica de las Delegaciones a un Ministerio (art. 69.3) ni con la dependencia funcional del Ministerio del Interior en materia de seguridad (art. 73.3)."
+  fuente: "LRJSP, art. 72.3"
+  cita: "dependen orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por razón de la materia"
+  dificultad: 3
+
+- id: og-04-q11
+  enunciado: "Según el artículo 79.1 de la Ley 40/2015, en cada Comunidad Autónoma pluriprovincial existirá una Comisión territorial de asistencia al Delegado del Gobierno:"
+  opciones:
+    - "Presidida por el Delegado del Gobierno e integrada por los Subdelegados del Gobierno en las provincias comprendidas en su territorio."
+    - "Presidida por el Delegado del Gobierno e integrada por el Secretario General y los titulares de los servicios territoriales que aquel considere oportuno."
+    - "Presidida por el Ministro competente en Administraciones Públicas e integrada por los Delegados del Gobierno."
+    - "Presidida por el Subdelegado del Gobierno de la provincia en que tenga su sede la Delegación."
+  correcta: 0
+  explicacion: "La Comisión territorial de las pluriprovinciales la preside el Delegado y la integran los Subdelegados. La composición con el Secretario General es la de la Comisión de asistencia de las uniprovinciales y de las Subdelegaciones (art. 79.2 y 79.3)."
+  fuente: "LRJSP, art. 79.1"
+  cita: "a) Estará presidida por el Delegado del Gobierno en la Comunidad Autónoma e integrada por los Subdelegados del Gobierno en las provincias comprendidas en el territorio de ésta."
+  dificultad: 3
+
+- id: og-04-q12
+  enunciado: "Según el artículo 73 de la Ley 40/2015, las reclamaciones por responsabilidad patrimonial relativas a la actuación de los órganos de la Delegación del Gobierno:"
+  opciones:
+    - "Las tramita y resuelve el Delegado del Gobierno."
+    - "Las tramita el Ministerio competente por razón de la materia y las resuelve el titular de dicho Departamento."
+    - "Las tramita la Delegación del Gobierno y las resuelve el Consejo de Ministros."
+    - "Las tramita el Subdelegado del Gobierno de la provincia y las resuelve el Delegado."
+  correcta: 1
+  explicacion: "En el bloque de control de legalidad, el art. 73.1.d) dispone que las reclamaciones por responsabilidad patrimonial se tramitan por el Ministerio competente por razón de la materia y se resuelven por el titular de ese Departamento."
+  fuente: "LRJSP, art. 73.1.d)"
+  cita: "Las reclamaciones por responsabilidad patrimonial de las Administraciones Públicas se tramitarán por el Ministerio competente por razón de la materia y se resolverán por el titular de dicho Departamento."
+  dificultad: 3

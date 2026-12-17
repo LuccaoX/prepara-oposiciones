@@ -1,0 +1,143 @@
+- id: if-03-q01
+  enunciado: "¿Qué unidad de almacenamiento guarda los datos en memoria flash y no tiene piezas móviles?"
+  opciones:
+    - "El disco duro (HDD)."
+    - "La unidad SSD."
+    - "La cinta magnética."
+    - "El DVD."
+  correcta: 1
+  explicacion: "La SSD es un soporte de estado sólido: usa memoria flash y no tiene piezas móviles. El disco duro tiene platos que giran y cabezales, la cinta es magnética y el DVD es un soporte óptico que se lee con un láser."
+  fuente: "Informática básica: soportes de almacenamiento"
+  dificultad: 1
+
+- id: if-03-q02
+  enunciado: "Los discos CD, DVD y Blu-ray son soportes de almacenamiento:"
+  opciones:
+    - "Magnéticos."
+    - "De estado sólido."
+    - "Ópticos."
+    - "Volátiles."
+  correcta: 2
+  explicacion: "CD, DVD y Blu-ray se leen y graban con un láser: son soportes ópticos. No son volátiles: conservan los datos sin corriente."
+  fuente: "Informática básica: soportes de almacenamiento"
+  dificultad: 1
+
+- id: if-03-q03
+  enunciado: "¿Cuál de estos discos se puede borrar y volver a grabar?"
+  opciones:
+    - "DVD-RW"
+    - "DVD-ROM"
+    - "DVD-R"
+    - "CD-ROM"
+  correcta: 0
+  explicacion: "RW indica regrabable. Los discos -ROM vienen grabados de fábrica y son de solo lectura, y los -R solo se pueden grabar una vez."
+  fuente: "Informática básica: soportes ópticos"
+  dificultad: 1
+
+- id: if-03-q04
+  enunciado: "OneDrive, Google Drive y Dropbox son ejemplos de:"
+  opciones:
+    - "Sistemas de archivos."
+    - "Configuraciones RAID."
+    - "Dispositivos NAS."
+    - "Servicios de almacenamiento en la nube."
+  correcta: 3
+  explicacion: "Son servicios que guardan los archivos en servidores del proveedor, accesibles por Internet. Un NAS, en cambio, es un dispositivo físico conectado a la red local."
+  fuente: "Informática básica: almacenamiento en la nube"
+  dificultad: 1
+
+- id: if-03-q05
+  enunciado: "¿Cuál es la capacidad habitual de un DVD de una capa?"
+  opciones:
+    - "700 MB"
+    - "4,7 GB"
+    - "25 GB"
+    - "1,44 MB"
+  correcta: 1
+  explicacion: "Un DVD de una capa admite 4,7 GB (8,5 GB si es de doble capa). 700 MB es la capacidad de un CD, 25 GB la de un Blu-ray de una capa y 1,44 MB la del antiguo disquete."
+  fuente: "Informática básica: soportes ópticos"
+  dificultad: 2
+
+- id: if-03-q06
+  enunciado: "¿Qué tipo de copia de seguridad guarda solo los archivos modificados desde la última copia realizada, sea completa o del mismo tipo?"
+  opciones:
+    - "Diferencial."
+    - "Completa."
+    - "Incremental."
+    - "Espejo."
+  correcta: 2
+  explicacion: "La incremental copia lo modificado desde la última copia de cualquier tipo. La diferencial copia lo modificado desde la última copia completa, por lo que cada día ocupa más."
+  fuente: "Informática básica: copias de seguridad"
+  dificultad: 2
+
+- id: if-03-q07
+  enunciado: "¿Qué soporte tiene acceso secuencial y se sigue usando para copias de seguridad de grandes volúmenes de datos?"
+  opciones:
+    - "La unidad SSD."
+    - "La memoria USB."
+    - "El disco duro."
+    - "La cinta magnética."
+  correcta: 3
+  explicacion: "En la cinta hay que recorrer los datos anteriores hasta llegar al buscado (acceso secuencial). Su gran capacidad y bajo coste la hacen útil para copias y archivo. Discos, SSD y memorias USB tienen acceso directo."
+  fuente: "Informática básica: soportes magnéticos"
+  dificultad: 2
+
+- id: if-03-q08
+  enunciado: "¿Cómo se llama el dispositivo de almacenamiento conectado a la red local que ofrece carpetas compartidas a los equipos de esa red?"
+  opciones:
+    - "NAS"
+    - "SAI"
+    - "SSD externo"
+    - "RAID 0"
+  correcta: 0
+  explicacion: "Un NAS (Network Attached Storage) es un equipo con discos conectado a la red local. Un SAI es un sistema de alimentación ininterrumpida, un SSD externo se conecta a un solo equipo (normalmente por USB) y RAID 0 es una forma de combinar discos."
+  fuente: "Informática básica: almacenamiento en red"
+  dificultad: 2
+
+- id: if-03-q09
+  enunciado: "¿Qué limitación tiene el sistema de archivos FAT32?"
+  opciones:
+    - "Solo puede usarse en discos duros internos."
+    - "Windows 11 no puede leerlo."
+    - "No admite archivos individuales de 4 GB o más."
+    - "No permite crear carpetas dentro de otras carpetas."
+  correcta: 2
+  explicacion: "FAT32 es muy compatible, pero un archivo no puede ocupar 4 GB o más. Por eso, para memorias USB con archivos grandes se usa exFAT, y para el disco del sistema Windows usa NTFS."
+  fuente: "Informática básica: sistemas de archivos"
+  dificultad: 3
+
+- id: if-03-q10
+  enunciado: "¿Qué configuración RAID escribe los mismos datos en dos discos, de modo que si uno falla los datos siguen disponibles en el otro?"
+  opciones:
+    - "RAID 0"
+    - "RAID 5"
+    - "RAID 6"
+    - "RAID 1"
+  correcta: 3
+  explicacion: "RAID 1 es el espejo (mirroring): duplica los datos en dos discos. RAID 0 los reparte sin redundancia, y RAID 5 y RAID 6 reparten datos e información de paridad entre varios discos en lugar de duplicarlos."
+  fuente: "Informática básica: RAID"
+  dificultad: 3
+
+- id: if-03-q11
+  enunciado: "Se hace una copia completa cada domingo y una copia diferencial cada noche de lunes a sábado. El disco falla el jueves por la mañana. ¿Qué copias son las mínimas necesarias para recuperar los datos tal como estaban el miércoles por la noche?"
+  opciones:
+    - "Solo la diferencial del miércoles."
+    - "La completa del domingo y la diferencial del miércoles."
+    - "Solo la completa del domingo."
+    - "La completa del domingo y las diferenciales del lunes, martes y miércoles."
+  correcta: 1
+  explicacion: "Cada diferencial contiene todo lo modificado desde la última completa, así que basta la completa del domingo y la última diferencial (miércoles). Las diferenciales del lunes y martes no hacen falta. Con copias incrementales sí se necesitarían todas."
+  fuente: "Informática básica: copias de seguridad"
+  dificultad: 3
+
+- id: if-03-q12
+  enunciado: "En la regla 3-2-1 de las copias de seguridad, ¿qué indica el número 2?"
+  opciones:
+    - "Que las copias se guarden en al menos dos soportes distintos."
+    - "Que se hagan dos copias de seguridad al día."
+    - "Que se conserven dos versiones de cada archivo."
+    - "Que dos de las copias estén fuera de las instalaciones."
+  correcta: 0
+  explicacion: "La regla 3-2-1 recomienda tener 3 copias de los datos (el original y dos copias), en 2 soportes distintos, y 1 de ellas fuera de las instalaciones."
+  fuente: "Informática básica: copias de seguridad"
+  dificultad: 3

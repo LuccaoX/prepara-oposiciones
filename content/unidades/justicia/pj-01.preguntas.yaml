@@ -1,0 +1,155 @@
+- id: pj-01-q01
+  enunciado: "Según el artículo 117.1 de la Constitución, la justicia emana del pueblo y se administra:"
+  opciones:
+    - "En nombre del pueblo español."
+    - "En nombre del Rey."
+    - "En nombre del Estado."
+    - "En nombre de la Nación española."
+  correcta: 1
+  explicacion: "El art. 117.1 dice que la justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del poder judicial. El pueblo es el origen de la justicia, no aquel en cuyo nombre se administra."
+  fuente: "CE, art. 117.1"
+  cita: "La justicia emana del pueblo y se administra en nombre del Rey"
+  dificultad: 1
+
+- id: pj-01-q02
+  enunciado: "Según el artículo 117.6 de la Constitución, se prohíben:"
+  opciones:
+    - "Los Tribunales de excepción."
+    - "Los Tribunales consuetudinarios y tradicionales."
+    - "Los órganos de la jurisdicción militar."
+    - "Los Tribunales del Jurado."
+  correcta: 0
+  explicacion: "El art. 117.6 prohíbe los Tribunales de excepción. La jurisdicción militar está admitida en el ámbito estrictamente castrense y en estado de sitio (art. 117.5), y el Jurado y los Tribunales consuetudinarios y tradicionales están previstos en el art. 125."
+  fuente: "CE, art. 117.6"
+  cita: "Se prohíben los Tribunales de excepción."
+  dificultad: 1
+
+- id: pj-01-q03
+  enunciado: "Según el artículo 120.2 de la Constitución, el procedimiento será predominantemente oral, sobre todo en materia:"
+  opciones:
+    - "Civil."
+    - "Laboral."
+    - "Contencioso-administrativa."
+    - "Criminal."
+  correcta: 3
+  explicacion: "El art. 120.2 establece que el procedimiento será predominantemente oral, sobre todo en materia criminal."
+  fuente: "CE, art. 120.2"
+  cita: "El procedimiento será predominantemente oral, sobre todo en materia criminal."
+  dificultad: 1
+
+- id: pj-01-q04
+  enunciado: "Según el artículo 127.1 de la Constitución, los Jueces y Magistrados, mientras se hallen en activo:"
+  opciones:
+    - "Podrán pertenecer a sindicatos, pero no a partidos políticos."
+    - "Podrán pertenecer a partidos políticos siempre que no desempeñen en ellos cargos directivos."
+    - "No podrán pertenecer a partidos políticos o sindicatos, y la ley establecerá el sistema y modalidades de su asociación profesional."
+    - "No podrán pertenecer a partidos políticos, sindicatos ni asociaciones de ningún tipo."
+  correcta: 2
+  explicacion: "El art. 127.1 prohíbe a Jueces, Magistrados y Fiscales en activo desempeñar otros cargos públicos y pertenecer a partidos políticos o sindicatos, pero remite a la ley el sistema y modalidades de asociación profesional."
+  fuente: "CE, art. 127.1"
+  cita: "no podrán desempeñar otros cargos públicos, ni pertenecer a partidos políticos o sindicatos. La ley establecerá el sistema y modalidades de asociación profesional"
+  dificultad: 1
+
+- id: pj-01-q05
+  enunciado: "Según el artículo 124.4 de la Constitución, el Fiscal General del Estado será nombrado por el Rey:"
+  opciones:
+    - "A propuesta del Gobierno, oído el Consejo General del Poder Judicial."
+    - "A propuesta del Consejo General del Poder Judicial, oído el Gobierno."
+    - "A propuesta del Congreso de los Diputados, por mayoría de tres quintos."
+    - "A propuesta del Gobierno, oído el Consejo de Estado."
+  correcta: 0
+  explicacion: "El art. 124.4 dice que el Fiscal General del Estado será nombrado por el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial. Es habitual que el examen invierta los papeles del Gobierno y del CGPJ."
+  fuente: "CE, art. 124.4"
+  cita: "El Fiscal General del Estado será nombrado por el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial."
+  dificultad: 2
+
+- id: pj-01-q06
+  enunciado: "Según el artículo 124.2 de la Constitución, el Ministerio Fiscal ejerce sus funciones por medio de órganos propios conforme a los principios de:"
+  opciones:
+    - "Independencia e inamovilidad, con sujeción en todo caso a los de legalidad e imparcialidad."
+    - "Legalidad y oportunidad, con sujeción en todo caso a los de unidad e independencia."
+    - "Unidad de actuación y dependencia jerárquica, con sujeción en todo caso a los de legalidad e imparcialidad."
+    - "Jerarquía y desconcentración, con sujeción en todo caso a los de objetividad y eficacia."
+  correcta: 2
+  explicacion: "El art. 124.2 fija dos principios orgánicos (unidad de actuación y dependencia jerárquica) y dos a los que se sujeta en todo caso (legalidad e imparcialidad). La independencia y la inamovilidad son notas de los Jueces y Magistrados (art. 117.1)."
+  fuente: "CE, art. 124.2"
+  cita: "conforme a los principios de unidad de actuación y dependencia jerárquica y con sujeción, en todo caso, a los de legalidad e imparcialidad."
+  dificultad: 2
+
+- id: pj-01-q07
+  enunciado: "Según el artículo 119 de la Constitución, la justicia será gratuita:"
+  opciones:
+    - "En todo caso, para todos los ciudadanos."
+    - "Solo en los procesos penales."
+    - "Solo respecto de quienes acrediten insuficiencia de recursos, en los procesos que determine el Consejo General del Poder Judicial."
+    - "Cuando así lo disponga la ley y, en todo caso, respecto de quienes acrediten insuficiencia de recursos para litigar."
+  correcta: 3
+  explicacion: "El art. 119 no establece una gratuidad general: la justicia es gratuita cuando lo disponga la ley y, en todo caso, para quienes acrediten insuficiencia de recursos para litigar."
+  fuente: "CE, art. 119"
+  cita: "La justicia será gratuita cuando así lo disponga la ley y, en todo caso, respecto de quienes acrediten insuficiencia de recursos para litigar."
+  dificultad: 2
+
+- id: pj-01-q08
+  enunciado: "Según el artículo 117.5 de la Constitución, la ley regulará el ejercicio de la jurisdicción militar:"
+  opciones:
+    - "En el ámbito castrense y en los supuestos de estado de excepción y de sitio."
+    - "En el ámbito estrictamente castrense y en los supuestos de estado de sitio."
+    - "Exclusivamente en tiempo de guerra."
+    - "En el ámbito castrense y en los supuestos de estado de alarma, de excepción y de sitio."
+  correcta: 1
+  explicacion: "El art. 117.5 limita la jurisdicción militar al ámbito estrictamente castrense y a los supuestos de estado de sitio, de acuerdo con los principios de la Constitución. No menciona los estados de alarma ni de excepción."
+  fuente: "CE, art. 117.5"
+  cita: "La ley regulará el ejercicio de la jurisdicción militar en el ámbito estrictamente castrense y en los supuestos de estado de sitio"
+  dificultad: 2
+
+- id: pj-01-q09
+  enunciado: "Según el artículo 121 de la Constitución, los daños causados por error judicial darán derecho a una indemnización a cargo de:"
+  opciones:
+    - "El Estado, conforme a la ley."
+    - "El Juez o Magistrado que hubiera incurrido en el error."
+    - "El Consejo General del Poder Judicial."
+    - "La Comunidad Autónoma con competencias en materia de Justicia."
+  correcta: 0
+  explicacion: "El art. 121 establece que los daños causados por error judicial y los que sean consecuencia del funcionamiento anormal de la Administración de Justicia darán derecho a una indemnización a cargo del Estado, conforme a la ley."
+  fuente: "CE, art. 121"
+  cita: "darán derecho a una indemnización a cargo del Estado, conforme a la ley."
+  dificultad: 2
+
+- id: pj-01-q10
+  enunciado: "Según el artículo 120.3 de la Constitución, las sentencias:"
+  opciones:
+    - "Serán motivadas cuando así lo exija la ley de procedimiento y se notificarán por escrito."
+    - "Se pronunciarán en audiencia pública, salvo en materia criminal."
+    - "Serán motivadas, salvo las dictadas en juicios orales, y se pronunciarán en audiencia pública."
+    - "Serán siempre motivadas y se pronunciarán en audiencia pública."
+  correcta: 3
+  explicacion: "El art. 120.3 exige que las sentencias sean siempre motivadas y que se pronuncien en audiencia pública. Las excepciones a la publicidad que prevean las leyes de procedimiento se refieren a las actuaciones judiciales (art. 120.1), no al pronunciamiento de las sentencias."
+  fuente: "CE, art. 120.3"
+  cita: "Las sentencias serán siempre motivadas y se pronunciarán en audiencia pública."
+  dificultad: 3
+
+- id: pj-01-q11
+  enunciado: "Según el artículo 299 de la Ley Orgánica del Poder Judicial, la Carrera Judicial consta de las categorías de:"
+  opciones:
+    - "Juez de paz, Juez y Magistrado."
+    - "Juez, Magistrado y Presidente de Sala."
+    - "Magistrado del Tribunal Supremo, Magistrado y Juez."
+    - "Juez, Magistrado, Magistrado del Tribunal Supremo y Magistrado del Tribunal Constitucional."
+  correcta: 2
+  explicacion: "El art. 299.1 LOPJ establece tres categorías: Magistrado del Tribunal Supremo, Magistrado y Juez. Los jueces de paz ejercen funciones jurisdiccionales sin pertenecer a la Carrera Judicial (art. 298.2), y Presidente de Sala o Magistrado del Tribunal Constitucional no son categorías de la Carrera."
+  fuente: "LOPJ, art. 299.1"
+  cita: "La Carrera Judicial consta de tres categorías: Magistrado del Tribunal Supremo. Magistrado. Juez."
+  dificultad: 3
+
+- id: pj-01-q12
+  enunciado: "Según el artículo 117.4 de la Constitución, además de juzgar y hacer ejecutar lo juzgado, los Juzgados y Tribunales ejercerán:"
+  opciones:
+    - "Las funciones de gobierno que les delegue el Consejo General del Poder Judicial."
+    - "Las funciones que expresamente les sean atribuidas por ley en garantía de cualquier derecho."
+    - "Las funciones administrativas que les encomiende el Gobierno."
+    - "Las funciones que les atribuyan los reglamentos en garantía del interés general."
+  correcta: 1
+  explicacion: "El art. 117.4 dispone que los Juzgados y Tribunales no ejercerán más funciones que la jurisdiccional y las que expresamente les sean atribuidas por ley en garantía de cualquier derecho. Debe ser una ley, no un reglamento ni una delegación."
+  fuente: "CE, art. 117.4"
+  cita: "las que expresamente les sean atribuidas por ley en garantía de cualquier derecho."
+  dificultad: 3

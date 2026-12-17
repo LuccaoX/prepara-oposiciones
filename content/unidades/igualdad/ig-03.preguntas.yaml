@@ -1,0 +1,155 @@
+- id: ig-03-q01
+  enunciado: "Según su artículo 1.1, la Ley 15/2022, integral para la igualdad de trato y la no discriminación, se dicta en desarrollo de los artículos de la Constitución:"
+  opciones:
+    - "14 y 49."
+    - "9.2, 10 y 14."
+    - "1.1, 9.2 y 14."
+    - "10, 14 y 53."
+  correcta: 1
+  explicacion: "El art. 1.1 cita expresamente los artículos 9.2 (igualdad real y efectiva), 10 (dignidad de la persona) y 14 (igualdad ante la ley) de la Constitución."
+  fuente: "Ley 15/2022, art. 1.1"
+  cita: "respetar la igual dignidad de las personas en desarrollo de los artículos 9.2, 10 y 14 de la Constitución"
+  dificultad: 1
+
+- id: ig-03-q02
+  enunciado: "Según el artículo 41.4 de la Ley 15/2022, el mandato de la persona que ocupe la presidencia de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación es de:"
+  opciones:
+    - "Cuatro años, renovable una sola vez."
+    - "Seis años, sin posibilidad de renovación."
+    - "Cinco años, renovable por un único periodo."
+    - "Cinco años, sin posibilidad de renovación."
+  correcta: 3
+  explicacion: "El art. 41.4 fija un mandato de cinco años sin posibilidad de renovación. Antes de que expire, solo puede cesar por las causas tasadas en ese artículo."
+  fuente: "Ley 15/2022, art. 41.4"
+  cita: "Su mandato será de cinco años sin posibilidad de renovación."
+  dificultad: 1
+
+- id: ig-03-q03
+  enunciado: "Según el artículo 34 de la Ley 15/2022, la Estrategia Estatal para la Igualdad de Trato y la No Discriminación:"
+  opciones:
+    - "Tiene carácter cuatrienal y su aprobación corresponde al Consejo de Ministros."
+    - "Tiene carácter anual y la aprueba la Conferencia Sectorial de Igualdad."
+    - "Tiene carácter quinquenal y la aprueban las Cortes Generales."
+    - "Tiene carácter cuatrienal y la aprueba la Autoridad Independiente para la Igualdad de Trato y la No Discriminación."
+  correcta: 0
+  explicacion: "La Estrategia es cuatrienal (art. 34.3) y la aprueba el Consejo de Ministros (art. 34.2). La Conferencia Sectorial de Igualdad se encarga de su preparación, seguimiento y evaluación, y la Autoridad Independiente la informa con carácter preceptivo."
+  fuente: "Ley 15/2022, art. 34"
+  cita: "La aprobación de la Estrategia corresponderá al Consejo de Ministros."
+  dificultad: 1
+
+- id: ig-03-q04
+  enunciado: "Según el artículo 26 de la Ley 15/2022, las disposiciones, actos o cláusulas de los negocios jurídicos que constituyan o causen discriminación por alguno de los motivos del artículo 2.1 son:"
+  opciones:
+    - "Anulables a instancia de la persona perjudicada."
+    - "Válidos, aunque generan la obligación de indemnizar."
+    - "Nulos de pleno derecho."
+    - "Irregularidades no invalidantes, sancionables como infracción leve."
+  correcta: 2
+  explicacion: "El art. 26 los declara nulos de pleno derecho. Además, quien discrimina debe reparar el daño (art. 27)."
+  fuente: "Ley 15/2022, art. 26"
+  cita: "Son nulos de pleno derecho las disposiciones, actos o cláusulas de los negocios jurídicos que constituyan o causen discriminación"
+  dificultad: 1
+
+- id: ig-03-q05
+  enunciado: "Según el artículo 6 de la Ley 15/2022, cuando una persona es objeto de un trato discriminatorio debido a su relación con otra sobre la que concurre alguna de las causas previstas en el artículo 2.1, existe:"
+  opciones:
+    - "Discriminación por asociación."
+    - "Discriminación por error."
+    - "Discriminación interseccional."
+    - "Discriminación indirecta."
+  correcta: 0
+  explicacion: "Es la discriminación por asociación (art. 6.2.a). La discriminación por error es la que se funda en una apreciación incorrecta de las características de la persona discriminada (art. 6.2.b)."
+  fuente: "Ley 15/2022, art. 6.2.a)"
+  cita: "Existe discriminación por asociación cuando una persona o grupo en que se integra, debido a su relación con otra sobre la que concurra alguna de las causas previstas"
+  dificultad: 2
+
+- id: ig-03-q06
+  enunciado: "Según el artículo 6.3 de la Ley 15/2022, cuando concurren o interactúan diversas causas de discriminación, generando una forma específica de discriminación, se produce discriminación:"
+  opciones:
+    - "Múltiple."
+    - "Por asociación."
+    - "Por error."
+    - "Interseccional."
+  correcta: 3
+  explicacion: "Es la definición de discriminación interseccional (art. 6.3.b). La múltiple (art. 6.3.a) se da cuando una persona es discriminada de manera simultánea o consecutiva por dos o más causas."
+  fuente: "Ley 15/2022, art. 6.3.b)"
+  cita: "Se produce discriminación interseccional cuando concurren o interactúan diversas causas de las previstas en esta ley, generando una forma específica de discriminación."
+  dificultad: 2
+
+- id: ig-03-q07
+  enunciado: "Según el artículo 6.1.a) de la Ley 15/2022, la denegación de ajustes razonables a las personas con discapacidad se considera:"
+  opciones:
+    - "Discriminación indirecta."
+    - "Discriminación directa."
+    - "Acoso discriminatorio."
+    - "Discriminación por error."
+  correcta: 1
+  explicacion: "El art. 6.1.a) dice expresamente que se considerará discriminación directa la denegación de ajustes razonables a las personas con discapacidad."
+  fuente: "Ley 15/2022, art. 6.1.a)"
+  cita: "Se considerará discriminación directa la denegación de ajustes razonables a las personas con discapacidad."
+  dificultad: 2
+
+- id: ig-03-q08
+  enunciado: "Según el artículo 40.b) de la Ley 15/2022, la Autoridad Independiente para la Igualdad de Trato y la No Discriminación puede constituirse en órgano de mediación o conciliación:"
+  opciones:
+    - "De oficio, en cualquier conflicto sobre discriminación, incluidos los laborales."
+    - "A instancia de cualquiera de las partes, y sus decisiones no son vinculantes."
+    - "Con el consentimiento expreso de las partes, salvo en violaciones que tengan contenido penal o laboral."
+    - "Solo cuando lo solicite el Ministerio Fiscal."
+  correcta: 2
+  explicacion: "La mediación o conciliación exige el consentimiento expreso de las partes y excluye las violaciones de contenido penal o laboral. Las decisiones que adopte la Autoridad en estos procedimientos son vinculantes para las partes."
+  fuente: "Ley 15/2022, art. 40.b)"
+  cita: "Constituirse, con el consentimiento expreso de las partes, en órgano de mediación o conciliación entre ellas en relación con violaciones del derecho a la igualdad de trato y no discriminación, excepción hecha de las que tengan contenido penal o laboral."
+  dificultad: 2
+
+- id: ig-03-q09
+  enunciado: "Según el artículo 41.1 de la Ley 15/2022, la Autoridad Independiente para la Igualdad de Trato y la No Discriminación es:"
+  opciones:
+    - "Un órgano colegiado adscrito al Ministerio de Igualdad, sin personalidad jurídica propia."
+    - "Un alto comisionado de las Cortes Generales, como el Defensor del Pueblo."
+    - "Un organismo autónomo dependiente de la Secretaría de Estado de Igualdad."
+    - "Una entidad de derecho público con personalidad jurídica propia, que actúa con plena independencia y autonomía funcional respecto de las administraciones públicas."
+  correcta: 3
+  explicacion: "El art. 41.1 la configura como entidad de derecho público de las previstas en el art. 109 de la Ley 40/2015, con personalidad jurídica propia y plena independencia y autonomía funcional. Actúa sin perjuicio de las competencias del Defensor del Pueblo, con el que puede colaborar (art. 45)."
+  fuente: "Ley 15/2022, art. 41.1"
+  cita: "dotada de personalidad jurídica propia y plena capacidad pública y privada, que actúa para el cumplimiento de sus fines con plena independencia y autonomía funcional respecto de las administraciones públicas"
+  dificultad: 2
+
+- id: ig-03-q10
+  enunciado: "Según el artículo 48.1 de la Ley 15/2022, las infracciones muy graves en materia de igualdad de trato y no discriminación se sancionan con multa de:"
+  opciones:
+    - "Entre 40.001 y 500.000 euros."
+    - "Entre 10.001 y 150.000 euros."
+    - "Entre 10.001 y 40.000 euros."
+    - "Entre 60.001 y 1.000.000 de euros."
+  correcta: 0
+  explicacion: "El art. 48.1 fija tres tramos: leves, de 300 a 10.000 euros; graves, de 10.001 a 40.000 euros; y muy graves, de 40.001 a 500.000 euros."
+  fuente: "Ley 15/2022, art. 48.1"
+  cita: "Infracciones muy graves entre 40.001 y 500.000 euros."
+  dificultad: 3
+
+- id: ig-03-q11
+  enunciado: "¿Cuál de las siguientes conductas es infracción muy grave según el artículo 47 de la Ley 15/2022?"
+  opciones:
+    - "Toda conducta de represalia."
+    - "Los actos u omisiones que constituyan una discriminación directa o indirecta."
+    - "Las conductas de acoso discriminatorio."
+    - "Las irregularidades formales que no generen un efecto discriminatorio."
+  correcta: 2
+  explicacion: "Son muy graves la discriminación múltiple, el acoso discriminatorio, la presión grave sobre la autoridad o el personal público y la comisión de una tercera infracción grave en los términos del art. 47.4.d). Las represalias y la discriminación directa o indirecta son graves (art. 47.3), y las irregularidades formales sin efecto discriminatorio, leves (art. 47.2)."
+  fuente: "Ley 15/2022, art. 47.4"
+  cita: "Las conductas de acoso discriminatorio reguladas en el artículo 6."
+  dificultad: 3
+
+- id: ig-03-q12
+  enunciado: "Según el artículo 30.3 de la Ley 15/2022, la regla por la que, aportados indicios fundados de discriminación, corresponde a la parte demandada justificar objetiva y razonablemente las medidas adoptadas NO se aplica a:"
+  opciones:
+    - "Los procesos civiles y sociales."
+    - "Los procesos penales y los procedimientos administrativos sancionadores."
+    - "Los procesos contencioso-administrativos."
+    - "Los procedimientos administrativos de concesión de subvenciones."
+  correcta: 1
+  explicacion: "El art. 30.3 excluye los procesos penales, los procedimientos administrativos sancionadores y las medidas y procedimientos sobre organización, convivencia y disciplina de los centros docentes."
+  fuente: "Ley 15/2022, art. 30.3"
+  cita: "no será de aplicación a los procesos penales ni a los procedimientos administrativos sancionadores"
+  dificultad: 3

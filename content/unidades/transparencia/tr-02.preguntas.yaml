@@ -1,0 +1,143 @@
+- id: tr-02-q01
+  enunciado: "La Asamblea General de las Naciones Unidas aprobó la Agenda 2030 para el Desarrollo Sostenible (resolución 70/1) el:"
+  opciones:
+    - "25 de septiembre de 2015."
+    - "1 de enero de 2016."
+    - "12 de diciembre de 2015."
+    - "27 de julio de 2015."
+  correcta: 0
+  explicacion: "La resolución 70/1 se aprobó el 25 de septiembre de 2015. El 1 de enero de 2016 es la fecha en que entraron en vigor los Objetivos y metas; el 27 de julio de 2015 la Asamblea General aprobó la Agenda de Acción de Addis Abeba."
+  fuente: "Resolución 70/1 de la Asamblea General de la ONU"
+  dificultad: 1
+
+- id: tr-02-q02
+  enunciado: "La Agenda 2030 para el Desarrollo Sostenible contiene:"
+  opciones:
+    - "169 Objetivos de Desarrollo Sostenible y 17 metas."
+    - "15 Objetivos de Desarrollo Sostenible y 169 metas."
+    - "17 Objetivos de Desarrollo Sostenible y 169 metas."
+    - "17 Objetivos de Desarrollo Sostenible y 230 metas."
+  correcta: 2
+  explicacion: "La resolución 70/1 anuncia «17 Objetivos de Desarrollo Sostenible y 169 metas conexas de carácter integrado e indivisible»."
+  fuente: "Resolución 70/1, preámbulo y párr. 18"
+  dificultad: 1
+
+- id: tr-02-q03
+  enunciado: "El Objetivo de Desarrollo Sostenible 14 se denomina:"
+  opciones:
+    - "Vida de ecosistemas terrestres."
+    - "Vida submarina."
+    - "Agua limpia y saneamiento."
+    - "Acción por el clima."
+  correcta: 1
+  explicacion: "El ODS 14, «Vida submarina», busca conservar y utilizar sosteniblemente los océanos, los mares y los recursos marinos. «Vida de ecosistemas terrestres» es el ODS 15; «Agua limpia y saneamiento», el 6; «Acción por el clima», el 13."
+  fuente: "Naciones Unidas: iconos oficiales de los ODS; Resolución 70/1, Objetivo 14"
+  dificultad: 1
+
+- id: tr-02-q04
+  enunciado: "¿Cuál de las siguientes NO es una de las esferas de importancia crítica de la Agenda 2030 (las «5 P»)?"
+  opciones:
+    - "Las personas."
+    - "La paz."
+    - "La prosperidad."
+    - "La participación."
+  correcta: 3
+  explicacion: "Las cinco esferas son las personas, el planeta, la prosperidad, la paz y las alianzas. La quinta «P» viene del inglés partnership, que en español es «alianzas», no «participación»."
+  fuente: "Resolución 70/1, preámbulo"
+  dificultad: 1
+
+- id: tr-02-q05
+  enunciado: "¿Qué número tiene el Objetivo de Desarrollo Sostenible «Paz, justicia e instituciones sólidas»?"
+  opciones:
+    - "El ODS 10."
+    - "El ODS 16."
+    - "El ODS 17."
+    - "El ODS 11."
+  correcta: 1
+  explicacion: "Es el ODS 16: promover sociedades pacíficas e inclusivas, facilitar el acceso a la justicia y construir instituciones eficaces e inclusivas que rindan cuentas. El 17 es «Alianzas para lograr los objetivos»; el 10, «Reducción de las desigualdades»; el 11, «Ciudades y comunidades sostenibles»."
+  fuente: "Naciones Unidas: iconos oficiales de los ODS; Resolución 70/1, Objetivo 16"
+  dificultad: 2
+
+- id: tr-02-q06
+  enunciado: "Según la resolución 70/1, los nuevos Objetivos y metas de la Agenda 2030 entraron en vigor:"
+  opciones:
+    - "El 25 de septiembre de 2015, el mismo día de su aprobación."
+    - "El 1 de enero de 2015."
+    - "El 1 de enero de 2020, al comenzar la Década de Acción."
+    - "El 1 de enero de 2016."
+  correcta: 3
+  explicacion: "El párrafo 21 dice que «Los nuevos Objetivos y metas entrarán en vigor el 1 de enero de 2016» y guiarán las decisiones durante los 15 años siguientes. La Década de Acción se pidió en 2019 para acelerar su cumplimiento, no para su entrada en vigor."
+  fuente: "Resolución 70/1, párr. 21"
+  dificultad: 2
+
+- id: tr-02-q07
+  enunciado: "Según la resolución 70/1, los Objetivos y las metas de la Agenda 2030 conjugan las tres dimensiones del desarrollo sostenible, que son:"
+  opciones:
+    - "Económica, social y ambiental."
+    - "Política, económica y social."
+    - "Social, cultural y ambiental."
+    - "Económica, tecnológica y ambiental."
+  correcta: 0
+  explicacion: "El preámbulo dice que los Objetivos y las metas «conjugan las tres dimensiones del desarrollo sostenible: económica, social y ambiental»."
+  fuente: "Resolución 70/1, preámbulo"
+  dificultad: 2
+
+- id: tr-02-q08
+  enunciado: "El Objetivo de Desarrollo Sostenible «Producción y consumo responsables» es el:"
+  opciones:
+    - "ODS 8."
+    - "ODS 9."
+    - "ODS 12."
+    - "ODS 11."
+  correcta: 2
+  explicacion: "El ODS 12 busca garantizar modalidades de consumo y producción sostenibles. El 8 es «Trabajo decente y crecimiento económico»; el 9, «Industria, innovación e infraestructura»; el 11, «Ciudades y comunidades sostenibles»."
+  fuente: "Naciones Unidas: iconos oficiales de los ODS; Resolución 70/1, Objetivo 12"
+  dificultad: 2
+
+- id: tr-02-q09
+  enunciado: "Según la resolución 70/1, ¿quién desempeña un papel central en la supervisión del seguimiento y examen de la Agenda 2030 a nivel mundial?"
+  opciones:
+    - "El foro político de alto nivel, bajo los auspicios de la Asamblea General y el Consejo Económico y Social."
+    - "El Consejo de Seguridad de las Naciones Unidas."
+    - "La Alianza para el Gobierno Abierto."
+    - "La Corte Internacional de Justicia."
+  correcta: 0
+  explicacion: "El párrafo 47 atribuye al foro político de alto nivel, bajo los auspicios de la Asamblea General y el Consejo Económico y Social, un papel central en la supervisión del seguimiento y examen a nivel mundial."
+  fuente: "Resolución 70/1, párr. 47"
+  dificultad: 2
+
+- id: tr-02-q10
+  enunciado: "Según la resolución 70/1, la Agenda de Acción de Addis Abeba, sobre financiación para el desarrollo:"
+  opciones:
+    - "Fija el marco de indicadores mundiales para medir el progreso de los ODS."
+    - "Es parte integral de la Agenda 2030 para el Desarrollo Sostenible."
+    - "Es el principal foro intergubernamental para negociar la respuesta mundial al cambio climático."
+    - "Sustituye a las metas del Objetivo 17 relativas a los medios de implementación."
+  correcta: 1
+  explicacion: "El párrafo 40 acoge la Agenda de Acción de Addis Abeba, «que es parte integral de la Agenda 2030 para el Desarrollo Sostenible». El principal foro para negociar la respuesta al cambio climático es la Convención Marco de las Naciones Unidas sobre el Cambio Climático."
+  fuente: "Resolución 70/1, párr. 40"
+  dificultad: 3
+
+- id: tr-02-q11
+  enunciado: "Según la resolución 70/1, los Objetivos y metas de la Agenda 2030:"
+  opciones:
+    - "Se aplican únicamente a los países en desarrollo y a los países menos adelantados."
+    - "Obligan jurídicamente a los Estados como un tratado internacional ratificado."
+    - "Pueden cumplirse por separado, porque cada Objetivo es independiente de los demás."
+    - "Son universales y afectan al mundo entero, tanto a los países desarrollados como a los países en desarrollo."
+  correcta: 3
+  explicacion: "El párrafo 5 dice que los Objetivos y metas «son universales y afectan al mundo entero, tanto a los países desarrollados como a los países en desarrollo» y que son de carácter integrado e indivisible. La Agenda es una resolución de la Asamblea General, no un tratado."
+  fuente: "Resolución 70/1, párr. 5"
+  dificultad: 3
+
+- id: tr-02-q12
+  enunciado: "El nombre abreviado oficial del Objetivo de Desarrollo Sostenible 7 es:"
+  opciones:
+    - "Energía limpia y renovable."
+    - "Acción por el clima."
+    - "Energía asequible y no contaminante."
+    - "Industria, innovación e infraestructura."
+  correcta: 2
+  explicacion: "El ODS 7 se llama «Energía asequible y no contaminante»: garantizar el acceso a una energía asequible, fiable, sostenible y moderna para todos. «Acción por el clima» es el ODS 13 e «Industria, innovación e infraestructura», el 9."
+  fuente: "Naciones Unidas: iconos oficiales de los ODS; Resolución 70/1, Objetivo 7"
+  dificultad: 3
