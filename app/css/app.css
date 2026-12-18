@@ -452,10 +452,49 @@ textarea.field { min-height: 6rem; resize: vertical; }
   body { padding: 0; display: block; background: #fff; color: #000; font-size: 11pt; }
   main { max-width: none; padding: 0; margin: 0; }
   a { color: inherit; text-decoration: none; }
-  .print-unit, .print-questions, .print-solutions-title { break-before: page; }
-  .print-q, .print-solutions > li { break-inside: avoid; }
   h1, h2, h3 { break-after: avoid; }
-  .unit-body blockquote, .unit-body table { break-inside: avoid; }
+
+  /* Printable tema: compact type in pt (independent of the screen text size),
+     units run on, questions and solutions in two columns, no ink-heavy fills. */
+  @page {
+    margin: 12mm 14mm 14mm;
+    @bottom-right { content: counter(page) " / " counter(pages); font: 8pt system-ui, sans-serif; color: #444; }
+  }
+  .print-doc { font-size: 10pt; line-height: 1.4; orphans: 2; widows: 2; }
+  .print-doc p { margin: 0 0 5pt; }
+  .print-head { margin-bottom: 6pt; padding-bottom: 6pt; border-bottom: 1.5pt solid #000; }
+  .print-head .eyebrow { font-size: 8.5pt; }
+  .print-head h1 { font-size: 16pt; margin: 2pt 0 3pt; }
+  .print-head .tema-full { font-size: 11pt; font-weight: 600; margin-bottom: 3pt; }
+  .print-head .small, .print-unit > .small { font-size: 8.5pt; }
+  .print-toc { margin: 4pt 0 0; padding-left: 16pt; font-size: 9.5pt; columns: 2; column-gap: 8mm; }
+  .print-unit { margin-top: 12pt; }
+  .print-unit > h2, .print-questions > h2 { font-size: 13pt; margin: 0 0 4pt; padding-bottom: 2pt; border-bottom: 1pt solid #000; }
+  .print-unit > .small { margin-top: 4pt; }
+  .print-doc .unit-body { font-size: 10pt; line-height: 1.42; }
+  .print-doc .unit-body h2 { font-size: 11.5pt; margin: 10pt 0 3pt; }
+  .print-doc .unit-body h3 { font-size: 10.5pt; margin: 8pt 0 2pt; }
+  .print-doc .unit-body ul, .print-doc .unit-body ol { margin: 0 0 5pt; padding-left: 14pt; }
+  .print-doc .unit-body li { margin: 0 0 1.5pt; }
+  .print-doc .unit-body li > p { margin: 0; }
+  .print-doc .unit-body blockquote {
+    margin: 6pt 0; padding: 4pt 8pt; background: none; border: .75pt solid #888; border-left: 3pt solid #000;
+    border-radius: 0; break-inside: avoid;
+  }
+  .print-doc .unit-body blockquote p:last-child, .print-doc .unit-body blockquote ul:last-child { margin-bottom: 0; }
+  .print-doc .unit-body table { display: table; margin: 4pt 0 6pt; font-size: 9pt; line-height: 1.3; }
+  .print-doc .unit-body tr { break-inside: avoid; }
+  .print-doc .unit-body th, .print-doc .unit-body td { padding: 2pt 4pt; border-color: #888; }
+  .print-doc .unit-body th { background: none; border-bottom: 1.2pt solid #000; }
+  .print-doc .unit-body code { background: none; padding: 0; }
+  .print-questions, .print-solutions-title { break-before: page; }
+  .print-qs, .print-solutions { columns: 2; column-gap: 8mm; margin: 0; padding-left: 18pt; }
+  .print-qs { font-size: 9.5pt; line-height: 1.32; }
+  .print-qs > li { margin: 0 0 6pt; break-inside: avoid; }
+  .print-q p { margin: 0 0 1.5pt; }
+  .print-opts { padding-left: 13pt; }
+  .print-solutions { font-size: 8.5pt; line-height: 1.3; }
+  .print-solutions > li { margin: 0 0 3pt; break-inside: avoid; }
 }
 
 .busy {

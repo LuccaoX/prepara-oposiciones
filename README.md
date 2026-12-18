@@ -20,7 +20,9 @@ no content would show as *Próximamente*.
   short unit to read, and a 5-question mini-test (70 % completes the unit).
 - **Temario**: official syllabus with per-tema progress; units in Markdown. Each tema
   has a printable version (all its units, optionally its questions with the answers
-  at the end) that the browser prints or saves as PDF.
+  at the end) that the browser prints or saves as PDF, named after the tema. The print
+  layout saves paper: compact type, units run on, questions and answers in two
+  columns, page numbers.
 - **Tests**:
   - corrected after each answer: *por tema* (one or several temas or whole bloques,
     optionally mixed with psicotécnicos), *temario ya estudiado* and *libre*;

@@ -3,6 +3,13 @@ import { empty, h, link } from "../ui.js";
 
 const LETTERS = ["a", "b", "c", "d"];
 
+/** The tema's first sentence, cut at a word to keep the PDF file name short. */
+function shortTitle(titulo, max = 70) {
+  const first = titulo.split(/[.:]/)[0];
+  if (first.length <= max) return first;
+  return `${first.slice(0, first.lastIndexOf(" ", max)).replace(/[,;]$/, "")}…`;
+}
+
 function sources(text) {
   return text.fuentes.map((f) => `${f.norma}${f.articulos ? ` (${f.articulos})` : ""}`).join("; ");
 }
@@ -50,6 +57,14 @@ export async function printView(app, [key]) {
         h("strong", {}, `${LETTERS[q.correcta]}) `), q.explicacion,
         q.fuente ? h("span", { class: "muted" }, ` (${q.fuente})`) : null)))) : null);
 
+  // The page title heads each printed page and names the saved PDF.
+  const printTitle = `${op.subgrupo} Tema ${key} - ${shortTitle(tema.titulo)}`;
+  const print = () => {
+    const original = document.title;
+    document.title = printTitle;
+    window.addEventListener("afterprint", () => { document.title = original; }, { once: true });
+    window.print();
+  };
   withQuestions.addEventListener("change", () => doc.classList.toggle("no-questions", !withQuestions.checked));
   return h("div", { class: "print-view" },
     h("div", { class: "print-controls card" },
@@ -58,6 +73,6 @@ export async function printView(app, [key]) {
       questions.length ? h("label", { class: "check" }, withQuestions,
         h("span", {}, "Incluir las preguntas de repaso, con las soluciones al final")) : null,
       h("p", { class: "muted small" }, "Para obtener el PDF, elige «Guardar como PDF» como impresora en el diálogo que se abre. En el iPhone, usa Compartir → Imprimir y pellizca la vista previa para abrirla como PDF."),
-      h("button", { class: "btn primary", type: "button", onclick: () => window.print() }, "Imprimir o guardar en PDF")),
+      h("button", { class: "btn primary", type: "button", onclick: print }, "Imprimir o guardar en PDF")),
     doc);
 }
