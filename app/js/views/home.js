@@ -1,10 +1,10 @@
 import { daysUntil, nextUnit, streak, summarize, temasOfUnit,
   unitsCompletedOn } from "../core/progress.js";
-import { makeRng, newSeed } from "../core/rng.js";
-import { dueQuestions, selectReview } from "../core/select.js";
+import { dueQuestions } from "../core/select.js";
 import { getState } from "../core/store.js";
 import { bar, fmtDate, h, link, pct } from "../ui.js";
-import { discardActive, startRun } from "./session.js";
+import { launch } from "./launch.js";
+import { discardActive } from "./session.js";
 
 const REVIEW_CAP = 20;
 
@@ -36,8 +36,7 @@ export function homeView(app) {
   const days = daysUntil(state.settings.examDate, now);
   const racha = streak(state, now);
 
-  const review = () => startRun(app, { mode: "repaso", title: "Repaso del día",
-    items: selectReview(index, state, now, REVIEW_CAP, makeRng(newSeed())) });
+  const review = () => launch(app, { kind: "repaso", cap: REVIEW_CAP, title: "Repaso del día" });
 
   return h("div", { class: "home" },
     h("h1", {}, "Hoy"),

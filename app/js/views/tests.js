@@ -1,10 +1,10 @@
 import { PSICO_FAMILIES, PSICO_TYPES } from "../core/psico.js";
-import { makeRng, newSeed } from "../core/rng.js";
-import { buildExam, completedUnits, dueQuestions, examPsicoTypes, mixItems, nextFreeItem, psicoItems,
-  selectForTemas, selectReview, selectStudied } from "../core/select.js";
+import { makeRng } from "../core/rng.js";
+import { buildExam, completedUnits, dueQuestions } from "../core/select.js";
 import { getState } from "../core/store.js";
 import { empty, fmtDate, fmtNum, h, link } from "../ui.js";
-import { examTotals, penaltyText, startExam, startRun, startSimulacro } from "./session.js";
+import { launch } from "./launch.js";
+import { examTotals, penaltyText } from "./session.js";
 
 const PSICO_KEY = "psico";
 const TITLE_CHARS = 90;
@@ -69,7 +69,6 @@ export function testsView(app, [sub]) {
   const state = getState();
   const { index } = app;
   const op = index.oposicion;
-  const rng = () => makeRng(newSeed());
   const now = Date.now();
 
   const startBtn = h("button", { class: "btn primary", type: "button" }, "Empezar");
@@ -99,35 +98,19 @@ export function testsView(app, [sub]) {
     const withPsico = Boolean(psicoBox && psicoBox.checked);
     if (!keys.length && !withPsico) return;
     lastPick = withPsico ? [...keys, PSICO_KEY] : keys;
-    const n = Number(temaCount.value);
-    const r = rng();
-    // Psicotécnicos count as one more tema in the share of questions, 30 at most.
-    const psicoN = !withPsico ? 0
-      : Math.min(30, keys.length ? Math.max(1, Math.round(Math.min(n, 60) / (keys.length + 1))) : n);
-    const fromTemas = keys.length ? selectForTemas(index, keys, n >= 999 ? n : n - psicoN, state, r) : [];
-    const psico = psicoN ? psicoItems(psicoSel.value ? Array(psicoN).fill(psicoSel.value)
-      : examPsicoTypes(psicoN, r), r) : [];
-    const title = !keys.length ? "Psicotécnicos"
-      : `${keys.length === 1 ? `Test del tema ${keys[0]}` : `Test de ${keys.length} temas`}${withPsico ? " y psicotécnicos" : ""}`;
-    startRun(app, { mode: keys.length ? "tema" : "psico", title, temaKey: keys.length === 1 ? keys[0] : null,
-      items: mixItems(r, [...fromTemas, ...psico]) });
+    launch(app, { kind: "tema", keys, n: Number(temaCount.value), psico: withPsico,
+      psicoType: psicoSel ? psicoSel.value : "" });
   };
   startBtn.addEventListener("click", startTema);
   refresh();
 
   const studied = completedUnits(index, state).length;
   const studiedCount = select([["10", "10 preguntas"], ["20", "20 preguntas"], ["40", "40 preguntas"]], "20");
-  const startStudied = () => startRun(app, { mode: "estudiado", title: "Temario estudiado",
-    items: selectStudied(index, Number(studiedCount.value), state, rng()) });
-
-  const startFree = () => {
-    const first = nextFreeItem(index, state, rng(), new Set(), null);
-    startRun(app, { mode: "libre", title: "Test libre", endless: true, items: first ? [first] : [] });
-  };
+  const startStudied = () => launch(app, { kind: "estudiado", n: Number(studiedCount.value) });
+  const startFree = () => launch(app, { kind: "libre" });
 
   const due = dueQuestions(index, state, now).length;
-  const startReview = () => startRun(app, { mode: "repaso", title: "Repaso",
-    items: selectReview(index, state, now, 50, rng()) });
+  const startReview = () => launch(app, { kind: "repaso", cap: 50 });
 
   return h("div", {},
     h("h1", {}, "Tests"),
@@ -187,7 +170,7 @@ function simulacroCard(app, exam) {
     choice,
     h("div", { class: "actions" },
       h("button", { class: "btn primary", type: "button",
-        onclick: () => startSimulacro(app, exam.id, supuesto) }, "Empezar"),
+        onclick: () => launch(app, { kind: "simulacro", examId: exam.id, supuesto }) }, "Empezar"),
       exam.cuestionario ? h("a", { class: "btn ghost", href: exam.cuestionario, target: "_blank",
         rel: "noopener" }, "Cuadernillo oficial (PDF)") : null));
 }
@@ -228,5 +211,5 @@ function examIntro(app) {
         : h("p", {}, "Aún no hay preguntas suficientes."),
       preview.notes.length ? h("ul", { class: "notes" }, preview.notes.map((n) => h("li", {}, n))) : null,
       h("p", { class: "muted small" }, "Puedes moverte entre preguntas, dejarlas en blanco y marcarlas como dudosas. Al acabar el tiempo se entrega solo."),
-      available ? h("button", { class: "btn primary", type: "button", onclick: () => startExam(app) }, "Empezar ensayo") : null));
+      available ? h("button", { class: "btn primary", type: "button", onclick: () => launch(app, { kind: "ensayo" }) }, "Empezar ensayo") : null));
 }

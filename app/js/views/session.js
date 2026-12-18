@@ -48,7 +48,7 @@ async function replaceActive() {
 }
 
 export async function startRun(app, { mode, title, items, temaKey = null, unitId = null,
-  endless = false }) {
+  endless = false, repeat = null, from = null }) {
   if (!items.length) {
     toast("No hay preguntas disponibles para este test.");
     return;
@@ -57,7 +57,7 @@ export async function startRun(app, { mode, title, items, temaKey = null, unitId
   if (!(await prepare(app, items))) return;
   update((s) => {
     s.activeTest = { id: randomId(), kind: "run", mode, title, items, index: 0, answers: {},
-      startedAt: Date.now(), temaKey, unitId, endless };
+      startedAt: Date.now(), temaKey, unitId, endless, repeat, from };
   });
   await flush();
   app.go("test");
@@ -77,7 +77,7 @@ async function randomSupuesto(app, rng) {
   return part < 0 ? null : { exam, part, sup: choice.sup };
 }
 
-export async function startExam(app) {
+export async function startExam(app, { repeat = null, from = null } = {}) {
   const rng = makeRng(newSeed());
   const built = buildExam(app.index, getState(), rng, await randomSupuesto(app, rng));
   if (!built.items.length) {
@@ -92,14 +92,14 @@ export async function startExam(app) {
   update((s) => {
     s.activeTest = { id: randomId(), kind: "exam", mode: "ensayo", title: "Ensayo de examen",
       items: built.items, parts: built.parts, notes: built.notes, answers: {}, doubts: {},
-      current: 0, startedAt: now, deadline: now + minutes * 60000, minutes };
+      current: 0, startedAt: now, deadline: now + minutes * 60000, minutes, repeat, from };
   });
   await flush();
   app.go("test");
 }
 
 /** Starts a past exam with its own time; `supuesto` picks the case of a C1 exam. */
-export async function startSimulacro(app, examId, supuesto = 0) {
+export async function startSimulacro(app, examId, supuesto = 0, { repeat = null, from = null } = {}) {
   if (!(await replaceActive())) return;
   let exam;
   try {
@@ -113,7 +113,8 @@ export async function startSimulacro(app, examId, supuesto = 0) {
   update((s) => {
     s.activeTest = { id: randomId(), kind: "exam", mode: "simulacro", title: `Simulacro: ${exam.titulo}`,
       examId, items: built.items, parts: built.parts, notes: built.notes, answers: {}, doubts: {},
-      current: 0, startedAt: now, deadline: now + exam.minutos * 60000, minutes: exam.minutos };
+      current: 0, startedAt: now, deadline: now + exam.minutos * 60000, minutes: exam.minutos,
+      repeat, from };
   });
   await flush();
   app.go("test");
@@ -270,7 +271,7 @@ function runView(app, t) {
         body: "No has respondido ninguna pregunta; no se guardará nada.", confirmText: "Salir" });
       if (!leave) return;
       await discardActive();
-      app.go("tests");
+      location.hash = t.from || "#/tests";
       return;
     }
     const left = skippedLeft(t).length;
@@ -289,7 +290,7 @@ function runView(app, t) {
       n: right + wrong, right, wrong, blank: skippedLeft(t).length,
       durationSec: Math.round((now - t.startedAt) / 1000),
       items: t.items.slice(), answers: { ...t.answers },
-      unitId: t.unitId, temaKey: t.temaKey,
+      unitId: t.unitId, temaKey: t.temaKey, repeat: t.repeat || null, from: t.from || null,
     };
     if (t.mode === "mini" && t.unitId) {
       const ratio = right / t.items.length;
@@ -436,6 +437,7 @@ function examView(app, t) {
       n: t.items.length, right: sum("right"), wrong: sum("wrong"), blank: sum("blank"),
       durationSec: Math.round((Math.min(now, t.deadline) - t.startedAt) / 1000),
       minutes: t.minutes, result, notes: t.notes, items: t.items, answers, auto,
+      repeat: t.repeat || null, from: t.from || null,
     });
     await flush();
     if (auto) toast("Se acabó el tiempo: examen entregado.");

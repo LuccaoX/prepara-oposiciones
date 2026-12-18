@@ -1,11 +1,11 @@
 import { loadItems } from "../core/content.js";
 import { nextUnit } from "../core/progress.js";
-import { makeRng, newSeed } from "../core/rng.js";
-import { resolveItem, selectMini } from "../core/select.js";
+import { dueQuestions, resolveItem } from "../core/select.js";
 import { getState } from "../core/store.js";
 import { empty, explanation, fmtDateTime, fmtDuration, fmtNum, h, link, pct,
   questionView } from "../ui.js";
-import { MINI_PASS, startRun } from "./session.js";
+import { backLink, launch, repeatLabel } from "./launch.js";
+import { MINI_PASS } from "./session.js";
 
 export const MODE_NAMES = {
   mini: "Mini-test de unidad",
@@ -55,24 +55,43 @@ function runSummary(app, session) {
       + (session.blank ? ` · ${session.blank} sin contestar` : "")),
   ];
   if (session.mode === "mini" && session.unitId) {
-    const unit = app.index.units[session.unitId];
-    const nextId = nextUnit(app.index, getState());
-    const retry = () => startRun(app, { mode: "mini", title: `Mini-test: ${unit.titulo}`,
-      unitId: unit.id, items: selectMini(app.index, unit.id, 5, getState(), makeRng(newSeed())) });
-    if (session.passed) {
-      parts.push(h("p", { class: "ok" }, "¡Unidad completada! Sus preguntas entran ya en tus repasos."),
-        h("div", { class: "actions" },
-          nextId ? link(`#/unidad/${nextId}`, "Siguiente unidad", "btn primary") : null,
-          link("#/hoy", "Volver a Hoy")));
-    } else {
-      parts.push(h("p", { class: "ko" },
-        `Necesitas al menos un ${Math.round(MINI_PASS * 100)} % para completar la unidad. Repásala y vuelve a intentarlo.`),
-      h("div", { class: "actions" },
-        link(`#/unidad/${session.unitId}`, "Repasar la unidad", "btn primary"),
-        h("button", { class: "btn", type: "button", onclick: retry }, "Repetir mini-test")));
-    }
+    parts.push(session.passed
+      ? h("p", { class: "ok" }, "¡Unidad completada! Sus preguntas entran ya en tus repasos.")
+      : h("p", { class: "ko" },
+        `Necesitas al menos un ${Math.round(MINI_PASS * 100)} % para completar la unidad. Repásala y vuelve a intentarlo.`));
   }
   return h("section", { class: "card" }, parts);
+}
+
+/** Results saved before tests kept their spec: rebuild it where the session says enough. */
+function repeatOf(session) {
+  if (session.repeat) return session.repeat;
+  if (session.mode === "mini" && session.unitId) return { kind: "mini", unitId: session.unitId };
+  if (session.mode === "tema" && session.temaKey) return { kind: "tema", keys: [session.temaKey], n: 20 };
+  if (session.mode === "ensayo") return { kind: "ensayo" };
+  return null;
+}
+
+/** Repeat the test on the same unit, temas or exam, and go back where it was started. */
+function nextActions(app, session) {
+  const spec = repeatOf(session);
+  const from = session.from || (session.mode === "mini" && session.unitId ? `#/unidad/${session.unitId}` : null);
+  const back = backLink(from);
+  const mini = session.mode === "mini" && session.unitId;
+  const nextId = mini && session.passed ? nextUnit(app.index, getState()) : null;
+  const canRepeat = spec && (spec.kind !== "repaso" || dueQuestions(app.index, getState(), Date.now()).length);
+  const firstIsRepeat = !nextId && !(mini && !session.passed);
+  const repeat = canRepeat ? h("button", { class: `btn${firstIsRepeat ? " primary" : ""}`, type: "button",
+    onclick: () => launch(app, spec, from) }, repeatLabel(spec)) : null;
+  if (!back) {
+    return h("div", { class: "actions" }, repeat, link("#/tests", "Otro test", repeat ? "btn" : "btn primary"),
+      link("#/hoy", "Hoy", "btn ghost"));
+  }
+  return h("div", { class: "actions" },
+    nextId ? link(`#/unidad/${nextId}`, "Siguiente unidad", "btn primary") : null,
+    mini && !session.passed ? link(back.href, "Repasar la unidad", "btn primary") : null,
+    repeat,
+    mini && !session.passed ? null : link(back.href, back.label, repeat || nextId ? "btn ghost" : "btn primary"));
 }
 
 function review(app, session) {
@@ -115,7 +134,8 @@ export async function resultView(app, [id]) {
     h("p", { class: "muted" }, `${fmtDateTime(session.date)} · ${fmtDuration(session.durationSec || 0)}`
       + (session.minutes ? ` de ${session.minutes} min` : "")),
     session.result ? examSummary(app, session) : runSummary(app, session),
+    nextActions(app, session),
     reviewable ? review(app, session)
       : h("p", { class: "hint" }, "Sin conexión: la revisión de las preguntas estará disponible cuando vuelvas a tener internet."),
-    h("div", { class: "actions" }, link("#/tests", "Otro test"), link("#/hoy", "Hoy", "btn ghost")));
+    nextActions(app, session));
 }

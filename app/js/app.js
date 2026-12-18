@@ -131,8 +131,18 @@ function parseHash() {
   return { name: name || "hoy", params: params.map(decodeURIComponent) };
 }
 
-function updateChrome(name) {
-  const section = NAV_SECTION[name] || name;
+/** A test and its result belong to the section the test was started from. */
+function sectionOf(name, params) {
+  const state = getState();
+  const from = name === "test" ? state.activeTest && state.activeTest.from
+    : name === "resultado" ? (state.sessions.find((x) => x.id === params[0]) || {}).from : null;
+  const origin = from ? from.replace(/^#\/?/, "").split("/")[0] : null;
+  const key = origin || name;
+  return NAV_SECTION[key] || key;
+}
+
+function updateChrome(name, params) {
+  const section = sectionOf(name, params);
   for (const a of document.querySelectorAll("#nav a")) {
     const active = a.dataset.route === section;
     a.classList.toggle("active", active);
@@ -176,7 +186,7 @@ async function render() {
   const isNode = result instanceof Node;
   main.replaceChildren(isNode ? result : result.el);
   current = isNode ? null : result;
-  updateChrome(name);
+  updateChrome(name, params);
   window.scrollTo(0, 0);
 }
 

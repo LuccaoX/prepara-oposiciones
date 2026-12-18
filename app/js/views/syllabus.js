@@ -1,12 +1,8 @@
 import { getUnitText } from "../core/content.js";
 import { summarize, temasOfUnit } from "../core/progress.js";
-import { makeRng, newSeed } from "../core/rng.js";
-import { selectForTema, selectMini } from "../core/select.js";
 import { getState, update } from "../core/store.js";
 import { bar, empty, fmtDate, h, link, pct } from "../ui.js";
-import { startRun } from "./session.js";
-
-const MINI_SIZE = 5;
+import { MINI_SIZE, launch } from "./launch.js";
 
 function unitStatus(state, id) {
   const u = state.units[id];
@@ -57,8 +53,7 @@ export function temaView(app, [key]) {
   const tema = index.temas.find((t) => t.key === key);
   if (!tema) return empty("Tema no encontrado.", link("#/temario", "Volver al temario"));
   const units = tema.unidades.filter((id) => index.units[id]);
-  const startTest = () => startRun(app, { mode: "tema", title: `Test del tema ${tema.key}`,
-    temaKey: tema.key, items: selectForTema(index, tema.key, 20, state, makeRng(newSeed())) });
+  const startTest = () => launch(app, { kind: "tema", keys: [tema.key], n: 20 });
   return h("div", {},
     h("p", { class: "eyebrow" }, h("a", { href: "#/temario" }, "← Temario"), ` · Bloque ${tema.bloque}`),
     h("h1", {}, `Tema ${tema.key}`),
@@ -98,8 +93,7 @@ export async function unitView(app, [id]) {
       const u = s.units[id] || {};
       s.units[id] = { ...u, readAt: u.readAt || Date.now(), updatedAt: Date.now() };
     });
-    startRun(app, { mode: "mini", title: `Mini-test: ${unit.titulo}`, unitId: id,
-      items: selectMini(index, id, MINI_SIZE, getState(), makeRng(newSeed())) });
+    launch(app, { kind: "mini", unitId: id });
   };
   return h("div", { class: "unit" },
     h("p", { class: "eyebrow" }, temas.map((t, i) => [i ? " · " : "",
