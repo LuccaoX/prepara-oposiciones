@@ -94,7 +94,10 @@ function nextActions(app, session) {
     mini && !session.passed ? null : link(back.href, back.label, repeat || nextId ? "btn ghost" : "btn primary"));
 }
 
-function review(app, session) {
+// The actions repeat under the review only when it is long enough to scroll past them.
+const REPEAT_ACTIONS_FROM = 2;
+
+function review(app, session, onShow) {
   if (!session.items) {
     return h("p", { class: "hint" }, "La revisión pregunta a pregunta solo se guarda para los últimos 30 tests.");
   }
@@ -115,9 +118,10 @@ function review(app, session) {
       h("p", { class: "q-number" }, `Pregunta ${r.i + 1}`),
       questionView(r.q, { chosen: r.chosen, reveal: true, disabled: true, contextOpen: false }),
       explanation(r.q, r.chosen))) : [h("p", { class: "hint" }, "Ninguna.")]));
+    onShow(chosen.length);
   }
   show(filters[0][1], buttons[0]);
-  return h("section", {}, h("h2", {}, "Revisión"), h("div", { class: "chips" }, buttons), list);
+  return h("section", { class: "result-review" }, h("h2", {}, "Revisión"), h("div", { class: "chips" }, buttons), list);
 }
 
 export async function resultView(app, [id]) {
@@ -129,13 +133,15 @@ export async function resultView(app, [id]) {
   } catch {
     reviewable = false;
   }
+  const bottom = nextActions(app, session);
+  bottom.hidden = true;
   return h("div", {},
     h("h1", {}, session.title || MODE_NAMES[session.mode] || "Resultado"),
     h("p", { class: "muted" }, `${fmtDateTime(session.date)} · ${fmtDuration(session.durationSec || 0)}`
       + (session.minutes ? ` de ${session.minutes} min` : "")),
     session.result ? examSummary(app, session) : runSummary(app, session),
     nextActions(app, session),
-    reviewable ? review(app, session)
+    reviewable ? review(app, session, (shown) => { bottom.hidden = shown < REPEAT_ACTIONS_FROM; })
       : h("p", { class: "hint" }, "Sin conexión: la revisión de las preguntas estará disponible cuando vuelvas a tener internet."),
-    nextActions(app, session));
+    bottom);
 }

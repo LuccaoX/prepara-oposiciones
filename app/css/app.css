@@ -227,6 +227,8 @@ body.onboarding { padding-bottom: env(safe-area-inset-bottom); }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .75rem; }
 .actions.end { justify-content: flex-end; }
 .actions.spread { justify-content: space-between; }
+.actions[hidden] { display: none; }
+.result-review { margin-top: 1.75rem; }
 
 .field {
   display: block;
