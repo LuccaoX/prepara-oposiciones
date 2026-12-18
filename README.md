@@ -25,7 +25,8 @@ no content would show as *Próximamente*.
   columns, page numbers.
 - **Tests**:
   - corrected after each answer: *por tema* (one or several temas or whole bloques,
-    optionally mixed with psicotécnicos), *temario ya estudiado* and *libre*;
+    optionally mixed with psicotécnicos), *temario ya estudiado* and *libre*. A
+    question can be skipped: it comes back when the other questions are done;
   - psicotécnicos (C2) follow the formats of the INAP exams 2018-2025: table
     interpretation in blocks of six questions, series, equations, problems,
     incomplete operations, coding, alphabetical ordering, filing, and verbal

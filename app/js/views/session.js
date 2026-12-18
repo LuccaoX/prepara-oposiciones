@@ -1,6 +1,7 @@
 import { getExam, loadItems } from "../core/content.js";
 import { recordAnswer } from "../core/leitner.js";
 import { makeRng, newSeed } from "../core/rng.js";
+import { canSkip, frontier, nextStep, pendingSkipped, skipCurrent, skippedLeft } from "../core/run.js";
 import { buildExam, buildSimulacro, nextFreeItem, pickSupuesto, resolveItem } from "../core/select.js";
 import { scoreExam } from "../core/scoring.js";
 import { addSession, flush, getState, randomId, update } from "../core/store.js";
@@ -166,25 +167,38 @@ function runView(app, t) {
     const chosen = t.answers[t.index];
     const answered = chosen !== undefined;
     const { right, wrong } = tally();
-    const isLast = !t.endless && t.index >= t.items.length - 1;
+    const isLast = nextStep(t).finish;
+    const left = skippedLeft(t).length;
+    const pending = pendingSkipped(t);
+    const revisiting = (t.skipped || []).includes(t.index) && !answered;
     root.replaceChildren(
       h("header", { class: "session-bar" },
         h("div", {},
           h("div", { class: "session-title" }, t.title),
           h("div", { class: "session-meta" },
             t.endless ? `Pregunta ${t.index + 1}` : `${t.index + 1} de ${t.items.length}`,
+            revisiting ? " (saltada)" : "",
             h("span", { class: "ok" }, ` · ✓ ${right}`),
-            h("span", { class: "ko" }, ` · ✗ ${wrong}`))),
+            h("span", { class: "ko" }, ` · ✗ ${wrong}`),
+            left ? ` · ${left} ${left === 1 ? "saltada" : "saltadas"}` : "")),
         h("button", { class: "btn small ghost", type: "button", onclick: finishEarly }, "Terminar")),
       q
         ? questionView(q, { chosen, reveal: answered, disabled: answered, onChoose: choose })
         : h("p", { class: "card" }, "Esta pregunta ya no está disponible (el contenido se actualizó)."),
-      answered && q ? explanation(q, chosen) : null,
+      answered && q ? explanation(q, chosen) : "",
       answered || !q
         ? h("div", { class: "actions" },
           h("button", { class: "btn primary", type: "button", id: "next-btn", onclick: next },
             isLast ? "Ver resultado" : "Siguiente"))
-        : h("p", { class: "hint" }, "Pulsa una respuesta. En el ordenador: teclas 1-4 y Enter."),
+        : h("div", {},
+          h("div", { class: "actions" },
+            canSkip(t) ? h("button", { class: "btn ghost", type: "button", onclick: skip },
+              "Saltar") : null,
+            pending.length && !revisiting ? h("button", { class: "btn ghost", type: "button",
+              onclick: () => goTo(pending[0]) }, `Ir a las saltadas (${pending.length})`) : null),
+          h("p", { class: "hint" }, canSkip(t)
+            ? "Pulsa una respuesta o salta la pregunta para responderla al final. En el ordenador: teclas 1-4, S para saltar y Enter."
+            : "Pulsa una respuesta. En el ordenador: teclas 1-4 y Enter.")),
     );
     const nextBtn = root.querySelector("#next-btn");
     if (nextBtn) nextBtn.focus({ preventScroll: true });
@@ -201,31 +215,52 @@ function runView(app, t) {
     draw();
   }
 
-  async function next() {
-    if (t.endless) {
-      const asked = new Set(t.items.map((it) => it.qid));
-      const current = resolve(t.index);
-      const item = nextFreeItem(app.index, getState(), rng, asked, current && current.temas[0]);
-      if (!item) {
-        toast("Has respondido todas las preguntas disponibles.");
-        finish();
-        return;
-      }
-      if (!(await prepare(app, [item]))) return;
-      update((s) => {
-        s.activeTest.items.push(item);
-        s.activeTest.index += 1;
-      });
-    } else if (t.index >= t.items.length - 1) {
-      finish();
-      return;
-    } else {
-      update((s) => {
-        s.activeTest.index += 1;
-      });
-    }
+  function goTo(i) {
+    update((s) => {
+      s.activeTest.frontier = Math.max(frontier(s.activeTest), i);
+      s.activeTest.index = i;
+    });
     draw();
     window.scrollTo(0, 0);
+  }
+
+  async function fetchMore() {
+    const asked = new Set(t.items.map((it) => it.qid));
+    const current = resolve(t.index);
+    const item = nextFreeItem(app.index, getState(), rng, asked, current && current.temas[0]);
+    if (!item) {
+      const pending = pendingSkipped(t);
+      if (pending.length) {
+        toast("No quedan preguntas nuevas: siguen las que saltaste.");
+        goTo(pending[0]);
+      } else {
+        toast("Has respondido todas las preguntas disponibles.");
+        finish();
+      }
+      return;
+    }
+    if (!(await prepare(app, [item]))) return;
+    update((s) => {
+      s.activeTest.items.push(item);
+    });
+    goTo(t.items.length - 1);
+  }
+
+  async function next() {
+    const step = nextStep(t);
+    if (step.finish) finish();
+    else if (step.more) await fetchMore();
+    else goTo(step.go);
+  }
+
+  async function skip() {
+    if (!canSkip(t)) return;
+    const step = nextStep(t);
+    update((s) => {
+      s.activeTest.skipped = skipCurrent(s.activeTest);
+    });
+    if (step.more) await fetchMore();
+    else goTo(step.go);
   }
 
   async function finishEarly() {
@@ -238,21 +273,22 @@ function runView(app, t) {
       app.go("tests");
       return;
     }
+    const left = skippedLeft(t).length;
     const ok = await confirmDialog({ title: "¿Terminar el test?",
-      body: `Se guardará el resultado de las ${answered} preguntas respondidas.`,
-      confirmText: "Terminar" });
+      body: `Se guardará el resultado de las ${answered} preguntas respondidas.`
+        + (left ? ` ${left === 1 ? "La pregunta que saltaste quedará" : `Las ${left} preguntas que saltaste quedarán`} sin contestar.` : ""),
+      confirmText: "Terminar", cancelText: "Volver al test" });
     if (ok) finish();
   }
 
   async function finish() {
     const now = Date.now();
     const { right, wrong } = tally();
-    const shown = t.endless ? t.index + 1 : t.items.length;
     const session = {
       id: t.id, date: now, mode: t.mode, title: t.title, oposicionId: app.index.oposicion.id,
-      n: right + wrong, right, wrong, blank: 0,
+      n: right + wrong, right, wrong, blank: skippedLeft(t).length,
       durationSec: Math.round((now - t.startedAt) / 1000),
-      items: t.items.slice(0, shown), answers: { ...t.answers },
+      items: t.items.slice(), answers: { ...t.answers },
       unitId: t.unitId, temaKey: t.temaKey,
     };
     if (t.mode === "mini" && t.unitId) {
@@ -279,6 +315,9 @@ function runView(app, t) {
     if (option >= 0 && !answered) {
       e.preventDefault();
       choose(option);
+    } else if (e.key.toLowerCase() === "s" && canSkip(t)) {
+      e.preventDefault();
+      skip();
     } else if (e.key === "Enter" && answered && !(e.target instanceof HTMLButtonElement)) {
       e.preventDefault();
       next();

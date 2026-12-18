@@ -51,7 +51,8 @@ function runSummary(app, session) {
   const fraction = session.n ? session.right / session.n : 0;
   const parts = [
     h("p", { class: "big-score" }, `${session.right}`, h("small", {}, ` / ${session.n} aciertos`)),
-    h("p", {}, `${pct(fraction)} de aciertos · ${session.wrong} fallos`),
+    h("p", {}, `${pct(fraction)} de aciertos · ${session.wrong} fallos`
+      + (session.blank ? ` · ${session.blank} sin contestar` : "")),
   ];
   if (session.mode === "mini" && session.unitId) {
     const unit = app.index.units[session.unitId];
