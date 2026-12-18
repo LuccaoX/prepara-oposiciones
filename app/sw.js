@@ -7,8 +7,11 @@ const DATA_CACHE = "data-v1";
 // Unit and question files are kept by the app in IndexedDB, so they are not cached here.
 const RETIRED_CACHES = ["content-v1"];
 
+// "reload" skips the HTTP cache: a copy it still holds as fresh would put the previous
+// version's files into this version's cache.
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(SHELL_CACHE).then((cache) => cache.addAll(PRECACHE)));
+  event.waitUntil(caches.open(SHELL_CACHE).then((cache) => cache.addAll(
+    PRECACHE.map((url) => new Request(url, { cache: "reload" })))));
 });
 
 self.addEventListener("activate", (event) => {
