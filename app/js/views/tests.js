@@ -170,9 +170,14 @@ function simulacroCard(app, exam) {
     choice,
     h("div", { class: "actions" },
       h("button", { class: "btn primary", type: "button",
-        onclick: () => launch(app, { kind: "simulacro", examId: exam.id, supuesto }) }, "Empezar"),
-      exam.cuestionario ? h("a", { class: "btn ghost", href: exam.cuestionario, target: "_blank",
-        rel: "noopener" }, "Cuadernillo oficial (PDF)") : null));
+        onclick: () => launch(app, { kind: "simulacro", examId: exam.id, supuesto }) }, "Empezar")),
+    h("p", { class: "paper-label" }, "En papel"),
+    h("div", { class: "sheet-links" },
+      exam.cuestionario ? h("a", { class: "btn small ghost", href: exam.cuestionario, target: "_blank",
+        rel: "noopener" }, "Cuadernillo (PDF)") : null,
+      link(`#/hoja/${exam.id}`, "Hoja de respuestas", "btn small ghost"),
+      exam.plantilla ? h("a", { class: "btn small ghost", href: exam.plantilla, target: "_blank",
+        rel: "noopener" }, "Plantilla (PDF)") : null));
 }
 
 function simulacroIntro(app) {

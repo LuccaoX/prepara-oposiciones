@@ -625,3 +625,59 @@ body.scratch-open main { padding-bottom: calc(max(240px, 42vh) + 1.5rem); paddin
 @media print {
   .scratch, .scratch-fab { display: none !important; }
 }
+
+.paper-label { margin: .9rem 0 .3rem; font-size: .8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.sheet-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 .75rem; }
+
+/* Practice answer sheet: paper colours on screen too, sized in mm when printed. */
+.sheet { page: sheet; overflow-x: auto; padding: 1.25rem; background: #fff; color: #000; border: 1px solid var(--border); border-radius: var(--radius); font-size: .85rem; line-height: 1.35; }
+.sheet h1 { font-size: 1.15rem; margin: 0 0 .15rem; text-transform: uppercase; letter-spacing: .03em; }
+.sheet h2 { font-size: .9rem; margin: 0 0 .45rem; text-transform: uppercase; letter-spacing: .03em; }
+.sheet-meta { margin: 0 0 .6rem; }
+.sheet-fields { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: .4rem 1rem; margin-bottom: .6rem; }
+.sheet-field { display: flex; align-items: flex-end; gap: .35rem; white-space: nowrap; }
+.sheet-line { flex: 1; min-width: 2.5rem; border-bottom: 1px solid #000; height: 1.1em; }
+.sheet-rules { margin: 0 0 .75rem; padding-left: 1.1rem; font-size: .78rem; }
+.sheet-rules li { margin: 0; }
+.sheet-part { width: max-content; min-width: 100%; margin-bottom: .7rem; padding: .5rem .7rem .6rem; border: 1.5px solid #000; border-radius: 6px; break-inside: avoid; }
+.sheet-count { font-weight: 400; text-transform: none; letter-spacing: 0; }
+.sheet-choice { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 0 0 .5rem; }
+.sheet-square { display: inline-block; width: .95rem; height: .95rem; margin-right: .35rem; border: 1px solid #000; vertical-align: -.15rem; }
+.sheet-body { display: flex; align-items: flex-start; gap: 1rem; width: max-content; }
+.sheet-grid { display: grid; grid-auto-flow: column; grid-auto-columns: max-content; column-gap: .8rem; row-gap: .2rem; }
+.sheet-reserve { padding-left: .8rem; border-left: 1px dashed #000; }
+.sheet-label { margin: 0 0 .2rem; font-size: .72rem; font-weight: 700; text-transform: uppercase; }
+.sheet-row { display: flex; align-items: center; gap: .22rem; }
+.sheet-n { width: 2.1em; margin-right: .15rem; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sheet-box { display: inline-flex; align-items: center; justify-content: center; width: 1.05rem; height: 1.05rem; border: 1px solid #000; border-radius: 50%; font-size: .6rem; color: #8a8f98; }
+.sheet-correction { break-inside: avoid; }
+.sheet-formula { margin: 0 0 .35rem; font-size: .78rem; }
+.sheet-score { width: 100%; border-collapse: collapse; font-size: .8rem; }
+.sheet-score th, .sheet-score td { padding: .3rem .45rem; border: 1px solid #000; text-align: left; }
+.sheet-score thead th { font-weight: 700; }
+.sheet-score tbody th { font-weight: 600; }
+.sheet-hint { font-weight: 400; color: #444; }
+.sheet-blank { min-width: 3.5rem; }
+.sheet-of { text-align: right; color: #444; }
+.sheet-foot { margin: .5rem 0 0; font-size: .72rem; color: #444; }
+
+@media print {
+  @page sheet { size: A4; margin: 9mm 10mm; }
+  .sheet { overflow: visible; padding: 0; border: 0; border-radius: 0; font-size: 9pt; line-height: 1.3; }
+  .sheet h1 { font-size: 13pt; }
+  .sheet h2 { font-size: 9.5pt; margin-bottom: 2mm; }
+  .sheet-meta { margin-bottom: 2.5mm; }
+  .sheet-fields { margin-bottom: 2.5mm; }
+  .sheet-rules { margin-bottom: 3mm; font-size: 8pt; }
+  .sheet-part { margin-bottom: 3mm; padding: 2mm 3mm 2.5mm; border-width: 1.2pt; }
+  .sheet-body { gap: 4mm; }
+  .sheet-grid { column-gap: 5mm; row-gap: .8mm; }
+  .sheet-reserve { padding-left: 3mm; }
+  .sheet-row { gap: 1mm; }
+  .sheet-n { font-size: 8.5pt; }
+  .sheet-box { width: 4.6mm; height: 4.6mm; border-width: .8pt; font-size: 6pt; }
+  .sheet-square { width: 3.6mm; height: 3.6mm; }
+  .sheet-formula, .sheet-score { font-size: 8pt; }
+  .sheet-score th, .sheet-score td { padding: 1.2mm 2mm; }
+  .sheet-foot { font-size: 7pt; }
+}
