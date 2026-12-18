@@ -13,6 +13,8 @@
   --ko: #b3261e;
   --ko-bg: #fbe7e5;
   --warn: #9a6700;
+  --mark-bg: #fff2a8;
+  --mark-edge: #e0b000;
   --radius: 12px;
   --nav-h: 64px;
   color-scheme: light;
@@ -33,6 +35,8 @@
   --ko: #f28b82;
   --ko-bg: #3b1f1e;
   --warn: #e3b341;
+  --mark-bg: #4a3f14;
+  --mark-edge: #e3b341;
   color-scheme: dark;
 }
 
@@ -52,6 +56,8 @@
     --ko: #f28b82;
     --ko-bg: #3b1f1e;
     --warn: #e3b341;
+    --mark-bg: #4a3f14;
+    --mark-edge: #e3b341;
     color-scheme: dark;
   }
 }
@@ -532,3 +538,90 @@ textarea.field { min-height: 6rem; resize: vertical; }
 .q-table th, .q-table td { padding: .35rem .6rem; border-top: 1px solid var(--border); text-align: left; white-space: nowrap; }
 .q-table thead th { background: var(--primary-soft); }
 .q-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.mark-hint { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); }
+.unit-body .mark-hint { margin: .25rem 0 .5rem; }
+tr.markable { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) { tr.markable:not(.marked):hover > * { background: var(--bg); } }
+tr.marked > * { background: var(--mark-bg); }
+tr.marked > :first-child { box-shadow: inset 3px 0 0 var(--mark-edge); }
+
+.scratch-fab {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 52px;
+  padding: 0 1.2rem 0 1rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--primary);
+  color: var(--primary-contrast);
+  box-shadow: 0 4px 14px rgb(0 0 0 / .25);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.scratch-fab:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.scratch-fab[hidden], .scratch[hidden], .scratch [hidden] { display: none; }
+body.has-scratch main { padding-bottom: 6rem; }
+body.scratch-open main { padding-bottom: calc(max(240px, 42vh) + 1.5rem); padding-bottom: calc(max(240px, 42dvh) + 1.5rem); }
+.scratch {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  height: max(240px, 42vh);
+  height: max(240px, 42dvh);
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -4px 16px rgb(0 0 0 / .12);
+}
+.scratch-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .3rem;
+  padding: .35rem max(.35rem, env(safe-area-inset-right)) .35rem max(.35rem, env(safe-area-inset-left));
+  border-bottom: 1px solid var(--border);
+}
+.scratch-bar .btn { padding: .4rem .55rem; font-size: .9rem; }
+.scratch-bar .scratch-icon { width: 44px; padding: 0; }
+.seg { display: flex; margin-right: auto; }
+.seg .btn { border-radius: 0; }
+.seg .btn:first-child { border-radius: 10px 0 0 10px; }
+.seg .btn:last-child { border-radius: 0 10px 10px 0; border-left: 0; }
+.seg .btn[aria-pressed="true"] { background: var(--primary-soft); color: var(--primary); }
+.scratch-body { position: relative; flex: 1; min-height: 0; display: flex; }
+.scratch-canvas {
+  position: relative;
+  flex: 1;
+  background-image: linear-gradient(var(--track) 1px, transparent 1px), linear-gradient(90deg, var(--track) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.scratch-canvas canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; color: var(--text); }
+.scratch-text {
+  flex: 1;
+  width: 100%;
+  padding: .75rem 1rem;
+  border: 0;
+  resize: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font: 1rem/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (min-width: 900px) {
+  .scratch { left: 230px; }
+  .scratch-fab { right: max(1rem, calc((100vw - 230px - 760px) / 2 + 2rem)); }
+}
+@media print {
+  .scratch, .scratch-fab { display: none !important; }
+}

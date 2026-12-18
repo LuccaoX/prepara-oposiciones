@@ -5,6 +5,7 @@ import { canSkip, frontier, nextStep, pendingSkipped, skipCurrent, skippedLeft }
 import { buildExam, buildSimulacro, nextFreeItem, pickSupuesto, resolveItem } from "../core/select.js";
 import { scoreExam } from "../core/scoring.js";
 import { addSession, flush, getState, randomId, update } from "../core/store.js";
+import { needsScratch, scratchpad } from "../scratch.js";
 import { confirmDialog, empty, explanation, fmtClock, h, link, questionView,
   toast, withBusy } from "../ui.js";
 
@@ -184,7 +185,8 @@ function runView(app, t) {
             left ? ` · ${left} ${left === 1 ? "saltada" : "saltadas"}` : "")),
         h("button", { class: "btn small ghost", type: "button", onclick: finishEarly }, "Terminar")),
       q
-        ? questionView(q, { chosen, reveal: answered, disabled: answered, onChoose: choose })
+        ? questionView(q, { chosen, reveal: answered, disabled: answered, onChoose: choose,
+          markScope: `${t.id}:${t.index}` })
         : h("p", { class: "card" }, "Esta pregunta ya no está disponible (el contenido se actualizó)."),
       answered && q ? explanation(q, chosen) : "",
       answered || !q
@@ -324,8 +326,9 @@ function runView(app, t) {
       next();
     }
   });
+  const unmountPad = needsScratch(t.items) ? scratchpad(t.id).mount() : null;
   draw();
-  return { el: root, destroy: removeKeys };
+  return { el: root, destroy: () => { removeKeys(); if (unmountPad) unmountPad(); } };
 }
 
 function examView(app, t) {
@@ -356,7 +359,7 @@ function examView(app, t) {
         h("button", { class: "btn small primary", type: "button", onclick: askSubmit }, "Entregar")),
       h("p", { class: "part-label" }, partOf(i) ? partOf(i).nombre : ""),
       q
-        ? questionView(q, { chosen: t.answers[i], onChoose: choose })
+        ? questionView(q, { chosen: t.answers[i], onChoose: choose, markScope: `${t.id}:${i}` })
         : h("p", { class: "card" }, "Pregunta no disponible."),
       h("div", { class: "actions spread" },
         h("button", { class: "btn", type: "button", disabled: i === 0, onclick: () => go(i - 1) },
@@ -463,9 +466,10 @@ function examView(app, t) {
     else if (e.key === "ArrowLeft") go(t.current - 1);
   });
 
+  const unmountPad = needsScratch(t.items) ? scratchpad(t.id).mount() : null;
   draw();
   if (remaining() <= 0) setTimeout(() => submit(true), 0);
-  return { el: root, destroy: () => { clearInterval(tick); removeKeys(); } };
+  return { el: root, destroy: () => { clearInterval(tick); removeKeys(); if (unmountPad) unmountPad(); } };
 }
 
 export function penaltyText(p) {

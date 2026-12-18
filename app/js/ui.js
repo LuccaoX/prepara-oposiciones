@@ -174,33 +174,65 @@ export function downloadBlob(blob, filename) {
   setTimeout(() => URL.revokeObjectURL(url), 10000);
 }
 
-function tableView(t) {
+// Kept outside the DOM so highlights survive the redraw that follows answering a question.
+const rowMarks = new Map();
+
+function marksFor(scope, table) {
+  if (!scope) return new Set();
+  const key = `${scope}|${table}`;
+  if (!rowMarks.has(key)) rowMarks.set(key, new Set());
+  return rowMarks.get(key);
+}
+
+function markRows(el, marks) {
+  const rows = [...el.querySelectorAll("tr")].filter((tr) => tr.querySelector("td"));
+  rows.forEach((tr, i) => {
+    tr.classList.add("markable");
+    tr.classList.toggle("marked", marks.has(i));
+    tr.addEventListener("click", () => {
+      if (String(window.getSelection() || "")) return; // the person was selecting text
+      if (marks.has(i)) marks.delete(i);
+      else marks.add(i);
+      tr.classList.toggle("marked", marks.has(i));
+    });
+  });
+  return rows.length;
+}
+
+const MARK_HINT = "Pulsa una fila para resaltarla";
+
+function tableView(t, marks) {
   const cell = (tag, text, i) => h(tag, { class: t.numericas[i] ? "num" : null, scope: tag === "th" ? "col" : null }, text);
-  return h("div", { class: "q-table-wrap", role: "region", tabindex: "0", "aria-label": t.titulo },
+  const wrap = h("div", { class: "q-table-wrap", role: "region", tabindex: "0", "aria-label": t.titulo },
     h("table", { class: "q-table" },
-      h("caption", {}, t.titulo),
+      h("caption", {}, t.titulo, h("span", { class: "mark-hint" }, MARK_HINT)),
       h("thead", {}, h("tr", {}, t.columnas.map((c, i) => cell("th", c, i)))),
       h("tbody", {}, t.filas.map((row) => h("tr", {}, row.map((c, i) => cell("td", c, i)))))));
+  markRows(wrap, marks);
+  return wrap;
 }
 
 // Supuesto texts the person folded during this visit stay folded on later questions.
 const foldedContexts = new Set();
 
-function contextView(c, open) {
+function contextView(c, open, marks) {
+  const body = h("div", { class: "unit-body", html: c.html });
+  if (markRows(body, marks)) body.prepend(h("p", { class: "mark-hint" }, MARK_HINT));
   return h("details", { class: "q-context", open: open && !foldedContexts.has(c.id),
     ontoggle: (e) => {
       if (e.currentTarget.open) foldedContexts.delete(c.id);
       else foldedContexts.add(c.id);
     } },
   h("summary", {}, c.titulo),
-  h("div", { class: "unit-body", html: c.html }));
+  body);
 }
 
+/** `markScope` ("<test id>:<n>") keeps highlighted rows across redraws; without it they reset. */
 export function questionView(q, { chosen, reveal = false, disabled = false, onChoose = null,
-  contextOpen = true }) {
+  contextOpen = true, markScope = null }) {
   return h("div", { class: "question" },
-    (q.contextos || []).map((c) => contextView(c, contextOpen)),
-    q.tabla ? tableView(q.tabla) : null,
+    (q.contextos || []).map((c) => contextView(c, contextOpen, marksFor(markScope, `ctx:${c.id}`))),
+    q.tabla ? tableView(q.tabla, marksFor(markScope, "tabla")) : null,
     h("p", { class: "q-text" }, q.enunciado),
     q.detalle ? h("ul", { class: "q-detail" }, q.detalle.map((line) => h("li", {}, line))) : null,
     h("div", { class: "options" }, q.opciones.map((text, i) => {
