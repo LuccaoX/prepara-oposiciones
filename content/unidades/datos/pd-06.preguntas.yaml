@@ -1,0 +1,155 @@
+- id: pd-06-q01
+  enunciado: "Según el artículo 44.1 de la LOPDGDD, la Agencia Española de Protección de Datos es:"
+  opciones:
+    - "Una autoridad administrativa independiente de ámbito estatal."
+    - "Un organismo autónomo adscrito al Ministerio de Justicia."
+    - "Un órgano directivo de la Administración General del Estado."
+    - "Un órgano consultivo dependiente de las Cortes Generales."
+  correcta: 0
+  explicacion: "La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica y plena capacidad pública y privada, que actúa con plena independencia de los poderes públicos. Se relaciona con el Gobierno a través del Ministerio de Justicia, pero no es un organismo autónomo ni un órgano ministerial."
+  fuente: "LOPDGDD, art. 44.1"
+  cita: "La Agencia Española de Protección de Datos es una autoridad administrativa independiente de ámbito estatal"
+  dificultad: 1
+
+- id: pd-06-q02
+  enunciado: "Según el artículo 48.5 de la LOPDGDD, el mandato de la Presidencia y del Adjunto de la Agencia Española de Protección de Datos tiene una duración de:"
+  opciones:
+    - "Cuatro años, renovable por una sola vez."
+    - "Cinco años, renovable por otro período igual."
+    - "Seis años, sin posibilidad de renovación."
+    - "Cinco años, sin posibilidad de renovación."
+  correcta: 1
+  explicacion: "El mandato es de cinco años y puede renovarse para otro período de igual duración. Antes de su expiración solo cesan a petición propia o por separación acordada por el Consejo de Ministros por las causas tasadas del art. 48.5."
+  fuente: "LOPDGDD, art. 48.5"
+  cita: "tiene una duración de cinco años y puede ser renovado para otro período de igual duración"
+  dificultad: 1
+
+- id: pd-06-q03
+  enunciado: "Según el artículo 68.3 del RGPD, el Comité Europeo de Protección de Datos estará compuesto por:"
+  opciones:
+    - "Un comisario europeo y los ministros de Justicia de los Estados miembros."
+    - "Un representante de cada Parlamento nacional y otro de la Comisión Europea."
+    - "Los presidentes de todas las autoridades de control, estatales y regionales."
+    - "El director de una autoridad de cada Estado miembro y el Supervisor Europeo."
+  correcta: 3
+  explicacion: "El Comité lo forman el director de una autoridad de control de cada Estado miembro y el Supervisor Europeo de Protección de Datos (o sus representantes). La Comisión participa en sus actividades y reuniones sin derecho a voto. En España, el representante común es la AEPD."
+  fuente: "RGPD, art. 68.3"
+  cita: "El Comité estará compuesto por el director de una autoridad de control de cada Estado miembro y por el Supervisor Europeo de Protección de Datos"
+  dificultad: 1
+
+- id: pd-06-q04
+  enunciado: "Según el artículo 83.5 del RGPD, la infracción de los principios básicos del tratamiento (arts. 5, 6, 7 y 9) se sanciona con multas de hasta 20 000 000 EUR o, tratándose de una empresa, de una cuantía equivalente a:"
+  opciones:
+    - "El 4 % del volumen de negocio total anual global, si es mayor."
+    - "El 2 % del volumen de negocio total anual global, si es mayor."
+    - "El 4 % del volumen de negocio total anual global, si es menor."
+    - "El 10 % del volumen de negocio total anual global, si es mayor."
+  correcta: 0
+  explicacion: "Las infracciones del art. 83.5 se sancionan con hasta 20 000 000 EUR o, en empresas, hasta el 4 % del volumen de negocio total anual global del ejercicio anterior, optándose por la de mayor cuantía. El 2 % (con 10 000 000 EUR) corresponde a las infracciones del art. 83.4, como las obligaciones del responsable y del encargado."
+  fuente: "RGPD, art. 83.5"
+  cita: "de 20 000 000 EUR como máximo o, tratándose de una empresa, de una cuantía equivalente al 4 % como máximo del volumen de negocio total anual global del ejercicio financiero anterior, optándose por la de mayor cuantía"
+  dificultad: 1
+
+- id: pd-06-q05
+  enunciado: "Según el artículo 48.6 de la LOPDGDD, los actos y disposiciones dictados por la Presidencia de la Agencia Española de Protección de Datos ponen fin a la vía administrativa y son recurribles directamente ante:"
+  opciones:
+    - "La Sala de lo Contencioso-administrativo del Tribunal Supremo."
+    - "Los Juzgados Centrales de lo Contencioso-administrativo."
+    - "La Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+    - "La Sala de lo Contencioso del Tribunal Superior de Justicia de Madrid."
+  correcta: 2
+  explicacion: "El art. 48.6 dispone que son recurribles, directamente, ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+  fuente: "LOPDGDD, art. 48.6"
+  cita: "siendo recurribles, directamente, ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional"
+  dificultad: 2
+
+- id: pd-06-q06
+  enunciado: "Según el artículo 73 de la LOPDGDD, las infracciones consideradas graves prescriben:"
+  opciones:
+    - "Al año."
+    - "A los dos años."
+    - "A los tres años."
+    - "A los cuatro años."
+  correcta: 1
+  explicacion: "Las infracciones muy graves prescriben a los tres años (art. 72), las graves a los dos años (art. 73) y las leves al año (art. 74)."
+  fuente: "LOPDGDD, art. 73"
+  cita: "se consideran graves y prescribirán a los dos años"
+  dificultad: 2
+
+- id: pd-06-q07
+  enunciado: "Cuando una de las entidades del artículo 77.1 de la LOPDGDD, como la Administración General del Estado, comete una infracción, la autoridad de protección de datos competente:"
+  opciones:
+    - "Declara la infracción y fija medidas para que cese, sin imponer multa."
+    - "Le impone una multa de hasta 10 000 000 EUR, según su gravedad."
+    - "Le impone la mitad de la multa prevista para las empresas privadas."
+    - "Remite el expediente al Tribunal de Cuentas para que la sancione."
+  correcta: 0
+  explicacion: "El art. 77.2 prevé una resolución que declara la infracción y establece las medidas para que cese la conducta o se corrijan sus efectos, con excepción de la prevista en el art. 58.2.i) RGPD, que es la imposición de una multa administrativa. Además, puede proponer actuaciones disciplinarias."
+  fuente: "LOPDGDD, art. 77.2"
+  cita: "dictará resolución declarando la infracción y estableciendo, en su caso, las medidas que proceda adoptar para que cese la conducta o se corrijan los efectos de la infracción que se hubiese cometido, con excepción de la prevista en el artículo 58.2.i"
+  dificultad: 2
+
+- id: pd-06-q08
+  enunciado: "Según el artículo 49.5 de la LOPDGDD, las decisiones tomadas por el Consejo Consultivo de la Agencia Española de Protección de Datos:"
+  opciones:
+    - "Son vinculantes para la Presidencia de la Agencia."
+    - "Son vinculantes si se adoptan por unanimidad."
+    - "Son vinculantes cuando afectan a menores de edad."
+    - "No tendrán en ningún caso carácter vinculante."
+  correcta: 3
+  explicacion: "El Consejo Consultivo asesora a la Presidencia y sus decisiones no tienen en ningún caso carácter vinculante. Se reúne cuando lo disponga la Presidencia y, en todo caso, una vez al semestre."
+  fuente: "LOPDGDD, art. 49.5"
+  cita: "Las decisiones tomadas por el Consejo Consultivo no tendrán en ningún caso carácter vinculante."
+  dificultad: 2
+
+- id: pd-06-q09
+  enunciado: "Según el artículo 55.3 de la LOPDGDD, las circulares de la Agencia Española de Protección de Datos serán obligatorias:"
+  opciones:
+    - "Desde que las firma la Presidencia de la Agencia."
+    - "Cuando las ratifica el Consejo de Ministros."
+    - "Una vez publicadas en el Boletín Oficial del Estado."
+    - "Tras el informe favorable del Consejo Consultivo."
+  correcta: 2
+  explicacion: "Las circulares, que fijan los criterios de actuación de la Agencia, son obligatorias una vez publicadas en el Boletín Oficial del Estado. Las dicta la Presidencia siguiendo el procedimiento de su Estatuto."
+  fuente: "LOPDGDD, art. 55.3"
+  cita: "Las circulares serán obligatorias una vez publicadas en el Boletín Oficial del Estado."
+  dificultad: 2
+
+- id: pd-06-q10
+  enunciado: "Según el artículo 78 de la LOPDGDD, una sanción de 100.000 euros impuesta en aplicación del RGPD y de la LOPDGDD prescribe:"
+  opciones:
+    - "Al año."
+    - "A los dos años."
+    - "A los tres años."
+    - "A los cinco años."
+  correcta: 1
+  explicacion: "Las sanciones de hasta 40.000 euros prescriben al año; las de 40.001 a 300.000 euros, a los dos años; y las superiores a 300.000 euros, a los tres años."
+  fuente: "LOPDGDD, art. 78.1.b)"
+  cita: "Las sanciones por importe comprendido entre 40.001 y 300.000 euros prescriben a los dos años."
+  dificultad: 3
+
+- id: pd-06-q11
+  enunciado: "Según el artículo 48.3 de la LOPDGDD, la propuesta del Gobierno de Presidencia y Adjunto de la Agencia Española de Protección de Datos debe ser ratificada por la Comisión de Justicia del Congreso:"
+  opciones:
+    - "Por mayoría absoluta en primera votación o simple en segunda."
+    - "Por mayoría de dos tercios en una única votación pública."
+    - "Por mayoría de tres quintos en una única votación secreta."
+    - "Por tres quintos en primera votación o absoluta en segunda."
+  correcta: 3
+  explicacion: "La ratificación se hace en votación pública por mayoría de tres quintos de sus miembros en primera votación o, si no se alcanza, por mayoría absoluta en una segunda votación inmediata; en ese caso los votos favorables deben proceder de Diputados de al menos dos grupos parlamentarios diferentes."
+  fuente: "LOPDGDD, art. 48.3"
+  cita: "deberá ser ratificada por la Comisión de Justicia en votación pública por mayoría de tres quintos de sus miembros en primera votación o, de no alcanzarse ésta, por mayoría absoluta en segunda votación"
+  dificultad: 3
+
+- id: pd-06-q12
+  enunciado: "Según el artículo 57.1 de la LOPDGDD, las autoridades autonómicas de protección de datos podrán ejercer sus funciones y poderes respecto de los tratamientos de los que sean responsables:"
+  opciones:
+    - "Cualquier empresa privada con domicilio social en la Comunidad."
+    - "Los órganos de la Administración del Estado con sede en la Comunidad."
+    - "El sector público autonómico o las Entidades Locales de su territorio."
+    - "Los órganos jurisdiccionales con sede en la Comunidad Autónoma."
+  correcta: 2
+  explicacion: "El art. 57.1.a) incluye los tratamientos de las entidades del sector público de la Comunidad Autónoma o de las Entidades Locales de su ámbito territorial (y de quienes presten servicios por cualquier forma de gestión). El domicilio de una empresa privada o la sede de un órgano estatal o judicial no atribuyen la competencia a la autoridad autonómica."
+  fuente: "LOPDGDD, art. 57.1.a)"
+  cita: "Tratamientos de los que sean responsables las entidades integrantes del sector público de la correspondiente Comunidad Autónoma o de las Entidades Locales incluidas en su ámbito territorial"
+  dificultad: 3

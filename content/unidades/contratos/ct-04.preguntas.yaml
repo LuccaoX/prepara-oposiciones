@@ -1,0 +1,155 @@
+- id: ct-04-q01
+  enunciado: "Según el artículo 197 de la LCSP, la ejecución del contrato se realizará:"
+  opciones:
+    - "A riesgo y ventura de la Administración contratante."
+    - "A riesgo y ventura del contratista."
+    - "A riesgo compartido entre el contratista y la Administración."
+    - "A riesgo del contratista solo en los contratos de concesión."
+  correcta: 1
+  explicacion: "El art. 197 establece el principio de riesgo y ventura del contratista, sin perjuicio de lo previsto para la fuerza mayor en el contrato de obras (art. 239)."
+  fuente: "LCSP, art. 197"
+  cita: "La ejecución del contrato se realizará a riesgo y ventura del contratista"
+  dificultad: 1
+
+- id: ct-04-q02
+  enunciado: "Según el artículo 193.2 de la LCSP, la constitución en mora del contratista:"
+  opciones:
+    - "Exige requerimiento fehaciente del órgano de contratación."
+    - "Se produce al transcurrir un mes desde el vencimiento del plazo total."
+    - "No precisa intimación previa por parte de la Administración."
+    - "Requiere informe previo del responsable del contrato."
+  correcta: 2
+  explicacion: "El art. 193.2 dispone que la constitución en mora del contratista no precisará intimación previa por parte de la Administración: basta con el incumplimiento del plazo."
+  fuente: "LCSP, art. 193.2"
+  cita: "La constitución en mora del contratista no precisará intimación previa por parte de la Administración."
+  dificultad: 1
+
+- id: ct-04-q03
+  enunciado: "¿Cuál de las siguientes NO es una prerrogativa del órgano de contratación enumerada en el artículo 190 de la LCSP?"
+  opciones:
+    - "Interpretar los contratos administrativos y resolver sus dudas."
+    - "Modificar los contratos por razones de interés público."
+    - "Suspender la ejecución del contrato y acordar su resolución."
+    - "Ceder el contrato a un tercero sin contar con el contratista."
+  correcta: 3
+  explicacion: "El art. 190 enumera interpretar, resolver dudas, modificar por interés público, declarar la responsabilidad del contratista, suspender, resolver y determinar los efectos de la resolución. La cesión es un derecho del contratista sujeto a autorización (art. 214), no una prerrogativa de la Administración."
+  fuente: "LCSP, art. 190"
+  cita: "el órgano de contratación ostenta la prerrogativa de interpretar los contratos administrativos, resolver las dudas que ofrezca su cumplimiento, modificarlos por razones de interés público"
+  dificultad: 1
+
+- id: ct-04-q04
+  enunciado: "Según el artículo 210.2 de la LCSP, la constatación del cumplimiento del contrato exige un acto formal y positivo de recepción o conformidad, salvo otro plazo fijado en el pliego:"
+  opciones:
+    - "Dentro del mes siguiente a la entrega o realización del objeto del contrato."
+    - "Dentro de los quince días siguientes a la entrega del objeto del contrato."
+    - "Dentro de los tres meses siguientes a la finalización del plazo de garantía."
+    - "Dentro de los diez días hábiles siguientes a la presentación de la factura."
+  correcta: 0
+  explicacion: "El art. 210.2 exige el acto formal y positivo de recepción o conformidad dentro del mes siguiente a la entrega o realización del objeto, o en el plazo que determine el PCAP por las características del contrato."
+  fuente: "LCSP, art. 210.2"
+  cita: "un acto formal y positivo de recepción o conformidad dentro del mes siguiente a la entrega o realización del objeto del contrato"
+  dificultad: 1
+
+- id: ct-04-q05
+  enunciado: "Cuando el contratista incurre en demora en el plazo total por causa imputable a él, según el artículo 193.3 de la LCSP la Administración podrá optar por resolver el contrato o imponer penalidades diarias en la proporción de:"
+  opciones:
+    - "0,20 euros por cada 1.000 euros del precio del contrato, IVA incluido."
+    - "0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido."
+    - "1 euro por cada 1.000 euros del precio del contrato, IVA excluido."
+    - "0,60 euros por cada 100 euros del precio del contrato, IVA incluido."
+  correcta: 1
+  explicacion: "La penalidad diaria legal es de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El pliego puede fijar penalidades distintas si se justifica por las especiales características del contrato."
+  fuente: "LCSP, art. 193.3"
+  cita: "la imposición de las penalidades diarias en la proporción de 0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido."
+  dificultad: 2
+
+- id: ct-04-q06
+  enunciado: "Según el artículo 192.1 de la LCSP, las penalidades por cumplimiento defectuoso previstas en los pliegos no podrán superar, cada una de ellas, el:"
+  opciones:
+    - "5 por ciento del precio del contrato, IVA incluido."
+    - "20 por ciento del precio del contrato, IVA excluido."
+    - "10 por ciento del precio del contrato, IVA excluido."
+    - "3 por ciento del presupuesto base de licitación."
+  correcta: 2
+  explicacion: "Cada penalidad no puede superar el 10 % del precio del contrato, IVA excluido, y el total de las penalidades no puede superar el 50 % del precio."
+  fuente: "LCSP, art. 192.1"
+  cita: "las cuantías de cada una de ellas no podrán ser superiores al 10 por ciento del precio del contrato, IVA excluido"
+  dificultad: 2
+
+- id: ct-04-q07
+  enunciado: "Según el artículo 191.3.a) de la LCSP, es preceptivo el dictamen del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma en la interpretación, nulidad y resolución de los contratos:"
+  opciones:
+    - "Cuando el contratista formule oposición."
+    - "En todo caso, cualquiera que sea su cuantía."
+    - "Cuando el precio del contrato sea igual o superior a 6.000.000 de euros."
+    - "Solo cuando se trate de contratos sujetos a regulación armonizada."
+  correcta: 0
+  explicacion: "El dictamen es preceptivo en la interpretación, nulidad y resolución cuando el contratista se opone. Los 6.000.000 de euros son uno de los requisitos para el dictamen en modificaciones no previstas (art. 191.3.b)."
+  fuente: "LCSP, art. 191.3.a)"
+  cita: "La interpretación, nulidad y resolución de los contratos, cuando se formule oposición por parte del contratista."
+  dificultad: 2
+
+- id: ct-04-q08
+  enunciado: "Si el retraso en la ejecución se debe a motivos no imputables al contratista y este ofrece cumplir si se le amplía el plazo, según el artículo 195.2 de la LCSP el órgano de contratación:"
+  opciones:
+    - "Podrá concederle una ampliación de hasta la mitad del plazo inicial."
+    - "Impondrá penalidades reducidas a la mitad de las ordinarias."
+    - "Deberá resolver el contrato con indemnización del 3 por ciento."
+    - "Le concederá un plazo que será, por lo menos, igual al tiempo perdido."
+  correcta: 3
+  explicacion: "El art. 195.2 obliga a conceder un plazo, por lo menos, igual al tiempo perdido, salvo que el contratista pida otro menor. El responsable del contrato informa si el retraso fue imputable al contratista."
+  fuente: "LCSP, art. 195.2"
+  cita: "el órgano de contratación se lo concederá dándosele un plazo que será, por lo menos, igual al tiempo perdido"
+  dificultad: 2
+
+- id: ct-04-q09
+  enunciado: "Según el artículo 213.3 de la LCSP, cuando el contrato se resuelva por incumplimiento culpable del contratista:"
+  opciones:
+    - "Se le devolverá la garantía y deberá indemnizar todos los daños y perjuicios."
+    - "Tendrá derecho a una indemnización del 3 por ciento de la prestación dejada de realizar."
+    - "Le será incautada la garantía e indemnizará los daños y perjuicios que excedan de su importe."
+    - "Se le impondrá una penalidad del 10 por ciento del precio, sin incautar la garantía."
+  correcta: 2
+  explicacion: "El art. 213.3 prevé la incautación de la garantía y, además, la indemnización de los daños y perjuicios en lo que excedan del importe de la garantía incautada. El 3 % es la indemnización al contratista en la resolución por la causa del art. 211.1.g)."
+  fuente: "LCSP, art. 213.3"
+  cita: "Cuando el contrato se resuelva por incumplimiento culpable del contratista le será incautada la garantía"
+  dificultad: 2
+
+- id: ct-04-q10
+  enunciado: "Según el artículo 212.4 de la LCSP, la resolución del contrato por mutuo acuerdo solo podrá tener lugar cuando:"
+  opciones:
+    - "El contratista haya ejecutado al menos el 20 por ciento del contrato y preste garantía complementaria."
+    - "No concurra otra causa imputable al contratista y el interés público desaconseje mantenerlo."
+    - "Lo autorice el Consejo de Ministros, previo dictamen del Consejo de Estado y de la Intervención."
+    - "Exista una causa imputable a la Administración y el contratista renuncie expresamente a la indemnización."
+  correcta: 1
+  explicacion: "El mutuo acuerdo exige dos requisitos: que no concurra otra causa de resolución imputable al contratista y que razones de interés público hagan innecesaria o inconveniente la permanencia del contrato."
+  fuente: "LCSP, art. 212.4"
+  cita: "La resolución por mutuo acuerdo solo podrá tener lugar cuando no concurra otra causa de resolución que sea imputable al contratista"
+  dificultad: 3
+
+- id: ct-04-q11
+  enunciado: "Según el artículo 244.1 de la LCSP, si la obra se arruina por vicios ocultos de la construcción debidos a incumplimiento del contrato, el contratista responderá de los daños que se produzcan o manifiesten durante un plazo de:"
+  opciones:
+    - "Diez años desde la aprobación de la certificación final."
+    - "Cinco años desde la expiración del plazo de garantía."
+    - "Dos años desde la recepción de la obra."
+    - "Quince años a contar desde la recepción."
+  correcta: 3
+  explicacion: "La responsabilidad por vicios ocultos dura quince años desde la recepción. El plazo de dos años es el de prescripción de las acciones por esos daños, contado desde que se producen o se manifiestan (art. 244.2)."
+  fuente: "LCSP, art. 244.1"
+  cita: "durante un plazo de quince años a contar desde la recepción."
+  dificultad: 3
+
+- id: ct-04-q12
+  enunciado: "Según el artículo 211.1.d) de la LCSP, es en todo caso causa de resolución el retraso injustificado sobre el plan de trabajos, en cualquier actividad, por un plazo superior a:"
+  opciones:
+    - "Un tercio del plazo de duración inicial, incluidas las posibles prórrogas."
+    - "La mitad del plazo de duración inicial del contrato, excluidas las prórrogas."
+    - "Seis meses desde el inicio de la ejecución, cualquiera que sea la duración."
+    - "Un cuarto del plazo total de ejecución, incluidas las posibles prórrogas."
+  correcta: 0
+  explicacion: "El art. 211.1.d) considera en todo caso causa de resolución el retraso injustificado superior a un tercio del plazo de duración inicial del contrato, incluidas las posibles prórrogas."
+  fuente: "LCSP, art. 211.1.d)"
+  cita: "por un plazo superior a un tercio del plazo de duración inicial del contrato, incluidas las posibles prórrogas."
+  dificultad: 3

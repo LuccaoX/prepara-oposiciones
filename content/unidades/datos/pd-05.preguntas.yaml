@@ -1,0 +1,155 @@
+- id: pd-05-q01
+  enunciado: "Según el artículo 37.1.a) del RGPD, el responsable y el encargado designarán un delegado de protección de datos siempre que el tratamiento lo lleve a cabo:"
+  opciones:
+    - "Una empresa privada con más de 250 trabajadores en plantilla."
+    - "Una autoridad u organismo público, salvo tribunales en función judicial."
+    - "Cualquier persona física o jurídica que trate datos de sus clientes."
+    - "Una entidad que haya sufrido una violación de la seguridad de los datos."
+  correcta: 1
+  explicacion: "El art. 37.1.a) obliga a designar DPD cuando el tratamiento lo lleve a cabo una autoridad u organismo público, excepto los tribunales que actúen en ejercicio de su función judicial. El RGPD no utiliza el número de trabajadores como criterio para el DPD."
+  fuente: "RGPD, art. 37.1.a)"
+  cita: "el tratamiento lo lleve a cabo una autoridad u organismo público, excepto los tribunales que actúen en ejercicio de su función judicial"
+  dificultad: 1
+
+- id: pd-05-q02
+  enunciado: "Según el artículo 34.3 de la LOPDGDD, los responsables y encargados comunicarán a la Agencia Española de Protección de Datos o, en su caso, a las autoridades autonómicas las designaciones, nombramientos y ceses de los delegados de protección de datos en el plazo de:"
+  opciones:
+    - "Diez días."
+    - "Quince días."
+    - "Un mes."
+    - "Tres meses."
+  correcta: 0
+  explicacion: "El plazo es de diez días, tanto si la designación es obligatoria como si es voluntaria. La AEPD y las autoridades autonómicas mantienen una lista actualizada de delegados accesible por medios electrónicos."
+  fuente: "LOPDGDD, art. 34.3"
+  cita: "comunicarán en el plazo de diez días a la Agencia Española de Protección de Datos"
+  dificultad: 1
+
+- id: pd-05-q03
+  enunciado: "Según el artículo 37.6 del RGPD, el delegado de protección de datos:"
+  opciones:
+    - "Debe ser siempre un empleado de la plantilla del responsable."
+    - "Debe ser siempre un funcionario nombrado por la autoridad de control."
+    - "Debe ser siempre una persona externa, para asegurar su independencia."
+    - "Puede ser de la plantilla o actuar mediante un contrato de servicios."
+  correcta: 3
+  explicacion: "El DPD podrá formar parte de la plantilla del responsable o del encargado o desempeñar sus funciones en el marco de un contrato de servicios. Lo designan el responsable o el encargado, no la autoridad de control."
+  fuente: "RGPD, art. 37.6"
+  cita: "podrá formar parte de la plantilla del responsable o del encargado del tratamiento o desempeñar sus funciones en el marco de un contrato de servicios"
+  dificultad: 1
+
+- id: pd-05-q04
+  enunciado: "Según el artículo 38.3 del RGPD, el delegado de protección de datos rendirá cuentas directamente:"
+  opciones:
+    - "A la autoridad de control que haya recibido su designación."
+    - "Al responsable de seguridad de la información de la entidad."
+    - "Al más alto nivel jerárquico del responsable o encargado."
+    - "Al Comité Europeo de Protección de Datos de la Unión."
+  correcta: 2
+  explicacion: "El DPD rinde cuentas directamente al más alto nivel jerárquico del responsable o encargado, no recibe instrucciones sobre el desempeño de sus funciones y no puede ser destituido ni sancionado por desempeñarlas."
+  fuente: "RGPD, art. 38.3"
+  cita: "rendirá cuentas directamente al más alto nivel jerárquico del responsable o encargado"
+  dificultad: 1
+
+- id: pd-05-q05
+  enunciado: "Según el artículo 34.1 de la LOPDGDD, ¿cuál de las siguientes entidades debe designar en todo caso un delegado de protección de datos?"
+  opciones:
+    - "Los colegios profesionales y sus consejos generales."
+    - "Los profesionales sanitarios que ejerzan a título individual."
+    - "Las comunidades de propietarios de viviendas."
+    - "Las asociaciones culturales sin ánimo de lucro."
+  correcta: 0
+  explicacion: "Los colegios profesionales y sus consejos generales encabezan la lista del art. 34.1. Los profesionales de la salud que ejercen a título individual están expresamente exceptuados (art. 34.1.l), y las comunidades de propietarios y las asociaciones culturales no figuran en la lista."
+  fuente: "LOPDGDD, art. 34.1.a)"
+  cita: "Los colegios profesionales y sus consejos generales."
+  dificultad: 2
+
+- id: pd-05-q06
+  enunciado: "Según el artículo 36.2 de la LOPDGDD, cuando sea una persona física integrada en la organización, el delegado de protección de datos no podrá ser removido ni sancionado por desempeñar sus funciones:"
+  opciones:
+    - "Salvo autorización previa de la autoridad de control."
+    - "Salvo que hayan transcurrido cinco años desde su designación."
+    - "En ningún caso, ni siquiera por dolo o negligencia grave."
+    - "Salvo que incurriera en dolo o negligencia grave en su ejercicio."
+  correcta: 3
+  explicacion: "La LOPDGDD precisa la garantía del art. 38.3 RGPD: el DPD integrado en la organización no puede ser removido ni sancionado por desempeñar sus funciones salvo que incurriera en dolo o negligencia grave en su ejercicio."
+  fuente: "LOPDGDD, art. 36.2"
+  cita: "no podrá ser removido ni sancionado por el responsable o el encargado por desempeñar sus funciones salvo que incurriera en dolo o negligencia grave en su ejercicio"
+  dificultad: 2
+
+- id: pd-05-q07
+  enunciado: "Según el artículo 39.1 del RGPD, ¿cuál de las siguientes es una función del delegado de protección de datos?"
+  opciones:
+    - "Determinar los fines y medios del tratamiento."
+    - "Actuar como punto de contacto de la autoridad de control."
+    - "Imponer sanciones a los empleados que incumplan la normativa."
+    - "Aprobar los códigos de conducta de su sector de actividad."
+  correcta: 1
+  explicacion: "Entre las funciones mínimas del art. 39.1 están informar y asesorar, supervisar el cumplimiento, asesorar sobre la evaluación de impacto, cooperar con la autoridad de control y actuar como su punto de contacto. Determinar fines y medios es propio del responsable, y los códigos de conducta los aprueba la autoridad de control."
+  fuente: "RGPD, art. 39.1.e)"
+  cita: "actuar como punto de contacto de la autoridad de control para cuestiones relativas al tratamiento"
+  dificultad: 2
+
+- id: pd-05-q08
+  enunciado: "Según el artículo 37.1 de la LOPDGDD, si el afectado se dirige al delegado de protección de datos antes de reclamar ante la autoridad de protección de datos, el delegado le comunicará la decisión adoptada en el plazo máximo de:"
+  opciones:
+    - "Diez días."
+    - "Un mes."
+    - "Dos meses."
+    - "Tres meses."
+  correcta: 2
+  explicacion: "El DPD comunicará la decisión en el plazo máximo de dos meses desde la recepción de la reclamación. No confundir con el plazo de un mes del art. 37.2, que se aplica cuando es la autoridad quien remite la reclamación al DPD."
+  fuente: "LOPDGDD, art. 37.1"
+  cita: "comunicará al afectado la decisión que se hubiera adoptado en el plazo máximo de dos meses a contar desde la recepción de la reclamación"
+  dificultad: 2
+
+- id: pd-05-q09
+  enunciado: "Según el artículo 37.2 del RGPD, un grupo empresarial podrá nombrar un único delegado de protección de datos:"
+  opciones:
+    - "Solo si todas sus empresas están en el mismo Estado miembro."
+    - "Solo con autorización previa de la autoridad de control."
+    - "En ningún caso: cada empresa debe nombrar el suyo."
+    - "Siempre que sea fácilmente accesible desde cada establecimiento."
+  correcta: 3
+  explicacion: "El art. 37.2 permite un único DPD para el grupo empresarial siempre que sea fácilmente accesible desde cada establecimiento. Para autoridades y organismos públicos, el art. 37.3 permite también un único DPD para varios de ellos."
+  fuente: "RGPD, art. 37.2"
+  cita: "Un grupo empresarial podrá nombrar un único delegado de protección de datos siempre que sea fácilmente accesible desde cada establecimiento."
+  dificultad: 2
+
+- id: pd-05-q10
+  enunciado: "Según el artículo 70.2 de la LOPDGDD, el régimen sancionador establecido en su Título IX:"
+  opciones:
+    - "No será de aplicación al delegado de protección de datos."
+    - "Se aplica al delegado solidariamente con el responsable."
+    - "Se aplica al delegado solo por infracciones muy graves."
+    - "Se aplica al delegado cuando sea una persona jurídica externa."
+  correcta: 0
+  explicacion: "El art. 70.2 excluye expresamente al DPD del régimen sancionador. Están sujetos a él los responsables, los encargados, los representantes de los no establecidos en la Unión, las entidades de certificación y las entidades acreditadas de supervisión de los códigos de conducta (art. 70.1)."
+  fuente: "LOPDGDD, art. 70.2"
+  cita: "No será de aplicación al delegado de protección de datos el régimen sancionador establecido en este Título."
+  dificultad: 3
+
+- id: pd-05-q11
+  enunciado: "Según el artículo 37.2 de la LOPDGDD, cuando el afectado presente una reclamación ante la Agencia Española de Protección de Datos, esta podrá remitirla al delegado de protección de datos para que responda en el plazo de:"
+  opciones:
+    - "Diez días."
+    - "Quince días."
+    - "Un mes."
+    - "Dos meses."
+  correcta: 2
+  explicacion: "La autoridad puede remitir la reclamación al DPD para que responda en un mes; si no lo hace, la autoridad continúa el procedimiento del Título VIII. El plazo de dos meses es el del art. 37.1, cuando el afectado acude primero al DPD."
+  fuente: "LOPDGDD, art. 37.2"
+  cita: "podrán remitir la reclamación al delegado de protección de datos a fin de que este responda en el plazo de un mes"
+  dificultad: 3
+
+- id: pd-05-q12
+  enunciado: "Según el artículo 36.3 de la LOPDGDD, en el ejercicio de sus funciones el delegado de protección de datos tendrá acceso a los datos personales y procesos de tratamiento, y el responsable o el encargado:"
+  opciones:
+    - "Podrá oponerle el deber de secreto profesional de su personal."
+    - "No podrá oponerle la existencia de ningún deber de confidencialidad."
+    - "Solo le dará acceso con autorización expresa de cada interesado."
+    - "Solo le dará acceso a datos que no sean de categorías especiales."
+  correcta: 1
+  explicacion: "El responsable o el encargado no pueden oponer al acceso del DPD la existencia de cualquier deber de confidencialidad o secreto, incluido el deber de confidencialidad del art. 5 LOPDGDD. A cambio, el DPD está obligado a mantener el secreto o la confidencialidad (art. 38.5 RGPD)."
+  fuente: "LOPDGDD, art. 36.3"
+  cita: "no pudiendo oponer a este acceso el responsable o el encargado del tratamiento la existencia de cualquier deber de confidencialidad o secreto"
+  dificultad: 3

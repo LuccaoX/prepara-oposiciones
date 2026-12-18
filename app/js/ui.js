@@ -174,8 +174,33 @@ export function downloadBlob(blob, filename) {
   setTimeout(() => URL.revokeObjectURL(url), 10000);
 }
 
-export function questionView(q, { chosen, reveal = false, disabled = false, onChoose = null }) {
+function tableView(t) {
+  const cell = (tag, text, i) => h(tag, { class: t.numericas[i] ? "num" : null, scope: tag === "th" ? "col" : null }, text);
+  return h("div", { class: "q-table-wrap", role: "region", tabindex: "0", "aria-label": t.titulo },
+    h("table", { class: "q-table" },
+      h("caption", {}, t.titulo),
+      h("thead", {}, h("tr", {}, t.columnas.map((c, i) => cell("th", c, i)))),
+      h("tbody", {}, t.filas.map((row) => h("tr", {}, row.map((c, i) => cell("td", c, i)))))));
+}
+
+// Supuesto texts the person folded during this visit stay folded on later questions.
+const foldedContexts = new Set();
+
+function contextView(c, open) {
+  return h("details", { class: "q-context", open: open && !foldedContexts.has(c.id),
+    ontoggle: (e) => {
+      if (e.currentTarget.open) foldedContexts.delete(c.id);
+      else foldedContexts.add(c.id);
+    } },
+  h("summary", {}, c.titulo),
+  h("div", { class: "unit-body", html: c.html }));
+}
+
+export function questionView(q, { chosen, reveal = false, disabled = false, onChoose = null,
+  contextOpen = true }) {
   return h("div", { class: "question" },
+    (q.contextos || []).map((c) => contextView(c, contextOpen)),
+    q.tabla ? tableView(q.tabla) : null,
     h("p", { class: "q-text" }, q.enunciado),
     q.detalle ? h("ul", { class: "q-detail" }, q.detalle.map((line) => h("li", {}, line))) : null,
     h("div", { class: "options" }, q.opciones.map((text, i) => {

@@ -1,0 +1,155 @@
+- id: fd-05-q01
+  enunciado: "Según el artículo 23 del TREBEP, las retribuciones básicas de los funcionarios están integradas única y exclusivamente por:"
+  opciones:
+    - "El sueldo, los trienios y el complemento de destino."
+    - "El sueldo y los trienios."
+    - "El sueldo y el complemento específico."
+    - "Los trienios y el complemento de productividad."
+  correcta: 1
+  explicacion: "El art. 23 TREBEP dice que las retribuciones básicas, fijadas en la Ley de Presupuestos, están integradas única y exclusivamente por el sueldo y los trienios. Los complementos de destino, específico y de productividad son retribuciones complementarias."
+  fuente: "TREBEP, art. 23"
+  cita: "estarán integradas única y exclusivamente por: a) El sueldo asignado a cada Subgrupo"
+  dificultad: 1
+
+- id: fd-05-q02
+  enunciado: "Según el artículo 23.b) del TREBEP, los trienios consisten en una cantidad:"
+  opciones:
+    - "Igual para cada Subgrupo o Grupo, por cada tres años de servicio."
+    - "Distinta según el nivel del puesto, por cada tres años de servicio."
+    - "Igual para todos los funcionarios, por cada tres años de servicio."
+    - "Igual para cada Subgrupo o Grupo, por cada cinco años de servicio."
+  correcta: 0
+  explicacion: "Los trienios son una cantidad igual para cada Subgrupo o Grupo de clasificación por cada tres años de servicio. No dependen del nivel del puesto ni son iguales para todos los subgrupos."
+  fuente: "TREBEP, art. 23.b)"
+  cita: "Los trienios, que consisten en una cantidad, que será igual para cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, por cada tres años de servicio."
+  dificultad: 1
+
+- id: fd-05-q03
+  enunciado: "Según el artículo 23.3 de la Ley 30/1984, el complemento específico está destinado a retribuir:"
+  opciones:
+    - "El especial rendimiento, la actividad extraordinaria y el interés o iniciativa en el trabajo."
+    - "El nivel del puesto de trabajo que se desempeña dentro de los treinta existentes."
+    - "Las condiciones particulares de algunos puestos, como su especial dificultad técnica o penosidad."
+    - "Los servicios extraordinarios prestados fuera de la jornada normal de trabajo."
+  correcta: 2
+  explicacion: "El complemento específico retribuye las condiciones particulares de algunos puestos en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad. Las demás opciones describen el complemento de productividad, el de destino y las gratificaciones."
+  fuente: "Ley 30/1984, art. 23.3.b)"
+  cita: "El complemento específico destinado a retribuir las condiciones particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad."
+  dificultad: 1
+
+- id: fd-05-q04
+  enunciado: "Según el artículo 5.1 del Real Decreto 462/2002, salvo casos excepcionales, una comisión de servicio con derecho a indemnización no durará más de:"
+  opciones:
+    - "Tres meses en territorio nacional y seis en el extranjero."
+    - "Un mes en territorio nacional y dos en el extranjero."
+    - "Dos meses en territorio nacional y tres en el extranjero."
+    - "Un mes en territorio nacional y tres en el extranjero."
+  correcta: 3
+  explicacion: "El art. 5.1 fija un máximo de un mes en territorio nacional y tres en el extranjero. Si se prevé una duración superior, la comisión tiene la consideración de residencia eventual (art. 6)."
+  fuente: "RD 462/2002, art. 5.1"
+  cita: "no durará más de un mes en territorio nacional y de tres en el extranjero."
+  dificultad: 1
+
+- id: fd-05-q05
+  enunciado: "Según el artículo 23.3.d) de la Ley 30/1984, las gratificaciones por servicios extraordinarios:"
+  opciones:
+    - "No pueden ser fijas en su cuantía ni periódicas en su devengo."
+    - "Su cuantía global no puede exceder del porcentaje que fije la Ley de Presupuestos."
+    - "Se perciben junto con las pagas extraordinarias de junio y diciembre."
+    - "Retribuyen el especial rendimiento y la actividad extraordinaria."
+  correcta: 0
+  explicacion: "Las gratificaciones retribuyen servicios extraordinarios fuera de la jornada normal y en ningún caso pueden ser fijas en su cuantía y periódicas en su devengo. El límite porcentual global y el especial rendimiento son propios del complemento de productividad."
+  fuente: "Ley 30/1984, art. 23.3.d)"
+  cita: "que en ningún caso podrán ser fijas en su cuantía y periódicas en su devengo."
+  dificultad: 2
+
+- id: fd-05-q06
+  enunciado: "Según el artículo 22.4 del TREBEP, las pagas extraordinarias serán:"
+  opciones:
+    - "Dos al año: una mensualidad de sueldo y trienios, sin incluir ninguna de las retribuciones complementarias."
+    - "Dos al año: una mensualidad de básicas y de la totalidad de las complementarias, sin excepción alguna."
+    - "Tres al año: una mensualidad de básicas y de las complementarias, salvo las de servicios extraordinarios."
+    - "Dos al año: una mensualidad de básicas y de las complementarias, salvo rendimiento y servicios extraordinarios."
+  correcta: 3
+  explicacion: "El art. 22.4 TREBEP fija dos pagas al año, cada una por el importe de una mensualidad de retribuciones básicas y de la totalidad de las complementarias, salvo las de los apartados c) (rendimiento) y d) (servicios extraordinarios) del art. 24. La Ley 30/1984, aún aplicada en la AGE, garantiza como mínimo una mensualidad de sueldo y trienios en junio y diciembre."
+  fuente: "TREBEP, art. 22.4"
+  cita: "Las pagas extraordinarias serán dos al año, cada una por el importe de una mensualidad de retribuciones básicas y de la totalidad de las retribuciones complementarias"
+  dificultad: 2
+
+- id: fd-05-q07
+  enunciado: "Según el artículo 25.1 del TREBEP, los funcionarios interinos NO perciben las retribuciones complementarias ligadas a:"
+  opciones:
+    - "Las características del puesto: dificultad técnica, responsabilidad o dedicación."
+    - "La progresión alcanzada dentro del sistema de carrera administrativa."
+    - "El rendimiento o los resultados obtenidos en el desempeño del trabajo."
+    - "Los servicios extraordinarios prestados fuera de la jornada normal."
+  correcta: 1
+  explicacion: "Los interinos perciben las complementarias de los apartados b), c) y d) del art. 24 (condiciones del puesto, rendimiento y servicios extraordinarios) y las de la categoría de entrada en el cuerpo, pero no las del apartado a), que retribuye la progresión en la carrera."
+  fuente: "TREBEP, art. 25.1"
+  cita: "Percibirán asimismo las retribuciones complementarias a que se refieren los apartados b), c) y d) del artículo 24 y las correspondientes a la categoría de entrada en el cuerpo o escala en el que se le nombre."
+  dificultad: 2
+
+- id: fd-05-q08
+  enunciado: "Según el artículo 16.1 del Real Decreto 462/2002, la indemnización por residencia eventual la fija la autoridad que confiere la comisión con el límite máximo de:"
+  opciones:
+    - "El 50 por 100 de las dietas enteras, previa justificación documental."
+    - "El 100 por 100 de las dietas enteras, previa justificación documental."
+    - "El 80 por 100 de las dietas enteras, sin necesidad de justificación documental."
+    - "El 80 por 100 de las dietas enteras, previa justificación documental."
+  correcta: 2
+  explicacion: "El art. 16.1 fija como máximo el 80 por 100 del importe de las dietas enteras, sin que se necesite justificación documental. El porcentaje aplicado debe constar expresamente en la orden de la comisión."
+  fuente: "RD 462/2002, art. 16.1"
+  cita: "dentro del límite máximo, sin que se necesite justificación documental, del 80 por 100 del importe de las dietas enteras"
+  dificultad: 2
+
+- id: fd-05-q09
+  enunciado: "Una comisión de servicio de un solo día empieza a las 9:00 y termina a las 16:30, sin pernoctar. Según el artículo 12.1 del Real Decreto 462/2002, el comisionado percibirá:"
+  opciones:
+    - "El 50 por 100 de la dieta de manutención."
+    - "La dieta entera de manutención."
+    - "El 50 por 100 de la dieta entera."
+    - "Ninguna dieta, por no pernoctar fuera."
+  correcta: 0
+  explicacion: "En las comisiones de un día no se perciben dietas, salvo que duren al menos cinco horas, empiecen antes de las 14 h y terminen después de las 16 h. Esta dura siete horas y media y cumple ambas condiciones, así que corresponde el 50 por 100 de la dieta por manutención."
+  fuente: "RD 462/2002, art. 12.1"
+  cita: "supuesto en que se percibirá el 50 por 100 del importe de la dieta por manutención."
+  dificultad: 3
+
+- id: fd-05-q10
+  enunciado: "Según el artículo 23.3.c) de la Ley 30/1984, las cantidades que cada funcionario percibe por complemento de productividad:"
+  opciones:
+    - "Tienen carácter reservado y solo las conoce el responsable de la gestión del programa de gasto."
+    - "Se publican en el Boletín Oficial del Estado junto con la relación de puestos de trabajo del departamento."
+    - "Solo pueden comunicarse a los representantes sindicales si el funcionario interesado lo autoriza."
+    - "Son de conocimiento público de los demás funcionarios del departamento y de los representantes sindicales."
+  correcta: 3
+  explicacion: "El art. 23.3.c) dispone que las cantidades percibidas por productividad serán de conocimiento público de los demás funcionarios del departamento u organismo interesado y de los representantes sindicales."
+  fuente: "Ley 30/1984, art. 23.3.c)"
+  cita: "serán de conocimiento público de los demás funcionarios del Departamento u Organismo interesado así como de los representantes sindicales."
+  dificultad: 3
+
+- id: fd-05-q11
+  enunciado: "Según el artículo 32 del Real Decreto 462/2002, por asistencias a tribunales y órganos de selección de personal no se puede percibir al año más del siguiente porcentaje de las retribuciones anuales del puesto principal, excluidas las derivadas de la antigüedad:"
+  opciones:
+    - "El 25 por 100."
+    - "El 20 por 100."
+    - "El 40 por 100."
+    - "El 50 por 100."
+  correcta: 1
+  explicacion: "El límite para tribunales es el 20 por 100 (art. 32). El 25 por 100 es el límite de las asistencias por formación (art. 33.3), el 40 por 100 el de órganos colegiados y consejos de administración (art. 28.3) y el 50 por 100 el del conjunto de las asistencias (art. 27.3)."
+  fuente: "RD 462/2002, art. 32"
+  cita: "un importe total por año natural superior al 20 por 100 de las retribuciones anuales"
+  dificultad: 3
+
+- id: fd-05-q12
+  enunciado: "Según el artículo 23 del Real Decreto 462/2002, ¿qué traslado de residencia NO da derecho a indemnización?"
+  opciones:
+    - "El originado por la supresión de la unidad en que presta servicio."
+    - "El señalado por la autoridad con carácter obligatorio y sin petición previa."
+    - "El que obedece a una sanción impuesta al funcionario."
+    - "El causado por el cambio de residencia oficial de su unidad."
+  correcta: 2
+  explicacion: "El art. 23.3 excluye expresamente los traslados que obedezcan a sanción. Los ordenados con carácter obligatorio sin petición previa y los originados por cambios de residencia oficial o supresión de unidades se consideran traslados forzosos indemnizables (art. 23.2)."
+  fuente: "RD 462/2002, art. 23.3"
+  cita: "Los traslados que obedezcan a sanción impuesta al funcionario no darán derecho a indemnización."
+  dificultad: 2

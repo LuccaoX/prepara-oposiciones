@@ -1,0 +1,155 @@
+- id: fp-09-q01
+  enunciado: "¿Cuál de las siguientes NO figura entre las situaciones administrativas de los funcionarios de carrera del artículo 85.1 del TREBEP?"
+  opciones:
+    - "Expectativa de destino."
+    - "Servicios especiales."
+    - "Suspensión de funciones."
+    - "Servicio en otras Administraciones Públicas."
+  correcta: 0
+  explicacion: "El art. 85.1 TREBEP recoge cinco situaciones: servicio activo, servicios especiales, servicio en otras Administraciones Públicas, excedencia y suspensión de funciones. La expectativa de destino es una situación propia de la AGE regulada en el RD 365/1995 (art. 12)."
+  fuente: "TREBEP, art. 85.1"
+  cita: "Los funcionarios de carrera se hallarán en alguna de las siguientes situaciones"
+  dificultad: 1
+
+- id: fp-09-q02
+  enunciado: "Según el TREBEP, el funcionario en situación de servicios especiales percibe:"
+  opciones:
+    - "Las retribuciones de funcionario de carrera, más las del cargo."
+    - "Las retribuciones del puesto o cargo que desempeñe, más sus trienios."
+    - "Únicamente los trienios que tenga reconocidos."
+    - "El 50 por ciento de sus retribuciones como funcionario."
+  correcta: 1
+  explicacion: "El art. 87.2 TREBEP dice que percibirán las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios reconocidos."
+  fuente: "TREBEP, art. 87.2"
+  cita: "percibirán las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios"
+  dificultad: 1
+
+- id: fp-09-q03
+  enunciado: "Para obtener la excedencia voluntaria por interés particular, el TREBEP exige haber prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de:"
+  opciones:
+    - "Dos años inmediatamente anteriores."
+    - "Tres años inmediatamente anteriores."
+    - "Cinco años inmediatamente anteriores."
+    - "Diez años inmediatamente anteriores."
+  correcta: 2
+  explicacion: "El art. 89.2 TREBEP exige cinco años inmediatamente anteriores de servicios efectivos. Los dos años son, según la Ley 30/1984, el tiempo mínimo de permanencia en esa situación."
+  fuente: "TREBEP, art. 89.2"
+  cita: "durante un periodo mínimo de cinco años inmediatamente anteriores."
+  dificultad: 1
+
+- id: fp-09-q04
+  enunciado: "Según el TREBEP, la excedencia para atender al cuidado de cada hijo tiene una duración:"
+  opciones:
+    - "No superior a dos años."
+    - "Hasta que el hijo cumpla seis años."
+    - "No superior a un año, prorrogable por otro."
+    - "No superior a tres años."
+  correcta: 3
+  explicacion: "El art. 89.4 TREBEP reconoce un periodo de excedencia no superior a tres años por cada hijo, a contar desde el nacimiento o, en su caso, desde la resolución judicial o administrativa."
+  fuente: "TREBEP, art. 89.4"
+  cita: "un período de excedencia de duración no superior a tres años para atender al cuidado de cada hijo"
+  dificultad: 1
+
+- id: fp-09-q05
+  enunciado: "Un funcionario de carrera autorizado para realizar una misión en un organismo internacional pasa a servicios especiales si la misión es por un periodo determinado:"
+  opciones:
+    - "Superior a tres meses."
+    - "Superior a un año."
+    - "Superior a seis meses."
+    - "Superior a dos años."
+  correcta: 2
+  explicacion: "El art. 87.1.b) TREBEP declara en servicios especiales a quienes sean autorizados para realizar una misión por periodo determinado superior a seis meses en organismos internacionales, gobiernos o entidades públicas extranjeras o programas de cooperación internacional."
+  fuente: "TREBEP, art. 87.1.b)"
+  cita: "Cuando sean autorizados para realizar una misión por periodo determinado superior a seis meses"
+  dificultad: 2
+
+- id: fp-09-q06
+  enunciado: "Según el artículo 90 del TREBEP, la suspensión de funciones determinará la pérdida del puesto de trabajo cuando:"
+  opciones:
+    - "Exceda de seis meses."
+    - "Exceda de tres meses."
+    - "Exceda de un año."
+    - "Sea provisional, cualquiera que sea su duración."
+  correcta: 0
+  explicacion: "El art. 90.1 TREBEP dice que la suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis meses."
+  fuente: "TREBEP, art. 90.1"
+  cita: "La suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis meses."
+  dificultad: 2
+
+- id: fp-09-q07
+  enunciado: "En la excedencia por cuidado de familiares, el puesto de trabajo desempeñado se reservará:"
+  opciones:
+    - "Durante los seis primeros meses."
+    - "Durante el primer año."
+    - "Durante todo el periodo de excedencia."
+    - "Al menos durante dos años."
+  correcta: 3
+  explicacion: "El art. 89.4 TREBEP reserva el puesto al menos durante dos años; después, la reserva es a un puesto en la misma localidad y de igual retribución. Los seis meses son la reserva en la excedencia por violencia de género o sexual."
+  fuente: "TREBEP, art. 89.4"
+  cita: "El puesto de trabajo desempeñado se reservará, al menos, durante dos años."
+  dificultad: 2
+
+- id: fp-09-q08
+  enunciado: "En la excedencia por razón de violencia de género o de violencia sexual, la funcionaria tiene derecho a percibir las retribuciones íntegras:"
+  opciones:
+    - "Durante los seis primeros meses."
+    - "Durante los dos primeros meses."
+    - "Durante el primer mes."
+    - "Durante los tres primeros meses."
+  correcta: 1
+  explicacion: "El art. 89.5 TREBEP reconoce las retribuciones íntegras durante los dos primeros meses. Los seis primeros meses son el periodo de reserva del puesto."
+  fuente: "TREBEP, art. 89.5"
+  cita: "Durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho a percibir las retribuciones íntegras"
+  dificultad: 2
+
+- id: fp-09-q09
+  enunciado: "Según el TREBEP, la excedencia voluntaria por agrupación familiar puede concederse al funcionario:"
+  opciones:
+    - "Que haya prestado cinco años de servicios efectivos inmediatamente anteriores."
+    - "Cuyo cónyuge sea funcionario de la misma Administración y en la misma localidad."
+    - "Cuyo cónyuge resida en otra localidad por desempeñar allí un puesto definitivo."
+    - "Que tenga a su cargo un hijo menor de tres años o un familiar dependiente."
+  correcta: 2
+  explicacion: "El art. 89.3 TREBEP la permite, sin exigir tiempo previo de servicios, cuando el cónyuge reside en otra localidad por haber obtenido y estar desempeñando un puesto de carácter definitivo como funcionario de carrera o laboral fijo en el sector público, la UE u organizaciones internacionales."
+  fuente: "TREBEP, art. 89.3"
+  cita: "a los funcionarios cuyo cónyuge resida en otra localidad por haber obtenido y estar desempeñando un puesto de trabajo de carácter definitivo"
+  dificultad: 2
+
+- id: fp-09-q10
+  enunciado: "Según el Real Decreto 365/1995, los funcionarios en expectativa de destino permanecen en esa situación:"
+  opciones:
+    - "Seis meses como máximo; después pasan a excedencia voluntaria."
+    - "Dos años como máximo; después pasan a excedencia forzosa."
+    - "Un año como máximo; después pierden la condición de funcionario."
+    - "Un año como máximo; después pasan a excedencia forzosa."
+  correcta: 3
+  explicacion: "El art. 12.2 del RD 365/1995 fija un periodo máximo de un año, transcurrido el cual pasan a la situación de excedencia forzosa."
+  fuente: "RD 365/1995, art. 12.2"
+  cita: "Los funcionarios permanecerán en esta situación un período máximo de un año, transcurrido el cual pasarán a la situación de excedencia forzosa."
+  dificultad: 3
+
+- id: fp-09-q11
+  enunciado: "Según el artículo 98 del TREBEP, durante la suspensión provisional el funcionario tiene derecho a percibir:"
+  opciones:
+    - "El 50 por 100 de sus retribuciones básicas, sin prestaciones familiares."
+    - "Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo."
+    - "La totalidad de sus retribuciones básicas y complementarias."
+    - "Ninguna retribución mientras dure la suspensión provisional."
+  correcta: 1
+  explicacion: "El art. 98.3 TREBEP le reconoce las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo; el 75 % que aún figura en el art. 21.4 del RD 365/1995 procede de la normativa anterior y cede ante la ley."
+  fuente: "TREBEP, art. 98.3"
+  cita: "El funcionario suspenso provisional tendrá derecho a percibir durante la suspensión las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo."
+  dificultad: 3
+
+- id: fp-09-q12
+  enunciado: "Un funcionario de carrera de la AGE es nombrado funcionario interino en otra Administración. Según el Real Decreto 365/1995, ¿puede pasar por ello a excedencia voluntaria por prestación de servicios en el sector público?"
+  opciones:
+    - "No, porque el desempeño como interino no habilita para esa situación."
+    - "Sí, siempre que el nombramiento interino dure más de seis meses."
+    - "Sí, y se le declara de oficio mientras dure la interinidad."
+    - "Sí, pero solo si la otra Administración es una comunidad autónoma."
+  correcta: 0
+  explicacion: "El art. 15.1 del RD 365/1995 dice que el desempeño de puestos con carácter de funcionario interino o de personal laboral temporal no habilitará para pasar a esta situación administrativa."
+  fuente: "RD 365/1995, art. 15.1"
+  cita: "El desempeño de puestos con carácter de funcionario interino o de personal laboral temporal no habilitará para pasar a esta situación administrativa."
+  dificultad: 3

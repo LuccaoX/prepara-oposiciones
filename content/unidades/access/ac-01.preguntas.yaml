@@ -1,0 +1,143 @@
+- id: ac-01-q01
+  enunciado: "¿Qué extensión tienen las bases de datos creadas con Access para Microsoft 365?"
+  opciones:
+    - ".mdb"
+    - ".xlsx"
+    - ".odb"
+    - ".accdb"
+  correcta: 3
+  explicacion: "Las bases de datos con el formato de Access 2007 y posteriores, que es el que usa Access para Microsoft 365, tienen la extensión .accdb. La extensión .mdb corresponde a versiones anteriores de Access."
+  fuente: "Soporte de Microsoft: conceptos básicos sobre bases de datos"
+  dificultad: 1
+
+- id: ac-01-q02
+  enunciado: "En una tabla de Access, ¿cómo se llama cada fila, que contiene los datos de un elemento concreto, como un empleado?"
+  opciones:
+    - "Registro."
+    - "Campo."
+    - "Índice."
+    - "Clave."
+  correcta: 0
+  explicacion: "Cada fila de una tabla es un registro y cada columna es un campo. Por ejemplo, en una tabla Empleados cada registro contiene los datos de un empleado y cada campo un tipo de dato (nombre, apellido, dirección)."
+  fuente: "Soporte de Microsoft: conceptos básicos sobre bases de datos"
+  dificultad: 1
+
+- id: ac-01-q03
+  enunciado: "¿Qué objeto de Access se usa para dar formato, resumir y presentar los datos, normalmente para imprimirlos?"
+  opciones:
+    - "La tabla."
+    - "El informe."
+    - "La macro."
+    - "El módulo."
+  correcta: 1
+  explicacion: "Los informes sirven para dar formato, resumir y presentar datos, y se suelen preparar para imprimirlos, aunque también se ven en pantalla o se exportan. Las tablas almacenan los datos y las macros y módulos automatizan tareas."
+  fuente: "Soporte de Microsoft: conceptos básicos sobre bases de datos"
+  dificultad: 1
+
+- id: ac-01-q04
+  enunciado: "¿Qué tecla muestra u oculta el panel de navegación de Access?"
+  opciones:
+    - "F4"
+    - "F5"
+    - "F11"
+    - "F12"
+  correcta: 2
+  explicacion: "F11 muestra u oculta el panel de navegación. F4 muestra u oculta la hoja de propiedades, F5 cambia de la vista Diseño a la vista Formulario y F12 abre Guardar como."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Access"
+  dificultad: 1
+
+- id: ac-01-q05
+  enunciado: "¿Qué objeto de Access contiene código escrito en Visual Basic para Aplicaciones (VBA)?"
+  opciones:
+    - "La macro."
+    - "La consulta."
+    - "El módulo."
+    - "El formulario dividido."
+  correcta: 2
+  explicacion: "Los módulos se escriben en VBA. Las macros también añaden funcionalidad, pero se crean eligiendo acciones de una lista de acciones de macro, sin escribir código."
+  fuente: "Soporte de Microsoft: conceptos básicos sobre bases de datos"
+  dificultad: 2
+
+- id: ac-01-q06
+  enunciado: "Se escriben los datos de un registro nuevo en un formulario. ¿Cuándo los guarda Access si no se hace nada más?"
+  opciones:
+    - "Solo cuando se pulsa Guardar en la barra de herramientas de acceso rápido."
+    - "Automáticamente, al pasar a otro registro o al cerrar el formulario."
+    - "Solo cuando se cierra la base de datos."
+    - "Solo después de compactar y reparar la base de datos."
+  correcta: 1
+  explicacion: "No hace falta guardar los datos de forma explícita: cuando se pasa a otro registro o se cierra la tabla o el formulario, Access guarda el registro. Para guardarlo sin moverse se pulsa Mayús+Entrar."
+  fuente: "Soporte de Microsoft: formas de agregar, editar y eliminar registros"
+  dificultad: 2
+
+- id: ac-01-q07
+  enunciado: "¿Cuál es el tamaño máximo de un archivo de base de datos de Access (.accdb), con todos sus objetos y datos?"
+  opciones:
+    - "1 GB."
+    - "4 GB."
+    - "512 MB."
+    - "2 GB."
+  correcta: 3
+  explicacion: "Una base de datos de Access puede ocupar como máximo 2 GB, menos el espacio necesario para los objetos del sistema. Para superar ese límite se pueden vincular tablas de otras bases de datos, cada una de hasta 2 GB."
+  fuente: "Soporte de Microsoft: especificaciones de Access"
+  dificultad: 2
+
+- id: ac-01-q08
+  enunciado: "¿Qué ocurre al crear una base de datos en blanco en Access?"
+  opciones:
+    - "Se indican el nombre y la ubicación del archivo antes de crearla, y se abre Tabla1."
+    - "Se abre una base de datos sin nombre que se guarda al cerrar Access."
+    - "Se abre el Asistente para tablas, que crea varias tablas de ejemplo."
+    - "Se abre una tabla vacía en vista Diseño sin crear todavía el archivo."
+  correcta: 0
+  explicacion: "Con Archivo > Nuevo > Base de datos en blanco se escribe el nombre del archivo, se elige la ubicación y se pulsa Crear. Access crea la base de datos con una tabla vacía, Tabla1, que abre en vista Hoja de datos."
+  fuente: "Soporte de Microsoft: crear una base de datos"
+  dificultad: 2
+
+- id: ac-01-q09
+  enunciado: "¿Qué hace la operación Compactar y reparar base de datos?"
+  opciones:
+    - "Comprime los datos para que ocupen menos, como un archivo ZIP."
+    - "Divide la base de datos en un archivo de datos y otro de formularios."
+    - "Elimina los registros duplicados de todas las tablas."
+    - "Reduce el archivo eliminando el espacio no utilizado y corrige daños."
+  correcta: 3
+  explicacion: "Compactar no comprime los datos: reduce el archivo eliminando el espacio no utilizado, y la reparación ayuda a corregir archivos dañados. Requiere acceso exclusivo a la base de datos y conviene hacer antes una copia de seguridad."
+  fuente: "Soporte de Microsoft: compactar y reparar una base de datos"
+  dificultad: 3
+
+- id: ac-01-q10
+  enunciado: "¿Dónde se activa la opción Compactar al cerrar de una base de datos?"
+  opciones:
+    - "Herramientas de base de datos > Relaciones."
+    - "Archivo > Opciones > Base de datos actual."
+    - "Archivo > Información > Ver y editar propiedades."
+    - "Datos externos > Administrador de tablas vinculadas."
+  correcta: 1
+  explicacion: "Compactar al cerrar se activa en Archivo > Opciones > Base de datos actual, en Opciones de la aplicación. Solo afecta a la base de datos abierta, por lo que hay que activarla por separado en cada una."
+  fuente: "Soporte de Microsoft: compactar y reparar una base de datos"
+  dificultad: 3
+
+- id: ac-01-q11
+  enunciado: "¿Cómo se hace una copia de seguridad de la base de datos abierta desde el propio Access?"
+  opciones:
+    - "Herramientas de base de datos > Compactar y reparar base de datos."
+    - "Datos externos > Exportar > Access."
+    - "Archivo > Guardar como > Realizar copia de seguridad de la base de datos."
+    - "Archivo > Información > Cifrar con contraseña."
+  correcta: 2
+  explicacion: "En Archivo > Guardar como > Guardar base de datos como, en Avanzadas, está Realizar copia de seguridad de la base de datos. El nombre propuesto incluye el nombre del archivo original y la fecha de la copia."
+  fuente: "Soporte de Microsoft: proteger los datos con procesos de copia de seguridad y restauración"
+  dificultad: 3
+
+- id: ac-01-q12
+  enunciado: "¿En qué vista de una tabla se definen los nombres de los campos, sus tipos de datos y sus propiedades?"
+  opciones:
+    - "Vista Diseño."
+    - "Vista Hoja de datos."
+    - "Vista Presentación."
+    - "Vista previa de impresión."
+  correcta: 0
+  explicacion: "En la vista Diseño de una tabla se escriben los nombres de los campos, se elige el tipo de datos en la cuadrícula de diseño y se fijan las propiedades en el panel Propiedades del campo. En la vista Hoja de datos se ven y escriben los datos."
+  fuente: "Soporte de Microsoft: introducción a las tablas"
+  dificultad: 2

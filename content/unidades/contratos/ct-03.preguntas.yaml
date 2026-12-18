@@ -1,0 +1,155 @@
+- id: ct-03-q01
+  enunciado: "¿En qué procedimiento de adjudicación, según la LCSP, todo empresario interesado puede presentar una proposición, quedando excluida toda negociación de los términos del contrato?"
+  opciones:
+    - "En el procedimiento abierto."
+    - "En el procedimiento restringido."
+    - "En la licitación con negociación."
+    - "En el diálogo competitivo."
+  correcta: 0
+  explicacion: "Así define el art. 156.1 el procedimiento abierto. En el restringido también se prohíbe negociar, pero solo pueden presentar proposiciones los empresarios seleccionados por el órgano de contratación."
+  fuente: "LCSP, art. 156.1"
+  cita: "En el procedimiento abierto todo empresario interesado podrá presentar una proposición, quedando excluida toda negociación de los términos del contrato con los licitadores."
+  dificultad: 1
+
+- id: ct-03-q02
+  enunciado: "En el procedimiento restringido, según el artículo 162.2 de la LCSP, el número mínimo de empresarios a los que el órgano de contratación invitará a participar no podrá ser inferior a:"
+  opciones:
+    - "Tres."
+    - "Cinco."
+    - "Seis."
+    - "Diez."
+  correcta: 1
+  explicacion: "El art. 162.2 fija un mínimo de cinco. Si son menos los candidatos que cumplen los criterios de selección, el procedimiento puede continuar con ellos, pero no puede invitarse a quien no haya solicitado participar."
+  fuente: "LCSP, art. 162.2"
+  cita: "que no podrá ser inferior a cinco."
+  dificultad: 1
+
+- id: ct-03-q03
+  enunciado: "Según el artículo 326.5 de la LCSP, en ningún caso podrán formar parte de las mesas de contratación:"
+  opciones:
+    - "Los funcionarios interinos."
+    - "Los interventores."
+    - "Los cargos públicos representativos y el personal eventual."
+    - "Los funcionarios encargados del asesoramiento jurídico del órgano de contratación."
+  correcta: 2
+  explicacion: "La exclusión absoluta alcanza a los cargos públicos representativos y al personal eventual. Los interinos pueden formar parte si no hay funcionarios de carrera suficientemente cualificados, y el asesor jurídico y el interventor son vocales necesarios."
+  fuente: "LCSP, art. 326.5"
+  cita: "En ningún caso podrán formar parte de las Mesas de contratación ni emitir informes de valoración de las ofertas los cargos públicos representativos ni el personal eventual."
+  dificultad: 1
+
+- id: ct-03-q04
+  enunciado: "Si el contrato es susceptible de recurso especial en materia de contratación, según el artículo 153.3 de la LCSP, la formalización no podrá efectuarse antes de que transcurran:"
+  opciones:
+    - "Diez días hábiles desde que se adjudique el contrato."
+    - "Quince días naturales desde la publicación de la adjudicación en el perfil."
+    - "Un mes desde que se notifique la adjudicación a los licitadores."
+    - "Quince días hábiles desde que se remita la notificación de la adjudicación."
+  correcta: 3
+  explicacion: "El art. 153.3 impone una espera de quince días hábiles desde la remisión de la notificación de la adjudicación a licitadores y candidatos. Las Comunidades Autónomas pueden ampliarlo, sin exceder de un mes."
+  fuente: "LCSP, art. 153.3"
+  cita: "la formalización no podrá efectuarse antes de que transcurran quince días hábiles desde que se remita la notificación de la adjudicación a los licitadores y candidatos."
+  dificultad: 1
+
+- id: ct-03-q05
+  enunciado: "Según el artículo 172.1 de la LCSP, en el diálogo competitivo dirige el diálogo con los candidatos seleccionados:"
+  opciones:
+    - "Un comité de expertos de al menos tres miembros."
+    - "El responsable del contrato designado por el órgano de contratación."
+    - "La Junta Consultiva de Contratación Pública del Estado."
+    - "La mesa especial de diálogo competitivo."
+  correcta: 3
+  explicacion: "En el diálogo competitivo la mesa especial de diálogo competitivo dirige un diálogo con los candidatos seleccionados para desarrollar una o varias soluciones que servirán de base a sus ofertas."
+  fuente: "LCSP, art. 172.1"
+  cita: "En el diálogo competitivo, la mesa especial de diálogo competitivo dirige un diálogo con los candidatos seleccionados"
+  dificultad: 2
+
+- id: ct-03-q06
+  enunciado: "Según el artículo 159.1.a) de la LCSP, puede utilizarse el procedimiento abierto simplificado en los contratos de obras cuyo valor estimado sea:"
+  opciones:
+    - "Igual o inferior a 2.000.000 de euros."
+    - "Inferior a 1.000.000 de euros."
+    - "Inferior a 80.000 euros."
+    - "Igual o inferior al umbral de regulación armonizada."
+  correcta: 0
+  explicacion: "El abierto simplificado cabe en obras de valor estimado igual o inferior a 2.000.000 de euros. Los 80.000 euros son el límite de las obras en la tramitación abreviada del art. 159.6."
+  fuente: "LCSP, art. 159.1.a)"
+  cita: "Que su valor estimado sea igual o inferior a 2.000.000 de euros en el caso de contratos de obras"
+  dificultad: 2
+
+- id: ct-03-q07
+  enunciado: "Si el licitador que presentó la mejor oferta no cumplimenta adecuadamente el requerimiento de documentación en plazo, según el artículo 150.2 de la LCSP, se le exigirá en concepto de penalidad:"
+  opciones:
+    - "El 5 por ciento del precio ofertado, IVA excluido."
+    - "El 3 por ciento del presupuesto base de licitación, IVA excluido."
+    - "El 3 por ciento del precio ofertado, IVA incluido."
+    - "El 10 por ciento del presupuesto base de licitación, IVA incluido."
+  correcta: 1
+  explicacion: "Se entiende que retira su oferta y se le exige el 3 % del presupuesto base de licitación, IVA excluido, que se hace efectivo en primer lugar contra la garantía provisional, si se constituyó."
+  fuente: "LCSP, art. 150.2"
+  cita: "procediéndose a exigirle el importe del 3 por ciento del presupuesto base de licitación, IVA excluido, en concepto de penalidad"
+  dificultad: 2
+
+- id: ct-03-q08
+  enunciado: "En el procedimiento abierto, cuando el único criterio para seleccionar al adjudicatario sea el precio, según el artículo 158.1 de la LCSP la adjudicación deberá recaer en el plazo máximo de:"
+  opciones:
+    - "Cinco días hábiles desde la apertura de las proposiciones económicas."
+    - "Un mes desde la finalización del plazo de presentación de ofertas."
+    - "Quince días desde el siguiente al de apertura de las proposiciones."
+    - "Dos meses desde el siguiente al de apertura de las proposiciones."
+  correcta: 2
+  explicacion: "Con el precio como único criterio el plazo es de quince días desde el siguiente a la apertura. Con pluralidad de criterios es de dos meses, salvo que el pliego fije otro (art. 158.2)."
+  fuente: "LCSP, art. 158.1"
+  cita: "la adjudicación deberá recaer en el plazo máximo de quince días a contar desde el siguiente al de apertura de las proposiciones."
+  dificultad: 2
+
+- id: ct-03-q09
+  enunciado: "En los procedimientos abierto o restringido de las Administraciones Públicas, cuando los criterios dependientes de un juicio de valor tengan una ponderación mayor que los evaluables de forma automática, su valoración corresponde, según el artículo 146.2.a) de la LCSP, a:"
+  opciones:
+    - "La mesa de contratación, con el auxilio de los servicios técnicos del órgano."
+    - "Un comité de expertos de al menos tres miembros, no adscritos al órgano proponente."
+    - "El órgano proponente del contrato, que elevará su informe a la mesa de contratación."
+    - "La Junta Consultiva de Contratación Pública del Estado, mediante informe."
+  correcta: 1
+  explicacion: "En ese caso valora un comité de expertos con un mínimo de tres miembros, que no pueden estar adscritos al órgano proponente, o un organismo técnico especializado identificado en los pliegos. En los demás supuestos valora la mesa (art. 146.2.b)."
+  fuente: "LCSP, art. 146.2.a)"
+  cita: "a un comité formado por expertos con cualificación apropiada, que cuente con un mínimo de tres miembros"
+  dificultad: 2
+
+- id: ct-03-q10
+  enunciado: "¿Cuál de los siguientes es un supuesto en que la LCSP permite utilizar el procedimiento negociado sin publicidad?"
+  opciones:
+    - "Que el valor estimado de un contrato de servicios sea inferior a 100.000 euros."
+    - "Que el órgano de contratación haya declarado urgente la tramitación del expediente."
+    - "Que la prestación objeto del contrato incluya un proyecto o soluciones innovadoras."
+    - "Que en un procedimiento abierto previo no se haya presentado ninguna oferta."
+  correcta: 3
+  explicacion: "El art. 168.a).1.º lo admite si en un abierto o restringido no se presentó ninguna oferta (o ninguna adecuada), sin modificar sustancialmente las condiciones ni incrementar el presupuesto base de licitación. Las soluciones innovadoras justifican la licitación con negociación (art. 167.b), y la LCSP no permite negociar sin publicidad por razón de la cuantía."
+  fuente: "LCSP, art. 168.a).1.º"
+  cita: "No se haya presentado ninguna oferta; ninguna oferta adecuada; ninguna solicitud de participación; o ninguna solicitud de participación adecuada en respuesta a un procedimiento abierto o a un procedimiento restringido"
+  dificultad: 3
+
+- id: ct-03-q11
+  enunciado: "Para utilizar el procedimiento abierto simplificado, según el artículo 159.1.b) de la LCSP, la ponderación de los criterios evaluables mediante juicio de valor, salvo en prestaciones de carácter intelectual, no podrá superar el:"
+  opciones:
+    - "25 por ciento del total."
+    - "40 por ciento del total."
+    - "45 por ciento del total."
+    - "50 por ciento del total."
+  correcta: 0
+  explicacion: "El límite general es el 25 %. En los contratos que tengan por objeto prestaciones de carácter intelectual, como los servicios de ingeniería y arquitectura, puede llegar al 45 %."
+  fuente: "LCSP, art. 159.1.b)"
+  cita: "su ponderación no supere el veinticinco por ciento del total"
+  dificultad: 3
+
+- id: ct-03-q12
+  enunciado: "Según el artículo 145.4 de la LCSP, en los contratos de servicios del anexo IV y en los que tengan por objeto prestaciones de carácter intelectual, los criterios relacionados con la calidad deberán representar, al menos:"
+  opciones:
+    - "El 50 por ciento de la puntuación asignable."
+    - "El 60 por ciento de la puntuación asignable."
+    - "El 51 por ciento de la puntuación asignable."
+    - "El 45 por ciento de la puntuación asignable."
+  correcta: 2
+  explicacion: "El art. 145.4 exige que la calidad represente al menos el 51 % de la puntuación asignable en esos contratos. El 50 % es el umbral mínimo de puntuación cualitativa para pasar de fase en los procedimientos por fases (art. 146.3)."
+  fuente: "LCSP, art. 145.4"
+  cita: "los criterios relacionados con la calidad deberán representar, al menos, el 51 por ciento de la puntuación asignable en la valoración de las ofertas"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: pa-13-q01
+  enunciado: "Según el artículo 21.3 de la Ley 39/2015, cuando las normas reguladoras de los procedimientos no fijen el plazo máximo para resolver, este será de:"
+  opciones:
+    - "Seis meses."
+    - "Tres meses."
+    - "Un mes."
+    - "Dos meses."
+  correcta: 1
+  explicacion: "Si la norma reguladora no fija el plazo máximo, este es de tres meses. Seis meses es el máximo que puede fijar la norma reguladora, salvo que una norma con rango de ley o el Derecho de la UE prevean uno mayor."
+  fuente: "LPAC, art. 21.3"
+  cita: "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de tres meses."
+  dificultad: 1
+
+- id: pa-13-q02
+  enunciado: "Según el artículo 21.1 de la Ley 39/2015, la Administración está obligada a dictar resolución expresa y a notificarla:"
+  opciones:
+    - "Solo en los procedimientos iniciados a solicitud del interesado."
+    - "Solo en los procedimientos iniciados de oficio por la propia Administración."
+    - "Solo cuando el sentido del silencio previsto sea desestimatorio."
+    - "En todos los procedimientos cualquiera que sea su forma de iniciación."
+  correcta: 3
+  explicacion: "La obligación de resolver existe en todos los procedimientos, cualquiera que sea su forma de iniciación. Se exceptúan la terminación por pacto o convenio y los procedimientos relativos a derechos sometidos solo a declaración responsable o comunicación."
+  fuente: "LPAC, art. 21.1"
+  cita: "La Administración está obligada a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de iniciación."
+  dificultad: 1
+
+- id: pa-13-q03
+  enunciado: "Según el artículo 24.1 de la Ley 39/2015, en los procedimientos iniciados a solicitud del interesado, el vencimiento del plazo máximo sin haberse notificado resolución expresa legitima, como regla general, para entender la solicitud:"
+  opciones:
+    - "Estimada por silencio administrativo."
+    - "Desestimada por silencio administrativo."
+    - "Caducada, con archivo de las actuaciones."
+    - "Pendiente hasta que se dicte resolución."
+  correcta: 0
+  explicacion: "La regla general es el silencio estimatorio, salvo que una norma con rango de ley, de Derecho de la UE o de Derecho internacional aplicable en España disponga lo contrario, y salvo los supuestos de silencio negativo que enumera el propio artículo."
+  fuente: "LPAC, art. 24.1"
+  cita: "el vencimiento del plazo máximo sin haberse notificado resolución expresa, legitima al interesado o interesados para entenderla estimada por silencio administrativo"
+  dificultad: 1
+
+- id: pa-13-q04
+  enunciado: "Según el artículo 24.1 de la Ley 39/2015, ¿en cuál de los siguientes procedimientos iniciados a solicitud del interesado tiene el silencio efecto desestimatorio?"
+  opciones:
+    - "Los tramitados por el procedimiento de urgencia."
+    - "Los iniciados por personas jurídicas o entidades."
+    - "Los relativos al ejercicio del derecho de petición."
+    - "Los que tengan una pluralidad de interesados."
+  correcta: 2
+  explicacion: "El silencio es desestimatorio en el derecho de petición, en los que transfieran facultades sobre el dominio público o el servicio público, en los que impliquen actividades que puedan dañar el medio ambiente, en los de responsabilidad patrimonial y en los de impugnación de actos y revisión de oficio a solicitud de los interesados."
+  fuente: "LPAC, art. 24.1"
+  cita: "El silencio tendrá efecto desestimatorio en los procedimientos relativos al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución"
+  dificultad: 1
+
+- id: pa-13-q05
+  enunciado: "Según el artículo 21.2 de la Ley 39/2015, el plazo máximo para resolver fijado por la norma reguladora del procedimiento no podrá exceder de:"
+  opciones:
+    - "Seis meses, salvo que una norma con rango de ley o el Derecho de la UE prevean uno mayor."
+    - "Tres meses, salvo que una norma con rango de ley establezca expresamente uno mayor."
+    - "Un año, salvo que el Derecho de la Unión Europea prevea expresamente uno mayor."
+    - "Seis meses, salvo que un real decreto acordado en Consejo de Ministros fije uno mayor."
+  correcta: 0
+  explicacion: "El plazo fijado por la norma reguladora no puede exceder de seis meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea. Un reglamento no puede superar ese límite."
+  fuente: "LPAC, art. 21.2"
+  cita: "Este plazo no podrá exceder de seis meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea."
+  dificultad: 2
+
+- id: pa-13-q06
+  enunciado: "Según el artículo 21.3 de la Ley 39/2015, en los procedimientos iniciados a solicitud del interesado, el plazo máximo para resolver se cuenta desde:"
+  opciones:
+    - "La fecha en que el interesado firmó la solicitud, aunque la presente después."
+    - "La fecha del acuerdo por el que el órgano competente admite a trámite la solicitud."
+    - "Su entrada en el registro electrónico de la Administración u organismo competente."
+    - "El día siguiente a aquel en que se comunique al interesado la fecha de recepción."
+  correcta: 2
+  explicacion: "En los procedimientos a solicitud, el plazo se cuenta desde la fecha en que la solicitud entra en el registro electrónico de la Administración u organismo competente para su tramitación; en los de oficio, desde la fecha del acuerdo de iniciación."
+  fuente: "LPAC, art. 21.3.b)"
+  cita: "En los iniciados a solicitud del interesado, desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración u Organismo competente para su tramitación."
+  dificultad: 2
+
+- id: pa-13-q07
+  enunciado: "Según el artículo 24.2 de la Ley 39/2015, la desestimación por silencio administrativo:"
+  opciones:
+    - "Tiene a todos los efectos la consideración de acto finalizador del procedimiento."
+    - "Impide a la Administración dictar después una resolución expresa de sentido estimatorio."
+    - "Produce efectos solo frente a la Administración, no frente a terceros."
+    - "Tiene los solos efectos de permitir interponer el recurso que resulte procedente."
+  correcta: 3
+  explicacion: "La desestimación por silencio solo permite a los interesados interponer el recurso administrativo o contencioso-administrativo que proceda. Es la estimación por silencio la que tiene la consideración de acto administrativo finalizador del procedimiento."
+  fuente: "LPAC, art. 24.2"
+  cita: "La desestimación por silencio administrativo tiene los solos efectos de permitir a los interesados la interposición del recurso administrativo o contencioso-administrativo que resulte procedente."
+  dificultad: 2
+
+- id: pa-13-q08
+  enunciado: "Según el artículo 24.3 de la Ley 39/2015, en los casos de estimación por silencio administrativo, la resolución expresa posterior:"
+  opciones:
+    - "Puede ser estimatoria o desestimatoria, sin vinculación al silencio."
+    - "Solo podrá dictarse de ser confirmatoria del acto presunto."
+    - "No puede dictarse en ningún caso, porque el procedimiento ya ha terminado."
+    - "Debe dictarse en el plazo de quince días desde el vencimiento."
+  correcta: 1
+  explicacion: "Si el silencio fue estimatorio, la resolución expresa posterior solo puede ser confirmatoria. Si fue desestimatorio, la Administración resuelve sin vinculación alguna al sentido del silencio."
+  fuente: "LPAC, art. 24.3.a)"
+  cita: "En los casos de estimación por silencio administrativo, la resolución expresa posterior a la producción del acto sólo podrá dictarse de ser confirmatoria del mismo."
+  dificultad: 2
+
+- id: pa-13-q09
+  enunciado: "Según el artículo 25.1 de la Ley 39/2015, en los procedimientos iniciados de oficio en que la Administración ejercite potestades sancionadoras, el vencimiento del plazo máximo sin resolución expresa notificada produce:"
+  opciones:
+    - "La desestimación por silencio de la pretensión sancionadora."
+    - "La estimación por silencio de las alegaciones del interesado."
+    - "La prescripción automática de la infracción."
+    - "La caducidad, con archivo de las actuaciones."
+  correcta: 3
+  explicacion: "En los procedimientos sancionadores o, en general, de intervención susceptibles de producir efectos desfavorables o de gravamen, se produce la caducidad, y la resolución que la declare ordena el archivo de las actuaciones."
+  fuente: "LPAC, art. 25.1.b)"
+  cita: "En los procedimientos en que la Administración ejercite potestades sancionadoras o, en general, de intervención, susceptibles de producir efectos desfavorables o de gravamen, se producirá la caducidad."
+  dificultad: 2
+
+- id: pa-13-q10
+  enunciado: "Según el artículo 24.1 de la Ley 39/2015, cuando se interponga recurso de alzada contra la desestimación por silencio de una solicitud y, llegado el plazo, no se dicte y notifique resolución expresa, el recurso:"
+  opciones:
+    - "Se entenderá estimado, salvo en las materias excluidas por la ley."
+    - "Se entenderá desestimado en todo caso, como cualquier recurso."
+    - "Quedará pendiente hasta que se dicte la resolución expresa del recurso."
+    - "Se entenderá caducado, con archivo de las actuaciones."
+  correcta: 0
+  explicacion: "Es la excepción a la regla del silencio negativo en los recursos: el recurso de alzada contra una desestimación por silencio se entiende estimado si no se resuelve en plazo, salvo que se refiera a las materias del párrafo anterior (derecho de petición, dominio o servicio público, medio ambiente o responsabilidad patrimonial)."
+  fuente: "LPAC, art. 24.1"
+  cita: "cuando el recurso de alzada se haya interpuesto contra la desestimación por silencio administrativo de una solicitud por el transcurso del plazo, se entenderá estimado el mismo"
+  dificultad: 3
+
+- id: pa-13-q11
+  enunciado: "Según el artículo 24.4 de la Ley 39/2015, el certificado acreditativo del silencio producido se expedirá de oficio por el órgano competente para resolver en el plazo de:"
+  opciones:
+    - "Diez días desde la solicitud del interesado en el registro."
+    - "Quince días desde que expire el plazo para resolver."
+    - "Un mes desde que expire el plazo máximo para resolver."
+    - "Veinte días desde que el interesado lo solicite."
+  correcta: 1
+  explicacion: "El certificado se expide de oficio en quince días desde que expire el plazo máximo para resolver. El interesado puede pedirlo en cualquier momento; entonces el plazo se cuenta desde el día siguiente a la entrada de la petición en el registro electrónico."
+  fuente: "LPAC, art. 24.4"
+  cita: "Este certificado se expedirá de oficio por el órgano competente para resolver en el plazo de quince días desde que expire el plazo máximo para resolver el procedimiento."
+  dificultad: 3
+
+- id: pa-13-q12
+  enunciado: "Según el artículo 22.1.d) de la Ley 39/2015, cuando se suspenda el plazo para resolver porque se han solicitado informes preceptivos, esa suspensión:"
+  opciones:
+    - "Dura hasta que se reciba el informe, sin límite de tiempo alguno."
+    - "No puede exceder de un mes y no requiere comunicación a los interesados."
+    - "No puede exceder de tres meses; si no llega el informe, se prosigue."
+    - "No puede exceder de seis meses, tras los cuales caduca el procedimiento."
+  correcta: 2
+  explicacion: "La suspensión por solicitud de informes preceptivos dura desde la petición hasta la recepción del informe, ambas comunicadas a los interesados, sin poder exceder de tres meses. Si el informe no llega en ese plazo, el procedimiento prosigue."
+  fuente: "LPAC, art. 22.1.d)"
+  cita: "Este plazo de suspensión no podrá exceder en ningún caso de tres meses. En caso de no recibirse el informe en el plazo indicado, proseguirá el procedimiento."
+  dificultad: 3

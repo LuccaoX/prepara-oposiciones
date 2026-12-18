@@ -1,0 +1,155 @@
+- id: ct-01-q01
+  enunciado: "Según el artículo 2.1 de la Ley 9/2017, de Contratos del Sector Público, se entiende que un contrato tiene carácter oneroso cuando:"
+  opciones:
+    - "El contratista obtenga algún tipo de beneficio económico, ya sea de forma directa o indirecta."
+    - "El contratista perciba un precio en dinero abonado directamente por la entidad contratante."
+    - "El contratista obtenga un beneficio económico directo, cierto y cuantificable en euros."
+    - "La prestación se financie con cargo a los presupuestos de la entidad contratante."
+  correcta: 0
+  explicacion: "El art. 2.1 LCSP considera oneroso el contrato cuando el contratista obtiene algún tipo de beneficio económico, directo o indirecto. No exige un precio en dinero ni que el beneficio sea directo."
+  fuente: "LCSP, art. 2.1"
+  cita: "Se entenderá que un contrato tiene carácter oneroso en los casos en que el contratista obtenga algún tipo de beneficio económico, ya sea de forma directa o indirecta."
+  dificultad: 1
+
+- id: ct-01-q02
+  enunciado: "Según el artículo 37.1 de la LCSP, las entidades del sector público no podrán contratar verbalmente:"
+  opciones:
+    - "Salvo que se trate de un contrato menor de suministro o de servicios."
+    - "Salvo que el contrato tenga carácter de emergencia (art. 120.1)."
+    - "Salvo que el expediente se haya declarado de tramitación urgente."
+    - "Salvo que el valor estimado del contrato sea inferior a 5.000 euros."
+  correcta: 1
+  explicacion: "La única excepción a la prohibición de contratar verbalmente es la tramitación de emergencia del art. 120.1. Los contratos menores y la tramitación urgente no permiten contratar de palabra."
+  fuente: "LCSP, art. 37.1"
+  cita: "Las entidades del sector público no podrán contratar verbalmente, salvo que el contrato tenga, conforme a lo señalado en el artículo 120.1, carácter de emergencia."
+  dificultad: 1
+
+- id: ct-01-q03
+  enunciado: "Según el artículo 16.3.b) de la LCSP, la adquisición de programas de ordenador desarrollados a medida se considera contrato de:"
+  opciones:
+    - "Suministro, como el resto de programas y equipos informáticos."
+    - "Suministro de fabricación, por elaborarse con características fijadas por la entidad."
+    - "Servicios."
+    - "Concesión de servicios, por implicar la cesión del derecho de uso."
+  correcta: 2
+  explicacion: "La adquisición de equipos y programas informáticos es suministro, pero el art. 16.3.b) exceptúa los programas de ordenador desarrollados a medida, que se consideran contratos de servicios."
+  fuente: "LCSP, art. 16.3.b)"
+  cita: "a excepción de los contratos de adquisición de programas de ordenador desarrollados a medida, que se considerarán contratos de servicios."
+  dificultad: 1
+
+- id: ct-01-q04
+  enunciado: "En el contrato de concesión de servicios, la contrapartida a favor del concesionario está constituida, según el artículo 15.1 de la LCSP, por:"
+  opciones:
+    - "Un precio cierto abonado por el poder adjudicador en función de la prestación realizada."
+    - "Las tarifas fijadas por los usuarios, sin intervención del poder adjudicador."
+    - "Una subvención anual a la explotación, sin asunción de riesgo alguno."
+    - "El derecho a explotar los servicios, o dicho derecho acompañado del de percibir un precio."
+  correcta: 3
+  explicacion: "El art. 15.1 define la contrapartida como el derecho a explotar los servicios o ese derecho acompañado del de percibir un precio. Ese derecho implica transferir al concesionario el riesgo operacional (art. 15.2)."
+  fuente: "LCSP, art. 15.1"
+  cita: "cuya contrapartida venga constituida bien por el derecho a explotar los servicios objeto del contrato o bien por dicho derecho acompañado del de percibir un precio."
+  dificultad: 1
+
+- id: ct-01-q05
+  enunciado: "A efectos de la LCSP, ¿cuál de las siguientes entidades tiene la consideración de Administración Pública?"
+  opciones:
+    - "Una universidad pública."
+    - "Una fundación pública."
+    - "Una mutua colaboradora con la Seguridad Social."
+    - "Una sociedad mercantil participada al 100 % por la AGE."
+  correcta: 0
+  explicacion: "El art. 3.2.a) considera Administraciones Públicas a las entidades de las letras a), b), c) y l) del art. 3.1; la letra c) incluye las universidades públicas. Fundaciones públicas y mutuas son poderes adjudicadores (art. 3.3), y las sociedades mercantiles forman parte del sector público, pero no son Administración."
+  fuente: "LCSP, art. 3.1.c) y 3.2.a)"
+  cita: "c) Los Organismos Autónomos, las Universidades Públicas y las autoridades administrativas independientes."
+  dificultad: 2
+
+- id: ct-01-q06
+  enunciado: "Según el texto vigente del artículo 20.1 de la LCSP, están sujetos a regulación armonizada los contratos de obras, de concesión de obras y de concesión de servicios cuyo valor estimado sea igual o superior a:"
+  opciones:
+    - "5.382.000 euros."
+    - "5.538.000 euros."
+    - "5.404.000 euros."
+    - "5.350.000 euros."
+  correcta: 2
+  explicacion: "La cifra vigente del art. 20.1, actualizada por orden ministerial, es 5.404.000 euros. Los umbrales se revisan periódicamente; las demás cifras son importes de otras actualizaciones."
+  fuente: "LCSP, art. 20.1"
+  cita: "cuyo valor estimado sea igual o superior a 5.404.000 euros."
+  dificultad: 2
+
+- id: ct-01-q07
+  enunciado: "Según el artículo 21.1 de la LCSP, el umbral de regulación armonizada de los contratos de suministro adjudicados por la Administración General del Estado y sus organismos autónomos es de:"
+  opciones:
+    - "216.000 euros."
+    - "140.000 euros."
+    - "750.000 euros."
+    - "143.000 euros."
+  correcta: 1
+  explicacion: "Para la AGE, sus organismos autónomos y las Entidades Gestoras y Servicios Comunes de la Seguridad Social el umbral es de 140.000 euros; para las demás entidades, 216.000 euros. Los 750.000 euros son el umbral de los servicios del anexo IV."
+  fuente: "LCSP, art. 21.1.a)"
+  cita: "a) 140.000 euros, cuando se trate de contratos adjudicados por la Administración General del Estado, sus Organismos Autónomos, o las Entidades Gestoras y Servicios Comunes de la Seguridad Social."
+  dificultad: 2
+
+- id: ct-01-q08
+  enunciado: "Según el artículo 26.2 de la LCSP, los contratos privados que celebren las Administraciones Públicas se rigen, en cuanto a sus efectos, modificación y extinción, por:"
+  opciones:
+    - "La LCSP y, supletoriamente, las restantes normas de Derecho administrativo."
+    - "Sus normas específicas y, supletoriamente, la LCSP."
+    - "La LCSP y, en su defecto, el Derecho privado."
+    - "El Derecho privado."
+  correcta: 3
+  explicacion: "La preparación y adjudicación de los contratos privados de una Administración se rigen por la LCSP, pero sus efectos, modificación y extinción se rigen por el Derecho privado (art. 26.2)."
+  fuente: "LCSP, art. 26.2"
+  cita: "En lo que respecta a su efectos, modificación y extinción, estos contratos se regirán por el derecho privado."
+  dificultad: 2
+
+- id: ct-01-q09
+  enunciado: "Según el artículo 27.2 de la LCSP, las controversias entre las partes sobre los efectos y extinción de los contratos privados de los poderes adjudicadores corresponden, como regla, al orden jurisdiccional:"
+  opciones:
+    - "Civil."
+    - "Contencioso-administrativo."
+    - "Social."
+    - "Contencioso-administrativo, previo recurso especial."
+  correcta: 0
+  explicacion: "El orden civil conoce de los efectos y extinción de los contratos privados de los poderes adjudicadores, sean o no Administraciones Públicas, salvo las modificaciones impugnadas por incumplir los arts. 204 y 205, que corresponden al contencioso-administrativo."
+  fuente: "LCSP, art. 27.2.a)"
+  cita: "Las controversias que se susciten entre las partes en relación con los efectos y extinción de los contratos privados de las entidades que tengan la consideración de poderes adjudicadores"
+  dificultad: 2
+
+- id: ct-01-q10
+  enunciado: "Un ministerio contrata la suscripción a varias bases de datos jurídicas. Según el artículo 25.1 de la LCSP, se trata de un contrato:"
+  opciones:
+    - "Administrativo de servicios."
+    - "Privado."
+    - "Administrativo especial."
+    - "Administrativo de suministro."
+  correcta: 1
+  explicacion: "Aunque lo celebre una Administración Pública, el art. 25.1.a).2.º atribuye carácter privado a los contratos cuyo objeto sea la suscripción a revistas, publicaciones periódicas y bases de datos."
+  fuente: "LCSP, art. 25.1.a).2.º"
+  cita: "Aquellos cuyo objeto sea la suscripción a revistas, publicaciones periódicas y bases de datos."
+  dificultad: 3
+
+- id: ct-01-q11
+  enunciado: "Según el artículo 36.1 de la LCSP, los contratos que celebren los poderes adjudicadores, salvo los menores y los basados en un acuerdo marco o en un sistema dinámico de adquisición, se perfeccionan con:"
+  opciones:
+    - "Su adjudicación."
+    - "La notificación de la adjudicación al adjudicatario."
+    - "Su formalización."
+    - "La constitución de la garantía definitiva."
+  correcta: 2
+  explicacion: "La regla general es la perfección con la formalización. Los contratos basados en un acuerdo marco y los específicos de un sistema dinámico de adquisición se perfeccionan con su adjudicación (art. 36.3)."
+  fuente: "LCSP, art. 36.1"
+  cita: "se perfeccionan con su formalización."
+  dificultad: 3
+
+- id: ct-01-q12
+  enunciado: "Según el artículo 3.1.h) de la LCSP, una sociedad mercantil forma parte del sector público por razón de su capital cuando la participación, directa o indirecta, de entidades del sector público en él sea:"
+  opciones:
+    - "Igual o superior al 50 por 100."
+    - "Superior al 25 por 100."
+    - "Igual o superior a dos tercios."
+    - "Superior al 50 por 100."
+  correcta: 3
+  explicacion: "El art. 3.1.h) exige una participación superior al 50 por 100 (o, sin superarlo, que exista control en los términos de la legislación del mercado de valores). Una participación de exactamente el 50 % no basta por sí sola."
+  fuente: "LCSP, art. 3.1.h)"
+  cita: "sea superior al 50 por 100"
+  dificultad: 3

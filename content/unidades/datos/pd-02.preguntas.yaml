@@ -1,0 +1,155 @@
+- id: pd-02-q01
+  enunciado: "Según el artículo 5.1.c) del RGPD, que los datos sean «adecuados, pertinentes y limitados a lo necesario» en relación con los fines del tratamiento corresponde al principio de:"
+  opciones:
+    - "Limitación de la finalidad."
+    - "Minimización de datos."
+    - "Exactitud de los datos."
+    - "Limitación del plazo de conservación."
+  correcta: 1
+  explicacion: "El art. 5.1.c) denomina «minimización de datos» a la exigencia de que los datos sean adecuados, pertinentes y limitados a lo necesario. La limitación de la finalidad (letra b) se refiere a recoger los datos con fines determinados, explícitos y legítimos."
+  fuente: "RGPD, art. 5.1.c)"
+  cita: "adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados («minimización de datos»)"
+  dificultad: 1
+
+- id: pd-02-q02
+  enunciado: "Según el artículo 5.2 del RGPD, el principio por el que el responsable será responsable del cumplimiento de los principios del apartado 1 y capaz de demostrarlo se denomina:"
+  opciones:
+    - "Integridad y confidencialidad."
+    - "Licitud, lealtad y transparencia."
+    - "Protección de datos por defecto."
+    - "Responsabilidad proactiva."
+  correcta: 3
+  explicacion: "El art. 5.2 RGPD llama «responsabilidad proactiva» a la obligación del responsable de cumplir los principios y ser capaz de demostrarlo. La integridad y confidencialidad es el principio de seguridad del art. 5.1.f); la protección de datos por defecto es una obligación del art. 25."
+  fuente: "RGPD, art. 5.2"
+  cita: "será responsable del cumplimiento de lo dispuesto en el apartado 1 y capaz de demostrarlo («responsabilidad proactiva»)"
+  dificultad: 1
+
+- id: pd-02-q03
+  enunciado: "Según el artículo 7.1 de la LOPDGDD, el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea:"
+  opciones:
+    - "Mayor de catorce años."
+    - "Mayor de trece años."
+    - "Mayor de dieciséis años."
+    - "Mayor de dieciocho años."
+  correcta: 0
+  explicacion: "La LOPDGDD fija la edad en más de catorce años. El RGPD (art. 8.1) establece como regla los 16 años, pero permite a los Estados fijar por ley una edad inferior, nunca por debajo de 13; España la ha situado en 14."
+  fuente: "LOPDGDD, art. 7.1"
+  cita: "únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años"
+  dificultad: 1
+
+- id: pd-02-q04
+  enunciado: "Según el artículo 7.3 del RGPD, la retirada del consentimiento por el interesado:"
+  opciones:
+    - "Hace ilícito todo el tratamiento realizado desde el principio."
+    - "Solo puede hacerse por escrito y con un mes de preaviso."
+    - "No afecta a la licitud del tratamiento previo a la retirada."
+    - "Exige alegar motivos relacionados con su situación particular."
+  correcta: 2
+  explicacion: "El interesado puede retirar su consentimiento en cualquier momento, sin forma especial (será tan fácil retirarlo como darlo), y la retirada no afecta a la licitud del tratamiento basado en el consentimiento previo. Los «motivos relacionados con su situación particular» son propios del derecho de oposición (art. 21.1)."
+  fuente: "RGPD, art. 7.3"
+  cita: "La retirada del consentimiento no afectará a la licitud del tratamiento basada en el consentimiento previo a su retirada."
+  dificultad: 1
+
+- id: pd-02-q05
+  enunciado: "Según el artículo 6.1 del RGPD, la base de licitud de los intereses legítimos del responsable o de un tercero (letra f) no será de aplicación:"
+  opciones:
+    - "Al tratamiento de autoridades públicas en el ejercicio de sus funciones."
+    - "Al tratamiento de datos de niños, que siempre exige su consentimiento."
+    - "Al tratamiento realizado por empresas con menos de 250 trabajadores."
+    - "Al tratamiento que hace un encargado por cuenta del responsable."
+  correcta: 0
+  explicacion: "El párrafo segundo del art. 6.1 excluye la letra f) para el tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones. Cuando el interesado es un niño, la letra f) no queda excluida: solo obliga a ponderar con especial cuidado sus intereses y derechos."
+  fuente: "RGPD, art. 6.1"
+  cita: "Lo dispuesto en la letra f) del párrafo primero no será de aplicación al tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones."
+  dificultad: 2
+
+- id: pd-02-q06
+  enunciado: "Según el artículo 8.1 de la LOPDGDD, el tratamiento solo podrá considerarse fundado en el cumplimiento de una obligación legal exigible al responsable cuando así lo prevea:"
+  opciones:
+    - "Cualquier disposición administrativa de carácter general."
+    - "Un reglamento aprobado por real decreto del Gobierno."
+    - "Una norma de Derecho de la Unión o una norma con rango de ley."
+    - "Una circular de la Agencia Española de Protección de Datos."
+  correcta: 2
+  explicacion: "El art. 8.1 LOPDGDD exige una norma de Derecho de la Unión Europea o una norma con rango de ley. Para la misión de interés público o el ejercicio de poderes públicos (art. 8.2) se exige una competencia atribuida por una norma con rango de ley."
+  fuente: "LOPDGDD, art. 8.1"
+  cita: "cuando así lo prevea una norma de Derecho de la Unión Europea o una norma con rango de ley"
+  dificultad: 2
+
+- id: pd-02-q07
+  enunciado: "¿Cuál de los siguientes datos pertenece a las categorías especiales de datos del artículo 9.1 del RGPD?"
+  opciones:
+    - "Los datos de localización de una persona física."
+    - "El número de identificación fiscal del interesado."
+    - "Los datos sobre la situación económica del interesado."
+    - "Los datos que revelen la afiliación sindical."
+  correcta: 3
+  explicacion: "El art. 9.1 incluye los datos que revelen el origen étnico o racial, las opiniones políticas, las convicciones religiosas o filosóficas o la afiliación sindical, y los datos genéticos, biométricos dirigidos a identificar de manera unívoca, de salud y de vida u orientación sexual. Los datos de localización, identificativos o económicos son datos personales, pero no categorías especiales."
+  fuente: "RGPD, art. 9.1"
+  cita: "que revelen el origen étnico o racial, las opiniones políticas, las convicciones religiosas o filosóficas, o la afiliación sindical"
+  dificultad: 2
+
+- id: pd-02-q08
+  enunciado: "Según el artículo 8.1 del RGPD, los Estados miembros podrán establecer por ley una edad inferior a 16 años para el consentimiento del niño en relación con los servicios de la sociedad de la información, siempre que no sea inferior a:"
+  opciones:
+    - "12 años."
+    - "13 años."
+    - "14 años."
+    - "15 años."
+  correcta: 1
+  explicacion: "El art. 8.1 RGPD fija la regla en 16 años y permite a los Estados rebajarla, siempre que no sea inferior a 13 años. España la ha fijado en 14 años (art. 7 LOPDGDD)."
+  fuente: "RGPD, art. 8.1"
+  cita: "Los Estados miembros podrán establecer por ley una edad inferior a tales fines, siempre que esta no sea inferior a 13 años."
+  dificultad: 2
+
+- id: pd-02-q09
+  enunciado: "Según el artículo 5 de la LOPDGDD, el deber de confidencialidad de quienes intervienen en cualquier fase del tratamiento:"
+  opciones:
+    - "Se extingue cuando finaliza su relación con el responsable."
+    - "Sustituye a los deberes de secreto profesional que tengan."
+    - "Solo alcanza a los responsables y encargados del tratamiento."
+    - "Subsiste aunque haya finalizado su relación con el responsable."
+  correcta: 3
+  explicacion: "El art. 5.3 LOPDGDD dispone que estas obligaciones se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado. El deber es complementario (no sustitutivo) del secreto profesional y alcanza a todas las personas que intervengan en cualquier fase del tratamiento."
+  fuente: "LOPDGDD, art. 5.3"
+  cita: "se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento"
+  dificultad: 2
+
+- id: pd-02-q10
+  enunciado: "Según el artículo 9.1 de la LOPDGDD, el solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su:"
+  opciones:
+    - "Ideología, afiliación sindical, religión u origen étnico."
+    - "Salud, datos genéticos o datos biométricos del afectado."
+    - "Historial de condenas e infracciones penales o administrativas."
+    - "Situación económica, solvencia o patrimonio familiar."
+  correcta: 0
+  explicacion: "Para evitar situaciones discriminatorias, el art. 9.1 LOPDGDD dispone que el solo consentimiento no basta cuando la finalidad principal sea identificar la ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico. Esos datos pueden tratarse si concurre otra de las excepciones del art. 9.2 RGPD."
+  fuente: "LOPDGDD, art. 9.1"
+  cita: "el solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico"
+  dificultad: 3
+
+- id: pd-02-q11
+  enunciado: "Según el artículo 4.2 de la LOPDGDD, si ha adoptado todas las medidas razonables para suprimirlos o rectificarlos sin dilación, no será imputable al responsable la inexactitud de los datos que:"
+  opciones:
+    - "Hubiese recogido para fines distintos de los declarados."
+    - "Hubiese obtenido directamente del propio afectado."
+    - "Hubiese elaborado él mismo mediante perfiles automatizados."
+    - "Hubiese conservado más tiempo del necesario para su fin."
+  correcta: 1
+  explicacion: "El art. 4.2 LOPDGDD enumera cuatro casos: datos obtenidos directamente del afectado, de un mediador o intermediario previsto en las normas del sector, de otro responsable por el ejercicio del derecho a la portabilidad o de un registro público."
+  fuente: "LOPDGDD, art. 4.2.a)"
+  cita: "Hubiesen sido obtenidos por el responsable directamente del afectado."
+  dificultad: 3
+
+- id: pd-02-q12
+  enunciado: "Según el artículo 6.3 de la LOPDGDD, no podrá supeditarse la ejecución del contrato a que el afectado consienta el tratamiento de sus datos para finalidades que:"
+  opciones:
+    - "Se basen en un interés legítimo del responsable o de un tercero distinto."
+    - "Exijan comunicar los datos a un encargado que actúe por cuenta del responsable."
+    - "Sean ajenas al mantenimiento, desarrollo o control de la relación contractual."
+    - "Supongan el tratamiento de los datos por medios exclusivamente automatizados."
+  correcta: 2
+  explicacion: "El art. 6.3 LOPDGDD prohíbe condicionar el contrato al consentimiento para finalidades que no guarden relación con el mantenimiento, desarrollo o control de la relación contractual. Es la misma idea del art. 7.4 RGPD para valorar si el consentimiento se ha dado libremente."
+  fuente: "LOPDGDD, art. 6.3"
+  cita: "No podrá supeditarse la ejecución del contrato a que el afectado consienta el tratamiento de los datos personales para finalidades que no guarden relación con el mantenimiento, desarrollo o control de la relación contractual."
+  dificultad: 3

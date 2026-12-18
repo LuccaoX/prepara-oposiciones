@@ -1,0 +1,155 @@
+- id: fd-07-q01
+  enunciado: "¿Cuál de las siguientes conductas es una falta muy grave según el artículo 95.2 del TREBEP?"
+  opciones:
+    - "La falta de asistencia injustificada de un día."
+    - "La incorrección con el público o los compañeros."
+    - "El descuido o negligencia en el ejercicio de las funciones."
+    - "El acoso laboral."
+  correcta: 3
+  explicacion: "El acoso laboral es falta muy grave (art. 95.2.o TREBEP). La falta de asistencia injustificada de un día, la incorrección con el público, superiores, compañeros o subordinados y el descuido o negligencia son faltas leves en la AGE (art. 8 RRD)."
+  fuente: "TREBEP, art. 95.2.o)"
+  cita: "El acoso laboral."
+  dificultad: 1
+
+- id: fd-07-q02
+  enunciado: "Según el artículo 97 del TREBEP, las faltas muy graves prescriben a los:"
+  opciones:
+    - "Tres años."
+    - "Seis años."
+    - "Dos años."
+    - "Cinco años."
+  correcta: 0
+  explicacion: "El art. 97.1 fija la prescripción de las infracciones muy graves en tres años, las graves en dos años y las leves en seis meses. Los seis años del art. 20 del RRD quedaron desplazados por el TREBEP."
+  fuente: "TREBEP, art. 97.1"
+  cita: "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses"
+  dificultad: 1
+
+- id: fd-07-q03
+  enunciado: "Según el artículo 96.1.a) del TREBEP, la sanción de separación del servicio:"
+  opciones:
+    - "Puede sancionar faltas graves o muy graves y no se aplica nunca a los funcionarios interinos."
+    - "Solo puede sancionar faltas muy graves y no puede imponerse a los funcionarios interinos."
+    - "Solo puede sancionar faltas muy graves y, en los interinos, supone la revocación del nombramiento."
+    - "Puede imponerse por faltas graves reiteradas y supone una inhabilitación perpetua."
+  correcta: 2
+  explicacion: "La separación del servicio solo puede sancionar faltas muy graves y, en el caso de los funcionarios interinos, comporta la revocación de su nombramiento."
+  fuente: "TREBEP, art. 96.1.a)"
+  cita: "Separación del servicio de los funcionarios, que en el caso de los funcionarios interinos comportará la revocación de su nombramiento, y que sólo podrá sancionar la comisión de faltas muy graves."
+  dificultad: 1
+
+- id: fd-07-q04
+  enunciado: "¿Cuál de los siguientes es uno de los principios de la potestad disciplinaria enumerados en el artículo 94.2 del TREBEP?"
+  opciones:
+    - "Oportunidad."
+    - "Presunción de inocencia."
+    - "Discrecionalidad."
+    - "Jerarquía."
+  correcta: 1
+  explicacion: "El art. 94.2 enumera los principios de legalidad y tipicidad, irretroactividad de las disposiciones sancionadoras no favorables y retroactividad de las favorables, proporcionalidad, culpabilidad y presunción de inocencia."
+  fuente: "TREBEP, art. 94.2.e)"
+  cita: "Principio de presunción de inocencia."
+  dificultad: 1
+
+- id: fd-07-q05
+  enunciado: "Según el artículo 97.1 del TREBEP, las sanciones impuestas por faltas leves prescriben:"
+  opciones:
+    - "A los seis meses."
+    - "Al mes."
+    - "Al año."
+    - "A los dos años."
+  correcta: 2
+  explicacion: "Las sanciones por faltas leves prescriben al año, aunque las faltas leves prescriben a los seis meses. Las sanciones por faltas muy graves prescriben a los tres años y las impuestas por faltas graves a los dos."
+  fuente: "TREBEP, art. 97.1"
+  cita: "las impuestas por faltas leves al año."
+  dificultad: 2
+
+- id: fd-07-q06
+  enunciado: "Según el artículo 96.1.c) del TREBEP, la suspensión firme de funciones tiene una duración máxima de:"
+  opciones:
+    - "Seis años."
+    - "Tres años."
+    - "Seis meses."
+    - "Cuatro años."
+  correcta: 0
+  explicacion: "La suspensión firme de funciones (o de empleo y sueldo para el personal laboral) tiene una duración máxima de 6 años. En la AGE, el RRD la fija entre tres y seis años si la falta es muy grave y en no más de tres si es grave."
+  fuente: "TREBEP, art. 96.1.c)"
+  cita: "Suspensión firme de funciones, o de empleo y sueldo en el caso del personal laboral, con una duración máxima de 6 años."
+  dificultad: 2
+
+- id: fd-07-q07
+  enunciado: "Según el artículo 96.1.e) del TREBEP, la sanción de demérito consiste en:"
+  opciones:
+    - "La pérdida de un grado personal ya consolidado."
+    - "El traslado a un puesto de nivel inferior en la misma localidad."
+    - "La reducción temporal de las retribuciones complementarias."
+    - "La penalización a efectos de carrera, promoción o movilidad voluntaria."
+  correcta: 3
+  explicacion: "El demérito consiste en la penalización a efectos de carrera, promoción o movilidad voluntaria."
+  fuente: "TREBEP, art. 96.1.e)"
+  cita: "Demérito, que consistirá en la penalización a efectos de carrera, promoción o movilidad voluntaria."
+  dificultad: 2
+
+- id: fd-07-q08
+  enunciado: "En la AGE es falta grave (art. 7.1.l RRD) el incumplimiento injustificado de la jornada de trabajo que, acumulado, suponga un mínimo de:"
+  opciones:
+    - "Cinco horas al mes."
+    - "Diez horas al mes."
+    - "Quince horas al mes."
+    - "Diez horas al trimestre."
+  correcta: 1
+  explicacion: "El art. 7.1.l) RRD califica de falta grave el incumplimiento injustificado de la jornada que acumulado suponga un mínimo de diez horas al mes. A estos efectos, el mes va del día primero al último de cada mes natural (art. 7.2)."
+  fuente: "RRD, art. 7.1.l)"
+  cita: "El incumplimiento injustificado de la jornada de trabajo que acumulado suponga un mínimo de diez horas al mes."
+  dificultad: 2
+
+- id: fd-07-q09
+  enunciado: "Según el artículo 93.3 del TREBEP, incurren en responsabilidad disciplinaria quienes encubren:"
+  opciones:
+    - "Las faltas consumadas muy graves o graves, cuando de ello se derive daño grave para la Administración o los ciudadanos."
+    - "Cualquier falta consumada, sea cual sea su gravedad y el daño que cause a la Administración o a los ciudadanos."
+    - "Las faltas muy graves o graves, aunque no lleguen a consumarse ni causen daño alguno a la Administración."
+    - "Solo las faltas muy graves, y únicamente cuando además sean constitutivas de un delito doloso."
+  correcta: 0
+  explicacion: "El art. 93.3 exige que se encubran faltas consumadas muy graves o graves y que de ello se derive daño grave para la Administración o los ciudadanos."
+  fuente: "TREBEP, art. 93.3"
+  cita: "que encubrieren las faltas consumadas muy graves o graves, cuando de dichos actos se derive daño grave para la Administración o los ciudadanos."
+  dificultad: 2
+
+- id: fd-07-q10
+  enunciado: "Según el artículo 7.1.m) del RRD, es falta grave:"
+  opciones:
+    - "La segunda falta injustificada de asistencia en un mes, aunque la anterior no se sancionara."
+    - "La tercera falta injustificada de asistencia en un año, sin necesidad de sanción previa."
+    - "Cualquier falta injustificada de asistencia que se prolongue durante más de un día laborable."
+    - "La tercera falta injustificada de asistencia en tres meses, si las dos previas se sancionaron como leves."
+  correcta: 3
+  explicacion: "Es falta grave la tercera falta injustificada de asistencia en un período de tres meses, cuando las dos anteriores hubieren sido objeto de sanción por falta leve. Una falta de asistencia injustificada de un día es falta leve (art. 8.b RRD)."
+  fuente: "RRD, art. 7.1.m)"
+  cita: "La tercera falta injustificada de asistencia en un período de tres meses, cuando las dos anteriores hubieren sido objeto de sanción por falta leve."
+  dificultad: 3
+
+- id: fd-07-q11
+  enunciado: "Según el artículo 16 del RRD, el funcionario sancionado con traslado con cambio de residencia no puede obtener nuevo destino en la localidad desde la que fue trasladado durante:"
+  opciones:
+    - "Seis años si la falta fue muy grave y tres si fue grave."
+    - "Tres años si la falta fue muy grave y uno si fue grave."
+    - "Dos años si la falta fue muy grave y uno si fue grave."
+    - "Tres años, tanto si la falta fue muy grave como si fue grave."
+  correcta: 1
+  explicacion: "El art. 16 RRD fija tres años cuando la sanción se impuso por falta muy grave y uno cuando correspondió a una falta grave, contados desde que se efectuó el traslado."
+  fuente: "RRD, art. 16"
+  cita: "durante tres años, cuando hubiere sido impuesta por falta muy grave, y durante uno cuando hubiere correspondido a la comisión de una falta grave."
+  dificultad: 3
+
+- id: fd-07-q12
+  enunciado: "Según el artículo 97.2 del TREBEP, el plazo de prescripción de las faltas continuadas comienza a contarse:"
+  opciones:
+    - "Desde el primer acto que integra la falta."
+    - "Desde que la Administración tiene conocimiento de ella."
+    - "Desde el cese de su comisión."
+    - "Desde la incoación del expediente disciplinario."
+  correcta: 2
+  explicacion: "El plazo de prescripción de las faltas se cuenta desde su comisión y, en las faltas continuadas, desde el cese de su comisión. El de las sanciones, desde la firmeza de la resolución sancionadora."
+  fuente: "TREBEP, art. 97.2"
+  cita: "y desde el cese de su comisión cuando se trate de faltas continuadas."
+  dificultad: 3

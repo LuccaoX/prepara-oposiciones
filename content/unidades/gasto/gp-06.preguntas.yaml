@@ -1,0 +1,155 @@
+- id: gp-06-q01
+  enunciado: "Según la Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas, se considera alta en nómina:"
+  opciones:
+    - "La inclusión de un perceptor que no figuraba en la nómina del mes anterior."
+    - "La inclusión de un perceptor que toma posesión de su primer destino."
+    - "Cualquier aumento de retribuciones respecto del mes anterior."
+    - "La inclusión de un perceptor en la nómina ordinaria de enero."
+  correcta: 0
+  explicacion: "El apartado 2 define el alta como la inclusión de un perceptor que no figuraba en la nómina del mes anterior. Los aumentos de retribuciones de quien ya figuraba son modificaciones, no altas."
+  fuente: "Orden de 30 de julio de 1992, apartado 2"
+  cita: "Se considerará como alta la inclusión en la nómina de un perceptor que no figuraba en la del mes anterior."
+  dificultad: 1
+
+- id: gp-06-q02
+  enunciado: "Según la Orden de 30 de julio de 1992, las nóminas ordinarias tienen asignado como número de nómina el:"
+  opciones:
+    - "00."
+    - "01."
+    - "02."
+    - "10."
+  correcta: 1
+  explicacion: "La nómina ordinaria lleva el número 01; las demás nóminas del mes se numeran a partir del 02."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.5"
+  cita: "Las nóminas ordinarias tendrán asignado 01 como número de nómina"
+  dificultad: 1
+
+- id: gp-06-q03
+  enunciado: "Según la Orden de 30 de julio de 1992, las nóminas ordinarias de cada mes se cierran el día:"
+  opciones:
+    - "1 de dicho mes."
+    - "15 de dicho mes."
+    - "5 de dicho mes."
+    - "Último día hábil del mes anterior."
+  correcta: 2
+  explicacion: "El apartado 6 de la Orden fija el cierre de las nóminas ordinarias el día 5 de cada mes."
+  fuente: "Orden de 30 de julio de 1992, apartado 6"
+  cita: "Las nóminas ordinarias de cada mes se cerrarán el día 5 de dicho mes."
+  dificultad: 1
+
+- id: gp-06-q04
+  enunciado: "Según la Orden de 30 de julio de 1992, en el cuerpo de la nómina los perceptores figuran ordenados:"
+  opciones:
+    - "Por número de Registro de Personal del perceptor."
+    - "Por grupo de clasificación y nivel del puesto."
+    - "Por antigüedad en el cuerpo o escala de pertenencia."
+    - "Por orden alfabético de apellidos y nombre."
+  correcta: 3
+  explicacion: "El orden es el alfabético de apellidos y nombre, y los perceptores se numeran correlativamente a partir de la unidad."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.1.1"
+  cita: "será el alfabético de apellidos y nombre"
+  dificultad: 1
+
+- id: gp-06-q05
+  enunciado: "Según la Orden de 30 de julio de 1992, el importe líquido de cada perceptor en la nómina es la cantidad resultante de:"
+  opciones:
+    - "Restar al importe íntegro las deducciones formalizables."
+    - "Restar al importe íntegro todas las deducciones."
+    - "Restar al importe neto las deducciones no formalizables."
+    - "Sumar al importe neto los reintegros en nómina."
+  correcta: 0
+  explicacion: "Líquido = íntegro − deducciones formalizables. Si al líquido se restan las deducciones no formalizables, se obtiene el neto."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.1.8"
+  cita: "Importe líquido: Con la cantidad resultante de restar al importe íntegro la suma de los importes de todas las deducciones formalizables."
+  dificultad: 2
+
+- id: gp-06-q06
+  enunciado: "Según la Orden de 30 de julio de 1992, entre las claves asignadas a las retribuciones en nómina, la clave 02 corresponde a:"
+  opciones:
+    - "Sueldo."
+    - "Antigüedad (trienios)."
+    - "Paga extraordinaria."
+    - "Complemento de destino."
+  correcta: 1
+  explicacion: "Las claves son: 01 sueldo, 02 antigüedad (trienios), 03 paga extraordinaria, 04 complemento de destino y 05 complemento específico, entre otras."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.1.4"
+  cita: "02: Antigüedad (trienios)."
+  dificultad: 2
+
+- id: gp-06-q07
+  enunciado: "Según la Orden de 30 de julio de 1992, para justificar el alta en nómina de un funcionario de carrera de nuevo ingreso se unen:"
+  opciones:
+    - "El certificado de baja en nómina y la liquidación de trienios."
+    - "El contrato, la hoja de servicios y el plan de contratación."
+    - "Copia del título, acuerdo de nombramiento y toma de posesión."
+    - "El acuerdo de cambio de situación administrativa, modelo F.6R."
+  correcta: 2
+  explicacion: "Para el funcionario de carrera de nuevo ingreso se unen la copia del título administrativo, el acuerdo de nombramiento (modelo F.1 o BOE) y la formalización de la toma de posesión (modelo F.2R). Contrato, hoja de servicios y plan de contratación corresponden al personal laboral."
+  fuente: "Orden de 30 de julio de 1992, apartado 2.1"
+  cita: "Funcionarios de carrera de nuevo ingreso: Se unirán los siguientes documentos: a) Copia del título administrativo."
+  dificultad: 2
+
+- id: gp-06-q08
+  enunciado: "Según la Orden de 30 de julio de 1992, los perceptores incluidos en las nóminas distintas de la ordinaria que se confeccionen durante el mes, a efectos de los estados justificativos:"
+  opciones:
+    - "Se consideran modificaciones transitorias."
+    - "Se consideran bajas en nómina."
+    - "No figuran en los estados justificativos."
+    - "Se consideran altas en nómina."
+  correcta: 3
+  explicacion: "Las nóminas distintas de la ordinaria se numeran desde el 02 y todos sus perceptores se consideran altas a efectos de los estados justificativos."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.5"
+  cita: "todos los perceptores incluidos en las mismas, a efectos de los estados justificativos, serán considerados como altas en nómina"
+  dificultad: 2
+
+- id: gp-06-q09
+  enunciado: "Según la Orden de 30 de julio de 1992, las modificaciones en nómina que producen cambios que van a persistir en nóminas futuras se denominan:"
+  opciones:
+    - "Modificaciones definitivas."
+    - "Modificaciones transitorias."
+    - "Altas en nómina."
+    - "Modificaciones permanentes."
+  correcta: 0
+  explicacion: "La Orden distingue modificaciones definitivas (los cambios persisten en nóminas futuras) y transitorias (no persisten). No usa la expresión «modificaciones permanentes»."
+  fuente: "Orden de 30 de julio de 1992, apartado 4"
+  cita: "Modificaciones definitivas son las que producen cambios que van a persistir en nóminas futuras."
+  dificultad: 2
+
+- id: gp-06-q10
+  enunciado: "Según la Orden de 30 de julio de 1992, son deducciones formalizables:"
+  opciones:
+    - "Las que se descuentan solo en las pagas extraordinarias."
+    - "Las que se ingresan en formalización en el Tesoro Público."
+    - "Las que se restan al importe líquido para obtener el neto."
+    - "Las retenciones judiciales y los anticipos reintegrables."
+  correcta: 1
+  explicacion: "Las deducciones formalizables son aquellas cuyo ingreso se realiza en formalización en el Tesoro Público, como el IRPF o los derechos pasivos. Las que se restan al líquido para llegar al neto son las no formalizables."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.1.5"
+  cita: "Deducciones formalizables: Son las deducciones cuyo ingreso se realiza en formalización en el Tesoro Público."
+  dificultad: 3
+
+- id: gp-06-q11
+  enunciado: "Según la Orden de 30 de julio de 1992, en la columna de variación de los estados justificativos de modificaciones, la clave MT-D indica:"
+  opciones:
+    - "Modificación definitiva por disminución."
+    - "Modificación por baja del perceptor el mes siguiente."
+    - "Modificación transitoria por disminución."
+    - "Modificación transitoria por aumento."
+  correcta: 2
+  explicacion: "MT-D significa modificación transitoria-disminución. MD-D es la definitiva por disminución, MT-A la transitoria por aumento y BD-D o BD-A se usan cuando la modificación se debe a la baja del perceptor en la nómina del mes siguiente."
+  fuente: "Orden de 30 de julio de 1992, apartado 5.3"
+  cita: "MT-D: Cuando se trate de modificación transitoria-Disminución."
+  dificultad: 3
+
+- id: gp-06-q12
+  enunciado: "Según la Orden de 30 de julio de 1992, la asignación del complemento de productividad a tanto alzado y por una sola vez se trata en la nómina como:"
+  opciones:
+    - "Un alta en una nómina distinta de la ordinaria."
+    - "Un aumento definitivo de retribuciones."
+    - "Una modificación de las deducciones."
+    - "Un aumento transitorio de retribuciones."
+  correcta: 3
+  explicacion: "La Orden la incluye entre los aumentos transitorios y la justifica con certificación de la autoridad competente. El reconocimiento de un trienio, en cambio, es un aumento definitivo."
+  fuente: "Orden de 30 de julio de 1992, apartado 4.1.2.1"
+  cita: "Aumentos transitorios. 4.1.2.1 Asignación de retribuciones a tanto alzado y por una sola vez: a) Complemento de productividad"
+  dificultad: 3

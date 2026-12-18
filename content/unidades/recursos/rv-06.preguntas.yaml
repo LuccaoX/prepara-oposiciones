@@ -1,0 +1,155 @@
+- id: rv-06-q01
+  enunciado: "Según el artículo 18 de la Ley 29/1998, los menores de edad tienen capacidad procesal ante el orden contencioso-administrativo:"
+  opciones:
+    - "En ningún caso; deben actuar siempre por medio de quien ejerza la patria potestad o tutela."
+    - "Para defender los derechos cuya actuación les esté permitida sin asistencia de padres o tutores."
+    - "Solo a partir de los dieciséis años y con autorización judicial expresa del juez o tribunal."
+    - "Solo cuando actúen asistidos por el Ministerio Fiscal en defensa de su interés superior."
+  correcta: 1
+  explicacion: "El art. 18 reconoce capacidad procesal a los menores de edad para la defensa de aquellos derechos e intereses legítimos cuya actuación les esté permitida por el ordenamiento jurídico sin necesidad de asistencia de la persona que ejerza la patria potestad, tutela o curatela."
+  fuente: "LJCA, art. 18"
+  cita: "los menores de edad para la defensa de aquellos de sus derechos e intereses legítimos cuya actuación les esté permitida por el ordenamiento jurídico"
+  dificultad: 1
+
+- id: rv-06-q02
+  enunciado: "Según el artículo 19.1.a) de la Ley 29/1998, están legitimados ante el orden contencioso-administrativo las personas físicas o jurídicas que ostenten:"
+  opciones:
+    - "Un derecho o interés legítimo."
+    - "Un derecho subjetivo reconocido por ley, exclusivamente."
+    - "La condición de interesados en el procedimiento administrativo previo."
+    - "La nacionalidad española o la residencia legal en España."
+  correcta: 0
+  explicacion: "El art. 19.1.a) legitima a las personas físicas o jurídicas que ostenten un derecho o interés legítimo; no se exige un derecho subjetivo ni haber sido parte en el procedimiento previo."
+  fuente: "LJCA, art. 19.1.a)"
+  cita: "a) Las personas físicas o jurídicas que ostenten un derecho o interés legítimo."
+  dificultad: 1
+
+- id: rv-06-q03
+  enunciado: "En sus actuaciones ante órganos jurisdiccionales colegiados, las partes deben:"
+  opciones:
+    - "Ser asistidas por Abogado; la representación por Procurador es potestativa."
+    - "Conferir su representación a un Procurador; la asistencia de Abogado es potestativa."
+    - "Conferir su representación a un Procurador y ser asistidas por Abogado."
+    - "Comparecer personalmente, sin necesidad de Procurador ni de Abogado."
+  correcta: 2
+  explicacion: "El art. 23.2 exige ante órganos colegiados conferir la representación a un Procurador y ser asistidas por Abogado. Ante órganos unipersonales la representación por Procurador es potestativa y el Abogado, obligatorio (art. 23.1)."
+  fuente: "LJCA, art. 23.2"
+  cita: "En sus actuaciones ante órganos colegiados, las partes deberán conferir su representación a un Procurador y ser asistidas por Abogado."
+  dificultad: 1
+
+- id: rv-06-q04
+  enunciado: "La acción popular en el orden contencioso-administrativo puede ejercerla cualquier ciudadano:"
+  opciones:
+    - "En todo caso, frente a cualquier actuación administrativa."
+    - "Solo cuando la actuación afecte a derechos fundamentales."
+    - "Solo en materia de urbanismo y medio ambiente, por mandato constitucional."
+    - "En los casos expresamente previstos por las Leyes."
+  correcta: 3
+  explicacion: "El art. 19.1.h) legitima a cualquier ciudadano, en ejercicio de la acción popular, en los casos expresamente previstos por las Leyes. No es una legitimación general."
+  fuente: "LJCA, art. 19.1.h)"
+  cita: "h) Cualquier ciudadano, en ejercicio de la acción popular, en los casos expresamente previstos por las Leyes."
+  dificultad: 1
+
+- id: rv-06-q05
+  enunciado: "En sus actuaciones ante órganos unipersonales, según el artículo 23.1 de la Ley 29/1998, las partes:"
+  opciones:
+    - "Podrán conferir su representación a un Procurador y serán asistidas, en todo caso, por Abogado."
+    - "Deberán conferir su representación a un Procurador y podrán ser asistidas por Abogado."
+    - "Podrán actuar por sí mismas, sin Procurador ni Abogado, en todo caso."
+    - "Deberán ser representadas por el Ministerio Fiscal cuando litiguen contra la Administración."
+  correcta: 0
+  explicacion: "Ante órganos unipersonales la representación por Procurador es potestativa («podrán conferir»), pero la asistencia de Abogado es obligatoria «en todo caso». Si se confiere la representación al Abogado, a él se notifican las actuaciones."
+  fuente: "LJCA, art. 23.1"
+  cita: "las partes podrán conferir su representación a un Procurador y serán asistidas, en todo caso, por Abogado."
+  dificultad: 2
+
+- id: rv-06-q06
+  enunciado: "Los funcionarios públicos pueden comparecer por sí mismos, en defensa de sus derechos estatutarios, cuando se trate de cuestiones de personal:"
+  opciones:
+    - "De cualquier clase, incluida la separación del servicio."
+    - "Cuya cuantía no exceda de 30.000 euros."
+    - "Solo cuando el recurso se tramite ante un órgano colegiado."
+    - "Que no impliquen separación de empleados públicos inamovibles."
+  correcta: 3
+  explicacion: "El art. 23.3 permite a los funcionarios comparecer por sí mismos en defensa de sus derechos estatutarios en cuestiones de personal que no impliquen separación de empleados públicos inamovibles; en ese caso deben usar los sistemas electrónicos."
+  fuente: "LJCA, art. 23.3"
+  cita: "cuando se refieran a cuestiones de personal que no impliquen separación de empleados públicos inamovibles."
+  dificultad: 2
+
+- id: rv-06-q07
+  enunciado: "Según el artículo 20 de la Ley 29/1998, no pueden interponer recurso contencioso-administrativo contra la actividad de una Administración pública:"
+  opciones:
+    - "Las asociaciones afectadas que defiendan derechos e intereses legítimos colectivos."
+    - "Los órganos de esa misma Administración, salvo que una ley lo autorice expresamente."
+    - "Las Entidades locales territoriales frente a actos autonómicos que afecten a su autonomía."
+    - "Los sindicatos en defensa de los derechos individuales de sus afiliados funcionarios."
+  correcta: 1
+  explicacion: "El art. 20.a) excluye a los órganos de la misma Administración y a los miembros de sus órganos colegiados, salvo que una Ley lo autorice expresamente. Los otros sujetos están legitimados por el art. 19.1."
+  fuente: "LJCA, art. 20.a)"
+  cita: "a) Los órganos de la misma y los miembros de sus órganos colegiados, salvo que una Ley lo autorice expresamente."
+  dificultad: 2
+
+- id: rv-06-q08
+  enunciado: "Según el artículo 21.1.c) de la Ley 29/1998, las aseguradoras de las Administraciones públicas:"
+  opciones:
+    - "Nunca son parte en el proceso contencioso-administrativo, sino en el civil."
+    - "Solo pueden personarse como coadyuvantes de la Administración demandada."
+    - "Siempre serán parte codemandada junto con la Administración a quien aseguren."
+    - "Solo son demandadas cuando la cuantía reclamada supere los 30.050 euros."
+  correcta: 2
+  explicacion: "El art. 21.1.c) considera parte demandada a las aseguradoras de las Administraciones públicas, que siempre serán parte codemandada junto con la Administración a quien aseguren."
+  fuente: "LJCA, art. 21.1.c)"
+  cita: "c) Las aseguradoras de las Administraciones públicas, que siempre serán parte codemandada junto con la Administración a quien aseguren."
+  dificultad: 2
+
+- id: rv-06-q09
+  enunciado: "La Administración autora de un acto está legitimada para impugnarlo ante el orden contencioso-administrativo:"
+  opciones:
+    - "Previa su declaración de lesividad para el interés público."
+    - "En ningún caso, porque no puede ir contra sus propios actos."
+    - "Solo si lo solicita un interesado mediante recurso de alzada."
+    - "Previo dictamen favorable del Consejo de Estado."
+  correcta: 0
+  explicacion: "El art. 19.2 LJCA legitima a la Administración autora de un acto para impugnarlo, previa su declaración de lesividad para el interés público en los términos de la ley (art. 107 LPAC)."
+  fuente: "LJCA, art. 19.2"
+  cita: "La Administración autora de un acto está legitimada para impugnarlo ante este orden jurisdiccional, previa su declaración de lesividad para el interés público"
+  dificultad: 2
+
+- id: rv-06-q10
+  enunciado: "Los grupos de afectados, uniones sin personalidad o patrimonios independientes tienen capacidad procesal ante el orden contencioso-administrativo:"
+  opciones:
+    - "En todo caso, como cualquier persona jurídica."
+    - "Nunca, porque carecen de personalidad jurídica."
+    - "Cuando la Ley así lo declare expresamente."
+    - "Cuando los autorice el juez al admitir el recurso."
+  correcta: 2
+  explicacion: "El art. 18, párrafo segundo, les reconoce capacidad procesal cuando la Ley así lo declare expresamente."
+  fuente: "LJCA, art. 18"
+  cita: "también tendrán capacidad procesal ante el orden jurisdiccional contencioso-administrativo cuando la Ley así lo declare expresamente."
+  dificultad: 3
+
+- id: rv-06-q11
+  enunciado: "Según el artículo 551.1 de la Ley Orgánica del Poder Judicial, la representación y defensa del Estado y de sus organismos autónomos corresponde a:"
+  opciones:
+    - "Los Letrados de la Administración de Justicia de cada órgano judicial."
+    - "El Ministerio Fiscal, en defensa de la legalidad y del interés público."
+    - "Los Letrados de las Cortes Generales integrados en las secretarías generales."
+    - "Los Abogados del Estado integrados en el Servicio Jurídico del Estado."
+  correcta: 3
+  explicacion: "El art. 551.1 LOPJ atribuye la representación y defensa del Estado y de sus organismos autónomos a los Abogados del Estado integrados en el Servicio Jurídico del Estado. Los Letrados de las Cortes Generales defienden a las Cortes (art. 551.2)."
+  fuente: "LOPJ, art. 551.1"
+  cita: "corresponderá a los Abogados del Estado integrados en el Servicio Jurídico del Estado."
+  dificultad: 3
+
+- id: rv-06-q12
+  enunciado: "Las entidades de Derecho público vinculadas o dependientes de una Administración, respecto de la actividad de la Administración de la que dependen:"
+  opciones:
+    - "Pueden recurrirla siempre, porque tienen personalidad jurídica propia."
+    - "No pueden recurrirla, salvo que una ley les dé un estatuto específico de autonomía."
+    - "Solo pueden recurrirla previa declaración de lesividad para el interés público."
+    - "Pueden recurrirla si lo autoriza expresamente el Consejo de Ministros."
+  correcta: 1
+  explicacion: "El art. 20.c) impide a estas entidades recurrir la actividad de la Administración de la que dependan, exceptuando a aquellas a las que por Ley se haya dotado de un estatuto específico de autonomía respecto de dicha Administración."
+  fuente: "LJCA, art. 20.c)"
+  cita: "Se exceptúan aquellos a los que por Ley se haya dotado de un estatuto específico de autonomía respecto de dicha Administración."
+  dificultad: 3

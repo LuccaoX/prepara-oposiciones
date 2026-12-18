@@ -7,33 +7,43 @@ libre*):
 
 | Oposición | Subgroup | Syllabus | Content so far |
 |---|---|---|---|
-| Cuerpo General Auxiliar (Auxiliar Administrativo) | C2 | 28 temas | Constitución (I.1), Excel (II.9), psicotécnicos |
-| Cuerpo General Administrativo (Administrativo) | C1 | 45 temas | Constitución (I.1), Excel (VI.5) |
+| Cuerpo General Auxiliar (Auxiliar Administrativo) | C2 | 28 temas | All temas, psicotécnicos |
+| Cuerpo General Administrativo (Administrativo) | C1 | 45 temas | All temas, past supuestos prácticos |
 
-Syllabi are copied literally from the official call (BOE-A-2026-24839). Temas with
-no content yet show as *Próximamente*.
+Syllabi are copied literally from the official call (BOE-A-2026-24839). A tema with
+no content would show as *Próximamente*.
 
 ## What it does
 
 - **Onboarding**: choose the oposición (grouped by organismo); its whole syllabus is downloaded once.
 - **Hoy**: daily review of due questions (Leitner boxes, 1/3/7/14/30 days), the next
   short unit to read, and a 5-question mini-test (70 % completes the unit).
-- **Temario**: official syllabus with per-tema progress; units in Markdown.
+- **Temario**: official syllabus with per-tema progress; units in Markdown. Each tema
+  has a printable version (all its units, optionally its questions with the answers
+  at the end) that the browser prints or saves as PDF.
 - **Tests**:
-  - corrected after each answer: *por tema* (including generated psicotécnicos for
-    C2), *temario ya estudiado* and *libre*;
+  - corrected after each answer: *por tema* (one or several temas or whole bloques,
+    optionally mixed with psicotécnicos), *temario ya estudiado* and *libre*;
+  - psicotécnicos (C2) follow the formats of the INAP exams 2018-2025: table
+    interpretation in blocks of six questions, series, equations, problems,
+    incomplete operations, coding, alphabetical ordering, filing, and verbal
+    questions (sinónimos, antónimos, definiciones, analogías, ortografía, palabra
+    intrusa) from a reviewed bank. The exam mix copies the last three exams;
   - corrected at the end: *ensayo de examen*, in the real format with questions from
     the whole syllabus, always the full official time, and the real penalty for
-    wrong answers;
-  - *simulacro de examen real* (past official exams) is coming later.
+    wrong answers (for C1, the supuesto práctico is a random one from a past exam);
+  - *simulacro de examen real*: the official INAP exams of earlier calls, literal,
+    with their own time and definitive answer key; annulled questions are replaced
+    by the reserve ones, as the tribunal does. Their answers never enter the
+    review boxes.
 - **Progreso**: % studied and % mastered, per-tema bars, exam-score chart with reference
   lines (e.g. last post awarded in Galicia), history.
 - **Ajustes**: exam date, daily goal, font size, theme, `.ics` daily reminder,
   backup export/import (JSON, merged per item, never overwritten), syllabus storage
   and updates, and a full reset protected by typing `BORRAR`.
 
-When an oposición is chosen, its whole syllabus (unit texts and questions, about 1 MB
-today, mostly text) is downloaded into IndexedDB, so the app works offline from then
+When an oposición is chosen, its whole syllabus (unit texts, questions and past exams,
+a few MB of text) is downloaded into IndexedDB, so the app works offline from then
 on. Each unit file is stored with its hash; on later visits the app compares hashes
 with the published index and downloads only the files that changed. The saved index
 switches to the new version only after all its files are stored.
@@ -51,17 +61,23 @@ app/                 # the PWA shell (copied to dist/)
   js/core/           # pure logic: Leitner, selection, scoring, merge, psicotécnicos, storage
   js/views/          # screens
 content/
-  fuentes/           # official source texts (CE.txt from the BOE consolidated API)
+  examenes/          # past official exams (INAP), one YAML per sitting
+  fuentes/           # official source texts from the BOE consolidated API
   oposiciones/       # one YAML per oposición: syllabus, exam format, references
   unidades/<materia>/# study units (.md) and their questions (.preguntas.yaml)
 build.py             # validate content + build dist/ (data JSON, versioned sw.js)
 tests/               # pytest (build/content) and node:test (app logic)
-tools/make_icons.py  # regenerates app/icons (needs Pillow)
+tools/
+  fetch_boe.py       # downloads a law's consolidated text into content/fuentes/
+  fuentes.txt        # every source key with its BOE id
+  map_units.py       # maps units to temas in the oposición YAMLs
+  import_exam.py     # drafts a past exam from its booklet and answer key
+  make_icons.py      # regenerates app/icons (needs Pillow)
 ```
 
 Every change to the shell produces a new version hash: installed apps download it in
 the background and show an "Actualizar" banner. Content updates are checked on every
-start and from Ajustes, and only changed unit files are downloaded.
+start and from Ajustes, and only changed unit and exam files are downloaded.
 
 How to write content: see [CONTENT_GUIDE.md](CONTENT_GUIDE.md). Every legal question
 carries a literal `cita` that the build checks against the source text.

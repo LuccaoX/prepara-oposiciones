@@ -1,0 +1,155 @@
+- id: fd-06-q01
+  enunciado: "Según el artículo 1.1 de la Ley 53/1984, el personal incluido en su ámbito de aplicación:"
+  opciones:
+    - "No puede tener un segundo puesto en el sector público, salvo en los supuestos previstos en la ley."
+    - "Puede desempeñar libremente un segundo puesto en el sector público si no coinciden los horarios."
+    - "Puede desempeñar sin autorización un segundo puesto en el sector público si es a tiempo parcial."
+    - "No puede ejercer ninguna actividad privada, cualquiera que sea su naturaleza o su horario."
+  correcta: 0
+  explicacion: "El art. 1.1 prohíbe compatibilizar el puesto con un segundo puesto, cargo o actividad en el sector público, salvo en los supuestos previstos en la propia ley, que además exigen autorización previa y expresa. Las actividades privadas no están prohibidas en bloque: se regulan en los arts. 11 a 16."
+  fuente: "Ley 53/1984, art. 1.1"
+  cita: "no podrá compatibilizar sus actividades con el desempeño, por sí o mediante sustitución, de un segundo puesto de trabajo, cargo o actividad en el sector público, salvo en los supuestos previstos en la misma."
+  dificultad: 1
+
+- id: fd-06-q02
+  enunciado: "¿Cuál de las siguientes actividades está exceptuada del régimen de incompatibilidades según el artículo 19 de la Ley 53/1984?"
+  opciones:
+    - "Pertenecer al consejo de administración de una empresa privada relacionada con su departamento."
+    - "Ejercer como abogado en un asunto en el que intervino como funcionario el año anterior."
+    - "Participar en tribunales calificadores de pruebas selectivas para ingresar en la Administración."
+    - "Tener una participación del 15 por 100 en el capital de una empresa contratista de obras."
+  correcta: 2
+  explicacion: "El art. 19.c) exceptúa la participación en tribunales calificadores de pruebas selectivas para ingreso en las Administraciones Públicas. Las otras tres conductas están prohibidas en todo caso por el art. 12.1."
+  fuente: "Ley 53/1984, art. 19.c)"
+  cita: "La participación en Tribunales calificadores de pruebas selectivas para ingreso en las Administraciones Públicas."
+  dificultad: 1
+
+- id: fd-06-q03
+  enunciado: "Según el artículo 14 de la Ley 53/1984, la resolución motivada que reconoce la compatibilidad para actividades privadas o declara la incompatibilidad se dictará en el plazo de:"
+  opciones:
+    - "Un mes."
+    - "Dos meses."
+    - "Tres meses."
+    - "Seis meses."
+  correcta: 1
+  explicacion: "El art. 14 fija un plazo de dos meses. El reconocimiento no puede modificar la jornada ni el horario y queda sin efecto si se cambia de puesto en el sector público."
+  fuente: "Ley 53/1984, art. 14"
+  cita: "La resolución motivada reconociendo la compatibilidad o declarando la incompatibilidad, que se dictará en el plazo de dos meses"
+  dificultad: 1
+
+- id: fd-06-q04
+  enunciado: "Quien accede a un nuevo puesto del sector público incompatible con el que venía desempeñando y no ejerce la opción en el plazo de toma de posesión, según el artículo 10 de la Ley 53/1984:"
+  opciones:
+    - "Se entiende que opta por el puesto anterior y renuncia al nuevo nombramiento."
+    - "Se entiende que opta por el puesto mejor retribuido y pasa a excedencia en el otro."
+    - "Se entiende que opta por el puesto de grupo superior y cesa en el otro."
+    - "Se entiende que opta por el nuevo puesto y pasa a excedencia voluntaria en el anterior."
+  correcta: 3
+  explicacion: "A falta de opción en plazo, se entiende que opta por el nuevo puesto, pasando a la situación de excedencia voluntaria en el que venía desempeñando. Los criterios del grupo superior o de la mayor retribución eran los de la disposición transitoria primera para quienes ya eran incompatibles al entrar en vigor la ley."
+  fuente: "Ley 53/1984, art. 10"
+  cita: "A falta de opción en el plazo señalado se entenderá que optan por el nuevo puesto, pasando a la situación de excedencia voluntaria en los que vinieran desempeñando."
+  dificultad: 2
+
+- id: fd-06-q05
+  enunciado: "Según el artículo 12.1.a) de la Ley 53/1984, el personal no puede ejercer actividades privadas en los asuntos en que esté interviniendo, tenga que intervenir por razón del puesto o haya intervenido en:"
+  opciones:
+    - "El último año."
+    - "Los dos últimos años."
+    - "Los tres últimos años."
+    - "Los cinco últimos años."
+  correcta: 1
+  explicacion: "El art. 12.1.a) prohíbe las actividades privadas en los asuntos en que esté interviniendo, haya intervenido en los dos últimos años o tenga que intervenir por razón del puesto público."
+  fuente: "Ley 53/1984, art. 12.1.a)"
+  cita: "en los asuntos en que esté interviniendo, haya intervenido en los dos últimos años o tenga que intervenir por razón del puesto público."
+  dificultad: 2
+
+- id: fd-06-q06
+  enunciado: "Según el artículo 12.1.d) de la Ley 53/1984, está prohibida en todo caso la participación en el capital de empresas concesionarias o contratistas del sector público cuando sea superior al:"
+  opciones:
+    - "10 por 100."
+    - "5 por 100."
+    - "25 por 100."
+    - "50 por 100."
+  correcta: 0
+  explicacion: "El art. 12.1.d) prohíbe la participación superior al 10 por 100 en el capital de las empresas o sociedades del apartado c): concesionarias, contratistas de obras, servicios o suministros, o con participación o aval del sector público."
+  fuente: "Ley 53/1984, art. 12.1.d)"
+  cita: "La participación superior al 10 por 100 en el capital de las Empresas o Sociedades a que se refiere el párrafo anterior."
+  dificultad: 1
+
+- id: fd-06-q07
+  enunciado: "Según el artículo 5 de la Ley 53/1984, el personal incluido en su ámbito puede compatibilizar su actividad con el cargo electivo de:"
+  opciones:
+    - "Miembro de una Asamblea Legislativa autonómica que perciba retribuciones periódicas por esa función."
+    - "Alcalde con un cargo retribuido en régimen de dedicación exclusiva en su ayuntamiento."
+    - "Miembro de una Corporación local, salvo que desempeñe en ella un cargo retribuido con dedicación exclusiva."
+    - "Diputado o senador de las Cortes Generales, en todo caso y sin limitación alguna."
+  correcta: 2
+  explicacion: "El art. 5.1.b) permite compatibilizar con la condición de miembro de una Corporación local, salvo cargos retribuidos con dedicación exclusiva. Los miembros de Asambleas autonómicas son compatibles salvo que perciban retribuciones periódicas. Diputados y senadores tienen su propio régimen (disposición adicional octava)."
+  fuente: "Ley 53/1984, art. 5.1.b)"
+  cita: "Miembros de las Corporaciones locales, salvo que desempeñen en las mismas cargos retribuidos en régimen de dedicación exclusiva."
+  dificultad: 2
+
+- id: fd-06-q08
+  enunciado: "Según el artículo 16.4 de la Ley 53/1984, puede reconocerse compatibilidad para actividades privadas al personal que percibe complemento específico cuando su cuantía no supere:"
+  opciones:
+    - "El 50 por 100 de su retribución básica, incluida la antigüedad."
+    - "El 30 por 100 de sus retribuciones totales, incluida la antigüedad."
+    - "El 10 por 100 de su retribución básica, excluida la antigüedad."
+    - "El 30 por 100 de su retribución básica, excluida la antigüedad."
+  correcta: 3
+  explicacion: "El art. 16.4 admite la compatibilidad para actividades privadas, con los límites de los arts. 1.3, 11, 12 y 13, si el complemento específico no supera el 30 por 100 de la retribución básica, excluidos los conceptos que tengan su origen en la antigüedad."
+  fuente: "Ley 53/1984, art. 16.4"
+  cita: "cuya cuantía no supere el 30 por 100 de su retribución básica, excluidos los conceptos que tengan su origen en la antigüedad."
+  dificultad: 2
+
+- id: fd-06-q09
+  enunciado: "Según el artículo 7.1 de la Ley 53/1984, para autorizar la compatibilidad de dos actividades públicas a un funcionario del grupo C, lo percibido por ambas no puede superar la retribución del puesto principal incrementada en:"
+  opciones:
+    - "Un 40 por 100."
+    - "Un 30 por 100."
+    - "Un 45 por 100."
+    - "Un 50 por 100."
+  correcta: 0
+  explicacion: "El incremento máximo es del 30 % para el grupo A, 35 % para el B, 40 % para el C, 45 % para el D y 50 % para el E. En ningún caso puede superarse la remuneración prevista para el cargo de Director General."
+  fuente: "Ley 53/1984, art. 7.1"
+  cita: "Un 40 por 100, para los funcionarios del grupo C o personal de nivel equivalente."
+  dificultad: 3
+
+- id: fd-06-q10
+  enunciado: "Según el artículo 19.b) de la Ley 53/1984, está exceptuado del régimen de incompatibilidades dictar cursos o conferencias en centros oficiales de formación de funcionarios, sin carácter permanente o habitual, siempre que no supongan más de:"
+  opciones:
+    - "Cien horas al año."
+    - "Setenta y cinco horas al año."
+    - "Cincuenta horas al año."
+    - "Ciento veinte horas al año."
+  correcta: 1
+  explicacion: "El art. 19.b) exceptúa estas actividades cuando no tengan carácter permanente o habitual ni supongan más de setenta y cinco horas al año."
+  fuente: "Ley 53/1984, art. 19.b)"
+  cita: "cuando no tenga carácter permanente o habitual ni supongan más de setenta y cinco horas al año"
+  dificultad: 2
+
+- id: fd-06-q11
+  enunciado: "Según el artículo 20.2 de la Ley 53/1984, la autorización o reconocimiento de compatibilidad queda automáticamente revocada cuando el atraso, la negligencia o el descuido en el puesto se sanciona como falta:"
+  opciones:
+    - "Muy grave, exclusivamente."
+    - "Leve, grave o muy grave."
+    - "Grave, exclusivamente."
+    - "Grave o muy grave."
+  correcta: 3
+  explicacion: "El art. 20.2 dispone que el ejercicio de una actividad compatible no excusa el atraso, la negligencia o el descuido, y que la autorización o reconocimiento de compatibilidad queda automáticamente revocada si la resolución califica la falta de grave o muy grave. Una falta leve no produce esa revocación automática."
+  fuente: "Ley 53/1984, art. 20.2"
+  cita: "quedando automáticamente revocada la autorización o reconocimiento de compatibilidad si en la resolución correspondiente se califica de falta grave o muy grave."
+  dificultad: 3
+
+- id: fd-06-q12
+  enunciado: "Según el artículo 7.2 de la Ley 53/1984, los servicios prestados en el segundo puesto o actividad compatible:"
+  opciones:
+    - "Computan a efectos de trienios, pero no de derechos pasivos."
+    - "Computan a efectos de derechos pasivos, pero no de trienios."
+    - "No computan a efectos de trienios ni de derechos pasivos."
+    - "Computan a todos los efectos, igual que los del puesto principal."
+  correcta: 2
+  explicacion: "El art. 7.2 dispone que los servicios del segundo puesto no se computan a efectos de trienios ni de derechos pasivos; además, las pagas extraordinarias y las prestaciones familiares solo pueden percibirse por uno de los puestos."
+  fuente: "Ley 53/1984, art. 7.2"
+  cita: "prestados en el segundo puesto o actividad no se computarán a efectos de trienios ni de derechos pasivos"
+  dificultad: 3

@@ -1,0 +1,143 @@
+- id: ac-04-q01
+  enunciado: "¿Qué objeto de Access se usa para escribir, ver y modificar los datos de una tabla de forma cómoda, mostrando solo los campos necesarios?"
+  opciones:
+    - "El formulario."
+    - "El informe."
+    - "La macro."
+    - "El módulo."
+  correcta: 0
+  explicacion: "Los formularios crean una interfaz para ver, escribir y modificar datos, y permiten controlar qué campos se muestran y qué operaciones se permiten. Los informes presentan los datos, normalmente para imprimirlos, pero no sirven para editarlos."
+  fuente: "Soporte de Microsoft: conceptos básicos sobre bases de datos"
+  dificultad: 1
+
+- id: ac-04-q02
+  enunciado: "¿Qué sección de un informe se imprime al principio de cada página y se usa, por ejemplo, para los títulos de las columnas?"
+  opciones:
+    - "Encabezado del informe."
+    - "Encabezado de página."
+    - "Encabezado de grupo."
+    - "Detalle."
+  correcta: 1
+  explicacion: "El encabezado de página aparece al principio de cada página. El encabezado del informe solo se imprime una vez, al inicio del informe; el encabezado de grupo, al inicio de cada grupo; y el detalle, una vez por cada registro."
+  fuente: "Soporte de Microsoft: introducción a los informes en Access"
+  dificultad: 1
+
+- id: ac-04-q03
+  enunciado: "¿Qué herramienta del grupo Informes de la pestaña Crear sirve para preparar etiquetas postales con los datos de una tabla?"
+  opciones:
+    - "Informe en blanco."
+    - "Diseño de informe."
+    - "Asistente para informes."
+    - "Etiquetas."
+  correcta: 3
+  explicacion: "La herramienta Etiquetas abre un asistente para elegir etiquetas de tamaño estándar o personalizado y los campos que se van a mostrar. El Asistente para informes crea informes con agrupación y ordenación."
+  fuente: "Soporte de Microsoft: introducción a los informes en Access"
+  dificultad: 1
+
+- id: ac-04-q04
+  enunciado: "Con una tabla seleccionada en el panel de navegación se pulsa Crear > Formulario. ¿Qué crea Access?"
+  opciones:
+    - "Un formulario en blanco en vista Presentación con la Lista de campos."
+    - "Un formulario que muestra varios registros a la vez, en filas."
+    - "Un formulario con todos los campos de la tabla, un registro cada vez."
+    - "Un asistente para elegir los campos, el orden y la distribución."
+  correcta: 2
+  explicacion: "La herramienta Formulario crea con un solo clic un formulario con todos los campos del origen, que muestra un registro cada vez, y lo abre en vista Presentación. El formulario vacío con Lista de campos es Formulario en blanco y el de varios registros, Varios elementos."
+  fuente: "Soporte de Microsoft: introducción a formularios"
+  dificultad: 1
+
+- id: ac-04-q05
+  enunciado: "¿Qué es un formulario dividido?"
+  opciones:
+    - "Un formulario con un subformulario de una tabla relacionada."
+    - "Un formulario cuyos campos se reparten en varias pestañas."
+    - "Una vista Formulario y una Hoja de datos del mismo origen, sincronizadas."
+    - "Un formulario que se divide en varias páginas al imprimirse."
+  correcta: 2
+  explicacion: "El formulario dividido muestra al mismo tiempo una vista Formulario y una vista Hoja de datos conectadas al mismo origen y sincronizadas: lo que se selecciona en una parte se selecciona en la otra. Un subformulario, en cambio, muestra datos de otra tabla relacionada."
+  fuente: "Soporte de Microsoft: introducción a formularios"
+  dificultad: 2
+
+- id: ac-04-q06
+  enunciado: "¿En qué vista de un formulario se puede cambiar el diseño, por ejemplo el tamaño de los cuadros de texto, mientras se ven los datos reales?"
+  opciones:
+    - "Vista Presentación."
+    - "Vista Diseño."
+    - "Vista Hoja de datos."
+    - "Vista SQL."
+  correcta: 0
+  explicacion: "En la vista Presentación el formulario está en ejecución, así que se ven los datos mientras se modifica el diseño. En la vista Diseño se ve la estructura y las secciones, pero no los datos."
+  fuente: "Soporte de Microsoft: introducción a formularios"
+  dificultad: 2
+
+- id: ac-04-q07
+  enunciado: "En un informe, ¿en qué sección se colocan los totales generales que deben imprimirse una sola vez, al final del informe?"
+  opciones:
+    - "Pie de página."
+    - "Encabezado del informe."
+    - "Pie del grupo."
+    - "Pie del informe."
+  correcta: 3
+  explicacion: "El pie del informe aparece una sola vez, al final, y se usa para totales y resúmenes de todo el informe. El pie de página se imprime en todas las páginas y el pie del grupo, al final de cada grupo."
+  fuente: "Soporte de Microsoft: introducción a los informes en Access"
+  dificultad: 2
+
+- id: ac-04-q08
+  enunciado: "¿Qué caracteriza a un control calculado en un formulario o informe?"
+  opciones:
+    - "Su origen es un campo de tipo Calculado de la tabla."
+    - "Su origen es una expresión que empieza por el signo =."
+    - "Guarda en la tabla el resultado del cálculo."
+    - "Solo puede colocarse en la sección Detalle."
+  correcta: 1
+  explicacion: "Un control calculado tiene como origen una expresión que empieza por =, por ejemplo =[Precio]*[Cantidad]. Muestra el resultado, pero no lo guarda en ninguna tabla. Un control dependiente, en cambio, tiene como origen un campo."
+  fuente: "Soporte de Microsoft: introducción a los controles"
+  dificultad: 2
+
+- id: ac-04-q09
+  enunciado: "En un informe agrupado por producto, se coloca un control con una suma en la sección Encabezado de grupo. ¿Sobre qué registros se calcula?"
+  opciones:
+    - "Sobre los registros del grupo actual."
+    - "Sobre todos los registros del informe."
+    - "Sobre los registros de la página actual."
+    - "Solo sobre el primer registro del grupo."
+  correcta: 0
+  explicacion: "Cuando se coloca un control calculado con la función Suma en el encabezado de grupo, la suma se calcula para el grupo actual. En el encabezado del informe se calcularía para todo el informe."
+  fuente: "Soporte de Microsoft: introducción a los informes en Access"
+  dificultad: 3
+
+- id: ac-04-q10
+  enunciado: "Se quiere crear con el Asistente para formularios un formulario con campos de las tablas Clientes y Pedidos. ¿Qué condición debe cumplirse?"
+  opciones:
+    - "Las dos tablas deben tener los mismos campos."
+    - "Hay que crear antes una consulta de totales."
+    - "Deben estar definidas antes las relaciones entre las tablas."
+    - "Las tablas deben estar en bases de datos distintas."
+  correcta: 2
+  explicacion: "El Asistente para formularios puede usar campos de más de una tabla o consulta siempre que se hayan especificado antes las relaciones entre ellas."
+  fuente: "Soporte de Microsoft: introducción a formularios"
+  dificultad: 3
+
+- id: ac-04-q11
+  enunciado: "Se crea un formulario con la herramienta Formulario a partir de la tabla Empleados, que tiene una relación uno a varios con la tabla Pedidos, y no hay más tablas relacionadas. ¿Qué incluye el formulario?"
+  opciones:
+    - "Solo los campos de Empleados, porque la herramienta no usa relaciones."
+    - "Los campos de Empleados y de Pedidos mezclados en una sola sección."
+    - "Un botón para abrir la tabla Pedidos en otra pestaña."
+    - "Los campos de Empleados y una hoja de datos con sus pedidos relacionados."
+  correcta: 3
+  explicacion: "Si Access encuentra una sola tabla con relación uno a varios con el origen, la herramienta Formulario añade una hoja de datos con los registros relacionados del registro actual. Si hay más de una tabla así, no la añade."
+  fuente: "Soporte de Microsoft: introducción a formularios"
+  dificultad: 3
+
+- id: ac-04-q12
+  enunciado: "En la vista Diseño o Presentación de un formulario, ¿qué tecla muestra u oculta la hoja de propiedades?"
+  opciones:
+    - "F2"
+    - "F4"
+    - "F11"
+    - "F9"
+  correcta: 1
+  explicacion: "F4 muestra u oculta la hoja de propiedades del formulario, de sus secciones y de sus controles. F2 cambia entre el modo de edición y el de navegación, F11 muestra el panel de navegación y F9 actualiza el contenido de un cuadro combinado o lista."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Access"
+  dificultad: 2

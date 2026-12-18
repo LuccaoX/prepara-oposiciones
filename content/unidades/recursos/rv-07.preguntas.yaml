@@ -1,0 +1,153 @@
+- id: rv-07-q01
+  enunciado: "La clasificación clásica de las formas de la actividad administrativa en la doctrina española distingue entre:"
+  opciones:
+    - "Actividad reglada, actividad discrecional y actividad técnica."
+    - "Actividad de policía o limitación, de fomento y de servicio público."
+    - "Gestión directa, gestión indirecta y gestión mixta."
+    - "Actividad normativa, actividad ejecutiva y actividad jurisdiccional."
+  correcta: 1
+  explicacion: "La clasificación tradicional (Jordana de Pozas) distingue policía o limitación, fomento y servicio público; parte de la doctrina añade la actividad arbitral. Gestión directa e indirecta son formas de gestionar los servicios públicos, no formas de actividad."
+  fuente: "Doctrina (clasificación de la actividad administrativa)"
+  dificultad: 1
+
+- id: rv-07-q02
+  enunciado: "Según el artículo 2.1 de la Ley General de Subvenciones, uno de los requisitos de la subvención es que la entrega se realice:"
+  opciones:
+    - "Sin contraprestación directa de los beneficiarios."
+    - "A cambio de una contraprestación equivalente del beneficiario."
+    - "Siempre mediante procedimiento de concurrencia competitiva."
+    - "Exclusivamente a favor de personas privadas sin ánimo de lucro."
+  correcta: 0
+  explicacion: "El art. 2.1.a) LGS exige que la entrega se realice sin contraprestación directa de los beneficiarios. Puede ir a personas públicas o privadas y la concesión directa también es posible (art. 22.2)."
+  fuente: "LGS, art. 2.1.a)"
+  cita: "a) Que la entrega se realice sin contraprestación directa de los beneficiarios."
+  dificultad: 1
+
+- id: rv-07-q03
+  enunciado: "Según el artículo 69.3 de la Ley 39/2015, las declaraciones responsables y las comunicaciones permiten el reconocimiento o ejercicio de un derecho o el inicio de una actividad:"
+  opciones:
+    - "Cuando la Administración dicte resolución expresa de conformidad."
+    - "Pasado un mes desde su presentación sin oposición de la Administración."
+    - "Desde el día de su presentación, sin perjuicio de las facultades de comprobación."
+    - "Desde que la Administración compruebe la documentación aportada."
+  correcta: 2
+  explicacion: "El art. 69.3 dispone que permitirán el reconocimiento o ejercicio de un derecho o el inicio de una actividad desde el día de su presentación, sin perjuicio de las facultades de comprobación, control e inspección de la Administración."
+  fuente: "LPAC, art. 69.3"
+  cita: "permitirán, el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde el día de su presentación"
+  dificultad: 1
+
+- id: rv-07-q04
+  enunciado: "Según el artículo 86.2 de la Ley 7/1985, de Bases del Régimen Local, se declara la reserva a favor de las Entidades Locales de:"
+  opciones:
+    - "El alumbrado público, la limpieza viaria y el acceso a los núcleos de población."
+    - "Los cementerios, los servicios funerarios y los mataderos municipales."
+    - "Los mercados, las lonjas centrales y las ferias de ganado."
+    - "El abastecimiento domiciliario y la depuración de aguas."
+  correcta: 3
+  explicacion: "El art. 86.2 LBRL reserva a las Entidades Locales el abastecimiento domiciliario y depuración de aguas; la recogida, tratamiento y aprovechamiento de residuos; y el transporte público de viajeros. Los demás servicios citados no están reservados."
+  fuente: "LBRL, art. 86.2"
+  cita: "abastecimiento domiciliario y depuración de aguas; recogida, tratamiento y aprovechamiento de residuos, y transporte público de viajeros"
+  dificultad: 1
+
+- id: rv-07-q05
+  enunciado: "Cuando una Administración establece medidas que limitan el ejercicio de derechos o exigen requisitos para desarrollar una actividad, el artículo 4.1 de la Ley 40/2015 le obliga a:"
+  opciones:
+    - "Aplicar el principio de proporcionalidad y elegir la medida menos restrictiva."
+    - "Someter la actividad, en todo caso, a autorización previa."
+    - "Elegir la medida que garantice mejor el interés público, aunque sea más restrictiva."
+    - "Obtener el informe previo favorable de la Comisión Nacional de los Mercados y la Competencia."
+  correcta: 0
+  explicacion: "El art. 4.1 LRJSP impone aplicar el principio de proporcionalidad y elegir la medida menos restrictiva, motivar su necesidad, justificar su adecuación, evitar diferencias de trato discriminatorias y evaluar periódicamente sus efectos."
+  fuente: "LRJSP, art. 4.1"
+  cita: "deberán aplicar el principio de proporcionalidad y elegir la medida menos restrictiva"
+  dificultad: 2
+
+- id: rv-07-q06
+  enunciado: "Según el artículo 84 bis de la Ley 7/1985, con carácter general, el ejercicio de actividades:"
+  opciones:
+    - "Requiere siempre licencia municipal previa."
+    - "Requiere comunicación previa y, además, declaración responsable."
+    - "No se someterá a la obtención de licencia u otro medio de control preventivo."
+    - "Se someterá a licencia cuando lo acuerde el Alcalde mediante bando."
+  correcta: 2
+  explicacion: "El art. 84 bis.1 LBRL fija como regla general que el ejercicio de actividades no se someterá a licencia u otro medio de control preventivo; solo podrá exigirse por razones de orden público, seguridad pública, salud pública o protección del medio ambiente no salvaguardables con declaración responsable o comunicación, o cuando el número de operadores sea limitado."
+  fuente: "LBRL, art. 84 bis.1"
+  cita: "con carácter general, el ejercicio de actividades no se someterá a la obtención de licencia u otro medio de control preventivo."
+  dificultad: 2
+
+- id: rv-07-q07
+  enunciado: "Según el artículo 22.1 de la Ley General de Subvenciones, el procedimiento ordinario de concesión de subvenciones se tramitará en régimen de:"
+  opciones:
+    - "Concesión directa."
+    - "Concurrencia competitiva."
+    - "Subasta pública."
+    - "Adjudicación por sorteo."
+  correcta: 1
+  explicacion: "El art. 22.1 LGS establece que el procedimiento ordinario se tramitará en régimen de concurrencia competitiva, comparando las solicitudes según los criterios de las bases y la convocatoria. La concesión directa es excepcional (art. 22.2)."
+  fuente: "LGS, art. 22.1"
+  cita: "El procedimiento ordinario de concesión de subvenciones se tramitará en régimen de concurrencia competitiva."
+  dificultad: 2
+
+- id: rv-07-q08
+  enunciado: "Según el Real Decreto 713/2024, que regula el Sistema Arbitral de Consumo, la sumisión al arbitraje de consumo:"
+  opciones:
+    - "Es obligatoria para el empresario cuando la solicite el consumidor."
+    - "Es obligatoria en las controversias sobre servicios públicos."
+    - "Es obligatoria cuando lo establezca la Junta Arbitral de Consumo."
+    - "Tiene naturaleza voluntaria para las partes que mantienen la controversia."
+  correcta: 3
+  explicacion: "El art. 1.3 del Reglamento dice que la sumisión al arbitraje de consumo tiene naturaleza voluntaria para las partes. Una vez aceptado, el laudo es vinculante y ejecutivo (art. 1.2). Los servicios públicos no económicos prestados por las Administraciones quedan fuera (art. 2.2.b)."
+  fuente: "RD 713/2024, art. 1.3"
+  cita: "La sumisión al arbitraje de consumo tiene naturaleza voluntaria para las partes que mantienen la controversia."
+  dificultad: 2
+
+- id: rv-07-q09
+  enunciado: "¿Cuál de las siguientes actuaciones es un ejemplo de actividad administrativa de fomento?"
+  opciones:
+    - "El otorgamiento de una licencia de apertura de un establecimiento."
+    - "La prestación municipal del servicio de recogida de residuos."
+    - "La concesión de una subvención para la contratación de jóvenes desempleados."
+    - "La resolución de una reclamación de consumo por una Junta Arbitral."
+  correcta: 2
+  explicacion: "La subvención estimula una actividad privada de interés general sin imponerla, lo que la doctrina califica de fomento. La licencia es limitación, la recogida de residuos es servicio público y la resolución de la Junta Arbitral es actividad arbitral."
+  fuente: "Doctrina (formas de la actividad administrativa)"
+  dificultad: 2
+
+- id: rv-07-q10
+  enunciado: "Según el artículo 69.6 de la Ley 39/2015, sobre la declaración responsable y la comunicación, para iniciar una misma actividad u obtener el reconocimiento de un mismo derecho:"
+  opciones:
+    - "Solo será exigible una de las dos, sin que puedan exigirse ambas acumulativamente."
+    - "Podrán exigirse a la vez la declaración responsable y la comunicación, si así lo prevé una ordenanza."
+    - "Será exigible siempre la declaración responsable y, además, la licencia previa."
+    - "Será exigible la comunicación solo cuando no se haya obtenido autorización."
+  correcta: 0
+  explicacion: "El art. 69.6 establece que únicamente será exigible, bien una declaración responsable, bien una comunicación, sin que sea posible la exigencia de ambas acumulativamente."
+  fuente: "LPAC, art. 69.6"
+  cita: "sin que sea posible la exigencia de ambas acumulativamente."
+  dificultad: 3
+
+- id: rv-07-q11
+  enunciado: "Según el artículo 2.4 de la Ley General de Subvenciones, NO tienen carácter de subvención:"
+  opciones:
+    - "Las ayudas dinerarias a asociaciones para proyectos de interés social."
+    - "Las entregas dinerarias a empresas para contratar a personas con discapacidad."
+    - "Las ayudas a fundaciones para realizar actividades culturales de interés general."
+    - "Los beneficios fiscales y los beneficios en la cotización a la Seguridad Social."
+  correcta: 3
+  explicacion: "El art. 2.4.g) LGS excluye del concepto de subvención los beneficios fiscales y los beneficios en la cotización a la Seguridad Social. Las demás son entregas dinerarias sin contraprestación, afectadas a un fin de interés público o social, y encajan en el art. 2.1."
+  fuente: "LGS, art. 2.4.g)"
+  cita: "g) Los beneficios fiscales y beneficios en la cotización a la Seguridad Social."
+  dificultad: 3
+
+- id: rv-07-q12
+  enunciado: "Según el artículo 2.2 del Reglamento del Sistema Arbitral de Consumo, no pueden ser objeto de arbitraje de consumo las controversias que versen sobre:"
+  opciones:
+    - "La compraventa de bienes de consumo con defectos de fabricación."
+    - "Intoxicación, lesión, muerte o en las que existan indicios racionales de delito."
+    - "Servicios de telecomunicaciones prestados por empresas privadas."
+    - "La reparación de vehículos y los servicios de mantenimiento del hogar."
+  correcta: 1
+  explicacion: "El art. 2.2.a) excluye las controversias sobre intoxicación, lesión, muerte o aquellas en que existan indicios racionales de delito, incluida la responsabilidad por daños y perjuicios directamente derivada de ellos. También excluye las relativas a servicios públicos no económicos prestados por las administraciones."
+  fuente: "RD 713/2024, art. 2.2.a)"
+  cita: "Que versen sobre intoxicación, lesión, muerte o aquellos en que existan indicios racionales de delito"
+  dificultad: 3

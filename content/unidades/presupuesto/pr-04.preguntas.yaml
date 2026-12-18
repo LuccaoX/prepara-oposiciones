@@ -1,0 +1,154 @@
+- id: pr-04-q01
+  enunciado: "Según el artículo 134.2 de la Constitución, en los Presupuestos Generales del Estado se consignará el importe de:"
+  opciones:
+    - "Los beneficios fiscales que afecten a los tributos del Estado."
+    - "La deuda pública de las Comunidades Autónomas del ejercicio."
+    - "Los tributos cedidos a las Comunidades Autónomas del ejercicio."
+    - "Los presupuestos aprobados por las Comunidades Autónomas."
+  correcta: 0
+  explicacion: "El art. 134.2 CE exige que los PGE sean anuales, incluyan la totalidad de los gastos e ingresos del sector público estatal y consignen el importe de los beneficios fiscales que afecten a los tributos del Estado."
+  fuente: "CE, art. 134.2"
+  cita: "en ellos se consignará el importe de los beneficios fiscales que afecten a los tributos del Estado"
+  dificultad: 1
+
+- id: pr-04-q02
+  enunciado: "Según el artículo 41 de la Ley General Presupuestaria, los estados de ingresos se estructuran siguiendo las clasificaciones:"
+  opciones:
+    - "Orgánica, por programas y económica."
+    - "Por programas y económica."
+    - "Orgánica y económica."
+    - "Orgánica y funcional."
+  correcta: 2
+  explicacion: "Los ingresos solo tienen clasificación orgánica y económica. La clasificación por programas es propia de los estados de gastos (art. 40)."
+  fuente: "LGP, art. 41"
+  cita: "se estructurarán siguiendo las clasificaciones orgánica y económica"
+  dificultad: 1
+
+- id: pr-04-q03
+  enunciado: "Según el artículo 40.1.a) de la Ley General Presupuestaria, la clasificación orgánica agrupa los créditos de gastos:"
+  opciones:
+    - "Por capítulos y artículos."
+    - "Por áreas y políticas de gasto."
+    - "Por programas y subprogramas."
+    - "Por secciones y servicios."
+  correcta: 3
+  explicacion: "La clasificación orgánica agrupa por secciones y servicios los créditos asignados a los distintos centros gestores. Capítulos y artículos son de la clasificación económica."
+  fuente: "LGP, art. 40.1.a)"
+  cita: "La clasificación orgánica que agrupará por secciones y servicios los créditos"
+  dificultad: 1
+
+- id: pr-04-q04
+  enunciado: "Según el artículo 34.1 de la Ley General Presupuestaria, el ejercicio presupuestario coincidirá con:"
+  opciones:
+    - "El periodo que va del 1 de julio al 30 de junio."
+    - "El año natural."
+    - "La duración de la legislatura."
+    - "El periodo de sesiones de las Cortes."
+  correcta: 1
+  explicacion: "El art. 34.1 LGP establece que el ejercicio presupuestario coincidirá con el año natural, de acuerdo con el carácter anual de los PGE (art. 134.2 CE)."
+  fuente: "LGP, art. 34.1"
+  cita: "El ejercicio presupuestario coincidirá con el año natural"
+  dificultad: 1
+
+- id: pr-04-q05
+  enunciado: "Según el artículo 40.1.c) de la Ley General Presupuestaria, en los créditos para operaciones de capital se distinguirán:"
+  opciones:
+    - "Los activos financieros y los pasivos financieros."
+    - "Las inversiones reales y las transferencias de capital."
+    - "Los gastos financieros y las transferencias corrientes."
+    - "Las inversiones reales y los activos financieros."
+  correcta: 1
+  explicacion: "Operaciones de capital: inversiones reales y transferencias de capital. Activos y pasivos financieros son operaciones financieras; los gastos financieros y las transferencias corrientes son operaciones corrientes."
+  fuente: "LGP, art. 40.1.c)"
+  cita: "En los créditos para operaciones de capital se distinguirán las inversiones reales y las transferencias de capital."
+  dificultad: 2
+
+- id: pr-04-q06
+  enunciado: "En la clasificación económica del estado de gastos de los Presupuestos Generales del Estado, el capítulo 6 corresponde a:"
+  opciones:
+    - "Transferencias de capital."
+    - "Activos financieros."
+    - "Gastos financieros."
+    - "Inversiones reales."
+  correcta: 3
+  explicacion: "Los capítulos de gastos siguen el orden del art. 40.1.c) LGP: 1 personal, 2 bienes corrientes y servicios, 3 gastos financieros, 4 transferencias corrientes, 5 Fondo de Contingencia, 6 inversiones reales, 7 transferencias de capital, 8 activos financieros y 9 pasivos financieros."
+  fuente: "Clasificación económica de los PGE (LGP, art. 40.1.c)"
+  dificultad: 2
+
+- id: pr-04-q07
+  enunciado: "Según el artículo 33.1 de la Ley General Presupuestaria, los Presupuestos Generales del Estado integran los presupuestos estimativos de:"
+  opciones:
+    - "Las entidades de los sectores empresarial y fundacional."
+    - "Los organismos autónomos de la Administración General del Estado."
+    - "Las entidades gestoras y servicios comunes de la Seguridad Social."
+    - "Los órganos con dotación diferenciada en los Presupuestos."
+  correcta: 0
+  explicacion: "El art. 33.1.b) LGP incluye como estimativos los presupuestos de las entidades de los sectores empresarial y fundacional, consorcios, universidades no transferidas, fondos sin personalidad jurídica y otras entidades del sector público administrativo no incluidas en la letra a). Organismos autónomos, Seguridad Social y órganos con dotación diferenciada tienen presupuesto limitativo."
+  fuente: "LGP, art. 33.1"
+  cita: "Los presupuestos estimativos de las entidades de los sectores empresarial y fundacional"
+  dificultad: 2
+
+- id: pr-04-q08
+  enunciado: "Según el artículo 37.1 de la Ley General Presupuestaria, el proyecto de Ley de Presupuestos Generales del Estado está integrado por:"
+  opciones:
+    - "El articulado y los escenarios presupuestarios plurianuales."
+    - "Los estados de gastos, ya que los ingresos solo son previsiones."
+    - "El articulado con sus anexos y los estados de ingresos y de gastos."
+    - "El articulado y la Cuenta General del ejercicio anterior."
+  correcta: 2
+  explicacion: "El art. 37.1 LGP lo integra por el articulado con sus anexos y los estados de ingresos y de gastos. Los escenarios y la liquidación del año anterior son otros documentos; la liquidación se acompaña como documentación complementaria (art. 37.2)."
+  fuente: "LGP, art. 37.1"
+  cita: "integrado por el articulado con sus anexos y los estados de ingresos y de gastos"
+  dificultad: 2
+
+- id: pr-04-q09
+  enunciado: "Según el artículo 41 de la Ley General Presupuestaria, ¿cuál de los siguientes es un ingreso de capital?"
+  opciones:
+    - "Los ingresos patrimoniales del Estado."
+    - "La enajenación de inversiones reales."
+    - "Las tasas y los precios públicos."
+    - "Las cotizaciones sociales del ejercicio."
+  correcta: 1
+  explicacion: "Los ingresos de capital son la enajenación de inversiones reales y las transferencias de capital. Ingresos patrimoniales, tasas, precios públicos y cotizaciones sociales son ingresos corrientes."
+  fuente: "LGP, art. 41.b)"
+  cita: "En los ingresos de capital se distinguirán: enajenación de inversiones reales y transferencias de capital."
+  dificultad: 2
+
+- id: pr-04-q10
+  enunciado: "Según el artículo 40.1.c) de la Ley General Presupuestaria, los capítulos de la clasificación económica se desglosan en:"
+  opciones:
+    - "Secciones y servicios, que podrán dividirse en programas."
+    - "Conceptos, y estos en artículos que podrán dividirse en partidas."
+    - "Artículos y partidas, que podrán dividirse en subpartidas."
+    - "Artículos, y estos en conceptos que podrán dividirse en subconceptos."
+  correcta: 3
+  explicacion: "La jerarquía económica es capítulo, artículo, concepto y subconcepto. Secciones y servicios son de la clasificación orgánica."
+  fuente: "LGP, art. 40.1.c)"
+  cita: "Los capítulos se desglosarán en artículos y estos, a su vez, en conceptos que podrán dividirse en subconceptos."
+  dificultad: 3
+
+- id: pr-04-q11
+  enunciado: "Según el artículo 34.2 de la Ley General Presupuestaria, las obligaciones derivadas de la liquidación de atrasos a favor del personal y de resoluciones judiciales se aplican a:"
+  opciones:
+    - "Los créditos del ejercicio en que se devengaron las obligaciones."
+    - "Un crédito extraordinario aprobado expresamente por ley."
+    - "Los créditos del presupuesto vigente al expedir las órdenes de pago."
+    - "El Fondo de Contingencia del ejercicio presupuestario siguiente."
+  correcta: 2
+  explicacion: "Es una excepción a la regla de imputación del art. 34.1: esas obligaciones se aplican a los créditos del presupuesto vigente en el momento de la expedición de las órdenes de pago."
+  fuente: "LGP, art. 34.2"
+  cita: "se aplicarán a los créditos del presupuesto vigente en el momento de la expedición de las órdenes de pago"
+  dificultad: 3
+
+- id: pr-04-q12
+  enunciado: "Según el artículo 40.2 de la Ley General Presupuestaria, para la clasificación funcional del gasto la finalidad de cada crédito se deduce:"
+  opciones:
+    - "Del programa en que aparezca o, excepcionalmente, de su propia naturaleza."
+    - "De la sección presupuestaria a la que pertenezca el centro gestor."
+    - "Del capítulo económico en que figure o, en su defecto, del artículo."
+    - "De lo que determine la Intervención General al cierre del ejercicio."
+  correcta: 0
+  explicacion: "El art. 40.2 LGP dice que los créditos se identificarán funcionalmente de acuerdo con su finalidad, deducida del programa en que aparezcan o, excepcionalmente, de su propia naturaleza."
+  fuente: "LGP, art. 40.2"
+  cita: "deducida del programa en que aparezcan o, excepcionalmente, de su propia naturaleza"
+  dificultad: 3

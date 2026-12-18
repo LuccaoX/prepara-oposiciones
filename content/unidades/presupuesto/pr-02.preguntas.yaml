@@ -1,0 +1,155 @@
+- id: pr-02-q01
+  enunciado: "Según el artículo 134.1 de la Constitución, corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales:"
+  opciones:
+    - "Su ejecución y su control posterior."
+    - "Su examen, enmienda y aprobación."
+    - "Su aprobación y su liquidación anual."
+    - "Su elaboración definitiva y su ejecución."
+  correcta: 1
+  explicacion: "El art. 134.1 CE reparte el ciclo: el Gobierno elabora y las Cortes Generales examinan, enmiendan y aprueban. La ejecución corresponde al Gobierno y la Administración."
+  fuente: "CE, art. 134.1"
+  cita: "Corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales, su examen, enmienda y aprobación."
+  dificultad: 1
+
+- id: pr-02-q02
+  enunciado: "Según el artículo 37.1 de la Ley General Presupuestaria, el proyecto de Ley de Presupuestos Generales del Estado será remitido a las Cortes Generales:"
+  opciones:
+    - "Antes del día 1 de septiembre del año anterior al que se refiera."
+    - "Antes del día 31 de octubre del año anterior al que se refiera."
+    - "Antes del día 1 de noviembre del año anterior al que se refiera."
+    - "Antes del día 1 de octubre del año anterior al que se refiera."
+  correcta: 3
+  explicacion: "El art. 37.1 LGP fija como límite el 1 de octubre del año anterior. El 31 de octubre es el plazo para remitir la Cuenta General del Estado al Tribunal de Cuentas (art. 131.1), referido al año siguiente al del ejercicio."
+  fuente: "LGP, art. 37.1"
+  cita: "será remitido a las Cortes Generales antes del día 1 de octubre del año anterior al que se refiera"
+  dificultad: 1
+
+- id: pr-02-q03
+  enunciado: "Según el artículo 134.4 de la Constitución, si la Ley de Presupuestos no se aprobara antes del primer día del ejercicio económico correspondiente:"
+  opciones:
+    - "Se considerarán automáticamente prorrogados los Presupuestos del ejercicio anterior."
+    - "El Gobierno aprobará los Presupuestos mediante un real decreto-ley de urgencia."
+    - "El Congreso deberá votar de forma expresa la prórroga de los Presupuestos anteriores."
+    - "Solo podrán atenderse los gastos de personal y los intereses de la deuda pública."
+  correcta: 0
+  explicacion: "El art. 134.4 CE establece la prórroga automática de los Presupuestos del ejercicio anterior hasta la aprobación de los nuevos. No hace falta ningún acto expreso del Gobierno ni de las Cortes."
+  fuente: "CE, art. 134.4"
+  cita: "se considerarán automáticamente prorrogados los Presupuestos del ejercicio anterior hasta la aprobación de los nuevos"
+  dificultad: 1
+
+- id: pr-02-q04
+  enunciado: "¿Pueden las Cámaras delegar en las Comisiones Legislativas Permanentes la aprobación de los Presupuestos Generales del Estado?"
+  opciones:
+    - "Sí, si lo acuerda el Pleno por mayoría absoluta."
+    - "Sí, salvo el debate de totalidad, que es en Pleno."
+    - "No, el artículo 75.3 de la Constitución lo excluye."
+    - "Solo el Senado, para la tramitación de enmiendas."
+  correcta: 2
+  explicacion: "El art. 75.3 CE excluye de la delegación en Comisiones la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado."
+  fuente: "CE, art. 75.3"
+  cita: "Quedan exceptuados de lo dispuesto en el apartado anterior la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado."
+  dificultad: 2
+
+- id: pr-02-q05
+  enunciado: "Según el artículo 134.3 de la Constitución, el Gobierno deberá presentar ante el Congreso de los Diputados los Presupuestos Generales del Estado:"
+  opciones:
+    - "Al menos tres meses antes de la expiración de los del año anterior."
+    - "Al menos dos meses antes de la expiración de los del año anterior."
+    - "Al menos seis meses antes de la expiración de los del año anterior."
+    - "Al menos cuatro meses antes de la expiración de los del año anterior."
+  correcta: 0
+  explicacion: "El art. 134.3 CE exige presentarlos al menos tres meses antes de la expiración de los del año anterior. La LGP lo concreta en el 1 de octubre (art. 37.1)."
+  fuente: "CE, art. 134.3"
+  cita: "al menos tres meses antes de la expiración de los del año anterior"
+  dificultad: 2
+
+- id: pr-02-q06
+  enunciado: "Según el Reglamento del Congreso, las enmiendas al proyecto de Ley de Presupuestos Generales del Estado que supongan aumento de créditos en algún concepto únicamente podrán ser admitidas a trámite si:"
+  opciones:
+    - "Proponen un aumento de ingresos de igual cuantía."
+    - "Las suscribe la mayoría de la Comisión de Presupuestos."
+    - "Se financian con cargo al Fondo de Contingencia."
+    - "Proponen una baja de igual cuantía en la misma Sección."
+  correcta: 3
+  explicacion: "El art. 133.3 del Reglamento del Congreso exige que esas enmiendas propongan una baja de igual cuantía en la misma Sección, además de cumplir los requisitos generales. Las que minoran ingresos requieren la conformidad del Gobierno (art. 133.4)."
+  fuente: "Reglamento del Congreso, art. 133.3"
+  cita: "únicamente podrán ser admitidas a trámite si, además de cumplir los requisitos generales, proponen una baja de igual cuantía en la misma Sección"
+  dificultad: 2
+
+- id: pr-02-q07
+  enunciado: "Según el artículo 134.7 de la Constitución, la Ley de Presupuestos:"
+  opciones:
+    - "Puede crear y modificar tributos sin necesidad de ninguna otra ley."
+    - "No puede crearlos; puede modificarlos si lo prevé una ley tributaria sustantiva."
+    - "Puede crear tasas y precios públicos, pero no puede crear impuestos."
+    - "No puede crear ni modificar tributos, ni siquiera con habilitación legal."
+  correcta: 1
+  explicacion: "El art. 134.7 CE dice que la Ley de Presupuestos no puede crear tributos y que podrá modificarlos cuando una ley tributaria sustantiva así lo prevea."
+  fuente: "CE, art. 134.7"
+  cita: "La Ley de Presupuestos no puede crear tributos. Podrá modificarlos cuando una ley tributaria sustantiva así lo prevea."
+  dificultad: 2
+
+- id: pr-02-q08
+  enunciado: "Según el artículo 36.2 de la Ley General Presupuestaria, las directrices para la distribución del gasto en la elaboración de los Presupuestos se determinarán por:"
+  opciones:
+    - "El Consejo de Ministros, a propuesta de la Comisión de Políticas de Gasto."
+    - "La Comisión de Presupuestos del Congreso de los Diputados."
+    - "El Ministro de Hacienda."
+    - "La Intervención General de la Administración del Estado."
+  correcta: 2
+  explicacion: "La norma primera del art. 36.2 LGP atribuye las directrices al Ministro de Hacienda; para ello se constituye la Comisión de Políticas de Gasto, cuya composición fija una orden del propio Ministro."
+  fuente: "LGP, art. 36.2"
+  cita: "Las directrices para la distribución del gasto, estableciendo los criterios de elaboración de las propuestas de presupuestos y sus límites cuantitativos con las prioridades y limitaciones que deban respetarse, se determinarán por el Ministro de Hacienda."
+  dificultad: 2
+
+- id: pr-02-q09
+  enunciado: "Según el artículo 38 de la Ley General Presupuestaria, cuando la Ley de Presupuestos no se aprueba antes del primer día del ejercicio, quedan prorrogados:"
+  opciones:
+    - "Los presupuestos definitivos del ejercicio anterior, con sus modificaciones."
+    - "Solo los créditos de personal y los destinados a la deuda pública."
+    - "Los créditos de los programas que terminaron en el ejercicio anterior."
+    - "Los presupuestos iniciales del ejercicio anterior."
+  correcta: 3
+  explicacion: "El art. 38.1 LGP prorroga los presupuestos iniciales del ejercicio anterior hasta la aprobación y publicación de los nuevos en el BOE. Los créditos de programas que terminan en el ejercicio prorrogado quedan expresamente fuera de la prórroga (art. 38.2)."
+  fuente: "LGP, art. 38"
+  cita: "se considerarán automáticamente prorrogados los presupuestos iniciales del ejercicio anterior"
+  dificultad: 3
+
+- id: pr-02-q10
+  enunciado: "Según el artículo 15.6 de la Ley Orgánica 2/2012, si los objetivos de estabilidad presupuestaria y de deuda pública aprobados por el Congreso son rechazados por el Senado:"
+  opciones:
+    - "Se someten a nueva votación en el Pleno del Congreso, que los aprueba si los ratifica por mayoría absoluta."
+    - "Se someten a nueva votación en el Pleno del Congreso, que los aprueba si los ratifica por mayoría simple."
+    - "El Gobierno debe remitir un nuevo acuerdo en el plazo de un mes, sin nueva votación del Congreso."
+    - "Quedan rechazados y se aplican los objetivos aprobados para el ejercicio anterior."
+  correcta: 1
+  explicacion: "Tras su modificación por la Ley Orgánica 2/2024, el art. 15.6 LOEPSF dispone que en ese caso los objetivos se someten a nueva votación en el Pleno del Congreso y se aprueban si este los ratifica por mayoría simple. El nuevo acuerdo en un mes procede cuando los objetivos son rechazados."
+  fuente: "LOEPSF, art. 15.6"
+  cita: "dichos objetivos se someterán a nueva votación en el Pleno del Congreso, aprobándose si este los ratifica por mayoría simple"
+  dificultad: 3
+
+- id: pr-02-q11
+  enunciado: "Según el artículo 131.1 de la Ley General Presupuestaria, la Cuenta General del Estado se remitirá al Tribunal de Cuentas:"
+  opciones:
+    - "Antes del día 31 de octubre del año siguiente al que se refiera."
+    - "Antes del día 1 de octubre del año siguiente al que se refiera."
+    - "Antes del día 30 de junio del año siguiente al que se refiera."
+    - "Antes del día 31 de diciembre del mismo año al que se refiera."
+  correcta: 0
+  explicacion: "La forma la IGAE y se eleva al Gobierno para su remisión al Tribunal de Cuentas antes del 31 de octubre del año siguiente. El Tribunal dispone después de seis meses para examinarla (art. 132)."
+  fuente: "LGP, art. 131.1"
+  cita: "se elevará al Gobierno para su remisión al Tribunal de Cuentas antes del día 31 de octubre del año siguiente al que se refiera"
+  dificultad: 3
+
+- id: pr-02-q12
+  enunciado: "Según el artículo 140 de la Ley General Presupuestaria, el control interno de la gestión económica y financiera del sector público estatal lo ejerce:"
+  opciones:
+    - "El Tribunal de Cuentas, por delegación de las Cortes."
+    - "La Dirección General de Presupuestos del Ministerio."
+    - "La Intervención General de la Administración del Estado."
+    - "La Comisión de Presupuestos del Congreso de los Diputados."
+  correcta: 2
+  explicacion: "El art. 140.2 LGP atribuye el control interno a la IGAE, con plena autonomía respecto de las entidades controladas. El Tribunal de Cuentas ejerce el control externo (art. 140.1)."
+  fuente: "LGP, art. 140.2"
+  cita: "La Intervención General de la Administración del Estado ejercerá en los términos previstos en esta ley el control interno de la gestión económica y financiera del sector público estatal"
+  dificultad: 1

@@ -8,6 +8,7 @@ import { progressView } from "./views/progress.js";
 import { resultView } from "./views/result.js";
 import { testView } from "./views/session.js";
 import { settingsView } from "./views/settings.js";
+import { printView } from "./views/print.js";
 import { syllabusView, temaView, unitView } from "./views/syllabus.js";
 import { testsView } from "./views/tests.js";
 
@@ -27,13 +28,14 @@ const VIEWS = {
   temario: syllabusView,
   tema: temaView,
   unidad: unitView,
+  imprimir: printView,
   tests: testsView,
   test: testView,
   resultado: resultView,
   progreso: progressView,
   ajustes: settingsView,
 };
-const NAV_SECTION = { tema: "temario", unidad: "temario", test: "tests", resultado: "tests" };
+const NAV_SECTION = { tema: "temario", unidad: "temario", imprimir: "temario", test: "tests", resultado: "tests" };
 const FOCUS_VIEWS = new Set(["test"]);
 
 let current = null;

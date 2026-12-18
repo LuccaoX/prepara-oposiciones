@@ -1,0 +1,144 @@
+- id: ol-01-q01
+  enunciado: "En la dirección de correo ana.garcia@ejemplo.es, ¿qué es «ejemplo.es»?"
+  opciones:
+    - "El nombre de usuario del buzón."
+    - "El dominio que gestiona ese correo."
+    - "El protocolo con el que se envía."
+    - "El servidor de correo saliente."
+  correcta: 1
+  explicacion: "Una dirección de correo tiene la forma usuario@dominio. Lo que va detrás de la arroba (ejemplo.es) es el dominio, que identifica a la organización o proveedor que gestiona el correo; «ana.garcia» es el nombre de usuario."
+  fuente: "Correo electrónico: estructura de la dirección"
+  dificultad: 1
+
+- id: ol-01-q02
+  enunciado: "¿Qué protocolo se utiliza para enviar el correo electrónico, es decir, el del servidor de correo saliente?"
+  opciones:
+    - "POP"
+    - "IMAP"
+    - "SMTP"
+    - "HTTP"
+  correcta: 2
+  explicacion: "SMTP es el protocolo del servidor de correo saliente (smtp.<nombre del servicio>). POP e IMAP sirven para recibir el correo entrante y HTTP es el protocolo de la Web."
+  fuente: "Soporte de Microsoft: ¿Qué son IMAP y POP?"
+  dificultad: 1
+
+- id: ol-01-q03
+  enunciado: "Una persona consulta su correo desde el móvil, el portátil y una tableta y quiere ver los mismos mensajes en todos ellos. ¿Qué método de acceso recomienda Microsoft?"
+  opciones:
+    - "POP, porque descarga todos los mensajes en cada dispositivo."
+    - "IMAP, porque los mensajes se leen en el servicio de correo."
+    - "SMTP, porque sincroniza las carpetas del buzón."
+    - "POP, porque deja siempre una copia en el servidor."
+  correcta: 1
+  explicacion: "Microsoft indica que IMAP es el método recomendado para consultar el correo desde varios dispositivos: el mensaje se lee en el servicio de correo, no se guarda en el equipo. Con POP, los mensajes descargados se eliminan del servicio y solo quedan en el equipo que los descargó; SMTP es para enviar."
+  fuente: "Soporte de Microsoft: ¿Qué son IMAP y POP?"
+  dificultad: 2
+
+- id: ol-01-q04
+  enunciado: "Según la descripción de Microsoft, ¿qué ocurre con los mensajes de una cuenta POP una vez descargados en el equipo?"
+  opciones:
+    - "Se eliminan del servicio de correo y solo pueden consultarse en ese equipo."
+    - "Permanecen en el servidor y pueden verse desde cualquier dispositivo."
+    - "Se descargan solo los encabezados y el contenido queda en el servidor."
+    - "Se trasladan a la carpeta Elementos recuperables del servidor."
+  correcta: 0
+  explicacion: "POP descarga los mensajes nuevos y, una vez descargados, se eliminan del servicio de correo, por lo que solo se puede acceder a ellos desde el mismo equipo. Leer en el servidor desde cualquier dispositivo es lo propio de IMAP."
+  fuente: "Soporte de Microsoft: ¿Qué son IMAP y POP?"
+  dificultad: 2
+
+- id: ol-01-q05
+  enunciado: "En Outlook, ¿qué hace la combinación de teclas Ctrl+2?"
+  opciones:
+    - "Crea un mensaje nuevo."
+    - "Va a la vista Correo."
+    - "Responde a todos los destinatarios."
+    - "Va a la vista Calendario."
+  correcta: 3
+  explicacion: "Ctrl+2 cambia a la vista Calendario y Ctrl+1, a la vista Correo, tanto en el Outlook clásico como en el nuevo Outlook. Responder a todos es Ctrl+Mayús+R."
+  fuente: "Soporte de Microsoft: Métodos abreviados de teclado para Outlook"
+  dificultad: 1
+
+- id: ol-01-q06
+  enunciado: "La Bandeja de entrada Prioritarios de Outlook divide la bandeja de entrada en dos pestañas. ¿Cuáles son?"
+  opciones:
+    - "Prioritarios y Otros."
+    - "Importantes y No leídos."
+    - "Prioritarios y Correo no deseado."
+    - "Destacados y Archivados."
+  correcta: 0
+  explicacion: "La Bandeja de entrada Prioritarios separa la bandeja de entrada en las pestañas Prioritarios (mensajes más importantes) y Otros (el resto, apartado pero accesible). El correo no deseado va a su propia carpeta."
+  fuente: "Soporte de Microsoft: Bandeja de entrada Prioritarios de Outlook"
+  dificultad: 2
+
+- id: ol-01-q07
+  enunciado: "Se ha eliminado por error un mensaje en Outlook. ¿Cuál es el primer lugar donde conviene buscarlo?"
+  opciones:
+    - "La carpeta Borradores."
+    - "La Papelera de reciclaje de Windows."
+    - "La carpeta Elementos eliminados."
+    - "La Bandeja de salida."
+  correcta: 2
+  explicacion: "Microsoft indica que el primer lugar para buscar un elemento eliminado es la carpeta Elementos eliminados; desde ahí se puede mover a otra carpeta. Si ya no está, se busca en Elementos recuperables."
+  fuente: "Soporte de Microsoft: Recuperar y restaurar elementos eliminados en Outlook"
+  dificultad: 1
+
+- id: ol-01-q08
+  enunciado: "Con una cuenta profesional de Microsoft 365, se selecciona un mensaje de la Bandeja de entrada y se pulsa Mayús+Supr. ¿Dónde podría todavía recuperarse?"
+  opciones:
+    - "En la carpeta Elementos eliminados."
+    - "En la carpeta oculta Elementos recuperables."
+    - "En la carpeta Borradores."
+    - "En ningún sitio, porque se borra del servidor al instante."
+  correcta: 1
+  explicacion: "Mayús+Supr elimina permanentemente el elemento sin pasar por Elementos eliminados. Va a la carpeta oculta Elementos recuperables, igual que lo que se borra de Elementos eliminados o se pierde al vaciarla. Lo que se recupera desde allí vuelve a Elementos eliminados, dentro del plazo que fije el administrador."
+  fuente: "Soporte de Microsoft: Recuperar y restaurar elementos eliminados en Outlook"
+  dificultad: 3
+
+- id: ol-01-q09
+  enunciado: "¿Cuál de estas carpetas de Outlook NO puede eliminarse?"
+  opciones:
+    - "Una carpeta creada por el usuario dentro de la Bandeja de entrada."
+    - "Una subcarpeta de Elementos enviados creada por el usuario."
+    - "Una carpeta de proyecto creada por el usuario en el buzón."
+    - "La carpeta Borradores, que trae Outlook de forma predeterminada."
+  correcta: 3
+  explicacion: "Las carpetas predeterminadas, como Bandeja de entrada, Bandeja de salida, Borradores y Elementos enviados, no se pueden eliminar. Las carpetas que crea el usuario, estén donde estén, sí."
+  fuente: "Soporte de Microsoft: Métodos abreviados de teclado para Outlook (eliminar carpetas)"
+  dificultad: 2
+
+- id: ol-01-q10
+  enunciado: "Según el anexo II del Esquema Nacional de Seguridad (medida mp.s.1), las normas de uso del correo electrónico para el personal contendrán:"
+  opciones:
+    - "Limitaciones al uso como soporte de comunicaciones privadas."
+    - "La prohibición de enviar anexos fuera de la organización."
+    - "La obligación de firmar electrónicamente todos los mensajes."
+    - "Un número máximo de destinatarios para cada mensaje."
+  correcta: 0
+  explicacion: "La medida mp.s.1 del ENS dispone que se establecerán normas de uso del correo electrónico para el personal, que contendrán limitaciones al uso como soporte de comunicaciones privadas y actividades de concienciación y formación sobre el uso del correo."
+  fuente: "ENS, anexo II, medida mp.s.1"
+  cita: "Limitaciones al uso como soporte de comunicaciones privadas."
+  dificultad: 3
+
+- id: ol-01-q11
+  enunciado: "Sobre el Outlook clásico y el nuevo Outlook para Windows, ¿qué indica Microsoft?"
+  opciones:
+    - "El nuevo Outlook ha sustituido al clásico, que ya no puede abrirse."
+    - "Solo pueden usarse a la vez con cuentas de tipo POP."
+    - "El nuevo Outlook solo funciona dentro de un navegador web."
+    - "Ambas versiones pueden ejecutarse en paralelo durante la transición."
+  correcta: 3
+  explicacion: "Microsoft recomienda migrar al nuevo Outlook, pero reconoce que puede ser necesario usar las dos versiones en paralelo durante la transición, por ejemplo si se necesitan funciones que aún no tiene el nuevo. El nuevo Outlook es una aplicación de Windows, aunque se parece a Outlook en la Web."
+  fuente: "Soporte de Microsoft: Ejecutar el nuevo Outlook y la versión clásica en paralelo"
+  dificultad: 2
+
+- id: ol-01-q12
+  enunciado: "Según la descripción de Microsoft, con una cuenta POP, ¿dónde se almacena el correo enviado?"
+  opciones:
+    - "En el servidor de correo saliente (SMTP)."
+    - "En el servidor, visible desde cualquier dispositivo."
+    - "Localmente en el equipo, no en el servidor de correo."
+    - "En la Bandeja de salida hasta que el destinatario lo lee."
+  correcta: 2
+  explicacion: "Con POP, el correo enviado se almacena localmente en el PC o Mac, no en el servidor de correo electrónico. Por eso no aparece en los demás dispositivos, a diferencia de lo que ocurre con IMAP."
+  fuente: "Soporte de Microsoft: ¿Qué son IMAP y POP?"
+  dificultad: 3

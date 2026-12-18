@@ -1,0 +1,155 @@
+- id: ct-09-q01
+  enunciado: "Según el artículo 34.2 de la Ley General de Subvenciones, la resolución de concesión de la subvención conllevará:"
+  opciones:
+    - "El compromiso del gasto correspondiente."
+    - "La aprobación del gasto correspondiente."
+    - "El reconocimiento de la obligación y la ordenación del pago."
+    - "La retención del crédito por el importe concedido."
+  correcta: 0
+  explicacion: "La concesión supone el compromiso del gasto. La aprobación del gasto es anterior: debe efectuarse antes de la convocatoria o de la concesión directa (art. 34.1)."
+  fuente: "LGS, art. 34.2"
+  cita: "La resolución de concesión de la subvención conllevará el compromiso del gasto correspondiente."
+  dificultad: 1
+
+- id: ct-09-q02
+  enunciado: "Según el artículo 39.1 de la Ley General de Subvenciones, el derecho de la Administración a reconocer o liquidar el reintegro prescribe:"
+  opciones:
+    - "Al año."
+    - "A los cinco años."
+    - "A los cuatro años."
+    - "A los diez años."
+  correcta: 2
+  explicacion: "El plazo de prescripción es de cuatro años y se computa, por regla general, desde que venció el plazo para presentar la justificación (art. 39.2.a)."
+  fuente: "LGS, art. 39.1"
+  cita: "Prescribirá a los cuatro años el derecho de la Administración a reconocer o liquidar el reintegro."
+  dificultad: 1
+
+- id: ct-09-q03
+  enunciado: "Según el artículo 31.7 de la Ley General de Subvenciones, ¿cuál de los siguientes gastos NO es subvencionable en ningún caso?"
+  opciones:
+    - "Los gastos notariales directamente relacionados con la actividad."
+    - "Los tributos efectivamente abonados por el beneficiario."
+    - "Los costes indirectos imputados en la parte que corresponda."
+    - "Los intereses deudores de las cuentas bancarias."
+  correcta: 3
+  explicacion: "Nunca son subvencionables los intereses deudores de las cuentas bancarias, los intereses, recargos y sanciones, ni los gastos de procedimientos judiciales. Los gastos notariales, los tributos pagados y los costes indirectos pueden serlo en las condiciones del art. 31."
+  fuente: "LGS, art. 31.7"
+  cita: "Los intereses deudores de las cuentas bancarias."
+  dificultad: 1
+
+- id: ct-09-q04
+  enunciado: "Según el artículo 34.3 de la Ley General de Subvenciones, como regla general, el pago de la subvención se realizará:"
+  opciones:
+    - "En el momento de la concesión, por su importe íntegro y sin garantías."
+    - "Previa justificación por el beneficiario de la actividad subvencionada."
+    - "En dos plazos: la mitad al conceder y la otra mitad al justificar."
+    - "Una vez realizado el control financiero por la Intervención General."
+  correcta: 1
+  explicacion: "La regla general es el pago previa justificación. Los pagos a cuenta y los anticipados son posibles, pero deben preverse expresamente en la normativa reguladora (art. 34.4)."
+  fuente: "LGS, art. 34.3"
+  cita: "El pago de la subvención se realizará previa justificación, por el beneficiario, de la realización de la actividad"
+  dificultad: 1
+
+- id: ct-09-q05
+  enunciado: "Según el artículo 38.2 de la Ley General de Subvenciones, el interés de demora aplicable en materia de subvenciones es:"
+  opciones:
+    - "El interés legal del dinero, sin incremento alguno, en todo caso."
+    - "El interés legal incrementado en un 25 %, salvo que la Ley de Presupuestos fije otro."
+    - "El tipo del Banco Central Europeo incrementado en ocho puntos porcentuales."
+    - "El que fije cada convocatoria, sin que pueda superar el interés legal del dinero."
+  correcta: 1
+  explicacion: "Es el interés legal del dinero incrementado en un 25 %, salvo que la Ley de Presupuestos Generales del Estado fije otro. Se exige desde el pago de la subvención (art. 37.1)."
+  fuente: "LGS, art. 38.2"
+  cita: "El interés de demora aplicable en materia de subvenciones será el interés legal del dinero incrementado en un 25 por ciento"
+  dificultad: 2
+
+- id: ct-09-q06
+  enunciado: "Según el artículo 75.1 del Reglamento de la Ley General de Subvenciones, la cuenta justificativa simplificada puede utilizarse, si lo prevén las bases reguladoras, para subvenciones concedidas por importe inferior a:"
+  opciones:
+    - "3.000 euros."
+    - "15.000 euros."
+    - "100.000 euros."
+    - "60.000 euros."
+  correcta: 3
+  explicacion: "La cuenta justificativa simplificada cabe en subvenciones inferiores a 60.000 euros. El órgano concedente comprueba después, por muestreo, los justificantes que estime oportunos (art. 75.3)."
+  fuente: "RLGS, art. 75.1"
+  cita: "para subvenciones concedidas por importe inferior a 60.000 euros"
+  dificultad: 2
+
+- id: ct-09-q07
+  enunciado: "Según el artículo 70.3 del Reglamento de la Ley General de Subvenciones, transcurrido el plazo de justificación sin haberse presentado, el órgano competente requerirá al beneficiario para que la presente en el plazo:"
+  opciones:
+    - "Improrrogable de quince días."
+    - "De diez días, prorrogable por otros cinco."
+    - "De un mes, con advertencia de caducidad."
+    - "De tres meses desde el requerimiento."
+  correcta: 0
+  explicacion: "El requerimiento concede un plazo improrrogable de quince días. Si no se presenta la justificación, se exige el reintegro y las demás responsabilidades legales."
+  fuente: "RLGS, art. 70.3"
+  cita: "éste requerirá al beneficiario para que en el plazo improrrogable de quince días sea presentada"
+  dificultad: 2
+
+- id: ct-09-q08
+  enunciado: "Según el artículo 31.3 de la Ley General de Subvenciones, cuando el importe del gasto subvencionable supere la cuantía del contrato menor, el beneficiario deberá:"
+  opciones:
+    - "Licitar el contrato por procedimiento abierto conforme a la LCSP."
+    - "Obtener autorización previa del órgano concedente para contratar."
+    - "Solicitar como mínimo tres ofertas de diferentes proveedores."
+    - "Contratar con el proveedor inscrito en el Registro de Licitadores."
+  correcta: 2
+  explicacion: "Debe pedir como mínimo tres ofertas antes de contraer el compromiso, salvo que no haya en el mercado suficientes proveedores. Si no elige la oferta económicamente más ventajosa, debe justificarlo en una memoria."
+  fuente: "LGS, art. 31.3"
+  cita: "el beneficiario deberá solicitar como mínimo tres ofertas de diferentes proveedores"
+  dificultad: 2
+
+- id: ct-09-q09
+  enunciado: "Según el artículo 42.4 de la Ley General de Subvenciones, si transcurre el plazo máximo de 12 meses del procedimiento de reintegro sin notificarse resolución expresa:"
+  opciones:
+    - "Se entiende estimado el reintegro por silencio positivo."
+    - "Prescribe el derecho de la Administración a exigir el reintegro."
+    - "Se entiende confirmado el reintegro propuesto en el acuerdo de inicio."
+    - "Se produce la caducidad del procedimiento."
+  correcta: 3
+  explicacion: "Se produce la caducidad, sin que las actuaciones realizadas hasta entonces interrumpan la prescripción. La Administración puede iniciar un nuevo procedimiento si el derecho no ha prescrito."
+  fuente: "LGS, art. 42.4"
+  cita: "se producirá la caducidad del procedimiento"
+  dificultad: 2
+
+- id: ct-09-q10
+  enunciado: "Según la regla 85.3 de la Instrucción de operatoria contable, en una subvención no nominativa sin convocatoria periódica en que el beneficiario justifica la actividad antes de la concesión, una vez acordada esta el Servicio gestor expide un documento:"
+  opciones:
+    - "AD, y más tarde el OK al justificar."
+    - "ADOK."
+    - "A, y luego el D al justificar la actividad."
+    - "RC de ejercicios posteriores."
+  correcta: 1
+  explicacion: "Si la actividad ya está justificada al conceder, se acumulan todas las fases en un ADOK. Si la justificación es posterior a la concesión, se expide un AD y, al cumplirse las condiciones, un OK (regla 85.4)."
+  fuente: "Instrucción de operatoria contable, regla 85.3"
+  cita: "una vez acordada su concesión, el Servicio gestor expedirá un documento ADOK"
+  dificultad: 3
+
+- id: ct-09-q11
+  enunciado: "Según el artículo 42.2.b) del Reglamento de la Ley General de Subvenciones, salvo previsión en contrario de las bases, quedan exonerados de constituir garantía los beneficiarios de subvenciones concedidas por importe inferior a:"
+  opciones:
+    - "6.000 euros."
+    - "1.500 euros."
+    - "3.000 euros."
+    - "12.000 euros."
+  correcta: 2
+  explicacion: "Están exonerados los beneficiarios de subvenciones inferiores a 3.000 euros, así como las Administraciones y sus entidades, las entidades exentas por ley y las no lucrativas con programas de acción social y cooperación internacional."
+  fuente: "RLGS, art. 42.2.b)"
+  cita: "Los beneficiarios de subvenciones concedidas por importe inferior a 3.000 euros"
+  dificultad: 3
+
+- id: ct-09-q12
+  enunciado: "Según el artículo 31.4.a) de la Ley General de Subvenciones, el período durante el cual el beneficiario debe destinar al fin de la subvención los bienes inscribibles en un registro público no podrá ser inferior a:"
+  opciones:
+    - "Cinco años."
+    - "Dos años."
+    - "Diez años."
+    - "Cuatro años."
+  correcta: 0
+  explicacion: "Para bienes inscribibles en un registro público el mínimo es de cinco años; para el resto de bienes, de dos. Su enajenación o gravamen en ese período es causa de reintegro (art. 31.4.b)."
+  fuente: "LGS, art. 31.4.a)"
+  cita: "que no podrá ser inferior a cinco años en caso de bienes inscribibles en un registro público"
+  dificultad: 3

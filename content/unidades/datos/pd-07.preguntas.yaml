@@ -1,0 +1,155 @@
+- id: pd-07-q01
+  enunciado: "Según el artículo 79 de la LOPDGDD, los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte:"
+  opciones:
+    - "Son plenamente aplicables en Internet."
+    - "Se aplican en Internet solo si una ley lo prevé."
+    - "Se aplican con los límites que fije cada prestador."
+    - "Solo se aplican en Internet a los mayores de edad."
+  correcta: 0
+  explicacion: "El art. 79 abre el Título X declarando que esos derechos y libertades son plenamente aplicables en Internet, y que los prestadores de servicios de la sociedad de la información y los proveedores de servicios de Internet contribuirán a garantizar su aplicación."
+  fuente: "LOPDGDD, art. 79"
+  cita: "son plenamente aplicables en Internet"
+  dificultad: 1
+
+- id: pd-07-q02
+  enunciado: "Según el artículo 88.1 de la LOPDGDD, tienen derecho a la desconexión digital:"
+  opciones:
+    - "Solo los trabajadores por cuenta ajena del sector privado."
+    - "Los trabajadores y los empleados públicos."
+    - "Solo los empleados públicos que trabajen a distancia."
+    - "Solo quienes no ocupen puestos directivos."
+  correcta: 1
+  explicacion: "El derecho corresponde a los trabajadores y a los empleados públicos. La política interna del empleador se dirige a los trabajadores, incluidos los que ocupen puestos directivos, y debe preservar el derecho también en el trabajo a distancia."
+  fuente: "LOPDGDD, art. 88.1"
+  cita: "Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital"
+  dificultad: 1
+
+- id: pd-07-q03
+  enunciado: "Según el artículo 89.2 de la LOPDGDD, la instalación de sistemas de videovigilancia o de grabación de sonidos en vestuarios, aseos o comedores de los trabajadores:"
+  opciones:
+    - "Se admite si se informa antes a los trabajadores."
+    - "Se admite si lo autorizan sus representantes."
+    - "No se admitirá en ningún caso."
+    - "Se admite solo para imágenes, nunca para sonidos."
+  correcta: 2
+  explicacion: "En ningún caso se admitirá la instalación de sistemas de grabación de sonidos ni de videovigilancia en lugares destinados al descanso o esparcimiento de los trabajadores o empleados públicos, como vestuarios, aseos, comedores y análogos."
+  fuente: "LOPDGDD, art. 89.2"
+  cita: "En ningún caso se admitirá la instalación de sistemas de grabación de sonidos ni de videovigilancia en lugares destinados al descanso o esparcimiento"
+  dificultad: 1
+
+- id: pd-07-q04
+  enunciado: "¿Cómo denomina el artículo 96 de la LOPDGDD al derecho que regula el acceso a los contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas?"
+  opciones:
+    - "Derecho al testamento digital."
+    - "Derecho al olvido póstumo."
+    - "Derecho a la herencia en red."
+    - "Derecho de portabilidad póstuma."
+  correcta: 0
+  explicacion: "El art. 96 se titula «Derecho al testamento digital». Permite a familiares, herederos, albacea y personas designadas acceder a esos contenidos y dar instrucciones sobre su utilización, destino o supresión, salvo prohibición expresa del fallecido o de una ley."
+  fuente: "LOPDGDD, art. 96"
+  cita: "Derecho al testamento digital."
+  dificultad: 1
+
+- id: pd-07-q05
+  enunciado: "Según el artículo 94.3 de la LOPDGDD, si una persona pide la supresión de datos que se facilitaron a una red social durante su minoría de edad, el prestador:"
+  opciones:
+    - "Solo los suprimirá si son inexactos, inadecuados o excesivos."
+    - "Solo los suprimirá con autorización del Ministerio Fiscal."
+    - "Deberá conservarlos bloqueados durante tres años."
+    - "Deberá suprimirlos sin dilación por su simple solicitud."
+  correcta: 3
+  explicacion: "Para los datos facilitados durante la minoría de edad, por el propio afectado o por terceros, el prestador debe suprimirlos sin dilación por su simple solicitud, sin necesidad de que concurran las circunstancias del apartado 2 (datos inadecuados, inexactos, excesivos...)."
+  fuente: "LOPDGDD, art. 94.3"
+  cita: "el prestador deberá proceder sin dilación a su supresión por su simple solicitud"
+  dificultad: 2
+
+- id: pd-07-q06
+  enunciado: "Según el artículo 93.2 de la LOPDGDD, el ejercicio del derecho al olvido en búsquedas de Internet:"
+  opciones:
+    - "Obliga al sitio web de origen a borrar la información publicada."
+    - "No impide acceder a la información con criterios distintos del nombre."
+    - "Solo procede si la información publicada es ilícita en su origen."
+    - "Impide acceder a la información por cualquier criterio de búsqueda."
+  correcta: 1
+  explicacion: "El derecho afecta a los resultados de búsquedas hechas a partir del nombre y no impide acceder a la información por otros criterios. Subsiste aunque la conservación de la información en el sitio web sea lícita y aunque este no la borre (art. 93.1)."
+  fuente: "LOPDGDD, art. 93.2"
+  cita: "no impedirá el acceso a la información publicada en el sitio web a través de la utilización de otros criterios de búsqueda distintos del nombre de quien ejerciera el derecho"
+  dificultad: 2
+
+- id: pd-07-q07
+  enunciado: "Según el artículo 84.2 de la LOPDGDD, la utilización o difusión de imágenes o información personal de menores en las redes sociales que pueda implicar una intromisión ilegítima en sus derechos fundamentales determinará la intervención de:"
+  opciones:
+    - "El Ministerio Fiscal."
+    - "La Agencia Española de Protección de Datos."
+    - "El Defensor del Pueblo."
+    - "Los servicios sociales municipales."
+  correcta: 0
+  explicacion: "Interviene el Ministerio Fiscal, que instará las medidas cautelares y de protección previstas en la Ley Orgánica 1/1996, de Protección Jurídica del Menor."
+  fuente: "LOPDGDD, art. 84.2"
+  cita: "determinará la intervención del Ministerio Fiscal"
+  dificultad: 2
+
+- id: pd-07-q08
+  enunciado: "Según el artículo 87.3 de la LOPDGDD, en la elaboración de los criterios de utilización de los dispositivos digitales que establezca el empleador deberán participar:"
+  opciones:
+    - "La Agencia Española de Protección de Datos."
+    - "La Inspección de Trabajo y Seguridad Social."
+    - "El delegado de protección de datos de la empresa."
+    - "Los representantes de los trabajadores."
+  correcta: 3
+  explicacion: "El art. 87.3 exige la participación de los representantes de los trabajadores en la elaboración de los criterios, que deben respetar los estándares mínimos de protección de la intimidad. Los trabajadores deben ser informados de esos criterios."
+  fuente: "LOPDGDD, art. 87.3"
+  cita: "En su elaboración deberán participar los representantes de los trabajadores."
+  dificultad: 2
+
+- id: pd-07-q09
+  enunciado: "Según el artículo 83.4 de la LOPDGDD, las Administraciones Públicas incorporarán materias relacionadas con la garantía de los derechos digitales y la protección de datos a los temarios de las pruebas de acceso a:"
+  opciones:
+    - "Todos los cuerpos y escalas de todas las Administraciones Públicas."
+    - "Solo los cuerpos del subgrupo A1 de la Administración General del Estado."
+    - "Los cuerpos superiores y aquellos con acceso habitual a datos personales."
+    - "Solo los cuerpos y escalas de técnicos de sistemas e informática."
+  correcta: 2
+  explicacion: "El art. 83.4 se refiere a los cuerpos superiores y a aquellos en que habitualmente se desempeñen funciones que impliquen el acceso a datos personales."
+  fuente: "LOPDGDD, art. 83.4"
+  cita: "incorporarán a los temarios de las pruebas de acceso a los cuerpos superiores y a aquéllos en que habitualmente se desempeñen funciones que impliquen el acceso a datos personales"
+  dificultad: 2
+
+- id: pd-07-q10
+  enunciado: "Según el artículo 89.1 de la LOPDGDD, si las cámaras del lugar de trabajo captan la comisión flagrante de un acto ilícito por un trabajador:"
+  opciones:
+    - "La grabación no podrá usarse si no se informó a cada trabajador antes."
+    - "El empleador necesitará autorización judicial previa para utilizarla."
+    - "La grabación solo podrá usarse si el trabajador lo consiente por escrito."
+    - "Se cumple el deber de informar con el dispositivo informativo del art. 22.4."
+  correcta: 3
+  explicacion: "Con carácter general hay que informar previamente y de forma expresa, clara y concisa; pero, si se capta un acto ilícito flagrante, se entiende cumplido el deber de informar cuando existiese al menos el dispositivo informativo del art. 22.4, colocado en lugar suficientemente visible."
+  fuente: "LOPDGDD, art. 89.1"
+  cita: "se entenderá cumplido el deber de informar cuando existiese al menos el dispositivo al que se refiere el artículo 22.4 de esta ley orgánica"
+  dificultad: 3
+
+- id: pd-07-q11
+  enunciado: "Según el artículo 89.3 de la LOPDGDD, la utilización de sistemas para la grabación de sonidos en el lugar de trabajo se admitirá únicamente cuando:"
+  opciones:
+    - "Lo acuerde la empresa con la mayoría absoluta de la plantilla del centro."
+    - "Haya riesgos relevantes para la seguridad de instalaciones, bienes y personas."
+    - "Sirva para controlar el cumplimiento de la jornada y los horarios de trabajo."
+    - "Se graben exclusivamente las conversaciones telefónicas con los clientes."
+  correcta: 1
+  explicacion: "La grabación de sonidos solo se admite cuando resulten relevantes los riesgos para la seguridad de las instalaciones, bienes y personas derivados de la actividad del centro, respetando los principios de proporcionalidad e intervención mínima."
+  fuente: "LOPDGDD, art. 89.3"
+  cita: "se admitirá únicamente cuando resulten relevantes los riesgos para la seguridad de las instalaciones, bienes y personas"
+  dificultad: 3
+
+- id: pd-07-q12
+  enunciado: "Según el artículo 97.1 de la LOPDGDD, el Plan de Acceso a Internet que elaborará el Gobierno, en colaboración con las comunidades autónomas, prevé entre otras medidas:"
+  opciones:
+    - "La conexión gratuita a Internet para todos los menores de edad."
+    - "Una tarifa plana estatal de telefonía móvil e Internet."
+    - "Un bono social de acceso a Internet."
+    - "Una deducción fiscal por la compra de dispositivos digitales."
+  correcta: 2
+  explicacion: "Para superar las brechas digitales y garantizar el acceso de colectivos vulnerables o desfavorecidos, el Plan prevé, entre otras medidas, un bono social de acceso a Internet; además, impulsar espacios de conexión de acceso público y la formación en competencias digitales."
+  fuente: "LOPDGDD, art. 97.1"
+  cita: "mediante, entre otras medidas, un bono social de acceso a Internet"
+  dificultad: 3

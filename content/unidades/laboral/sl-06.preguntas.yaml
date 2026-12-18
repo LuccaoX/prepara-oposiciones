@@ -1,0 +1,155 @@
+- id: sl-06-q01
+  enunciado: "La incapacidad temporal debida a enfermedad o accidente tiene, según el artículo 169.1.a de la LGSS, una duración máxima de:"
+  opciones:
+    - "Doce meses, sin posibilidad de prórroga."
+    - "Ciento ochenta días, prorrogables por otros ciento ochenta."
+    - "Trescientos sesenta y cinco días, prorrogables por otros 180."
+    - "Dieciocho meses, prorrogables por otros seis."
+  correcta: 2
+  explicacion: "El art. 169.1.a fija una duración máxima de 365 días, prorrogables por otros 180 cuando se presuma que durante ellos el trabajador puede ser dado de alta por curación. Los 180 + 180 días corresponden a los periodos de observación por enfermedad profesional."
+  fuente: "LGSS, art. 169.1.a"
+  cita: "con una duración máxima de trescientos sesenta y cinco días, prorrogables por otros 180 días"
+  dificultad: 1
+
+- id: sl-06-q02
+  enunciado: "La prestación económica por nacimiento y cuidado de menor consiste en un subsidio equivalente al:"
+  opciones:
+    - "60 % de la base reguladora."
+    - "75 % de la base reguladora."
+    - "80 % de la base reguladora."
+    - "100 % de la base reguladora."
+  correcta: 3
+  explicacion: "El art. 179.1 LGSS fija un subsidio equivalente al 100 % de la base reguladora, que con carácter general es la base de cotización por contingencias comunes del mes anterior dividida por los días cotizados."
+  fuente: "LGSS, art. 179.1"
+  cita: "consistirá en un subsidio equivalente al 100 por ciento de la base reguladora correspondiente"
+  dificultad: 1
+
+- id: sl-06-q03
+  enunciado: "La prestación económica de la incapacidad permanente parcial consiste en:"
+  opciones:
+    - "Una pensión vitalicia."
+    - "Una cantidad a tanto alzado."
+    - "Un subsidio temporal de dos años."
+    - "Una pensión vitalicia con complemento."
+  correcta: 1
+  explicacion: "Según el art. 196.1 LGSS, la incapacidad permanente parcial da derecho a una cantidad a tanto alzado. La total y la absoluta dan pensión vitalicia, y la gran incapacidad, pensión más un complemento."
+  fuente: "LGSS, art. 196.1"
+  cita: "La prestación económica correspondiente a la incapacidad permanente parcial, consistirá en una cantidad a tanto alzado."
+  dificultad: 1
+
+- id: sl-06-q04
+  enunciado: "Para el subsidio de incapacidad temporal derivada de enfermedad común se exige un período mínimo de cotización de:"
+  opciones:
+    - "180 días dentro de los cinco años anteriores al hecho causante."
+    - "360 días dentro de los siete años anteriores al hecho causante."
+    - "90 días dentro del año inmediatamente anterior a la baja."
+    - "Ninguno, porque no se exige período previo de cotización."
+  correcta: 0
+  explicacion: "El art. 172.a exige 180 días cotizados dentro de los cinco años inmediatamente anteriores al hecho causante. En accidente, sea o no de trabajo, y en enfermedad profesional no se exige carencia (art. 172.b)."
+  fuente: "LGSS, art. 172.a"
+  cita: "En caso de enfermedad común, 180 días dentro de los cinco años inmediatamente anteriores al hecho causante."
+  dificultad: 1
+
+- id: sl-06-q05
+  enunciado: "En la incapacidad temporal por enfermedad común o accidente no laboral, el subsidio se abona:"
+  opciones:
+    - "Desde el cuarto día de baja; del 4.º al 15.º, a cargo del empresario."
+    - "Desde el día siguiente a la baja; a cargo de la entidad gestora."
+    - "Desde el cuarto día de baja; siempre a cargo de la entidad gestora."
+    - "Desde el decimosexto día de baja; antes no hay prestación."
+  correcta: 0
+  explicacion: "El art. 173.1 dispone que el subsidio se abona a partir del cuarto día de baja y que del día cuarto al decimoquinto, ambos inclusive, está a cargo del empresario. En accidente de trabajo o enfermedad profesional se cobra desde el día siguiente a la baja."
+  fuente: "LGSS, art. 173.1"
+  cita: "el subsidio se abonará a partir del cuarto día de baja en el trabajo, si bien desde el día cuarto al decimoquinto de baja, ambos inclusive, el subsidio estará a cargo del empresario"
+  dificultad: 2
+
+- id: sl-06-q06
+  enunciado: "La prestación por riesgo durante el embarazo tiene, según la LGSS, la naturaleza de:"
+  opciones:
+    - "Prestación derivada de contingencias comunes."
+    - "Prestación derivada de contingencias profesionales."
+    - "Prestación de naturaleza no contributiva."
+    - "Prestación de la asistencia social pública."
+  correcta: 1
+  explicacion: "El art. 186 le atribuye la naturaleza de prestación derivada de contingencias profesionales; por eso no exige carencia y su base reguladora es la de la incapacidad temporal por contingencias profesionales (art. 187.3)."
+  fuente: "LGSS, art. 186"
+  cita: "La prestación correspondiente a la situación de riesgo durante el embarazo tendrá la naturaleza de prestación derivada de contingencias profesionales."
+  dificultad: 2
+
+- id: sl-06-q07
+  enunciado: "Salvo reincorporación anterior, la prestación por riesgo durante la lactancia natural se extingue:"
+  opciones:
+    - "Cuando el hijo cumple seis meses."
+    - "Cuando el hijo cumple doce meses."
+    - "A las dieciséis semanas del parto."
+    - "Cuando el hijo cumple nueve meses."
+  correcta: 3
+  explicacion: "El art. 189 LGSS dispone que se extingue en el momento en que el hijo cumpla nueve meses, salvo que la beneficiaria se haya reincorporado antes a su puesto o a otro compatible."
+  fuente: "LGSS, art. 189"
+  cita: "se extinguirá en el momento en que el hijo cumpla nueve meses"
+  dificultad: 2
+
+- id: sl-06-q08
+  enunciado: "Según la redacción vigente por la disposición transitoria vigésima sexta de la LGSS, la incapacidad permanente total para la profesión habitual es:"
+  opciones:
+    - "La que reduce al menos un 33 % el rendimiento sin impedir las tareas fundamentales."
+    - "La que inhabilita por completo al trabajador para toda profesión u oficio."
+    - "La que impide las tareas fundamentales de su profesión, pudiendo dedicarse a otra."
+    - "La que exige la asistencia de otra persona para los actos esenciales de la vida."
+  correcta: 2
+  explicacion: "La total inhabilita para todas o las fundamentales tareas de la profesión habitual, siempre que pueda dedicarse a otra distinta. La primera opción describe la parcial, la segunda la absoluta y la cuarta la gran incapacidad."
+  fuente: "LGSS, DT 26.ª (art. 194.4)"
+  cita: "Se entenderá por incapacidad permanente total para la profesión habitual la que inhabilite al trabajador para la realización de todas o de las fundamentales tareas de dicha profesión, siempre que pueda dedicarse a otra distinta."
+  dificultad: 2
+
+- id: sl-06-q09
+  enunciado: "Una trabajadora de 23 años solicita la prestación por nacimiento y cuidado de menor. El período mínimo de cotización exigido es:"
+  opciones:
+    - "Ninguno, por ser menor de veintiséis años."
+    - "180 días en los siete años anteriores o 360 en la vida laboral."
+    - "90 días en los siete años anteriores o 180 en la vida laboral."
+    - "360 días en los cinco años anteriores al inicio del descanso."
+  correcta: 2
+  explicacion: "Para quien tiene cumplidos 21 años y es menor de 26, el art. 178.1.b exige 90 días cotizados en los siete años anteriores al inicio del descanso o, alternativamente, 180 días en toda la vida laboral. Sin carencia solo los menores de 21 años."
+  fuente: "LGSS, art. 178.1.b"
+  cita: "el período mínimo de cotización exigido será de noventa días cotizados dentro de los siete años inmediatamente anteriores al momento de inicio del descanso"
+  dificultad: 2
+
+- id: sl-06-q10
+  enunciado: "El derecho al subsidio por incapacidad temporal se extingue, entre otras causas, por el transcurso del plazo máximo de:"
+  opciones:
+    - "Trescientos sesenta y cinco días naturales desde la baja médica."
+    - "Setecientos treinta días naturales desde la baja médica."
+    - "Dieciocho meses desde la primera recaída del proceso."
+    - "Quinientos cuarenta y cinco días naturales desde la baja médica."
+  correcta: 3
+  explicacion: "El art. 174.1 fija el plazo máximo en 545 días naturales desde la baja médica (365 más la prórroga de 180). Los 730 días son el límite de la demora de la calificación de la incapacidad permanente sumada a la incapacidad temporal (art. 174.2)."
+  fuente: "LGSS, art. 174.1"
+  cita: "El derecho al subsidio se extinguirá por el transcurso del plazo máximo de quinientos cuarenta y cinco días naturales desde la baja médica"
+  dificultad: 3
+
+- id: sl-06-q11
+  enunciado: "Para la pensión de incapacidad permanente derivada de enfermedad común de un trabajador de 40 años, el período mínimo de cotización es:"
+  opciones:
+    - "Un tercio del tiempo transcurrido desde los dieciséis años, sin mínimo alguno."
+    - "Un cuarto del tiempo desde los veinte años, con un mínimo de cinco años."
+    - "Mil ochocientos días en los diez años anteriores al hecho causante."
+    - "Quince años, de los cuales dos dentro de los últimos quince."
+  correcta: 1
+  explicacion: "El art. 195.3.b exige a quien tiene 31 o más años la cuarta parte del tiempo transcurrido desde los veinte años hasta el hecho causante, con un mínimo de cinco años, y al menos una quinta parte en los últimos diez años. Los 1.800 días son de la incapacidad permanente parcial."
+  fuente: "LGSS, art. 195.3.b"
+  cita: "la cuarta parte del tiempo transcurrido entre la fecha en que cumplió los veinte años y la del hecho causante de la pensión, con un mínimo, en todo caso, de cinco años"
+  dificultad: 3
+
+- id: sl-06-q12
+  enunciado: "La prestación por ejercicio corresponsable del cuidado del lactante protege:"
+  opciones:
+    - "La reducción de media hora de ambos progenitores, de los 9 a los 12 meses."
+    - "La reducción de una hora de un solo progenitor, hasta los 9 meses."
+    - "La suspensión del contrato de ambos progenitores durante tres meses."
+    - "La reducción de media hora de la madre hasta que el hijo cumpla un año."
+  correcta: 0
+  explicacion: "El art. 183 protege la reducción de jornada de media hora que llevan a cabo con la misma duración y régimen los dos progenitores, cuando ambos trabajan, para el cuidado del lactante desde que cumple nueve meses hasta los doce."
+  fuente: "LGSS, art. 183"
+  cita: "lleven a cabo con la misma duración y régimen los dos progenitores, adoptantes, guardadores con fines de adopción o acogedores de carácter permanente, cuando ambos trabajen, para el cuidado del lactante desde que cumpla nueve meses hasta los doce meses de edad"
+  dificultad: 3

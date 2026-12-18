@@ -1,0 +1,153 @@
+- id: pa-04-q01
+  enunciado: "Según el artículo 36.1 de la Ley 39/2015, los actos administrativos se producirán:"
+  opciones:
+    - "Por escrito en papel, salvo que el interesado elija expresamente los medios electrónicos."
+    - "Verbalmente, salvo que una ley exija expresamente la forma escrita para ese tipo de acto."
+    - "En la forma que elija libremente el órgano que los dicte en cada caso."
+    - "Por escrito y por medios electrónicos, salvo que su naturaleza exija otra forma."
+  correcta: 3
+  explicacion: "El art. 36.1 LPAC dice que los actos se producirán por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia."
+  fuente: "LPAC, art. 36.1"
+  cita: "Los actos administrativos se producirán por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia."
+  dificultad: 1
+
+- id: pa-04-q02
+  enunciado: "Según el artículo 35.1 de la Ley 39/2015, los actos que deban motivarse lo serán:"
+  opciones:
+    - "Con detallada exposición de todos los hechos y normas aplicables."
+    - "Con sucinta referencia de hechos y fundamentos de derecho."
+    - "Con referencia a los fundamentos de derecho, sin necesidad de citar los hechos."
+    - "Mediante remisión genérica a la normativa aplicable al procedimiento."
+  correcta: 1
+  explicacion: "La motivación exigida por el art. 35.1 consiste en una sucinta referencia de hechos y fundamentos de derecho: ni exhaustiva ni limitada solo al derecho."
+  fuente: "LPAC, art. 35.1"
+  cita: "Serán motivados, con sucinta referencia de hechos y fundamentos de derecho"
+  dificultad: 1
+
+- id: pa-04-q03
+  enunciado: "¿Cuál de los siguientes actos debe motivarse según el artículo 35.1 de la Ley 39/2015?"
+  opciones:
+    - "El dictado en el ejercicio de potestades discrecionales."
+    - "El que estime íntegramente la solicitud del interesado."
+    - "El que acuerde la acumulación de dos procedimientos."
+    - "El que comunique al interesado la fecha de recepción de su solicitud."
+  correcta: 0
+  explicacion: "El art. 35.1.i) exige motivar los actos dictados en el ejercicio de potestades discrecionales. Las demás actuaciones no figuran en la lista del art. 35.1."
+  fuente: "LPAC, art. 35.1.i)"
+  cita: "Los actos que se dicten en el ejercicio de potestades discrecionales, así como los que deban serlo en virtud de disposición legal o reglamentaria expresa."
+  dificultad: 1
+
+- id: pa-04-q04
+  enunciado: "Según el artículo 34.1 de la Ley 39/2015, los actos administrativos se producirán:"
+  opciones:
+    - "Por la autoridad de mayor rango del Departamento, previo informe de la asesoría jurídica."
+    - "Por cualquier órgano de la Administración que conozca del asunto, aunque no sea el competente."
+    - "Por el órgano competente, según los requisitos y el procedimiento establecidos."
+    - "Por el órgano que designe el interesado en su solicitud de iniciación."
+  correcta: 2
+  explicacion: "El art. 34.1 exige que los actos se produzcan por el órgano competente ajustándose a los requisitos y al procedimiento establecido, tanto si se dictan de oficio como a instancia del interesado."
+  fuente: "LPAC, art. 34.1"
+  cita: "se producirán por el órgano competente ajustándose a los requisitos y al procedimiento establecido."
+  dificultad: 1
+
+- id: pa-04-q05
+  enunciado: "Según el artículo 34.2 de la Ley 39/2015, el contenido de los actos se ajustará al ordenamiento jurídico y será:"
+  opciones:
+    - "Proporcionado y favorable a los interesados."
+    - "Motivado y notificado en todo caso."
+    - "Determinado y adecuado a los fines de aquéllos."
+    - "Expreso y conforme con la propuesta del instructor."
+  correcta: 2
+  explicacion: "El art. 34.2 dice que el contenido será determinado y adecuado a los fines de los actos. La motivación solo se exige en los casos del art. 35."
+  fuente: "LPAC, art. 34.2"
+  cita: "El contenido de los actos se ajustará a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquéllos."
+  dificultad: 2
+
+- id: pa-04-q06
+  enunciado: "Según el artículo 36.2 de la Ley 39/2015, cuando un órgano ejerza su competencia de forma verbal y sea necesaria la constancia escrita del acto, esta se efectuará y firmará por:"
+  opciones:
+    - "El titular del órgano inferior o el funcionario que la reciba oralmente."
+    - "El titular del órgano que dictó el acto, en el plazo de diez días."
+    - "El secretario general técnico del Departamento correspondiente."
+    - "El interesado, que deberá ratificarla ante el órgano que dictó el acto."
+  correcta: 0
+  explicacion: "La constancia escrita la efectúa y firma el titular del órgano inferior o funcionario que la reciba oralmente, expresando la autoridad de la que procede. Si se trata de resoluciones, el titular de la competencia autoriza una relación de las dictadas verbalmente."
+  fuente: "LPAC, art. 36.2"
+  cita: "se efectuará y firmará por el titular del órgano inferior o funcionario que la reciba oralmente, expresando en la comunicación del mismo la autoridad de la que procede."
+  dificultad: 2
+
+- id: pa-04-q07
+  enunciado: "Según el artículo 36.3 de la Ley 39/2015, cuando deba dictarse una serie de actos de la misma naturaleza, como nombramientos, concesiones o licencias:"
+  opciones:
+    - "Deben dictarse por separado, uno para cada interesado, aunque tengan la misma naturaleza."
+    - "Deben publicarse en el diario oficial sin necesidad de notificación individual a nadie."
+    - "Requieren la autorización previa del superior jerárquico del órgano competente."
+    - "Podrán refundirse en un único acto que individualice sus efectos para cada interesado."
+  correcta: 3
+  explicacion: "El art. 36.3 permite refundirlos en un único acto, acordado por el órgano competente, que especificará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado."
+  fuente: "LPAC, art. 36.3"
+  cita: "podrán refundirse en un único acto, acordado por el órgano competente, que especificará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado."
+  dificultad: 2
+
+- id: pa-04-q08
+  enunciado: "Según el artículo 35.1 de la Ley 39/2015, debe motivarse el acto que:"
+  opciones:
+    - "Admita a trámite una solicitud de iniciación."
+    - "Rechace pruebas propuestas por los interesados."
+    - "Acuerde abrir un período de información pública."
+    - "Comunique a los interesados el inicio de la prueba."
+  correcta: 1
+  explicacion: "El art. 35.1.f) exige motivar los actos que rechacen pruebas propuestas por los interesados. El art. 77.3 añade que el instructor solo puede rechazarlas cuando sean manifiestamente improcedentes o innecesarias, mediante resolución motivada."
+  fuente: "LPAC, art. 35.1.f)"
+  cita: "Los actos que rechacen pruebas propuestas por los interesados."
+  dificultad: 2
+
+- id: pa-04-q09
+  enunciado: "En la clasificación doctrinal de los actos administrativos, los que amplían la esfera jurídica de su destinatario, como una licencia o una subvención, se denominan:"
+  opciones:
+    - "Actos favorables."
+    - "Actos de gravamen."
+    - "Actos de trámite."
+    - "Actos presuntos."
+  correcta: 0
+  explicacion: "Los actos favorables o ampliatorios reconocen derechos o ventajas. Los de gravamen o desfavorables restringen la esfera del destinatario (una sanción). Los de trámite preparan la resolución y los presuntos derivan del silencio."
+  fuente: "Doctrina administrativa"
+  dificultad: 2
+
+- id: pa-04-q10
+  enunciado: "Según el artículo 35.2 de la Ley 39/2015, la motivación de los actos que pongan fin a los procedimientos selectivos y de concurrencia competitiva:"
+  opciones:
+    - "No es necesaria, porque basta con publicar la lista de aspirantes seleccionados en el boletín."
+    - "Debe contener siempre la puntuación de cada aspirante y su valoración individual."
+    - "Debe hacerse mediante informe del órgano de selección incorporado a la resolución."
+    - "Se ajusta a la convocatoria, pero deben quedar acreditados los fundamentos de la resolución."
+  correcta: 3
+  explicacion: "El art. 35.2 remite a lo que dispongan las normas que regulen las convocatorias, debiendo, en todo caso, quedar acreditados en el procedimiento los fundamentos de la resolución que se adopte."
+  fuente: "LPAC, art. 35.2"
+  cita: "se realizará de conformidad con lo que dispongan las normas que regulen sus convocatorias, debiendo, en todo caso, quedar acreditados en el procedimiento los fundamentos de la resolución que se adopte."
+  dificultad: 3
+
+- id: pa-04-q11
+  enunciado: "Según el artículo 88.6 de la Ley 39/2015, la aceptación de informes o dictámenes servirá de motivación a la resolución:"
+  opciones:
+    - "En todo caso, aunque no se incorporen al texto de la resolución."
+    - "Solo si se trata de informes preceptivos y vinculantes."
+    - "Cuando se incorporen al texto de la misma."
+    - "Solo si el interesado no formuló alegaciones en contra."
+  correcta: 2
+  explicacion: "El art. 88.6 dispone que la aceptación de informes o dictámenes servirá de motivación a la resolución cuando se incorporen al texto de la misma."
+  fuente: "LPAC, art. 88.6"
+  cita: "La aceptación de informes o dictámenes servirá de motivación a la resolución cuando se incorporen al texto de la misma."
+  dificultad: 3
+
+- id: pa-04-q12
+  enunciado: "En la definición doctrinal clásica, el acto administrativo es una declaración de voluntad, de juicio, de conocimiento o de deseo realizada por la Administración en el ejercicio de una potestad administrativa distinta de:"
+  opciones:
+    - "La potestad sancionadora."
+    - "La potestad reglamentaria."
+    - "La potestad expropiatoria."
+    - "La potestad de autotutela."
+  correcta: 1
+  explicacion: "La definición excluye la potestad reglamentaria porque su ejercicio produce reglamentos, que son normas, no actos. Las potestades sancionadora o expropiatoria, en cambio, se ejercen precisamente mediante actos."
+  fuente: "Doctrina administrativa"
+  dificultad: 3

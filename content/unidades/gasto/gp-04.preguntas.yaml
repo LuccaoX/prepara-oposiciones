@@ -1,0 +1,155 @@
+- id: gp-04-q01
+  enunciado: "Según el artículo 140 de la LGP, el control interno de la gestión económica y financiera del sector público estatal corresponde a:"
+  opciones:
+    - "La Intervención General de la Administración del Estado."
+    - "El Tribunal de Cuentas."
+    - "La Dirección General del Tesoro y Política Financiera."
+    - "La Dirección General de Presupuestos."
+  correcta: 0
+  explicacion: "El art. 140.2 atribuye el control interno a la IGAE, con plena autonomía respecto de las autoridades y entidades cuya gestión controle. El Tribunal de Cuentas ejerce el control externo (art. 140.1)."
+  fuente: "LGP, art. 140.2"
+  cita: "La Intervención General de la Administración del Estado ejercerá en los términos previstos en esta ley el control interno de la gestión económica y financiera del sector público estatal"
+  dificultad: 1
+
+- id: gp-04-q02
+  enunciado: "Según el artículo 142.2 de la LGP, el control interno se realiza mediante el ejercicio de la función interventora, el control financiero permanente y:"
+  opciones:
+    - "El control parlamentario."
+    - "La auditoría pública."
+    - "La fiscalización externa."
+    - "El enjuiciamiento contable."
+  correcta: 1
+  explicacion: "Las tres modalidades del control interno de la IGAE son la función interventora, el control financiero permanente y la auditoría pública. La fiscalización externa y el enjuiciamiento contable son funciones del Tribunal de Cuentas."
+  fuente: "LGP, art. 142.2"
+  cita: "El control se realizará mediante el ejercicio de la función interventora, el control financiero permanente y la auditoría pública"
+  dificultad: 1
+
+- id: gp-04-q03
+  enunciado: "Según el artículo 150 de la LGP, en la intervención material:"
+  opciones:
+    - "Se examinan los documentos que deben incorporarse al expediente."
+    - "Se verifica la competencia del órgano que aprueba el gasto."
+    - "Se comprueba la real y efectiva aplicación de los fondos públicos."
+    - "Se comprueba la existencia de crédito adecuado y suficiente."
+  correcta: 2
+  explicacion: "En la intervención material se comprueba la real y efectiva aplicación de los fondos públicos. La verificación de los requisitos legales mediante el examen de los documentos del expediente es la intervención formal."
+  fuente: "LGP, art. 150.1"
+  cita: "En la intervención material se comprobará la real y efectiva aplicación de los fondos públicos."
+  dificultad: 1
+
+- id: gp-04-q04
+  enunciado: "Según el artículo 154.1 de la LGP, la formulación del reparo por la Intervención:"
+  opciones:
+    - "No impide continuar la tramitación ordinaria del expediente."
+    - "Puede hacerse verbalmente ante el titular del órgano gestor."
+    - "Obliga a elevar en todo caso el asunto al Consejo de Ministros."
+    - "Suspende la tramitación del expediente hasta que se solvente."
+  correcta: 3
+  explicacion: "El reparo se formula por escrito, con cita de los preceptos legales, y suspende la tramitación hasta que se subsanan las deficiencias o se resuelve la discrepancia. Las observaciones complementarias, en cambio, no tienen efectos suspensivos."
+  fuente: "LGP, art. 154.1"
+  cita: "La formulación del reparo suspenderá la tramitación del expediente hasta que sea solventado"
+  dificultad: 1
+
+- id: gp-04-q05
+  enunciado: "Según el artículo 148 de la LGP, la función interventora controla los actos del sector público estatal que den lugar al reconocimiento de derechos o a la realización de gastos:"
+  opciones:
+    - "Antes de que sean aprobados."
+    - "Una vez aprobados y antes de su publicación."
+    - "Con posterioridad, mediante técnicas de auditoría."
+    - "De forma continua a lo largo del ejercicio."
+  correcta: 0
+  explicacion: "La función interventora es un control previo: controla los actos antes de que sean aprobados. El control continuo es el financiero permanente y el posterior, la auditoría pública."
+  fuente: "LGP, art. 148"
+  cita: "La función interventora tiene por objeto controlar, antes de que sean aprobados, los actos del sector público estatal"
+  dificultad: 2
+
+- id: gp-04-q06
+  enunciado: "Según el Real Decreto 2188/1995, con carácter general, la Intervención fiscalizará el expediente en el plazo máximo de:"
+  opciones:
+    - "Cinco días."
+    - "10 días."
+    - "15 días."
+    - "Un mes."
+  correcta: 1
+  explicacion: "El plazo general es de 10 días desde el siguiente a la recepción. Se reduce a cinco días si la tramitación es urgente o se aplica el régimen especial de requisitos básicos."
+  fuente: "Real Decreto 2188/1995, art. 13.2"
+  cita: "La Intervención fiscalizará el expediente en el plazo máximo de 10 días contado desde el siguiente a la fecha de recepción."
+  dificultad: 2
+
+- id: gp-04-q07
+  enunciado: "Según el artículo 151 de la LGP, no están sometidos a fiscalización previa los gastos menores de 5.000 euros cuyo pago se realice mediante:"
+  opciones:
+    - "Transferencia bancaria a acreedores directos."
+    - "Cheque nominativo no a la orden."
+    - "El procedimiento especial de anticipo de caja fija."
+    - "Pagos en formalización a conceptos no presupuestarios."
+  correcta: 2
+  explicacion: "El art. 151.c) excluye de la fiscalización previa los gastos menores de 5.000 euros pagados mediante anticipo de caja fija, regulado en el art. 78 LGP."
+  fuente: "LGP, art. 151.c)"
+  cita: "los gastos menores de 5.000 euros cuyo pago se realice mediante el procedimiento especial de anticipo de caja fija"
+  dificultad: 2
+
+- id: gp-04-q08
+  enunciado: "Según el artículo 155 de la LGP, si el reparo lo ha formulado la Intervención General de la Administración del Estado y subsiste la discrepancia, la resolución definitiva corresponde a:"
+  opciones:
+    - "El Ministro de Hacienda."
+    - "El Tribunal de Cuentas."
+    - "El Subsecretario del departamento."
+    - "El Consejo de Ministros."
+  correcta: 3
+  explicacion: "Cuando el reparo lo formula la IGAE, o esta confirma el de otra intervención, y subsiste la discrepancia, resuelve el Consejo de Ministros. Si el reparo es de una intervención delegada, resuelve la IGAE."
+  fuente: "LGP, art. 155.b)"
+  cita: "corresponderá al Consejo de Ministros adoptar resolución definitiva"
+  dificultad: 2
+
+- id: gp-04-q09
+  enunciado: "Según la LGP, la verificación de forma continua, realizada a través de la correspondiente intervención delegada, de la situación y el funcionamiento de las entidades del sector público estatal en el aspecto económico-financiero es:"
+  opciones:
+    - "El control financiero permanente."
+    - "La función interventora."
+    - "La auditoría pública de cumplimiento."
+    - "La auditoría operativa."
+  correcta: 0
+  explicacion: "Es la definición del control financiero permanente del art. 157 LGP. Las auditorías son verificaciones posteriores y la función interventora es previa."
+  fuente: "LGP, art. 157"
+  cita: "tendrá por objeto la verificación de una forma continua realizada a través de la correspondiente intervención delegada"
+  dificultad: 2
+
+- id: gp-04-q10
+  enunciado: "Según el artículo 156 de la LGP, en caso de omisión de una fiscalización preceptiva, acordar el sometimiento del asunto al Consejo de Ministros corresponde a:"
+  opciones:
+    - "La Intervención General, que actúa siempre de oficio."
+    - "El titular del departamento, sin posibilidad de delegar."
+    - "El Subsecretario, por delegación expresa del Ministro."
+    - "El órgano que hubiera iniciado las actuaciones del gasto."
+  correcta: 1
+  explicacion: "Corresponde al titular del departamento del órgano que tramitó el expediente, o al que esté adscrito el organismo autónomo, y la ley prohíbe delegar esta competencia. El acuerdo favorable del Consejo de Ministros no exime de responsabilidades."
+  fuente: "LGP, art. 156.3"
+  cita: "sin que dicha competencia pueda ser objeto de delegación, acordar, en su caso, el sometimiento del asunto al Consejo de Ministros"
+  dificultad: 3
+
+- id: gp-04-q11
+  enunciado: "Según el artículo 164 de la LGP, la modalidad de auditoría pública que verifica que los actos, operaciones y procedimientos de gestión económico-financiera se han desarrollado de conformidad con las normas aplicables es la auditoría:"
+  opciones:
+    - "De regularidad contable."
+    - "Operativa."
+    - "De cumplimiento."
+    - "De cuentas anuales."
+  correcta: 2
+  explicacion: "Es la auditoría de cumplimiento. La de regularidad contable revisa la información contable y la operativa valora la racionalidad económico-financiera y la buena gestión. La de cuentas anuales es una modalidad de la de regularidad contable (art. 167)."
+  fuente: "LGP, art. 164.1.b)"
+  cita: "La auditoría de cumplimiento, cuyo objeto consiste en la verificación de que los actos, operaciones y procedimientos de gestión económico-financiera se han desarrollado de conformidad con las normas que les son de aplicación."
+  dificultad: 3
+
+- id: gp-04-q12
+  enunciado: "Según el artículo 154.2 de la LGP, en el régimen general de fiscalización, cuando los defectos del expediente derivan del incumplimiento de requisitos o trámites no esenciales, la Intervención:"
+  opciones:
+    - "Debe formular en todo caso reparo con efectos suspensivos."
+    - "Debe remitir el expediente al Consejo de Ministros para resolver."
+    - "Debe devolver el expediente al gestor sin pronunciarse sobre él."
+    - "Puede informar favorablemente, condicionado a la subsanación."
+  correcta: 3
+  explicacion: "Puede emitir informe favorable, pero la eficacia del acto queda condicionada a la subsanación antes de aprobar el expediente. Si el gestor no subsana, se considera formulado el reparo. Esta posibilidad no existe en el régimen de requisitos básicos."
+  fuente: "LGP, art. 154.2"
+  cita: "la Intervención podrá emitir informe favorable, pero la eficacia del acto quedará condicionada a la subsanación de dichos defectos"
+  dificultad: 3

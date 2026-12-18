@@ -1,0 +1,155 @@
+- id: fd-03-q01
+  enunciado: "¿Cuál de los siguientes figura entre los principios de actuación de los empleados públicos enumerados en el artículo 52 del TREBEP?"
+  opciones:
+    - "Ejemplaridad."
+    - "Jerarquía."
+    - "Descentralización."
+    - "Desconcentración."
+  correcta: 0
+  explicacion: "La ejemplaridad es uno de los quince principios del art. 52. Jerarquía, descentralización y desconcentración son principios de actuación de la Administración del art. 103.1 de la Constitución, no deberes del empleado público del art. 52 TREBEP."
+  fuente: "TREBEP, art. 52"
+  cita: "transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez"
+  dificultad: 1
+
+- id: fd-03-q02
+  enunciado: "Según el artículo 52 del TREBEP, el Código de Conducta de los empleados públicos está configurado por:"
+  opciones:
+    - "Los derechos y deberes individuales."
+    - "Las faltas y sanciones disciplinarias."
+    - "Los principios de mérito y capacidad."
+    - "Los principios éticos y de conducta."
+  correcta: 3
+  explicacion: "El art. 52 dice que los principios enumerados inspiran el Código de Conducta, configurado por los principios éticos (art. 53) y de conducta (art. 54)."
+  fuente: "TREBEP, art. 52"
+  cita: "Código de Conducta de los empleados públicos configurado por los principios éticos y de conducta regulados en los artículos siguientes."
+  dificultad: 1
+
+- id: fd-03-q03
+  enunciado: "Según el artículo 54.6 del TREBEP, los empleados públicos rechazarán cualquier regalo, favor o servicio en condiciones ventajosas:"
+  opciones:
+    - "Cuyo valor supere el límite que fije cada Administración."
+    - "Que vaya más allá de los usos habituales, sociales y de cortesía."
+    - "Que proceda de una persona interesada en un procedimiento."
+    - "Sea cual sea su valor, incluidos los de mera cortesía."
+  correcta: 1
+  explicacion: "El art. 54.6 obliga a rechazar los regalos, favores o servicios en condiciones ventajosas que vayan más allá de los usos habituales, sociales y de cortesía, sin perjuicio de lo establecido en el Código Penal. No fija un valor económico."
+  fuente: "TREBEP, art. 54.6"
+  cita: "Se rechazará cualquier regalo, favor o servicio en condiciones ventajosas que vaya más allá de los usos habituales, sociales y de cortesía"
+  dificultad: 1
+
+- id: fd-03-q04
+  enunciado: "Según el artículo 54.11 del TREBEP, los empleados públicos garantizarán la atención al ciudadano:"
+  opciones:
+    - "En castellano, por ser la lengua española oficial del Estado."
+    - "En cualquier lengua oficial de la Unión Europea que solicite."
+    - "En la lengua que lo solicite, siempre que sea oficial en el territorio."
+    - "En la lengua oficial que elija el propio empleado público que le atiende."
+  correcta: 2
+  explicacion: "El art. 54.11 garantiza la atención al ciudadano en la lengua que solicite siempre que sea oficial en el territorio."
+  fuente: "TREBEP, art. 54.11"
+  cita: "Garantizarán la atención al ciudadano en la lengua que lo solicite siempre que sea oficial en el territorio."
+  dificultad: 1
+
+- id: fd-03-q05
+  enunciado: "Según el artículo 52 del TREBEP, los principios y reglas del capítulo sobre deberes y Código de Conducta:"
+  opciones:
+    - "Constituyen por sí mismos faltas disciplinarias de carácter leve."
+    - "Carecen de cualquier efecto sobre el régimen disciplinario."
+    - "Solo se aplican al personal directivo público profesional."
+    - "Informarán la interpretación y aplicación del régimen disciplinario."
+  correcta: 3
+  explicacion: "El último párrafo del art. 52 dispone que estos principios y reglas informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos. No tipifican faltas por sí mismos."
+  fuente: "TREBEP, art. 52"
+  cita: "Los principios y reglas establecidos en este capítulo informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos."
+  dificultad: 2
+
+- id: fd-03-q06
+  enunciado: "¿Cuál de los siguientes es un principio ético del artículo 53 del TREBEP y no un principio de conducta del artículo 54?"
+  opciones:
+    - "Abstenerse en los asuntos en que tengan un interés personal."
+    - "Mantener actualizada su formación y cualificación."
+    - "Observar las normas sobre seguridad y salud laboral."
+    - "Garantizar la constancia y permanencia de los documentos."
+  correcta: 0
+  explicacion: "La abstención en los asuntos con interés personal es un principio ético (art. 53.5). La formación (art. 54.8), la seguridad y salud laboral (art. 54.9) y la conservación de documentos (art. 54.7) son principios de conducta."
+  fuente: "TREBEP, art. 53.5"
+  cita: "Se abstendrán en aquellos asuntos en los que tengan un interés personal"
+  dificultad: 2
+
+- id: fd-03-q07
+  enunciado: "¿Cuál de los siguientes es un principio de conducta del artículo 54 del TREBEP?"
+  opciones:
+    - "Ajustar su actuación a los principios de lealtad y buena fe."
+    - "No aceptar ningún trato de favor de personas físicas o entidades privadas."
+    - "Administrar los recursos y bienes públicos con austeridad."
+    - "Guardar secreto de las materias clasificadas."
+  correcta: 2
+  explicacion: "La administración austera de los recursos y bienes públicos es un principio de conducta (art. 54.5). La lealtad y buena fe (art. 53.3), el rechazo del trato de favor (art. 53.7) y el secreto (art. 53.12) son principios éticos."
+  fuente: "TREBEP, art. 54.5"
+  cita: "Administrarán los recursos y bienes públicos con austeridad, y no utilizarán los mismos en provecho propio o de personas allegadas."
+  dificultad: 2
+
+- id: fd-03-q08
+  enunciado: "Según el artículo 53.6 del TREBEP, los empleados públicos no contraerán obligaciones económicas ni intervendrán en operaciones financieras o negocios jurídicos con personas o entidades:"
+  opciones:
+    - "En ningún caso, mientras mantengan la condición de empleado público en activo."
+    - "Cuando pueda suponer un conflicto de intereses con las obligaciones de su puesto."
+    - "Sin la autorización previa y expresa de la Subsecretaría de su departamento."
+    - "Cuando la operación supere el diez por ciento de su patrimonio personal."
+  correcta: 1
+  explicacion: "El art. 53.6 no prohíbe toda operación económica: solo las que puedan suponer un conflicto de intereses con las obligaciones del puesto público."
+  fuente: "TREBEP, art. 53.6"
+  cita: "No contraerán obligaciones económicas ni intervendrán en operaciones financieras, obligaciones patrimoniales o negocios jurídicos con personas o entidades cuando pueda suponer un conflicto de intereses con las obligaciones de su puesto público."
+  dificultad: 2
+
+- id: fd-03-q09
+  enunciado: "Respecto de los asuntos que conocen por razón de su cargo y que no son materias clasificadas ni de difusión prohibida, el artículo 53.12 del TREBEP exige a los empleados públicos:"
+  opciones:
+    - "Guardar secreto absoluto, igual que con las materias clasificadas."
+    - "Comunicarlos únicamente a sus superiores jerárquicos si se los piden."
+    - "Difundirlos solo si lo autoriza expresamente el órgano competente."
+    - "Mantener la debida discreción, sin usar la información en beneficio propio."
+  correcta: 3
+  explicacion: "El art. 53.12 distingue: secreto para las materias clasificadas u otras cuya difusión esté prohibida legalmente, y debida discreción para los demás asuntos conocidos por razón del cargo, sin hacer uso de esa información en beneficio propio o de terceros ni en perjuicio del interés público."
+  fuente: "TREBEP, art. 53.12"
+  cita: "mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo"
+  dificultad: 2
+
+- id: fd-03-q10
+  enunciado: "Según el artículo 53.9 del TREBEP, los empleados públicos no influirán en la agilización o resolución de un trámite o procedimiento administrativo:"
+  opciones:
+    - "Sin justa causa y, nunca, si supone un privilegio para cargos públicos o su entorno."
+    - "En ningún caso, aunque exista una justa causa y no se perjudique a terceros."
+    - "Salvo que lo solicite por escrito el titular de un cargo público o su entorno."
+    - "Sin autorización previa y por escrito de su superior jerárquico inmediato."
+  correcta: 0
+  explicacion: "El art. 53.9 prohíbe influir sin justa causa y, en ningún caso, cuando ello comporte un privilegio en beneficio de los titulares de cargos públicos o su entorno familiar y social inmediato, o un menoscabo de los intereses de terceros."
+  fuente: "TREBEP, art. 53.9"
+  cita: "No influirán en la agilización o resolución de trámite o procedimiento administrativo sin justa causa y, en ningún caso, cuando ello comporte un privilegio en beneficio de los titulares de los cargos públicos o su entorno familiar y social inmediato"
+  dificultad: 3
+
+- id: fd-03-q11
+  enunciado: "Si la orden profesional de un superior constituye una infracción manifiesta del ordenamiento jurídico, según el artículo 54.3 del TREBEP el empleado público debe:"
+  opciones:
+    - "Cumplirla y comunicarla después al Ministerio Fiscal para que actúe."
+    - "Cumplirla, pero dejando constancia escrita de su desacuerdo en el expediente."
+    - "Ponerla inmediatamente en conocimiento de los órganos de inspección procedentes."
+    - "Ponerla inmediatamente en conocimiento de la Junta de Personal de su unidad."
+  correcta: 2
+  explicacion: "El deber de obediencia del art. 54.3 cede ante las órdenes que constituyan una infracción manifiesta del ordenamiento jurídico, que el empleado pondrá inmediatamente en conocimiento de los órganos de inspección procedentes."
+  fuente: "TREBEP, art. 54.3"
+  cita: "salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes."
+  dificultad: 3
+
+- id: fd-03-q12
+  enunciado: "Según el artículo 54.7 del TREBEP, los empleados públicos garantizarán la constancia y permanencia de los documentos:"
+  opciones:
+    - "Para su remisión al archivo central en el plazo de un año."
+    - "Para su transmisión y entrega a sus posteriores responsables."
+    - "Para su publicación en la sede electrónica correspondiente."
+    - "Para su consulta por los ciudadanos que lo soliciten."
+  correcta: 1
+  explicacion: "El art. 54.7 dice que garantizarán la constancia y permanencia de los documentos para su transmisión y entrega a sus posteriores responsables."
+  fuente: "TREBEP, art. 54.7"
+  cita: "Garantizarán la constancia y permanencia de los documentos para su transmisión y entrega a sus posteriores responsables."
+  dificultad: 3

@@ -1,0 +1,144 @@
+- id: ol-02-q01
+  enunciado: "¿Qué ocurre con un destinatario incluido en el campo CCO de un mensaje?"
+  opciones:
+    - "Recibe el mensaje, pero no puede responder al remitente."
+    - "Recibe una copia sin que su nombre sea visible para los demás."
+    - "Recibe el mensaje solo cuando lo abre el destinatario principal."
+    - "Recibe el mensaje sin los archivos adjuntos."
+  correcta: 1
+  explicacion: "El destinatario en CCO (copia carbón oculta) recibe una copia del mensaje sin que su nombre sea visible para los demás destinatarios. Recibe el mensaje completo, con sus adjuntos, y puede responder."
+  fuente: "Soporte de Microsoft: Mostrar, ocultar y ver el campo CCO"
+  dificultad: 1
+
+- id: ol-02-q02
+  enunciado: "Se responde a un mensaje que traía un archivo adjunto usando el botón Responder. ¿Qué ocurre con el adjunto?"
+  opciones:
+    - "Se incluye automáticamente en la respuesta."
+    - "Se incluye solo si el remitente lo pidió."
+    - "Se convierte en un vínculo dentro del texto."
+    - "No se incluye en la respuesta."
+  correcta: 3
+  explicacion: "Al responder (y al responder a todos) los datos adjuntos no se incluyen, porque se devolvería el mismo archivo a quien lo envió. Al reenviar, en cambio, los adjuntos se incluyen automáticamente."
+  fuente: "Soporte de Microsoft: Responder o reenviar un mensaje de correo"
+  dificultad: 1
+
+- id: ol-02-q03
+  enunciado: "Hay que hacer llegar a un compañero que no estaba en la conversación un mensaje recibido junto con su archivo adjunto. ¿Qué acción es la adecuada?"
+  opciones:
+    - "Responder a todos."
+    - "Responder."
+    - "Reenviar."
+    - "Marcar como no leído."
+  correcta: 2
+  explicacion: "Reenviar envía el mensaje a destinatarios nuevos, que se escriben en Para, e incluye automáticamente los datos adjuntos originales. Responder y Responder a todos solo van a quienes ya participaban y no llevan los adjuntos."
+  fuente: "Soporte de Microsoft: Responder o reenviar un mensaje de correo"
+  dificultad: 1
+
+- id: ol-02-q04
+  enunciado: "¿A quién se envía la respuesta cuando se pulsa Responder a todos?"
+  opciones:
+    - "Al remitente y a todos los destinatarios de Para y CC."
+    - "Al remitente y a todos los destinatarios de Para, CC y CCO."
+    - "Solo a los destinatarios de la línea Para, sin el remitente."
+    - "A todos los contactos de la libreta de direcciones."
+  correcta: 0
+  explicacion: "Responder a todos envía la respuesta al remitente original y a todos los demás destinatarios de las líneas Para y CC. Los destinatarios en CCO no se incluyen, porque solo el remitente sabe que estaban."
+  fuente: "Soporte de Microsoft: Responder o reenviar un mensaje de correo"
+  dificultad: 2
+
+- id: ol-02-q05
+  enunciado: "En Outlook, ¿qué combinación de teclas envía el mensaje que se está escribiendo, tanto en el Outlook clásico como en el nuevo?"
+  opciones:
+    - "Ctrl+Mayús+R"
+    - "Ctrl+F"
+    - "Ctrl+Q"
+    - "Ctrl+Entrar"
+  correcta: 3
+  explicacion: "Ctrl+Entrar envía el mensaje en las dos versiones de Outlook. Ctrl+Mayús+R es Responder a todos, Ctrl+F es Reenviar y Ctrl+Q marca el mensaje como leído."
+  fuente: "Soporte de Microsoft: Métodos abreviados de teclado para Outlook"
+  dificultad: 2
+
+- id: ol-02-q06
+  enunciado: "Se envía un mensaje con confirmación de entrega y llega la confirmación. ¿Qué indica?"
+  opciones:
+    - "Que el destinatario ha abierto y leído el mensaje."
+    - "Que el mensaje se entregó en el buzón del destinatario."
+    - "Que el destinatario ha aceptado recibir mensajes del remitente."
+    - "Que el mensaje no contenía virus ni adjuntos peligrosos."
+  correcta: 1
+  explicacion: "La confirmación de entrega indica que el mensaje se entregó en el buzón del destinatario, pero no que lo haya visto o abierto. Para saber si se abrió está la confirmación de lectura, que el destinatario puede negarse a enviar."
+  fuente: "Soporte de Microsoft: Agregar y solicitar confirmaciones de lectura y entrega"
+  dificultad: 2
+
+- id: ol-02-q07
+  enunciado: "Sobre la confirmación de lectura en Outlook, ¿qué afirmación es correcta?"
+  opciones:
+    - "El destinatario puede negarse a enviarla."
+    - "Se envía siempre, aunque el destinatario no quiera."
+    - "Solo funciona con cuentas POP o IMAP."
+    - "Indica que el mensaje se entregó, aunque no se haya abierto."
+  correcta: 0
+  explicacion: "La confirmación de lectura indica que el mensaje se ha abierto, pero el destinatario puede negarse a enviarla y no hay forma de obligarle. Las confirmaciones no están disponibles para cuentas POP o IMAP."
+  fuente: "Soporte de Microsoft: Agregar y solicitar confirmaciones de lectura y entrega"
+  dificultad: 2
+
+- id: ol-02-q08
+  enunciado: "Según Microsoft, ¿cuándo es apropiado marcar un mensaje con importancia baja?"
+  opciones:
+    - "Cuando el mensaje lleva archivos adjuntos grandes."
+    - "Cuando se envía a destinatarios de fuera de la organización."
+    - "Cuando es solo una nota o un asunto no relacionado con el trabajo."
+    - "Cuando no se quiere que el destinatario pueda reenviarlo."
+  correcta: 2
+  explicacion: "La importancia alta se usa cuando el mensaje necesita atención urgente; la baja, cuando el mensaje es solo una nota o trata un tema no relacionado con el trabajo. La importancia no limita lo que el destinatario puede hacer con el mensaje."
+  fuente: "Soporte de Microsoft: Marcar un mensaje como de importancia alta o baja"
+  dificultad: 1
+
+- id: ol-02-q09
+  enunciado: "Con las respuestas automáticas de Outlook activadas, un mismo compañero de la organización escribe cinco veces durante la ausencia. ¿Cuántas respuestas automáticas recibe?"
+  opciones:
+    - "Cinco, una por cada mensaje."
+    - "Dos: una al primer mensaje y otra al último."
+    - "Una al día mientras dure la ausencia."
+    - "Una sola vez."
+  correcta: 3
+  explicacion: "Las respuestas automáticas envían el mensaje personalizado una vez a cada persona que escriba durante la ausencia, no una vez por cada mensaje recibido."
+  fuente: "Soporte de Microsoft: Enviar respuestas automáticas de fuera de la oficina desde Outlook"
+  dificultad: 2
+
+- id: ol-02-q10
+  enunciado: "Una regla de Outlook redirige (no reenvía) los mensajes recibidos a otra dirección. Si quien los recibe responde, ¿a quién va la respuesta?"
+  opciones:
+    - "A la persona que creó la regla de redirección."
+    - "Al remitente original del mensaje."
+    - "A todos los que recibieron el mensaje original."
+    - "A nadie: los mensajes redirigidos no admiten respuesta."
+  correcta: 1
+  explicacion: "Un mensaje redirigido mantiene al remitente original en el campo De, y la respuesta va a ese remitente original. En cambio, un mensaje reenviado aparece como recibido y reenviado, y la respuesta va a la dirección desde la que se reenvió."
+  fuente: "Soporte de Microsoft: Administrar mensajes de correo mediante reglas (reenviar y redirigir)"
+  dificultad: 3
+
+- id: ol-02-q11
+  enunciado: "Con una cuenta profesional, se configuran respuestas automáticas para personas de fuera de la organización. ¿Qué recomienda Microsoft?"
+  opciones:
+    - "Enviarlas solo a los contactos, para no responder a boletines y correo no deseado."
+    - "Enviarlas a todo remitente externo, para que nadie quede sin aviso."
+    - "No configurarlas nunca para personas de fuera de la organización."
+    - "Escribir el mismo texto que para las personas de la organización."
+  correcta: 0
+  explicacion: "Si se responde a cualquier persona de fuera de la organización, la respuesta automática se enviará a todos los correos recibidos, incluidos boletines, anuncios y correo no deseado. Por eso Microsoft recomienda enviarlas solo a los contactos. Se pueden escribir mensajes distintos para dentro y fuera."
+  fuente: "Soporte de Microsoft: Enviar respuestas automáticas de fuera de la oficina desde Outlook"
+  dificultad: 3
+
+- id: ol-02-q12
+  enunciado: "Una unidad debe enviar una convocatoria a 40 ciudadanos que no se conocen entre sí. ¿Cómo conviene poner sus direcciones de correo?"
+  opciones:
+    - "En el campo Para, para que conste a quién se ha enviado."
+    - "En el campo CC, porque solo es una copia informativa."
+    - "En el campo CCO, para que nadie vea las direcciones de los demás."
+    - "En una tabla dentro del cuerpo del mensaje, para dejar constancia."
+  correcta: 2
+  explicacion: "En CCO cada destinatario recibe el mensaje sin ver las direcciones de los demás, lo que protege su privacidad. Una dirección de correo de una persona es un dato personal: el RGPD define los datos personales como toda información sobre una persona física identificada o identificable (art. 4.1)."
+  fuente: "RGPD, art. 4.1; Soporte de Microsoft: campo CCO"
+  cita: "toda información sobre una persona física identificada o identificable"
+  dificultad: 3

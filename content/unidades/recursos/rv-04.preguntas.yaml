@@ -1,0 +1,155 @@
+- id: rv-04-q01
+  enunciado: "¿Cuál de los siguientes órganos forma parte del orden jurisdiccional contencioso-administrativo según el artículo 6 de la Ley 29/1998?"
+  opciones:
+    - "La Sala de lo Civil y Penal de los Tribunales Superiores de Justicia."
+    - "La Sala de lo Social de la Audiencia Nacional."
+    - "Los Juzgados Centrales de lo Contencioso-administrativo."
+    - "La Sala de Apelación de la Audiencia Nacional."
+  correcta: 2
+  explicacion: "El art. 6 enumera los Juzgados de lo Contencioso-administrativo, los Juzgados Centrales, las Salas de lo Contencioso de los TSJ, de la Audiencia Nacional y del Tribunal Supremo. Las demás son salas de otros órdenes jurisdiccionales."
+  fuente: "LJCA, art. 6"
+  cita: "b) Juzgados Centrales de lo Contencioso-administrativo."
+  dificultad: 1
+
+- id: rv-04-q02
+  enunciado: "Según el artículo 106.1 de la Constitución, los Tribunales controlan:"
+  opciones:
+    - "La potestad reglamentaria y la legalidad de la actuación administrativa, y su sometimiento a sus fines."
+    - "La oportunidad y la legalidad de la actuación administrativa, así como la eficacia de los servicios públicos."
+    - "La potestad legislativa delegada y la eficacia de la actuación administrativa y de sus fines."
+    - "La actuación del Gobierno y de la Administración, incluida la dirección de la política interior."
+  correcta: 0
+  explicacion: "El art. 106.1 CE dice literalmente que los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican. No controlan la oportunidad política."
+  fuente: "CE, art. 106.1"
+  cita: "Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican."
+  dificultad: 1
+
+- id: rv-04-q03
+  enunciado: "Las reclamaciones de responsabilidad patrimonial contra las Administraciones públicas corresponden al orden jurisdiccional:"
+  opciones:
+    - "Civil, cuando el daño derive de una relación de Derecho privado."
+    - "Social, cuando el perjudicado sea un empleado público laboral."
+    - "Civil, cuando la Administración cuente con un seguro de responsabilidad."
+    - "Contencioso-administrativo, cualquiera que sea el tipo de relación de que derive."
+  correcta: 3
+  explicacion: "El art. 2.e) LJCA atribuye al orden contencioso la responsabilidad patrimonial de las Administraciones, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que derive, sin que puedan ser demandadas por este motivo ante los órdenes civil o social, aunque concurran con particulares o tengan seguro."
+  fuente: "LJCA, art. 2.e)"
+  cita: "La responsabilidad patrimonial de las Administraciones públicas, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que derive"
+  dificultad: 1
+
+- id: rv-04-q04
+  enunciado: "Según el artículo 5.1 de la Ley 29/1998, la Jurisdicción Contencioso-administrativa es:"
+  opciones:
+    - "Prorrogable por acuerdo expreso de las partes."
+    - "Improrrogable."
+    - "Prorrogable solo a favor del orden civil."
+    - "Prorrogable cuando lo acuerde el Ministerio Fiscal."
+  correcta: 1
+  explicacion: "El art. 5.1 dice que la Jurisdicción Contencioso-administrativa es improrrogable, y el art. 5.2 obliga a sus órganos a apreciar de oficio la falta de jurisdicción."
+  fuente: "LJCA, art. 5.1"
+  cita: "La Jurisdicción Contencioso-administrativa es improrrogable."
+  dificultad: 1
+
+- id: rv-04-q05
+  enunciado: "Según el artículo 3 de la Ley 29/1998, NO corresponden al orden jurisdiccional contencioso-administrativo:"
+  opciones:
+    - "Los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración pública."
+    - "Los actos de preparación y adjudicación de los contratos sujetos a la legislación de contratación."
+    - "Los actos de las Corporaciones de Derecho público adoptados en el ejercicio de funciones públicas."
+    - "Los actos de personal y gestión patrimonial de los órganos competentes del Congreso y del Senado."
+  correcta: 0
+  explicacion: "El art. 3.c) excluye los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración y los conflictos de atribuciones. Las otras tres materias están expresamente incluidas en los arts. 1.3 y 2."
+  fuente: "LJCA, art. 3.c)"
+  cita: "Los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración pública y los conflictos de atribuciones entre órganos de una misma Administración."
+  dificultad: 2
+
+- id: rv-04-q06
+  enunciado: "Los Decretos legislativos pueden ser enjuiciados por los Juzgados y Tribunales del orden contencioso-administrativo:"
+  opciones:
+    - "En todo caso, por tener rango inferior a la ley."
+    - "Nunca, porque solo el Tribunal Constitucional puede enjuiciarlos."
+    - "Cuando excedan los límites de la delegación."
+    - "Solo cuando los impugne el Ministerio Fiscal."
+  correcta: 2
+  explicacion: "El art. 1.1 LJCA incluye los Decretos legislativos «cuando excedan los límites de la delegación». En lo que se ajustan a la delegación tienen rango de ley y su control corresponde al Tribunal Constitucional."
+  fuente: "LJCA, art. 1.1"
+  cita: "y con los Decretos legislativos cuando excedan los límites de la delegación."
+  dificultad: 2
+
+- id: rv-04-q07
+  enunciado: "Respecto de los actos del Gobierno, cualquiera que sea su naturaleza, el orden contencioso-administrativo conoce de:"
+  opciones:
+    - "Todos sus aspectos, incluida la oportunidad política de la decisión adoptada."
+    - "Solo de las indemnizaciones que procedan y de los vicios de procedimiento."
+    - "Únicamente de los que sean disposiciones generales de rango reglamentario."
+    - "Los derechos fundamentales, los elementos reglados y las indemnizaciones procedentes."
+  correcta: 3
+  explicacion: "El art. 2.a) LJCA limita el control a la protección jurisdiccional de los derechos fundamentales, los elementos reglados y la determinación de las indemnizaciones, en relación con los actos del Gobierno o de los Consejos de Gobierno autonómicos."
+  fuente: "LJCA, art. 2.a)"
+  cita: "La protección jurisdiccional de los derechos fundamentales, los elementos reglados y la determinación de las indemnizaciones que fueran procedentes"
+  dificultad: 2
+
+- id: rv-04-q08
+  enunciado: "¿Qué órgano conoce en única instancia de los recursos contra los actos y disposiciones del Consejo de Ministros?"
+  opciones:
+    - "La Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+    - "La Sala de lo Contencioso-administrativo del Tribunal Supremo."
+    - "Los Juzgados Centrales de lo Contencioso-administrativo."
+    - "El Tribunal Constitucional."
+  correcta: 1
+  explicacion: "El art. 12.1.a) atribuye a la Sala de lo Contencioso del Tribunal Supremo los actos y disposiciones del Consejo de Ministros y de las Comisiones Delegadas del Gobierno."
+  fuente: "LJCA, art. 12.1.a)"
+  cita: "a) Los actos y disposiciones del Consejo de Ministros y de las Comisiones Delegadas del Gobierno."
+  dificultad: 2
+
+- id: rv-04-q09
+  enunciado: "Los recursos contra las disposiciones generales emanadas de las Comunidades Autónomas y de las Entidades locales corresponden a:"
+  opciones:
+    - "Los Juzgados de lo Contencioso-administrativo de la provincia correspondiente."
+    - "La Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+    - "Las Salas de lo Contencioso de los Tribunales Superiores de Justicia."
+    - "La Sala de lo Contencioso-administrativo del Tribunal Supremo."
+  correcta: 2
+  explicacion: "El art. 10.1.b) atribuye a las Salas de lo Contencioso de los Tribunales Superiores de Justicia, en única instancia, las disposiciones generales de las Comunidades Autónomas y de las Entidades locales."
+  fuente: "LJCA, art. 10.1.b)"
+  cita: "b) Las disposiciones generales emanadas de las Comunidades Autónomas y de las Entidades locales."
+  dificultad: 2
+
+- id: rv-04-q10
+  enunciado: "Un Ministro dicta una disposición general previo acuerdo del Consejo de Ministros. El recurso contencioso-administrativo corresponde en única instancia a:"
+  opciones:
+    - "La Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+    - "La Sala de lo Contencioso-administrativo del Tribunal Supremo."
+    - "Los Juzgados Centrales de lo Contencioso-administrativo."
+    - "La Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia de Madrid."
+  correcta: 0
+  explicacion: "El art. 11.1.a) atribuye a la Audiencia Nacional los recursos contra disposiciones generales y actos de los Ministros, «aun cuando se adopten previo informe o acuerdo del Consejo de Ministros». Al Supremo solo van los actos y disposiciones del propio Consejo de Ministros."
+  fuente: "LJCA, art. 11.1.a)"
+  cita: "aun cuando se adopten previo informe o acuerdo del Consejo de Ministros o de las Comisiones Delegadas del Gobierno"
+  dificultad: 3
+
+- id: rv-04-q11
+  enunciado: "Cuando el recurso tenga por objeto actos de las Administraciones públicas en materia de responsabilidad patrimonial, personal, propiedades especiales o sanciones, la competencia territorial de los Juzgados y Tribunales Superiores de Justicia corresponde:"
+  opciones:
+    - "Siempre al de la circunscripción donde tenga su sede el órgano autor del acto."
+    - "A elección del demandante: el de su domicilio o el de la sede del órgano autor."
+    - "Siempre al órgano judicial en cuya circunscripción se produjo el daño."
+    - "Al órgano judicial que designe el Consejo General del Poder Judicial."
+  correcta: 1
+  explicacion: "La regla segunda del art. 14.1 permite al demandante elegir, en responsabilidad patrimonial, personal, propiedades especiales y sanciones, entre el juzgado o tribunal de su domicilio y el de la sede del órgano autor del acto originario."
+  fuente: "LJCA, art. 14.1"
+  cita: "será competente, a elección del demandante, el juzgado o el tribunal en cuya circunscripción tenga aquél su domicilio o se halle la sede del órgano autor del acto originario impugnado."
+  dificultad: 3
+
+- id: rv-04-q12
+  enunciado: "La competencia del orden contencioso-administrativo se extiende a las cuestiones prejudiciales e incidentales no pertenecientes al orden administrativo directamente relacionadas con el recurso, salvo:"
+  opciones:
+    - "Las de carácter civil y mercantil."
+    - "Las de carácter laboral y tributario."
+    - "Las de carácter civil y penal."
+    - "Las de carácter constitucional y penal."
+  correcta: 3
+  explicacion: "El art. 4.1 exceptúa las cuestiones de carácter constitucional y penal, y lo dispuesto en los Tratados internacionales. La decisión que se adopte no produce efectos fuera del proceso (art. 4.2)."
+  fuente: "LJCA, art. 4.1"
+  cita: "salvo las de carácter constitucional y penal y lo dispuesto en los Tratados internacionales."
+  dificultad: 3

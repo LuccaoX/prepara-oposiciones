@@ -1,0 +1,155 @@
+- id: pa-11-q01
+  enunciado: "Según el artículo 80.1 de la Ley 39/2015, salvo disposición expresa en contrario, los informes serán:"
+  opciones:
+    - "Preceptivos y vinculantes."
+    - "Preceptivos y no vinculantes."
+    - "Facultativos y no vinculantes."
+    - "Facultativos y vinculantes."
+  correcta: 2
+  explicacion: "La regla general del art. 80.1 es que los informes son facultativos y no vinculantes, salvo disposición expresa en contrario."
+  fuente: "LPAC, art. 80.1"
+  cita: "Salvo disposición expresa en contrario, los informes serán facultativos y no vinculantes."
+  dificultad: 1
+
+- id: pa-11-q02
+  enunciado: "Según el artículo 77.2 de la Ley 39/2015, el período de prueba que acuerde el instructor tendrá un plazo:"
+  opciones:
+    - "No superior a treinta días ni inferior a diez."
+    - "No superior a quince días ni inferior a cinco."
+    - "No superior a dos meses ni inferior a un mes."
+    - "No superior a veinte días ni inferior a diez."
+  correcta: 0
+  explicacion: "El período de prueba ordinario dura entre diez y treinta días. Además, a petición de los interesados, puede abrirse uno extraordinario por un plazo no superior a diez días."
+  fuente: "LPAC, art. 77.2"
+  cita: "acordará la apertura de un período de prueba por un plazo no superior a treinta días ni inferior a diez"
+  dificultad: 1
+
+- id: pa-11-q03
+  enunciado: "Según el artículo 82.2 de la Ley 39/2015, en el trámite de audiencia los interesados podrán alegar y presentar documentos en un plazo:"
+  opciones:
+    - "No inferior a cinco días ni superior a diez."
+    - "No inferior a veinte días desde el anuncio."
+    - "De un mes en todo caso, sin posible reducción."
+    - "No inferior a diez días ni superior a quince."
+  correcta: 3
+  explicacion: "El plazo de audiencia es de entre diez y quince días. El mínimo de veinte días corresponde a la información pública (art. 83.2)."
+  fuente: "LPAC, art. 82.2"
+  cita: "Los interesados, en un plazo no inferior a diez días ni superior a quince, podrán alegar y presentar los documentos y justificaciones que estimen pertinentes."
+  dificultad: 1
+
+- id: pa-11-q04
+  enunciado: "Según el artículo 83.2 de la Ley 39/2015, el plazo para formular alegaciones en el trámite de información pública:"
+  opciones:
+    - "No podrá ser superior a quince días hábiles."
+    - "En ningún caso podrá ser inferior a veinte días."
+    - "Será de diez días, ampliable a quince si se motiva."
+    - "Será de un mes desde la publicación del anuncio."
+  correcta: 1
+  explicacion: "El anuncio de información pública determina el plazo para alegar, que en ningún caso podrá ser inferior a veinte días."
+  fuente: "LPAC, art. 83.2"
+  cita: "determinará el plazo para formular alegaciones, que en ningún caso podrá ser inferior a veinte días."
+  dificultad: 1
+
+- id: pa-11-q05
+  enunciado: "Según el artículo 82.1 de la Ley 39/2015, el trámite de audiencia se realiza:"
+  opciones:
+    - "Una vez instruido, inmediatamente antes de redactar la propuesta de resolución."
+    - "Al iniciarse el procedimiento, antes de la práctica de cualquier prueba."
+    - "Después de la propuesta de resolución y del dictamen del Consejo de Estado."
+    - "Una vez dictada la resolución, antes de su notificación a los interesados."
+  correcta: 0
+  explicacion: "La audiencia se da una vez instruido el procedimiento e inmediatamente antes de redactar la propuesta de resolución, y es anterior a la solicitud del informe del órgano de asesoramiento jurídico o del dictamen del Consejo de Estado."
+  fuente: "LPAC, art. 82.1"
+  cita: "Instruidos los procedimientos, e inmediatamente antes de redactar la propuesta de resolución, se pondrán de manifiesto a los interesados"
+  dificultad: 2
+
+- id: pa-11-q06
+  enunciado: "Según el artículo 77.3 de la Ley 39/2015, el instructor solo podrá rechazar las pruebas propuestas por los interesados:"
+  opciones:
+    - "Cuando lo solicite cualquier otro interesado en el procedimiento."
+    - "Cuando su práctica suponga cualquier tipo de gasto para la Administración."
+    - "Cuando se hayan propuesto fuera del período ordinario de prueba."
+    - "Si son manifiestamente improcedentes o innecesarias, motivadamente."
+  correcta: 3
+  explicacion: "El rechazo solo procede si las pruebas son manifiestamente improcedentes o innecesarias, y debe hacerse mediante resolución motivada (también lo exige el art. 35.1.f)."
+  fuente: "LPAC, art. 77.3"
+  cita: "El instructor del procedimiento sólo podrá rechazar las pruebas propuestas por los interesados cuando sean manifiestamente improcedentes o innecesarias, mediante resolución motivada."
+  dificultad: 2
+
+- id: pa-11-q07
+  enunciado: "Según el artículo 83.3 de la Ley 39/2015, la comparecencia en el trámite de información pública:"
+  opciones:
+    - "Otorga la condición de interesado a todos los que comparezcan."
+    - "Es requisito para poder recurrir después la resolución definitiva."
+    - "No otorga por sí misma la condición de interesado."
+    - "Obliga a la Administración a contestar individualmente a cada persona."
+  correcta: 2
+  explicacion: "La comparecencia no otorga por sí misma la condición de interesado, y no comparecer no impide recurrir. Quienes presenten alegaciones tienen derecho a una respuesta razonada, que puede ser común para las alegaciones sustancialmente iguales."
+  fuente: "LPAC, art. 83.3"
+  cita: "La comparecencia en el trámite de información pública no otorga, por sí misma, la condición de interesado."
+  dificultad: 2
+
+- id: pa-11-q08
+  enunciado: "Según el artículo 80.2 de la Ley 39/2015, salvo que una disposición o el cumplimiento de los demás plazos permita o exija otro, los informes se emitirán en el plazo de:"
+  opciones:
+    - "Cinco días."
+    - "Diez días."
+    - "Quince días."
+    - "Un mes."
+  correcta: 1
+  explicacion: "Los informes se emiten por medios electrónicos en el plazo de diez días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro mayor o menor."
+  fuente: "LPAC, art. 80.2"
+  cita: "en el plazo de diez días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor."
+  dificultad: 2
+
+- id: pa-11-q09
+  enunciado: "Según el artículo 82.4 de la Ley 39/2015, se podrá prescindir del trámite de audiencia cuando:"
+  opciones:
+    - "No se tengan en cuenta otros hechos, alegaciones o pruebas que los del interesado."
+    - "El procedimiento se haya iniciado de oficio por la propia Administración actuante."
+    - "La resolución vaya a ser favorable a todos los interesados del procedimiento."
+    - "El órgano instructor y el competente para resolver sean el mismo órgano administrativo."
+  correcta: 0
+  explicacion: "Puede prescindirse de la audiencia cuando no figuren en el procedimiento ni sean tenidos en cuenta en la resolución otros hechos ni otras alegaciones y pruebas que las aducidas por el interesado."
+  fuente: "LPAC, art. 82.4"
+  cita: "Se podrá prescindir del trámite de audiencia cuando no figuren en el procedimiento ni sean tenidos en cuenta en la resolución otros hechos ni otras alegaciones y pruebas que las aducidas por el interesado."
+  dificultad: 2
+
+- id: pa-11-q10
+  enunciado: "Según el artículo 96.6 de la Ley 39/2015, salvo que reste menos para su tramitación ordinaria, los procedimientos tramitados de manera simplificada deberán resolverse en:"
+  opciones:
+    - "Quince días desde la presentación de la solicitud de iniciación."
+    - "Un mes desde la notificación al interesado del acuerdo de tramitación simplificada."
+    - "Treinta días desde el siguiente a la notificación del acuerdo de simplificación."
+    - "Tres meses desde la fecha del acuerdo de iniciación del procedimiento."
+  correcta: 2
+  explicacion: "Deben resolverse en treinta días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada. Tres meses es el plazo supletorio del procedimiento ordinario (art. 21.3)."
+  fuente: "LPAC, art. 96.6"
+  cita: "deberán ser resueltos en treinta días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada del procedimiento"
+  dificultad: 3
+
+- id: pa-11-q11
+  enunciado: "Según el artículo 77.5 de la Ley 39/2015, los documentos formalizados por funcionarios con condición de autoridad en los que se recojan hechos constatados por ellos:"
+  opciones:
+    - "Hacen prueba plena de los hechos y no admiten prueba en contrario."
+    - "Solo tienen valor si los ratifica el funcionario ante el instructor."
+    - "Carecen de valor probatorio en los procedimientos sancionadores."
+    - "Hacen prueba de esos hechos salvo que se acredite lo contrario."
+  correcta: 3
+  explicacion: "Observados los requisitos legales, estos documentos hacen prueba de los hechos constatados por los funcionarios con condición de autoridad, salvo que se acredite lo contrario: es una presunción que admite prueba en contrario."
+  fuente: "LPAC, art. 77.5"
+  cita: "harán prueba de éstos salvo que se acredite lo contrario."
+  dificultad: 3
+
+- id: pa-11-q12
+  enunciado: "Según el artículo 96.6 de la Ley 39/2015, en la tramitación simplificada el trámite de audiencia:"
+  opciones:
+    - "Se realiza siempre, con un plazo de cinco días hábiles."
+    - "Solo se realiza si la resolución va a ser desfavorable al interesado."
+    - "Se sustituye en todo caso por un período de información pública."
+    - "Se suprime, porque el interesado solo puede alegar al inicio del procedimiento."
+  correcta: 1
+  explicacion: "La tramitación simplificada solo incluye el trámite de audiencia cuando la resolución vaya a ser desfavorable para el interesado. Las alegaciones al inicio del procedimiento se formulan en un plazo de cinco días."
+  fuente: "LPAC, art. 96.6.d)"
+  cita: "d) Trámite de audiencia, únicamente cuando la resolución vaya a ser desfavorable para el interesado."
+  dificultad: 3

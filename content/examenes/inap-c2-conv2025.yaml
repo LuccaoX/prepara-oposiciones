@@ -1,0 +1,1277 @@
+id: inap-c2-conv2025
+oposicion: age-c2-auxiliar
+titulo: Convocatoria 2025
+convocatoria: Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)
+fecha: 2026-05-23
+minutos: 90
+modelo: A
+cuestionario: https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20A.pdf
+plantilla: https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloA.pdf
+contextos:
+- id: t1
+  titulo: 'Responda a las siguientes preguntas según la tabla llamada Préstamos:'
+  tabla:
+    columnas: [Título, Autor, Lugar edición, Año de publicación, Editorial, Ejemplares disponibles, Ejemplares
+        prestados, Préstamos realizados]
+    filas:
+    - [Aranmanoth, 'Matute, Ana María', Barcelona, '2000', Destino, '5', '2', '249']
+    - [Contra Vosotros, 'Soriano, Mercedes', Madrid, '1998', Alfaguara, '5', '4', '114']
+    - [Mano de sombra, 'Marías, Javier', Madrid, '1997', Santillana, '7', '5', '311']
+    - [Adiós a las novias, 'Puértolas, Soledad', Barcelona, '1998', Anagrama, '14', '6', '201']
+    - [La temporada de caza, 'Camilleri, Andrea', Barcelona, '2000', Anagrama, '15', '5', '154']
+    - [El equipaje del viajero, 'Saramago, José', Madrid, '1999', Alfaguara, '11', '3', '248']
+    - [El amante lesbiano, 'Sampedro, José Luis', Barcelona, '2000', Plaza & Janés, '8', '7', '130']
+    - [Entre visillos, 'Martín Gaite, Carmen', Barcelona, '1998', Destino, '10', '3', '268']
+    - [Un calor tan cercano, 'Torres, Maruja', Madrid, '1997', Santillana, '15', '5', '290']
+    - [Hija de la fortuna, 'Allende, Isabel', Barcelona, '1999', Plaza & Janés, '13', '7', '206']
+- id: t2
+  titulo: 'Responda a las siguientes preguntas según la tabla llamada Desplazamientos:'
+  tabla:
+    columnas: [Proyecto, Departamento, Oficina, Duración días, Kilómetros, Peajes/Euros]
+    filas:
+    - [A-115, Administración, Zaragoza, '1', '505', '40,64']
+    - [M-254, Marketing, Zaragoza, '0,5', '721', '16,60']
+    - [C-491, Administración, Valencia, '2', '678', '10,84']
+    - [A-115, Marketing, Tarragona, '1', '1.425', '38,90']
+    - [M-254, Técnico, Bilbao, '2', '1.250', '30,40']
+    - [C-510, Comercial, Valencia, '3', '707', '22,34']
+    - [C-510, Marketing, Bilbao, '0,5', '1.388', '11,78']
+    - [M-254, Técnico, Málaga, '3', '962', '35,87']
+    - [C-510, Comercial, Tarragona, '2', '1.104', '5,97']
+    - [A-115, Comercial, Málaga, '2', '1.541', '22,72']
+  texto: |
+    | Dieta | Euros |
+    |---|---|
+    | Media (0,5 días) | 24,50 |
+    | Día | 55,45 |
+
+    **Combustible**: 0,2 €/Km
+partes:
+- id: p1
+  nombre: Primera parte
+  preguntas:
+  - n: 1
+    enunciado: 'La Constitución Española de 1978 fue ratificada por:'
+    opciones:
+    - El pueblo español.
+    - Las Cortes Generales.
+    - El Rey.
+    - El Congreso de los Diputados.
+    correcta: 0
+  - n: 2
+    enunciado: 'Conforme al artículo 8 de la Constitución Española de 1978, las Fuerzas Armadas constituidas
+      por el Ejército de Tierra, la Armada y el Ejército del Aire, tienen como misión:'
+    opciones:
+    - Garantizar la soberanía e independencia de España.
+    - Defender su integridad patrimonial y el ordenamiento constitucional.
+    - Defender su integridad territorial y el ordenamiento democrático.
+    - Garantizar la soberanía e individualidad de España.
+    correcta: 0
+  - n: 3
+    enunciado: 'Conforme al artículo 167.1 de la Constitución Española de 1978, los proyectos de reforma
+      constitucional deberán ser aprobados por:'
+    opciones:
+    - Mayoría absoluta de cada una de las Cámaras.
+    - Una mayoría de dos tercios de ambas Cámaras.
+    - Una mayoría de dos tercios del Senado y mayoría absoluta del Congreso.
+    - Una mayoría de tres quintos de cada una de las Cámaras.
+    correcta: 3
+  - n: 4
+    enunciado: 'Según el artículo 57 de la Constitución Española de 1978, las abdicaciones y renuncias
+      y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán:'
+    opciones:
+    - Por Ley ordinaria.
+    - Por Real Decreto del Presidente del Gobierno.
+    - Por resolución judicial o administrativa.
+    - Por Ley orgánica.
+    correcta: 3
+  - n: 5
+    enunciado: 'Según el artículo 78 de la Constitución Española de 1978, en cada Cámara habrá una Diputación
+      Permanente compuesta por:'
+    opciones:
+    - Un mínimo de 21 miembros.
+    - 21 miembros.
+    - Un máximo de 21 miembros.
+    - Un mínimo de 21 miembros y un máximo de 50.
+    correcta: 0
+  - n: 6
+    enunciado: 'Conforme al artículo 63 de la Constitución Española de 1978, corresponde al Rey declarar
+      la guerra y hacer la paz:'
+    opciones:
+    - Previa autorización de la persona titular del Ministerio de Defensa.
+    - Previa autorización del Presidente del Gobierno.
+    - Previa autorización del Consejo de Ministros.
+    - Previa autorización de las Cortes Generales.
+    correcta: 3
+  - n: 7
+    enunciado: 'Conforme al artículo 123 de la Constitución Española de 1978, el Presidente del Tribunal
+      Supremo será nombrado por:'
+    opciones:
+    - El Rey, a propuesta del Consejo General del Poder Judicial.
+    - El Consejo General del Poder Judicial, a propuesta del Fiscal General del Estado.
+    - El Rey, a propuesta del presidente del Consejo General del Poder Judicial.
+    - El presidente del Consejo General del Poder Judicial, a propuesta del Rey.
+    correcta: 0
+  - n: 8
+    enunciado: ¿Cómo se lleva a cabo el nombramiento de los Secretarios de Estado conforme al artículo
+      15 de la Ley 50/1997, de 27 de noviembre, del Gobierno?
+    opciones:
+    - Por el Congreso de los Diputados, a propuesta del Presidente del Gobierno.
+    - Por el Rey, a propuesta del Presidente del Gobierno.
+    - Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno o del miembro
+      del Gobierno a cuyo Departamento pertenezcan.
+    - Por Orden Ministerial, previo conocimiento del Consejo de Ministros.
+    correcta: 2
+  - n: 9
+    enunciado: 'Según el artículo 102 de la Constitución Española de 1978, la responsabilidad criminal
+      del Presidente y de los demás miembros del Gobierno será exigible, en su caso, ante la Sala de lo
+      Penal:'
+    opciones:
+    - Del Tribunal Superior de Justicia de Madrid.
+    - De la Audiencia Nacional.
+    - Del Tribunal Constitucional.
+    - Del Tribunal Supremo.
+    correcta: 3
+  - n: 10
+    enunciado: ¿Cuál es el órgano encargado de estudiar las actuaciones de los órganos competentes de
+      la Administración General del Estado para el cumplimiento de los Objetivos de Desarrollo Sostenible
+      y la Agenda 2030?
+    opciones:
+    - La Conferencia Sectorial para la Agenda 2030.
+    - El Consejo de Desarrollo Sostenible.
+    - La Comisión Delegada del Gobierno para la Agenda 2030.
+    - La Dirección General de la Agenda 2030.
+    correcta: 2
+  - n: 11
+    enunciado: ¿Cómo se pueden recurrir las resoluciones dictadas en materia de acceso a la información
+      pública conforme a la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información
+      pública y buen gobierno?
+    opciones:
+    - Mediante recurso de alzada.
+    - Mediante recurso potestativo de reposición.
+    - Mediante recurso contencioso administrativo.
+    - Mediante reclamación previa preceptiva ante el Consejo de Transparencia y Buen Gobierno.
+    correcta: 2
+  - n: 12
+    enunciado: 'Señale, de entre las siguientes funciones, cuál corresponde a los Ministros, según la
+      Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:'
+    opciones:
+    - Otorgar premios y recompensas propios del Departamento y proponer las que correspondan según sus
+      normas reguladoras.
+    - Convocar y resolver los concursos de personal funcionario.
+    - Desempeñar la jefatura superior de todo el personal del Departamento.
+    - Convocar y resolver pruebas selectivas de personal funcionario y laboral.
+    correcta: 0
+  - n: 13
+    enunciado: 'Señale la afirmación correcta sobre los Delegados del Gobierno en las Comunidades Autónomas,
+      según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:'
+    opciones:
+    - Serán nombrados y separados por Real Decreto del Presidente del Gobierno.
+    - Son órganos directivos con rango de Subsecretario que dependen orgánicamente del Ministerio competente
+      por razón de la materia.
+    - Tienen la condición de alto cargo.
+    - Representan ordinariamente al Estado en el territorio de la respectiva Comunidad Autónoma.
+    correcta: 2
+  - n: 14
+    enunciado: 'Señale cuál de los siguientes NO es un elemento del Municipio, según lo dispuesto en el
+      artículo 11 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:'
+    opciones:
+    - La organización.
+    - La denominación.
+    - El territorio.
+    - La población.
+    correcta: 1
+  - n: 15
+    enunciado: 'Señale cuál de los siguientes servicios deberá prestarse en todos los Municipios, según
+      lo dispuesto en el artículo 26 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen
+      Local:'
+    opciones:
+    - Pavimentación de las vías públicas.
+    - Tratamiento de residuos.
+    - Prevención y extinción de incendios.
+    - Biblioteca pública.
+    correcta: 0
+  - n: 16
+    enunciado: 'Señale la afirmación correcta sobre el Consejo Europeo, según lo dispuesto en el artículo
+      15 del Tratado de la Unión Europea:'
+    opciones:
+    - Se pronunciará por consenso, excepto cuando los Tratados dispongan otra cosa.
+    - Elegirá a su Presidente por mayoría cualificada para un mandato de cinco años, que podrá renovarse
+      una sola vez.
+    - Se reunirá una vez por semestre por convocatoria de su Presidente.
+    - Estará compuesto por un representante de cada Estado miembro, de rango ministerial.
+    correcta: 0
+  - n: 17
+    enunciado: 'Señale cuál de los siguientes Estados es miembro de la Unión Europea desde el año 2004:'
+    opciones:
+    - Rumanía.
+    - Suecia.
+    - Eslovenia.
+    - Austria.
+    correcta: 2
+  - n: 18
+    enunciado: De conformidad con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común
+      de las Administraciones Públicas, en los procedimientos iniciados a solicitud del interesado, ¿qué
+      consecuencia produciría el vencimiento del plazo máximo sin haberse notificado resolución expresa?
+    opciones:
+    - Legitimaría al interesado o interesados para entenderla estimada por silencio administrativo, excepto
+      en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea
+      o de Derecho internacional aplicable en España establezcan lo contrario.
+    - El silencio tendría efecto estimatorio si se trata de un procedimiento relativo al ejercicio del
+      derecho de petición, a que se refiere el artículo 29 de la Constitución.
+    - Legitimaría al interesado o interesados para entenderla desestimada por silencio administrativo,
+      excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión
+      Europea o de Derecho internacional aplicable en España establezcan lo contrario.
+    - En los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento
+      del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio.
+    correcta: 0
+  - n: 19
+    enunciado: ¿Para cuál de las siguientes actuaciones requerirán las Administraciones Públicas a los
+      interesados el uso obligatorio de firma, en los términos del artículo 11 de la Ley 39/2015, de 1
+      de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
+    opciones:
+    - Interponer acciones.
+    - Formular denuncias.
+    - Presentar comunicaciones.
+    - Desistir de derechos.
+    correcta: 2
+  - n: 20
+    enunciado: 'Indique la respuesta correcta respecto de los efectos de los actos de las Administraciones
+      Públicas sujetos al Derecho Administrativo a que alude el artículo 39 de la Ley 39/2015, de 1 de
+      octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:'
+    opciones:
+    - La eficacia del acto no quedará demorada cuando esté supeditada a su publicación.
+    - Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando se dicten en sustitución
+      de actos nulos.
+    - Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando produzcan efectos desfavorables
+      al interesado.
+    - La eficacia quedará demorada cuando así lo exija el contenido del acto.
+    correcta: 3
+  - n: 21
+    enunciado: ¿Cuál de las siguientes infracciones está tipificada como muy grave conforme a la Ley 19/2013,
+      de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno?
+    opciones:
+    - La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido
+      acceso por razón de su cargo o función.
+    - El abuso de autoridad en el ejercicio del cargo.
+    - La intervención en un procedimiento administrativo cuando se dé alguna de las causas de abstención
+      legalmente señaladas.
+    - No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, cuando causen
+      perjuicio a la Administración o se utilice en provecho propio.
+    correcta: 0
+  - n: 22
+    enunciado: 'Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+      que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál
+      de estas materias queda excluida de la obligatoriedad de negociación:'
+    opciones:
+    - Los criterios generales sobre ofertas de empleo público.
+    - La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos
+      de acceso al empleo público y a la promoción profesional.
+    - La determinación y aplicación de las retribuciones complementarias de los funcionarios.
+    - Las normas que fijen los criterios y mecanismos generales en materia de evaluación del desempeño.
+    correcta: 1
+  - n: 23
+    enunciado: 'De acuerdo con el artículo 87 del Real Decreto Legislativo 5/2015, de 30 de octubre, por
+      el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, quienes
+      se encuentran en situación de servicios especiales percibirán:'
+    opciones:
+    - Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo
+      que desempeñen, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada
+      momento.
+    - Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios
+      de carrera, sin derecho a percibir los trienios que tengan reconocidos en cada momento.
+    - Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo
+      que desempeñen, sin derecho a percibir los trienios que tengan reconocidos en cada momento.
+    - Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios
+      de carrera, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento.
+    correcta: 3
+  - n: 24
+    enunciado: Conforme al artículo 88.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+      que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué situación
+      se encuentran los funcionarios transferidos a las Comunidades Autónomas en la función pública en
+      la que se integran?
+    opciones:
+    - Servicios en otras Administraciones Públicas.
+    - Servicios especiales.
+    - Servicios en Comunidades Autónomas.
+    - Servicio activo.
+    correcta: 3
+  - n: 25
+    enunciado: 'Conforme al artículo 53 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+      que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, es un principio
+      ético en la actuación de los empleados públicos:'
+    opciones:
+    - Tratar con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos.
+    - Administrar los recursos y bienes públicos con austeridad y no utilizar los mismos en provecho propio
+      o de personas allegadas.
+    - No aceptar ningún trato de favor o situación que implique privilegio o ventaja injustificada, por
+      parte de personas físicas o entidades privadas.
+    - Obedecer las instrucciones y órdenes profesionales de los superiores, salvo que constituyan una
+      infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento
+      de los órganos de inspección procedentes.
+    correcta: 2
+  - n: 26
+    enunciado: 'Señale la afirmación correcta en relación con lo establecido en el artículo 97 del Real
+      Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley
+      del Estatuto Básico del Empleado Público sobre la prescripción de las faltas disciplinarias del
+      personal empleado público:'
+    opciones:
+    - Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los seis
+      meses.
+    - Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves
+      al año.
+    - Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves
+      a los seis meses.
+    - Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los tres
+      meses.
+    correcta: 2
+  - n: 27
+    enunciado: ¿Cuál de las siguientes NO es una sanción disciplinaria, de conformidad con el artículo
+      96 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido
+      de la Ley del Estatuto Básico del Empleado Público?
+    opciones:
+    - Suspensión firme de funciones.
+    - Traslado forzoso con cambio de residencia.
+    - Separación del servicio.
+    - Deducción proporcional de retribuciones.
+    correcta: 3
+  - n: 28
+    enunciado: 'El artículo 28 de la Ley 47/2003 de 26 de noviembre, General Presupuestaria establece
+      que los escenarios presupuestarios plurianuales en los que se enmarcarán anualmente los Presupuestos
+      Generales del Estado serán confeccionados por:'
+    opciones:
+    - El Consejo de Ministros.
+    - El Ministerio de Hacienda.
+    - El Ministerio de Economía, Comercio y Empresa.
+    - Las Cortes Generales.
+    correcta: 1
+  - n: 29
+    enunciado: 'Conforme al artículo 41 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria,
+      en relación con la clasificación económica de los estados de ingresos se consideran ingresos de
+      capital:'
+    opciones:
+    - Las transferencias corrientes.
+    - Los ingresos patrimoniales.
+    - Las tasas, precios públicos y otros ingresos.
+    - La enajenación de inversiones reales.
+    correcta: 3
+  - n: 30
+    enunciado: 'Conforme a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres
+      y hombres, la situación en que una disposición, criterio o práctica aparentemente neutros pone a
+      personas de un sexo en desventaja particular con respecto a personas del otro, salvo que dicha disposición,
+      criterio o práctica puedan justificarse objetivamente en atención a una finalidad legítima y que
+      los medios para alcanzar dicha finalidad sean necesarios y adecuados, se considera:'
+    opciones:
+    - Acoso sexual.
+    - Acoso por razón de sexo.
+    - Discriminación directa por razón de sexo.
+    - Discriminación indirecta por razón de sexo.
+    correcta: 3
+  - n: 31
+    enunciado: 'Indique cuál de las siguientes palabras contiene un error ortográfico:'
+    opciones:
+    - Leitmotib.
+    - Oaxaqueño.
+    - Sonámbulo.
+    - Hortícola.
+    correcta: 0
+  - n: 32
+    enunciado: 'Indique cuál de las siguientes palabras contiene un error ortográfico:'
+    opciones:
+    - Duermevela.
+    - Diéresis.
+    - Exhuberante.
+    - Viudedad.
+    correcta: 2
+  - n: 33
+    enunciado: 'Indique cuál de las siguientes palabras contiene un error ortográfico:'
+    opciones:
+    - Oriunda.
+    - Ermitaño.
+    - Eximio.
+    - Livido.
+    correcta: 3
+  - n: 34
+    enunciado: Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra TERSO.
+    opciones:
+    - Ingenioso.
+    - Fino.
+    - Dulce.
+    - Rugoso.
+    correcta: 3
+  - n: 35
+    enunciado: Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra ERIAL.
+    opciones:
+    - Páramo.
+    - Vergel.
+    - Desierto.
+    - Descampado.
+    correcta: 1
+  - n: 36
+    enunciado: Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra VENTURA.
+    opciones:
+    - Desdicha.
+    - Suerte.
+    - Destino.
+    - Azar.
+    correcta: 0
+  - n: 37
+    enunciado: Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra DESLAVAZADO.
+    opciones:
+    - Estructurado.
+    - Insulso.
+    - Avanzado.
+    - Atrasado.
+    correcta: 1
+  - n: 38
+    enunciado: Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra HEREJE.
+    opciones:
+    - Ortodoxo.
+    - Arrepentido.
+    - Penitente.
+    - Heterodoxo.
+    correcta: 3
+  - n: 39
+    enunciado: Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra FANTÁSTICA.
+    opciones:
+    - Tangible.
+    - Pésima.
+    - Estupenda.
+    - Deplorable.
+    correcta: 2
+  - n: 40
+    enunciado: Si hay un 8 % de descuento en un producto cuyo precio original es de 45 €, ¿qué importe
+      se pagará una vez aplicado el descuento?
+    opciones:
+    - 40,25 €
+    - 41,40 €
+    - 38,72 €
+    - 39,05 €
+    correcta: 1
+  - n: 41
+    enunciado: Hemos estado pagando 58 € al mes por la suscripción a un gimnasio y este mes se incrementa
+      el precio un 4 %. ¿Qué importe pagaremos una vez aplicado el incremento de precio?
+    opciones:
+    - 60,90 €
+    - 63,00 €
+    - 61,77 €
+    - 60,32 €
+    correcta: 3
+  - n: 42
+    enunciado: Tenemos un grupo de 50 personas inscritas en una conferencia, pero sólo asisten el 64 %
+      de los inscritos. ¿Cuántas de las personas inscritas han faltado?
+    opciones:
+    - '18.'
+    - '32.'
+    - '34.'
+    - '16.'
+    correcta: 0
+  - n: 43
+    enunciado: Tenemos que preparar 616 paquetes de bienvenida. El primer día preparamos tres octavos
+      del total de paquetes y el segundo día preparamos dos octavos de total. ¿Cuántos paquetes nos quedan
+      por preparar?
+    opciones:
+    - '259.'
+    - '231.'
+    - '212.'
+    - '244.'
+    correcta: 1
+  - n: 44
+    enunciado: ¿Qué número continúa la secuencia 5, 3, 15, 4, 60, 5, _?
+    opciones:
+    - '300'
+    - '320'
+    - '280'
+    - '340'
+    correcta: 0
+  - n: 45
+    enunciado: ¿Qué número continúa la secuencia 384, 96, 24, _?
+    opciones:
+    - '3'
+    - '9'
+    - '12'
+    - '6'
+    correcta: 3
+  - n: 46
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 5(5x - 3) = x'
+    opciones:
+    - 1,447
+    - 0,098
+    - 0,916
+    - 0,625
+    correcta: 3
+  - n: 47
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 9(7x - 13) = -x + 1'
+    opciones:
+    - 1,84
+    - -2,08
+    - 1,55
+    - 8,08
+    correcta: 0
+  - n: 48
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 10 - 9x = 4(x - 4)'
+    opciones:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    correcta: 1
+  - n: 49
+    enunciado: ¿Cuál de las siguientes editoriales acumula un mayor número de ejemplares disponibles?
+    opciones:
+    - Plaza & Janés.
+    - Destino.
+    - Alfaguara.
+    - Santillana.
+    correcta: 3
+    contexto: t1
+  - n: 50
+    enunciado: ¿Cuál de las siguientes editoriales acumula un mayor número de préstamos realizados?
+    opciones:
+    - Destino.
+    - Santillana.
+    - Anagrama.
+    - Plaza & Janés.
+    correcta: 1
+    contexto: t1
+  - n: 51
+    enunciado: ¿Cuál de los siguientes títulos está publicado en una editorial de Barcelona, en un año
+      posterior a 1998 y cuenta con más de 10 ejemplares disponibles?
+    opciones:
+    - Entre visillos.
+    - El amante lesbiano.
+    - Hija de la fortuna.
+    - Un calor tan cercano.
+    correcta: 2
+    contexto: t1
+  - n: 52
+    enunciado: ¿Cuál de las siguientes editoriales acumula un mayor número de ejemplares prestados?
+    opciones:
+    - Plaza & Janés.
+    - Alfaguara.
+    - Anagrama.
+    - Santillana.
+    correcta: 0
+    contexto: t1
+  - n: 53
+    enunciado: ¿Cuál de los siguientes títulos tiene un mayor porcentaje de ejemplares prestados con respecto
+      a los disponibles?
+    opciones:
+    - La temporada de caza.
+    - Aranmanoth.
+    - El equipaje del viajero.
+    - Entre visillos.
+    correcta: 1
+    contexto: t1
+  - n: 54
+    enunciado: ¿Cuál de los siguientes autores tiene un mayor porcentaje de ejemplares prestados con respecto
+      al total de préstamos realizados?
+    opciones:
+    - Sampedro, José Luis.
+    - Puértolas, Soledad.
+    - Marías, Javier.
+    - Martín Gaite, Carmen.
+    correcta: 0
+    contexto: t1
+  - n: 55
+    enunciado: ¿Cuál de las siguientes oficinas ha realizado un mayor número de kilómetros?
+    opciones:
+    - Zaragoza.
+    - Valencia.
+    - Tarragona.
+    - Bilbao.
+    correcta: 3
+    contexto: t2
+  - n: 56
+    enunciado: ¿Cuál de los siguientes departamentos tiene una media mayor de duración en días de sus
+      desplazamientos?
+    opciones:
+    - Técnico.
+    - Marketing.
+    - Comercial.
+    - Administración.
+    correcta: 0
+    contexto: t2
+  - n: 57
+    enunciado: ¿Cuál de los siguientes departamentos tiene una media mayor de pago en euros por peaje?
+    opciones:
+    - Comercial.
+    - Administración.
+    - Marketing.
+    - Técnico.
+    correcta: 3
+    contexto: t2
+  - n: 58
+    enunciado: ¿Cuál de los siguientes proyectos ha tenido un mayor pago de peajes por kilómetro realizado?
+    opciones:
+    - C-510
+    - C-491
+    - A-115
+    - M-254
+    correcta: 2
+    contexto: t2
+  - n: 59
+    enunciado: ¿Cuál es el porcentaje de kilómetros realizados por la oficina de Tarragona con respecto
+      al total de kilómetros realizado por todas las oficinas?
+    opciones:
+    - 25,83 %
+    - 24,60 %
+    - 26,11 %
+    - 23,82 %
+    correcta: 1
+    contexto: t2
+  - n: 60
+    enunciado: ¿Cuál de los siguientes es el porcentaje de kilómetros realizados en el proyecto A-115
+      con respecto al total de kilómetros de todos los proyectos?
+    opciones:
+    - 34,51 %
+    - 32,82 %
+    - 33,76 %
+    - 31,68 %
+    correcta: 2
+    contexto: t2
+  reserva:
+  - n: 1
+    enunciado: 'Conforme lo determinado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, por
+      el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad
+      y de su inclusión social, se considera infracción muy grave:'
+    opciones:
+    - Los actos discriminatorios u omisiones que supongan directa o indirectamente un trato menos favorable
+      a la persona con discapacidad en relación con otra persona que se encuentre en situación análoga
+      o comparable.
+    - La imposición abusiva de cualquier forma de renuncia total o parcial a los derechos de las personas
+      por motivo de o por razón de su discapacidad, basada en una posición de ventaja.
+    - Las acciones que deliberadamente generen un grave perjuicio económico o profesional para las personas
+      con discapacidad.
+    - La coacción, amenaza, represalia ejercida sobre la persona con discapacidad o sobre otras personas
+      físicas o jurídicas, que hayan entablado o pretendan entablar cualquier clase de acción legal, reclamación,
+      denuncia o participen en procedimientos ya iniciados para exigir el cumplimiento del principio de
+      igualdad de oportunidades, así como la tentativa de ejercitar tales actos.
+    correcta: 2
+  - n: 2
+    enunciado: 'Conforme establece el artículo 240 del Tratado de Funcionamiento de la Unión Europea,
+      en las cuestiones de procedimiento y para la aprobación de su reglamento interno, el Consejo se
+      pronunciará por:'
+    opciones:
+    - Consenso.
+    - Mayoría cualificada.
+    - Unanimidad.
+    - Mayoría simple.
+    correcta: 3
+  - n: 3
+    enunciado: 'Indique cuál de las siguientes palabras está correctamente escrita:'
+    opciones:
+    - Idiosincracia.
+    - Idiosincrasia.
+    - Idiocincrasia.
+    - Idiosincrazia.
+    correcta: 1
+  - n: 4
+    enunciado: Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra PERSPICAZ.
+    opciones:
+    - Obtuso.
+    - Sutil.
+    - Abusado.
+    - Vivo.
+    correcta: 0
+  - n: 5
+    enunciado: Indique dos números de los propuestos sabiendo que uno es cuatro veces mayor que el otro
+      y su suma es 25.
+    opciones:
+    - 10 y 15.
+    - 5 y 20.
+    - 4 y 21.
+    - 8 y 17.
+    correcta: 1
+- id: p2
+  nombre: Segunda parte
+  preguntas:
+  - n: 1
+    enunciado: 'La función de atención personalizada al ciudadano relativa a facilitarle la orientación
+      y ayuda que precisen en el momento inicial de su visita se denomina, según el Real Decreto 208/1996,
+      de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
+      ciudadano:'
+    opciones:
+    - De gestión y recepción.
+    - De orientación e información.
+    - De asistencia y orientación.
+    - De recepción y acogida.
+    correcta: 3
+  - n: 2
+    enunciado: ¿Cuándo y en qué sentido se reformó la Constitución Española de 1978 en garantía de los
+      derechos de las personas con discapacidad para la igualdad real?
+    opciones:
+    - En 2024 y sustituyó el termino minusválido por personas con discapacidad.
+    - En 2024 y sustituyó el termino disminuidos por personas con discapacidad.
+    - En 2023 y sustituyó el término minusválido por personas con discapacidad.
+    - En 2023 y sustituyó el término disminuido por personas con discapacidad.
+    correcta: 1
+  - n: 3
+    enunciado: ¿Para qué colectivos de personas con discapacidad recoge expresamente la Constitución Española
+      de 1978 la atención de necesidades específicas?
+    opciones:
+    - Menores de edad y mayores de 65 años.
+    - Menores de edad y personas con discapacidad superior al 66 %.
+    - Menores de edad y mujeres.
+    - Personas con riesgo de exclusión social.
+    correcta: 2
+  - n: 4
+    enunciado: 'Según el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de
+      información administrativa y atención al ciudadano, la información administrativa se clasifica en:'
+    opciones:
+    - General y particular.
+    - Pública y privada.
+    - Ordinaria y extraordinaria.
+    - Interna y externa.
+    correcta: 0
+  - n: 5
+    enunciado: 'Tal y como indica el Real Decreto 951/2005, de 29 de julio, por el que se establece el
+      marco general para la mejora de la calidad en la Administración General del Estado, las cartas de
+      servicios y sus posteriores actualizaciones serán aprobadas mediante:'
+    opciones:
+    - Resolución del Subsecretario del departamento al que pertenezca el órgano y se publicará en el Boletín
+      Oficial del Estado.
+    - Resolución del Subsecretario del departamento al que pertenezca el órgano, no será necesaria la
+      publicación en Boletín Oficial del Estado, pero sí se llevarán a cabo las acciones divulgativas
+      más eficaces, garantizando siempre que puedan ser conocidas por los usuarios en todas sus dependencias
+      con atención al público.
+    - Orden Ministeral del departamento al que pertenezca el órgano y se publicará en el Boletín Oficial
+      del Estado.
+    - Orden Ministerial del departamento al que pertenezca el órgano sin que sea necesaria la publicacion
+      en el Boletín Oficial del Estado, pero se llevarán a cabo las acciones divulgativas más eficaces,
+      garantizando siempre que puedan ser conocidas por los usuarios en todas sus dependencias con atención
+      al público.
+    correcta: 0
+  - n: 6
+    enunciado: 'Según el Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el
+      Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión
+      social, el principio en virtud del cual la sociedad debe permitir que todas las personas con discapacidad
+      tengan las oportunidades y recursos necesarios para participar plenamente en cualquier ámbito de
+      la vida, es el de:'
+    opciones:
+    - Inclusión social.
+    - Accesibilidad universal.
+    - Diseño universal.
+    - Transversalidad de las políticas públicas.
+    correcta: 0
+  - n: 7
+    enunciado: 'Según el artículo 16 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+      Común de las Administraciones Públicas, los registros electrónicos de todas y cada una de las Administraciones
+      deben ser:'
+    opciones:
+    - Autónomos.
+    - Digitalizables.
+    - Accesibles.
+    - Interoperables.
+    correcta: 3
+  - n: 8
+    enunciado: 'Entre los principios que el sector público debe respetar en sus actuaciones y relaciones
+      electrónicas regulados en el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento
+      de actuación y funcionamiento del sector público por medios electrónicos, aquel que se define como
+      "la capacidad de las Administraciones Públicas para que partiendo del conocimiento adquirido del
+      usuario final del servicio, proporcione servicios precumplimentados y se anticipe a las necesidades",
+      es el principio de:'
+    opciones:
+    - Adaptabilidad.
+    - Accesibilidad.
+    - Facilidad de uso.
+    - Personalización y proactividad.
+    correcta: 3
+  - n: 9
+    enunciado: ¿Qué significan las siglas DEHu en el ámbito del Real Decreto 203/2021, de 30 de marzo,
+      por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios
+      electrónicos?
+    opciones:
+    - Dirección Electrónica Habilitada para usuarios.
+    - Dirección Electrónica Habilitada universal.
+    - Dirección Electrónica Habilitada única.
+    - Dirección Electrónica Homologada para usuarios.
+    correcta: 2
+  - n: 10
+    enunciado: ¿Qué quiere decir CSV en el marco del Real Decreto 203/2021, de 30 de marzo, por el que
+      se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos?
+    opciones:
+    - Clave Segura de Validación.
+    - Clave de Seguridad Verificada.
+    - Código de Seguridad Validado.
+    - Código Seguro de Verificación.
+    correcta: 3
+  - n: 11
+    enunciado: En materia de seguridad informática, ¿qué nombre recibe la técnica que consiste en manipular
+      publicidad en línea con el objetivo de conseguir infectar dispositivos, de manera que, cuando el
+      usuario accede a alguno de esos anuncios instala software malicioso sin ser consciente de ello?
+    opciones:
+    - Crimeware.
+    - Warshipping.
+    - Malvertising.
+    - Spyware.
+    correcta: 2
+  - n: 12
+    enunciado: Según la ISO/IEC 27000, el conjunto de elementos interrelacionados o interactuantes que
+      utiliza una organización para establecer una política y unos objetivos de seguridad de la información
+      y alcanzar dichos objetivos, basándose en un enfoque de gestión del riesgo y de mejora continua,
+      ¿qué nombre recibe?
+    opciones:
+    - Sistema de Información.
+    - Sistema de Gestión de la Seguridad de la Información.
+    - Seguridad de la Información.
+    - Gestión de Incidentes de Seguridad de la Información.
+    correcta: 1
+  - n: 13
+    enunciado: ¿Qué es un insider en ciberseguridad?
+    opciones:
+    - Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad
+      de forma intencionada.
+    - Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad
+      de forma accidental.
+    - Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad
+      de forma intencionada.
+    - Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad
+      de forma accidental.
+    anulada: true
+  - n: 14
+    enunciado: ¿Qué es el plug and play en el sistema operativo de Windows 11?
+    opciones:
+    - Es un sistema de virtualización que permite ejecutar varios sistemas operativos simultáneamente
+      sin modificar el hardware físico.
+    - Es un protocolo de seguridad que cifra automáticamente los dispositivos externos antes de que el
+      sistema los reconozca.
+    - Es la técnica que permite a un sistema informático adaptarse a los cambios de hardware con mínima
+      intervención del usuario, permitiendo agregar o quitar dispositivos sin configuración manual.
+    - Es una función del sistema que optimiza el rendimiento del procesador al detectar nuevos componentes
+      internos instalados.
+    correcta: 2
+  - n: 15
+    enunciado: ¿Cuál de los siguientes estándares de codificación es el más utilizado en los sistemas
+      operativos modernos debido a su capacidad para representar casi todos los idiomas, símbolos y emojis
+      mediante una longitud de bits variable?
+    opciones:
+    - UTF-8 (Unicode)
+    - ASCII
+    - EBCDIC
+    - Sistema Binario Puro
+    correcta: 0
+  - n: 16
+    enunciado: ¿Cuál de las siguientes afirmaciones define correctamente la característica principal del
+      almacenamiento secundario?
+    opciones:
+    - Es una memoria volátil que almacena los datos temporales que el procesador necesita utilizar de
+      manera inmediata.
+    - Es un soporte de almacenamiento no volátil que permite guardar datos de forma permanente, incluso
+      cuando el dispositivo se apaga.
+    - Es un tipo de memoria de solo lectura que contiene las instrucciones críticas para el arranque del
+      sistema.
+    - Es el espacio de almacenamiento temporal ubicado dentro de la CPU para acelerar el procesamiento
+      de cálculos.
+    correcta: 1
+  - n: 17
+    enunciado: En Windows 11, ¿cuáles son algunas de las opciones que aparecen en la pantalla de seguridad
+      al presionar la combinación de teclas Ctrl + Alt + Supr?
+    opciones:
+    - Buscar; Cambiar de usuario; Administrador de tareas; Cerrar sesión.
+    - Configuración; Cambiar de usuario; Administrador de tareas; Cerrar sesión.
+    - Bloquear; Cambiar de usuario; Cerrar sesión; Administrador de tareas.
+    - Suspender; Cambiar de usuario; Administrador de tareas; Cerrar sesión.
+    correcta: 2
+  - n: 18
+    enunciado: En Windows 11, de las opciones propuestas, ¿qué tareas se pueden realizar desde el Administrador
+      de tareas?
+    opciones:
+    - Finalizar procesos que no responden, monitorizar el uso de CPU/RAM en tiempo real y gestionar las
+      aplicaciones que utiliza el sistema.
+    - Ajustar la resolución de pantalla, cambiar el brillo de la pantalla integrada y cambiar el tamaño
+      del texto, las aplicaciones y otros elementos.
+    - Crear carpetas en el Explorador de archivos, editar tareas y crear calendarios.
+    - Configurar el tiempo de espera para que la pantalla se apague, activar el ahorro de energía y cambiar
+      el plan de rendimiento del procesador.
+    correcta: 0
+  - n: 19
+    enunciado: En el panel de Configuración de Windows 11, dentro de la categoría Personalización, si
+      accedemos al apartado de Temas y seleccionamos la opción Configuración de iconos de escritorio,
+      ¿cuáles son los iconos específicos del sistema que podemos activar o desactivar en esta ventana?
+    opciones:
+    - Pantalla, Sonido, Notificaciones, Concentración y Almacenamiento.
+    - Equipo, Archivos del usuario, Red, Papelera de reciclaje y Panel de control.
+    - Escritorio, Descargas, Documentos, Imágenes, Música y Vídeos.
+    - Fondo, Colores, Iluminación dinámica y Pantalla de bloqueo.
+    correcta: 1
+  - n: 20
+    enunciado: En Windows 11, accediendo a Inicio > Configuración > Personalización, ¿cuál de las siguientes
+      opciones corresponde específicamente a la configuración de Colores del sistema?
+    opciones:
+    - Activar o desactivar el efecto transparencia, por lo que las ventanas y las superficies aparecen
+      traslúcidas.
+    - Cambiar los colores que aparecen en Windows y en las aplicaciones, pudiendo elegir entre el modo
+      resaltado y contrastado.
+    - Habilitar la opción para ajustar automáticamente la temperatura de color de la pantalla según la
+      hora del día, modificando los tonos cálidos y fríos para reducir la fatiga visual.
+    - Configurar el “Color principal del sistema”, que permite aplicar temas de color para deficiencias
+      visuales y sensibilidad a la luz.
+    correcta: 0
+  - n: 21
+    enunciado: En Windows 11, ¿cómo se denomina al elemento de interfaz interactivo y dinámico que funciona
+      como un contenedor visual asociado a una aplicación, diseñado para mostrar información personalizada
+      y gráficos de un vistazo, sin necesidad de abrir el programa completo?
+    opciones:
+    - Barra de tareas.
+    - Acceso directo.
+    - Widget.
+    - Controles XAML.
+    correcta: 2
+  - n: 22
+    enunciado: En Windows 11, ¿cuál es la función principal de los escritorios virtuales?
+    opciones:
+    - Ejecutar varios sistemas operativos de manera simultánea sin necesidad de reiniciar el equipo.
+    - Dividir la pantalla en varias áreas para mostrar distintas aplicaciones al mismo tiempo en un mismo
+      escritorio.
+    - Crear entornos de trabajo independientes, lo que permiten separar tareas y organizar mejor el trabajo
+      diario.
+    - Crear perfiles de usuario adicionales con configuraciones y archivos completamente independientes.
+    correcta: 2
+  - n: 23
+    enunciado: ¿Qué nombre recibe la capacidad de un sistema basado en inteligencia artificial para generar
+      contenido original y creativo, como imágenes, texto o música, a partir de un conjunto de datos de
+      entrada?
+    opciones:
+    - RPA (Robotic Process Automation).
+    - Robotización industrial.
+    - Automatización inteligente.
+    - Inteligencia Artificial generativa.
+    correcta: 3
+  - n: 24
+    enunciado: ¿Cuál de las siguientes afirmaciones es correcta sobre un archivo en un sistema operativo
+      actual?
+    opciones:
+    - Es un conjunto de información volátil que se pierde al apagar el equipo.
+    - Se identifica mediante un nombre y puede tener una extensión.
+    - Solo existe mientras una aplicación está en ejecución.
+    - No puede organizarse dentro de carpetas.
+    correcta: 1
+  - n: 25
+    enunciado: Señale la respuesta correcta sobre el funcionamiento de Microsoft Access 365.
+    opciones:
+    - Una vez borrado un registro, no existe ningún comando para deshacer la operación.
+    - En una tabla pueden existir dos campos con el mismo nombre.
+    - La longitud máxima del tipo Texto corto es de 249 caracteres.
+    - Todas las propiedades de campo están disponibles para todos los tipos de datos posibles.
+    correcta: 0
+  - n: 26
+    enunciado: Para utilizar una aplicación diferente a la que tiene asociada el archivo por defecto,
+      ¿cuál es el procedimiento que permite cambiar la aplicación predeterminada para abrir un tipo de
+      archivo específico en Windows 11?
+    opciones:
+    - Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Propiedades”,
+      hacer clic en la pestaña “Personalizar”, en el grupo “Iconos de carpeta” seleccionar “Cambiar icono…”
+      y, por último, “Elegir otra aplicación” y seleccionar la aplicación correspondiente.
+    - Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Abrir con”,
+      elegir una aplicación propuesta, o en su caso, seleccionar “Elegir otra aplicación” y seleccionar
+      la aplicación correspondiente.
+    - Hacer clic en “Inicio”, seleccionar “Configuración”, en el menú lateral izquierdo seleccionar la
+      sección “Aplicaciones”, en el panel principal seleccionar la opción “Configuración avanzada de aplicaciones”
+      y, por último, hacer clic en “Elegir otra aplicación” y seleccionar la aplicación correspondiente.
+    - Hacer clic en “Inicio”, escribir “Panel de Control”, seleccionar “Opciones del Explorador de archivos”,
+      en la pestaña “General” ir a la sección “Acciones al hacer clic en un elemento”, seleccionar “Elegir
+      otra aplicación” y seleccionar la aplicación correspondiente.
+    correcta: 1
+  - n: 27
+    enunciado: En Windows 11, al hacer clic en el botón Inicio, seleccionar Configuración, entrar en el
+      apartado Sistema y acceder a la sección Almacenamiento, ¿cuáles son las cuatro categorías de Recomendaciones
+      de limpieza que ofrece el sistema?
+    opciones:
+    - Archivos residuales, copias de seguridad sin usar, archivos sincronizados a la nube, aplicaciones
+      sin usar.
+    - Archivos residuales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones
+      sin usar.
+    - Archivos temporales, archivos duplicados, archivos sincronizados a la nube, aplicaciones en segundo
+      plano.
+    - Archivos temporales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones
+      sin usar.
+    correcta: 3
+  - n: 28
+    enunciado: En una combinación de correspondencia en Microsoft Word 365 se requiere que una carta muestre
+      el texto "Vencido" solo si la fecha actual es posterior a la fecha de pago. ¿Qué regla es la más
+      adecuada?
+    opciones:
+    - Siguiente registro si
+    - Si... Entonces... Sino
+    - Saltar registro si
+    - Rellenar
+    correcta: 1
+  - n: 29
+    enunciado: En Microsoft Word 365 configurado en español, ¿qué acción se realiza al presionar la combinación
+      de teclas CTRL + B dentro de un documento?
+    opciones:
+    - Se abre el cuadro de diálogo “Buscar y reemplazar”.
+    - Abre el panel de tareas de Navegación para buscar en el contenido del documento.
+    - Se guarda el documento con un nuevo nombre.
+    - Se inserta una nota al pie.
+    correcta: 1
+  - n: 30
+    enunciado: ¿Qué sucede en Microsoft Word 365 al escribir =rand() en una línea en blanco y presionar
+      la tecla Enter?
+    opciones:
+    - Se insertan números aleatorios en el documento.
+    - No ocurre nada, ya que Word no permite el uso de funciones.
+    - Se genera automáticamente texto de relleno compuesto por párrafos predefinidos.
+    - Se abre un cuadro de diálogo para configurar opciones avanzadas de texto.
+    correcta: 2
+  - n: 31
+    enunciado: ¿Cuál de las siguientes acciones mejora la accesibilidad en Microsoft Word 365?
+    opciones:
+    - Agregar texto alternativo a las imágenes y objetos visuales.
+    - Utilizar tablas para organizar el contenido.
+    - Escribir la URL completa de una página web en el documento.
+    - Utilizar colores sin contraste en el texto.
+    correcta: 0
+  - n: 32
+    enunciado: En una hoja de Microsoft Excel 365, donde la Columna A es Fecha, Columna B es Concepto,
+      Columna C es Importe, ¿qué valores se sumarán si se utiliza la siguiente fórmula? =SUMAR.SI.CONJUNTO(C2:C6;B2:B6;"Nómina";C2:C6;">2000";A2:A6;">=01/01/2025";A2:A6;"<=31/12/2025")
+    opciones:
+    - Sumará los importes mayores a 2.000 € del año 2025, siempre que la celda de concepto contenga el
+      texto “Nómina”, aunque no coincida exactamente.
+    - Sumará los importes de nómina del año 2025 y, además, los importes superiores a 2.000 € de otros
+      conceptos distintos de nómina.
+    - No devolverá ningún resultado, ya que el rango de suma y uno de los rangos de criterio son el mismo,
+      lo cual provoca un error.
+    - Sumará los importes correspondientes a nóminas con importe superior a 2.000 € y cuyas fechas estén
+      comprendidas en el año 2025.
+    correcta: 3
+  - n: 33
+    enunciado: 'La función en Microsoft Excel 365 que comprueba si la entrada coincide con el patrón y
+      devuelve VERDADERO o FALSO se denomina:'
+    opciones:
+    - ENCONTRAR
+    - REGEXPRUEBA
+    - COINCIDIRX
+    - ESTEXTO
+    correcta: 1
+  - n: 34
+    enunciado: '¿En qué situación de las propuestas, Microsoft Excel 365 mostraría el símbolo ##### en
+      una celda?'
+    opciones:
+    - Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos.
+    - Es un error que ocurre cuando una celda con una fórmula que utiliza datos de otras celdas o rangos
+      no puede encontrar esas referencias.
+    - Es un error que ocurre al escribir incorrectamente la fórmula que se pretende utilizar.
+    - Es un error que suele ocurrir al intentar realizar operaciones matemáticas con celdas que contienen
+      información no numérica.
+    correcta: 0
+  - n: 35
+    enunciado: ¿Cuál de las siguientes opciones contiene una función válida de Microsoft Excel 365 diseñada
+      para realizar búsquedas avanzadas?
+    opciones:
+    - BUSCARV2
+    - BUSCARMATRIZ
+    - BUSCARX
+    - BUSCARAVANZADO
+    correcta: 2
+  - n: 36
+    enunciado: En Microsoft Excel 365, si una celda tiene el valor 0,758 con formato general, se aplica
+      el formato porcentaje y se reducen los decimales a cero, ¿qué contenido se mostrará visualmente
+      en la celda?
+    opciones:
+    - 75 %
+    - 0,76 %
+    - 76 %
+    - 1 %
+    correcta: 2
+  - n: 37
+    enunciado: En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a
+      formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda?
+    opciones:
+    - 01/01/1900
+    - 01/01/1990
+    - 01/01/0001
+    - 1 de enero de 2026
+    correcta: 0
+  - n: 38
+    enunciado: Para importar un archivo HTML en Microsoft Access 365 desde la pestaña Datos externos,
+      ¿cuál de las siguientes opciones de menú se debe utilizar?
+    opciones:
+    - De un archivo.
+    - De una base de datos.
+    - De servicios en línea.
+    - De otros orígenes.
+    correcta: 0
+  - n: 39
+    enunciado: Los formularios en Microsoft Access 365 tienen varios modos o vistas a los que se accede
+      desde el botón Ver de la pestaña Inicio. ¿Cuáles son estas vistas?
+    opciones:
+    - Borrador, Formulario e Impresión.
+    - Edición, Diseño y Presentación.
+    - Diseño, Formulario y Presentación.
+    - Hoja de datos, Formulario y Diseño.
+    correcta: 2
+  - n: 40
+    enunciado: En un formulario de Microsoft Access 365, ¿cómo se llama la vista que introduce, modifica
+      o accede a la información almacenada en la base de datos?
+    opciones:
+    - Diseño.
+    - Presentación.
+    - Formulario.
+    - Edición.
+    correcta: 2
+  - n: 41
+    enunciado: En la vista Diseño de una consulta de Microsoft Access 365 sobre una tabla de contratos,
+      se desea filtrar los registros para mostrar únicamente los de “Suministros” cuya fecha de adjudicación
+      sea posterior al 01/01/2025. ¿Cómo deben configurarse correctamente los criterios?
+    opciones:
+    - En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del
+      campo ‘Fecha de adjudicación’ escribir >#01/01/2025#
+    - En la fila criterios del campo ‘tipo de contrato’ escribir [Suministros] y en la misma fila del
+      campo ‘Fecha de adjudicación’ escribir >=01/01/2025=
+    - En la fila criterios del campo ‘tipo de contrato’ escribir *Suministros* y en la misma fila del
+      campo ‘Fecha de adjudicación’ escribir >{01/01/2025}
+    - En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del
+      campo ‘Fecha de adjudicación’ escribir <#01/01/2025#
+    correcta: 0
+  - n: 42
+    enunciado: En Microsoft Access 365, ¿qué nombre recibe la propiedad de campo que contiene el mensaje
+      asociado a la infracción de la Regla de validación?
+    opciones:
+    - Valor de validación.
+    - Título de validación.
+    - Máscara de validación.
+    - Texto de validación.
+    correcta: 3
+  - n: 43
+    enunciado: En Microsoft Outlook 365 versión escritorio, ¿qué función permite programar el envío de
+      un correo electrónico para que se remita en una fecha y hora específicas, en lugar de enviarse inmediatamente?
+    opciones:
+    - Crear una regla de envío diferido desde la pestaña Inicio > Reglas > Administrar reglas y alertas,
+      aplicable a todos los mensajes salientes de forma global.
+    - Acceder a la pestaña Insertar > Programar envío y definir el intervalo de tiempo antes de redactar
+      el cuerpo del mensaje.
+    - Seleccionar la pestaña Opciones, en el grupo Más Opciones, hacer clic en el botón "Retrasar entrega",
+      y configurar la opción "No entregar antes de" con la fecha y hora deseadas.
+    - Guardar el correo en la carpeta de Borradores y configurar una tarea de sincronización programada
+      en el menú Archivo.
+    correcta: 2
+  - n: 44
+    enunciado: En Microsoft Outlook 365, ¿es posible cancelar el envío de un correo electrónico inmediatamente
+      después de haber pulsado el botón Enviar?
+    opciones:
+    - Sí, utilizando la función "Recuperar este mensaje", pero se recupera solo cuando ambos usuarios
+      tengan cuentas de Microsoft 365 en la misma organización y que el destinatario aún no haya abierto
+      el correo.
+    - Sí, siempre que se active la función "Deshacer envío" en los ajustes, lo cual permite borrar el
+      rastro del mensaje en el servidor del destinatario sin excepciones durante los primeros 30 segundos.
+    - Sí, mediante la opción "Anular entrega", que requiere instalar un plug-in de administración avanzada
+      en el equipo del remitente para habilitar la eliminación del mensaje en servidores externos.
+    - No, una vez que el botón "Enviar" es pulsado, el protocolo SMTP impide cualquier modificación o
+      eliminación en el buzón de destino por razones de integridad y seguridad.
+    correcta: 0
+  - n: 45
+    enunciado: En Microsoft Outlook 365, al redactar un nuevo mensaje y acceder a las opciones del menú
+      Cifrar (dentro de la pestaña Opciones), ¿cuál es una de las opciones disponibles para restringir
+      las acciones del destinatario sobre el correo?
+    opciones:
+    - No imprimir.
+    - No reenviar.
+    - No copiar texto.
+    - No imprimir pantalla.
+    correcta: 1
+  - n: 46
+    enunciado: En el calendario de Microsoft Outlook 365, ¿cuál es una de las utilidades principales del
+      Asistente para programación al organizar una convocatoria de reunión en la misma organización?
+    opciones:
+    - Enviar de forma automatizada las invitaciones a todos los contactos de la organización sin necesidad
+      de seleccionarlos manualmente.
+    - Permitir visualizar fácilmente la disponibilidad de los asistentes para elegir una fecha y encontrar
+      un intervalo horario compatible con todos los participantes.
+    - Bloquear las franjas horarias en los calendarios de los invitados sin necesidad de conformidad.
+    - Configurar de forma automática el patrón de periodicidad diaria para convertir cualquier cita puntual
+      en una reunión recurrente.
+    correcta: 1
+  - n: 47
+    enunciado: En Microsoft Outlook 365, al realizar una mención en el cuerpo de un correo electrónico
+      escribiendo el símbolo @ seguido del nombre del usuario de la misma organización, ¿qué acción ejecuta
+      el sistema automáticamente si el contacto mencionado no estaba incluido previamente como destinatario?
+    opciones:
+    - Resalta el nombre de la persona en el cuerpo y añade automáticamente su dirección al campo “Para”.
+    - Únicamente resalta el nombre de la persona en el cuerpo del mensaje para dar énfasis visual.
+    - Inserta el nombre en el cuerpo del mensaje y añade a la persona en el campo de copia carbón (CC).
+    - Resalta el nombre, añade a la persona como destinataria y marca el mensaje con “Importancia alta”
+      por defecto.
+    correcta: 0
+  - n: 48
+    enunciado: ¿Qué nombre recibe una conexión segura entre redes utilizando Internet como medio de conexión,
+      gracias a la encriptación de todos los datos que se envían y a la ocultación de datos?
+    opciones:
+    - Enrutador.
+    - Red Privada Virtual.
+    - Punto de acceso.
+    - Modo avión.
+    correcta: 1
+  - n: 49
+    enunciado: ¿Cuál de las siguientes opciones define al sistema de nombres de dominio (DNS) en Internet?
+    opciones:
+    - Es un protocolo estándar del sector que asigna nombres de dominio a direcciones IP, lo que permite
+      la resolución de nombres para ordenadores y usuarios.
+    - Es el software encargado de asignar automáticamente direcciones IP únicas que identifiquen a cualquier
+      dispositivo que se conecte a nuestra red.
+    - Es el complemento necesario para que la dirección IP sirva realmente para identificar un dispositivo
+      en una red.
+    - Es el hardware que permite conectarnos a la red. Puede ser una tarjeta inalámbrica, un adaptador
+      Bluetooth, el conector para red cableada o todos según el tipo de dispositivo.
+    correcta: 0
+  - n: 50
+    enunciado: ¿Cuál es la función principal de un servidor DHCP en una red local?
+    opciones:
+    - Traducir nombres de dominio legibles en direcciones IP numéricas.
+    - Filtrar el tráfico malicioso proveniente de Internet.
+    - Almacenar páginas web para que carguen más rápido.
+    - Asignar automáticamente direcciones IP dinámicas a los dispositivos que se conectan.
+    correcta: 3
+  reserva:
+  - n: 1
+    enunciado: Si en la carpeta Descargas del Explorador de archivos de Windows 11, se aplica una configuración
+      de vista agrupada por Tipo y ordenada por Fecha de modificación, de forma Ascendente, ¿cuál de los
+      siguientes elementos aparecería en la primera posición de la lista?
+    opciones:
+    - Confirmacion_Vuelo.msg (modificado el 05/11/2025)
+    - Backup_informes.zip (modificado el 01/12/2024)
+    - Acta_Reunion.docx (modificado el 10/01/2026)
+    - Instalador_Chrome.exe (modificado el 15/01/2025)
+    correcta: 3
+  - n: 2
+    enunciado: En Microsoft Excel 365, si se produce un cierre inesperado del programa o el usuario olvida
+      guardar un libro nuevo antes de cerrar, ¿es posible recuperar dicho archivo?
+    opciones:
+    - Sí, el programa guarda cada cambio de forma permanente automáticamente, aunque el archivo nunca
+      se haya guardado.
+    - Sí, Excel guarda copias temporales automáticamente que se pueden recuperar desde el menú Archivo
+      > Información > Administrar libro.
+    - Sí, solo si el archivo estaba guardado previamente en un pendrive o disco externo.
+    - No, si no se pulsó el botón "Guardar" antes de cerrar, toda la información se pierde sin posibilidad
+      de recuperarla.
+    correcta: 1
+  - n: 3
+    enunciado: ¿Cuál es la función principal de Microsoft To Do dentro del ecosistema de Microsoft 365?
+    opciones:
+    - Diseñar diapositivas interactivas y presentaciones profesionales.
+    - Organizar tareas diarias y gestionar el tiempo de forma eficiente mediante listas personalizables
+      y sincronizadas.
+    - Realizar cálculos estadísticos avanzados y gestionar bases de datos relacionales.
+    - Almacenar archivos en la nube en complemento de OneDrive.
+    correcta: 1
+  - n: 4
+    enunciado: 'Según el Real Decreto 210/2024, de 27 de febrero, por el que se establece la estructura
+      orgánica básica del Ministerio para la Transformación Digital y de la Función Pública, la gestión
+      del Centro de Información Administrativa es una función atribuida a:'
+    opciones:
+    - La Dirección General de la Función Pública.
+    - La Dirección General de Gobernanza Pública.
+    - La Dirección General del Dato.
+    - La Dirección General de Digitalización e Inteligencia Artificial.
+    correcta: 1
+  - n: 5
+    enunciado: 'La actualización de las cartas de servicios en la Administración General del Estado, según
+      el Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora
+      de la calidad en la Administración General del Estado, debe hacerse en cualquier caso cada:'
+    opciones:
+    - Dos años.
+    - Tres años.
+    - Cuatro años.
+    - Cinco años.
+    correcta: 1

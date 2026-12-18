@@ -1,0 +1,155 @@
+- id: pa-02-q01
+  enunciado: "Según el artículo 86.1 de la Constitución, el Gobierno puede dictar decretos-leyes:"
+  opciones:
+    - "Cuando las Cortes Generales le deleguen la potestad legislativa."
+    - "En caso de extraordinaria y urgente necesidad."
+    - "Cuando las Cortes Generales estén disueltas."
+    - "En los estados de alarma, excepción y sitio."
+  correcta: 1
+  explicacion: "El presupuesto habilitante del decreto-ley es la extraordinaria y urgente necesidad. La delegación de las Cortes es propia del decreto legislativo (art. 82)."
+  fuente: "CE, art. 86.1"
+  cita: "En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de Decretos-leyes"
+  dificultad: 1
+
+- id: pa-02-q02
+  enunciado: "Según el artículo 85 de la Constitución, las disposiciones del Gobierno que contengan legislación delegada reciben el título de:"
+  opciones:
+    - "Decretos-leyes."
+    - "Leyes de bases."
+    - "Reglamentos ejecutivos."
+    - "Decretos Legislativos."
+  correcta: 3
+  explicacion: "El art. 85 dice que las disposiciones del Gobierno que contengan legislación delegada recibirán el título de Decretos Legislativos. La ley de bases es la norma de las Cortes que otorga la delegación."
+  fuente: "CE, art. 85"
+  cita: "Las disposiciones del Gobierno que contengan legislación delegada recibirán el título de Decretos Legislativos."
+  dificultad: 1
+
+- id: pa-02-q03
+  enunciado: "Según el artículo 86.2 de la Constitución, los decretos-leyes deben someterse a debate y votación de totalidad:"
+  opciones:
+    - "Del Congreso, en los treinta días siguientes a su promulgación."
+    - "De las Cortes Generales, en los treinta días siguientes a su publicación."
+    - "Del Congreso, en los quince días siguientes a su publicación."
+    - "Del Senado, en los treinta días siguientes a su promulgación."
+  correcta: 0
+  explicacion: "Los decretos-leyes se someten al Congreso de los Diputados en el plazo de los treinta días siguientes a su promulgación, y este se pronuncia sobre su convalidación o derogación."
+  fuente: "CE, art. 86.2"
+  cita: "Los Decretos-leyes deberán ser inmediatamente sometidos a debate y votación de totalidad al Congreso de los Diputados, convocado al efecto si no estuviere reunido, en el plazo de los treinta días siguientes a su promulgación."
+  dificultad: 1
+
+- id: pa-02-q04
+  enunciado: "Según el artículo 81.2 de la Constitución, la aprobación, modificación o derogación de las leyes orgánicas exige:"
+  opciones:
+    - "Mayoría absoluta de cada una de las Cámaras en una votación final sobre el conjunto."
+    - "Mayoría de tres quintos del Congreso en una votación final sobre el conjunto del proyecto."
+    - "Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto."
+    - "Mayoría simple del Congreso y ratificación por mayoría absoluta del Senado."
+  correcta: 2
+  explicacion: "El art. 81.2 exige mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto. No se exige mayoría absoluta del Senado."
+  fuente: "CE, art. 81.2"
+  cita: "La aprobación, modificación o derogación de las leyes orgánicas exigirá mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto."
+  dificultad: 1
+
+- id: pa-02-q05
+  enunciado: "Según el artículo 82.2 de la Constitución, cuando el objeto de la delegación legislativa sea la formación de textos articulados, se otorgará mediante:"
+  opciones:
+    - "Una ley de bases."
+    - "Una ley ordinaria."
+    - "Una ley orgánica."
+    - "Un acuerdo del Congreso."
+  correcta: 0
+  explicacion: "La delegación se otorga mediante ley de bases para formar textos articulados, y mediante ley ordinaria cuando se trata de refundir varios textos legales en uno solo."
+  fuente: "CE, art. 82.2"
+  cita: "La delegación legislativa deberá otorgarse mediante una ley de bases cuando su objeto sea la formación de textos articulados o por una ley ordinaria cuando se trate de refundir varios textos legales en uno solo."
+  dificultad: 2
+
+- id: pa-02-q06
+  enunciado: "Según el artículo 86.1 de la Constitución, los decretos-leyes no podrán afectar:"
+  opciones:
+    - "A las materias que requieran una ley de bases."
+    - "A la organización interna de los Ministerios."
+    - "A las relaciones con la Unión Europea."
+    - "Al régimen de las Comunidades Autónomas."
+  correcta: 3
+  explicacion: "Los decretos-leyes no pueden afectar al ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades del Título I, al régimen de las Comunidades Autónomas ni al Derecho electoral general. Las demás opciones no figuran en esa lista."
+  fuente: "CE, art. 86.1"
+  cita: "no podrán afectar al ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades de los ciudadanos regulados en el Título I, al régimen de las Comunidades Autónomas ni al Derecho electoral general."
+  dificultad: 2
+
+- id: pa-02-q07
+  enunciado: "Según el artículo 82.3 de la Constitución, la delegación legislativa:"
+  opciones:
+    - "Puede concederse de modo implícito si la materia está suficientemente determinada."
+    - "Se agota por el uso que haga el Gobierno mediante la publicación de la norma."
+    - "Puede concederse por tiempo indeterminado si así lo acuerdan las Cortes Generales."
+    - "Puede subdelegarse en los Ministros competentes por razón de la materia."
+  correcta: 1
+  explicacion: "La delegación debe ser expresa, para materia concreta y con plazo; se agota con la publicación de la norma y no permite la subdelegación a autoridades distintas del propio Gobierno."
+  fuente: "CE, art. 82.3"
+  cita: "La delegación se agota por el uso que de ella haga el Gobierno mediante la publicación de la norma correspondiente."
+  dificultad: 2
+
+- id: pa-02-q08
+  enunciado: "Según el artículo 83 de la Constitución, las leyes de bases no podrán en ningún caso:"
+  opciones:
+    - "Fijar el plazo en que el Gobierno debe ejercer la delegación."
+    - "Establecer fórmulas adicionales de control de la delegación."
+    - "Facultar para dictar normas con carácter retroactivo."
+    - "Delimitar los principios y criterios que ha de seguir el Gobierno."
+  correcta: 2
+  explicacion: "El art. 83 prohíbe que las leyes de bases autoricen la modificación de la propia ley de bases o faculten para dictar normas con carácter retroactivo. Fijar el plazo, los principios y criterios o fórmulas adicionales de control es precisamente lo que deben o pueden hacer (art. 82)."
+  fuente: "CE, art. 83"
+  cita: "b) Facultar para dictar normas con carácter retroactivo."
+  dificultad: 2
+
+- id: pa-02-q09
+  enunciado: "Según el artículo 2.1 del Código Civil, si en ellas no se dispone otra cosa, las leyes entran en vigor:"
+  opciones:
+    - "Al día siguiente de su completa publicación en el BOE, salvo que dispongan otra cosa."
+    - "A los quince días de su sanción por el Rey."
+    - "Al mes de su completa publicación en el BOE."
+    - "A los veinte días de su completa publicación en el BOE."
+  correcta: 3
+  explicacion: "El art. 2.1 CC fija la vacatio legis supletoria en veinte días desde la completa publicación en el Boletín Oficial del Estado. Quince días es el plazo de sanción del art. 91 CE."
+  fuente: "CC, art. 2.1"
+  cita: "Las leyes entrarán en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa."
+  dificultad: 2
+
+- id: pa-02-q10
+  enunciado: "Según el artículo 82.1 de la Constitución, las Cortes Generales pueden delegar en el Gobierno la potestad de dictar normas con rango de ley:"
+  opciones:
+    - "Sobre materias determinadas que no sean propias de ley orgánica."
+    - "Sobre cualquier materia, incluidas las reservadas a ley orgánica."
+    - "Solo sobre materias de competencia exclusiva del Estado."
+    - "Solo sobre materias presupuestarias y tributarias de carácter urgente."
+  correcta: 0
+  explicacion: "El art. 82.1 permite delegar sobre materias determinadas no incluidas en el artículo anterior, que es el art. 81, dedicado a las leyes orgánicas."
+  fuente: "CE, art. 82.1"
+  cita: "Las Cortes Generales podrán delegar en el Gobierno la potestad de dictar normas con rango de ley sobre materias determinadas no incluidas en el artículo anterior."
+  dificultad: 3
+
+- id: pa-02-q11
+  enunciado: "Según el artículo 86.3 de la Constitución, durante el plazo para su convalidación, los decretos-leyes:"
+  opciones:
+    - "Quedan en suspenso hasta que el Congreso se pronuncie sobre su convalidación."
+    - "Pueden ser enmendados directamente por el Senado en un plazo de veinte días."
+    - "Pueden tramitarse como proyectos de ley por el procedimiento de urgencia."
+    - "Deben ser dictaminados por el Consejo de Estado antes de la votación."
+  correcta: 2
+  explicacion: "El art. 86.3 permite que, durante el plazo de treinta días, las Cortes los tramiten como proyectos de ley por el procedimiento de urgencia. Mientras tanto el decreto-ley está vigente: es una disposición legislativa provisional."
+  fuente: "CE, art. 86.3"
+  cita: "Durante el plazo establecido en el apartado anterior, las Cortes podrán tramitarlos como proyectos de ley por el procedimiento de urgencia."
+  dificultad: 3
+
+- id: pa-02-q12
+  enunciado: "Según el artículo 84 de la Constitución, cuando una proposición de ley o una enmienda fuere contraria a una delegación legislativa en vigor:"
+  opciones:
+    - "La Mesa del Congreso debe inadmitirla de oficio sin más trámite."
+    - "El Gobierno está facultado para oponerse a su tramitación."
+    - "El Tribunal Constitucional debe resolver el conflicto planteado."
+    - "La delegación queda revocada automáticamente."
+  correcta: 1
+  explicacion: "El art. 84 faculta al Gobierno para oponerse a su tramitación. En tal supuesto, podrá presentarse una proposición de ley para la derogación total o parcial de la ley de delegación."
+  fuente: "CE, art. 84"
+  cita: "Cuando una proposición de ley o una enmienda fuere contraria a una delegación legislativa en vigor, el Gobierno está facultado para oponerse a su tramitación."
+  dificultad: 3

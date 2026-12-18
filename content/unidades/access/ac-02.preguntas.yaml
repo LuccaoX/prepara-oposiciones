@@ -1,0 +1,143 @@
+- id: ac-02-q01
+  enunciado: "¿Cuántos caracteres puede contener como máximo un campo de tipo Texto corto?"
+  opciones:
+    - "64"
+    - "128"
+    - "255"
+    - "65.535"
+  correcta: 2
+  explicacion: "Un campo Texto corto admite hasta 255 caracteres. Para textos más largos se usa Texto largo. 64 es el máximo de caracteres del nombre de un campo o de una tabla."
+  fuente: "Soporte de Microsoft: tipos de datos para bases de datos de escritorio de Access"
+  dificultad: 1
+
+- id: ac-02-q02
+  enunciado: "¿Cuántas claves principales puede tener una tabla de Access?"
+  opciones:
+    - "Una, que puede estar formada por uno o varios campos."
+    - "Una por cada relación en la que participe la tabla."
+    - "Tantas como campos indexados sin duplicados tenga."
+    - "Ninguna si la tabla tiene un campo Autonumeración."
+  correcta: 0
+  explicacion: "Cada tabla solo puede tener una clave principal, que puede estar compuesta por uno o más campos (clave compuesta). Identifica de forma única cada registro."
+  fuente: "Soporte de Microsoft: agregar o cambiar la clave principal de una tabla en Access"
+  dificultad: 1
+
+- id: ac-02-q03
+  enunciado: "¿Qué tipo de datos genera automáticamente un valor único para cada registro nuevo y se usa a menudo como clave principal?"
+  opciones:
+    - "Número."
+    - "Texto corto."
+    - "Calculado."
+    - "Autonumeración."
+  correcta: 3
+  explicacion: "Autonumeración es un valor único generado por Access para cada registro nuevo. Por eso es la clave principal más habitual cuando no hay una clave natural adecuada; al crear una tabla en vista Hoja de datos, Access añade un campo Id de este tipo."
+  fuente: "Soporte de Microsoft: tipos de datos para bases de datos de escritorio de Access"
+  dificultad: 1
+
+- id: ac-02-q04
+  enunciado: "Un cliente puede hacer muchos pedidos y cada pedido pertenece a un solo cliente. ¿Qué tipo de relación hay entre las tablas Clientes y Pedidos?"
+  opciones:
+    - "Uno a uno."
+    - "Uno a varios."
+    - "Varios a varios."
+    - "Varios a uno, sin tabla principal."
+  correcta: 1
+  explicacion: "Es una relación uno a varios: por cada cliente puede haber muchos pedidos. Se representa añadiendo la clave principal de Clientes (lado uno) como clave externa en la tabla Pedidos (lado varios)."
+  fuente: "Soporte de Microsoft: guía de relaciones de tablas"
+  dificultad: 1
+
+- id: ac-02-q05
+  enunciado: "Un pedido incluye varios productos y un producto aparece en muchos pedidos. ¿Cómo se representa esta relación en Access?"
+  opciones:
+    - "Con una relación uno a uno entre Pedidos y Productos."
+    - "Añadiendo a Productos un campo con todos sus pedidos."
+    - "Con un campo Calculado en la tabla Pedidos."
+    - "Con una tabla de unión y dos relaciones uno a varios."
+  correcta: 3
+  explicacion: "Es una relación varios a varios. Se crea una tercera tabla, la tabla de unión (por ejemplo, Detalles de pedido), con las claves principales de las dos tablas, que divide la relación en dos relaciones uno a varios."
+  fuente: "Soporte de Microsoft: guía de relaciones de tablas"
+  dificultad: 2
+
+- id: ac-02-q06
+  enunciado: "¿Qué valor numérico almacena Access en un campo Sí/No cuando el valor es Verdadero?"
+  opciones:
+    - "-1"
+    - "1"
+    - "0"
+    - "2"
+  correcta: 0
+  explicacion: "En un campo Sí/No, Access almacena -1 para Verdadero y 0 para Falso. En la fila Criterios de una consulta, si se escribe 1 o -1 se interpreta como Verdadero."
+  fuente: "Soporte de Microsoft: tipos de datos para bases de datos de escritorio de Access"
+  dificultad: 3
+
+- id: ac-02-q07
+  enunciado: "¿Qué propiedad de campo contiene el mensaje que se muestra cuando el valor escrito no cumple la regla de validación?"
+  opciones:
+    - "Título."
+    - "Máscara de entrada."
+    - "Texto de validación."
+    - "Valor predeterminado."
+  correcta: 2
+  explicacion: "La Regla de validación es la expresión que debe cumplirse al agregar o cambiar el valor, y el Texto de validación es el mensaje que aparece cuando el valor la incumple."
+  fuente: "Soporte de Microsoft: introducción a los tipos de datos y las propiedades de los campos"
+  dificultad: 2
+
+- id: ac-02-q08
+  enunciado: "Se quiere que en el campo DNI de una tabla no se puedan repetir valores, aunque no sea la clave principal. ¿Qué valor se da a la propiedad Indexado?"
+  opciones:
+    - "No."
+    - "Sí (sin duplicados)."
+    - "Sí (con duplicados)."
+    - "Requerido."
+  correcta: 1
+  explicacion: "Indexado con el valor Sí (sin duplicados) crea un índice único, que impide escribir valores repetidos. Sí (con duplicados) crea un índice que admite repetidos y No quita el índice. Requerido es otra propiedad: obliga a escribir un valor."
+  fuente: "Soporte de Microsoft: introducción a los tipos de datos y las propiedades de los campos"
+  dificultad: 2
+
+- id: ac-02-q09
+  enunciado: "Entre Clientes y Pedidos hay una relación uno a varios con integridad referencial exigida y sin opciones en cascada. ¿Qué impide Access?"
+  opciones:
+    - "Añadir clientes que todavía no tengan pedidos."
+    - "Eliminar un cliente que tiene pedidos registrados."
+    - "Añadir varios pedidos al mismo cliente."
+    - "Eliminar un pedido de un cliente."
+  correcta: 1
+  explicacion: "La integridad referencial evita los registros huérfanos: Access rechaza las eliminaciones que dejarían pedidos remitiendo a un cliente inexistente. Un cliente sin pedidos, varios pedidos por cliente o borrar un pedido no rompen la integridad."
+  fuente: "Soporte de Microsoft: guía de relaciones de tablas"
+  dificultad: 2
+
+- id: ac-02-q10
+  enunciado: "En una relación Clientes-Pedidos con integridad referencial se activa Eliminar en cascada los registros relacionados. ¿Qué ocurre al eliminar un cliente?"
+  opciones:
+    - "Access impide eliminarlo si tiene pedidos."
+    - "Sus pedidos quedan con el campo Id. de cliente vacío."
+    - "Sus pedidos pasan al cliente anterior de la tabla."
+    - "Access elimina también todos sus pedidos."
+  correcta: 3
+  explicacion: "Con Eliminar en cascada los registros relacionados, al eliminar un registro del lado de la clave principal, Access elimina automáticamente todos los registros que hacen referencia a él; en este caso, los pedidos del cliente."
+  fuente: "Soporte de Microsoft: guía de relaciones de tablas"
+  dificultad: 3
+
+- id: ac-02-q11
+  enunciado: "La clave principal de la tabla Clientes es un campo Autonumeración. ¿Qué tipo de datos debe tener la clave externa Id. de cliente en la tabla Pedidos?"
+  opciones:
+    - "Autonumeración."
+    - "Texto corto de 255 caracteres."
+    - "Número, con tamaño Entero largo."
+    - "Número, con tamaño Byte."
+  correcta: 2
+  explicacion: "Un campo Autonumeración usa por defecto el tamaño Entero largo, y la clave externa que se relaciona con él debe ser de tipo Número con tamaño Entero largo. No puede ser Autonumeración, porque sus valores deben poder repetirse en la tabla Pedidos."
+  fuente: "Soporte de Microsoft: introducción a los tipos de datos y las propiedades de los campos"
+  dificultad: 3
+
+- id: ac-02-q12
+  enunciado: "¿Para qué sirve la propiedad Título de un campo?"
+  opciones:
+    - "Es el texto de la etiqueta del campo en formularios, informes y consultas."
+    - "Es el nombre del campo, que debe ser único en la tabla."
+    - "Es el mensaje que aparece al escribir un valor incorrecto."
+    - "Es una descripción del campo que se muestra en la barra de estado."
+  correcta: 0
+  explicacion: "Título es el texto de la etiqueta que se muestra para el campo en formularios, informes y consultas; si está vacío se usa el nombre del campo. El mensaje para valores incorrectos es el Texto de validación."
+  fuente: "Soporte de Microsoft: introducción a los tipos de datos y las propiedades de los campos"
+  dificultad: 2

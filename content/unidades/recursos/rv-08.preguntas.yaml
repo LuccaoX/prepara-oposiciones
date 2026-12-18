@@ -1,0 +1,155 @@
+- id: rv-08-q01
+  enunciado: "Según el artículo 85.2 de la Ley 7/1985, ¿cuál de las siguientes es una forma de gestión directa de los servicios públicos locales?"
+  opciones:
+    - "La concesión de servicios."
+    - "El contrato de servicios con prestaciones directas a la ciudadanía."
+    - "El organismo autónomo local."
+    - "La sociedad de economía mixta."
+  correcta: 2
+  explicacion: "El art. 85.2.A LBRL enumera como gestión directa la propia Entidad Local, el organismo autónomo local, la entidad pública empresarial local y la sociedad mercantil local de capital público. La concesión y la sociedad de economía mixta son formas de gestión indirecta."
+  fuente: "LBRL, art. 85.2.A"
+  cita: "b) Organismo autónomo local."
+  dificultad: 1
+
+- id: rv-08-q02
+  enunciado: "Según el artículo 15.2 de la Ley 9/2017, el derecho de explotación de los servicios en el contrato de concesión de servicios implica:"
+  opciones:
+    - "La transferencia al concesionario del riesgo operacional."
+    - "La garantía por la Administración de un beneficio mínimo al concesionario."
+    - "La transmisión al concesionario de la titularidad del servicio."
+    - "El pago al concesionario de un precio fijo con cargo al presupuesto."
+  correcta: 0
+  explicacion: "El art. 15.2 LCSP dispone que el derecho de explotación de los servicios implicará la transferencia al concesionario del riesgo operacional. La titularidad del servicio sigue siendo de la Administración."
+  fuente: "LCSP, art. 15.2"
+  cita: "El derecho de explotación de los servicios implicará la transferencia al concesionario del riesgo operacional"
+  dificultad: 1
+
+- id: rv-08-q03
+  enunciado: "Según el artículo 284.1 de la Ley 9/2017, en ningún caso podrán prestarse mediante concesión de servicios:"
+  opciones:
+    - "Los servicios de transporte público regular de viajeros por carretera."
+    - "Los servicios de abastecimiento domiciliario y depuración de aguas residuales."
+    - "Los servicios reservados por ley a las Entidades locales."
+    - "Los que impliquen ejercicio de la autoridad inherente a los poderes públicos."
+  correcta: 3
+  explicacion: "El art. 284.1 LCSP excluye de la concesión los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos. Los demás pueden concederse si son susceptibles de explotación económica por particulares."
+  fuente: "LCSP, art. 284.1"
+  cita: "En ningún caso podrán prestarse mediante concesión de servicios los que impliquen ejercicio de la autoridad inherente a los poderes públicos."
+  dificultad: 1
+
+- id: rv-08-q04
+  enunciado: "Finalizado el plazo de la concesión de servicios, según el artículo 291 de la Ley 9/2017:"
+  opciones:
+    - "El servicio pasa a ser de titularidad privada del concesionario."
+    - "El servicio revertirá a la Administración."
+    - "El contrato se prorroga automáticamente por cinco años."
+    - "El servicio se extingue y deja de prestarse."
+  correcta: 1
+  explicacion: "El art. 291.1 dispone que, finalizado el plazo, el servicio revertirá a la Administración y el contratista entregará las obras e instalaciones en el estado de conservación y funcionamiento adecuados."
+  fuente: "LCSP, art. 291.1"
+  cita: "Finalizado el plazo de la concesión, el servicio revertirá a la Administración"
+  dificultad: 1
+
+- id: rv-08-q05
+  enunciado: "Según el artículo 85.2 de la Ley 7/1985, para gestionar un servicio público local mediante entidad pública empresarial o sociedad mercantil local, en lugar de por la propia Entidad o por organismo autónomo, es necesario que:"
+  opciones:
+    - "Lo autorice el órgano competente de la Comunidad Autónoma, previo informe del interventor."
+    - "Una memoria justificativa acredite que esas formas son más sostenibles y eficientes."
+    - "El municipio tenga más de 50.000 habitantes y lo apruebe la Junta de Gobierno Local."
+    - "El servicio no sea uno de los reservados a las Entidades locales por el artículo 86."
+  correcta: 1
+  explicacion: "El art. 85.2.A LBRL solo permite las formas c) y d) cuando quede acreditado, mediante memoria justificativa, que son más sostenibles y eficientes que la gestión por la propia Entidad Local o por organismo autónomo local."
+  fuente: "LBRL, art. 85.2.A"
+  cita: "Solo podrá hacerse uso de las formas previstas en las letras c) y d) cuando quede acreditado mediante memoria justificativa elaborada al efecto que resultan más sostenibles y eficientes"
+  dificultad: 2
+
+- id: rv-08-q06
+  enunciado: "La duración máxima, incluidas las prórrogas, de un contrato de concesión de servicios que comprenda la explotación de un servicio no sanitario y no incluya la ejecución de obras es de:"
+  opciones:
+    - "Cuarenta años."
+    - "Diez años."
+    - "Cincuenta años."
+    - "Veinticinco años."
+  correcta: 3
+  explicacion: "El art. 29.6.b) LCSP fija veinticinco años para las concesiones de servicios no relacionados con servicios sanitarios. Cuarenta años es el límite cuando se incluye la ejecución de obras y diez años el de los servicios sanitarios."
+  fuente: "LCSP, art. 29.6"
+  cita: "b) Veinticinco años en los contratos de concesión de servicios que comprendan la explotación de un servicio no relacionado con la prestación de servicios sanitarios."
+  dificultad: 2
+
+- id: rv-08-q07
+  enunciado: "Cuando la concesión recae sobre un servicio público, el artículo 287.2 de la Ley 9/2017 establece que la Administración:"
+  opciones:
+    - "Conservará los poderes de policía necesarios para la buena marcha del servicio."
+    - "Pierde toda facultad de intervención durante la vigencia del contrato."
+    - "Transmite al concesionario la potestad sancionadora sobre los usuarios."
+    - "Solo puede intervenir en el servicio con autorización judicial previa."
+  correcta: 0
+  explicacion: "El art. 287.2 dispone que, en el caso de que la concesión recaiga sobre un servicio público, la Administración conservará los poderes de policía necesarios para asegurar la buena marcha de los servicios."
+  fuente: "LCSP, art. 287.2"
+  cita: "la Administración conservará los poderes de policía necesarios para asegurar la buena marcha de los servicios de que se trate."
+  dificultad: 2
+
+- id: rv-08-q08
+  enunciado: "Según el artículo 32.1 de la Ley 9/2017, el encargo a un medio propio personificado que cumpla los requisitos legales:"
+  opciones:
+    - "Es un contrato de servicios sujeto a licitación."
+    - "Es una concesión de servicios adjudicada de forma directa."
+    - "No tendrá la consideración de contrato."
+    - "Es un convenio entre Administraciones públicas."
+  correcta: 2
+  explicacion: "El art. 32.1 LCSP establece que el encargo que cumpla los requisitos del medio propio personificado no tendrá la consideración de contrato; es una forma de ejecución directa."
+  fuente: "LCSP, art. 32.1"
+  cita: "El encargo que cumpla dichos requisitos no tendrá la consideración de contrato."
+  dificultad: 2
+
+- id: rv-08-q09
+  enunciado: "Las contraprestaciones económicas que percibe el concesionario de servicios, denominadas tarifas, tienen la naturaleza de:"
+  opciones:
+    - "Tasas por la prestación de servicios públicos."
+    - "Precios privados fijados libremente por el concesionario."
+    - "Contribuciones especiales."
+    - "Prestación patrimonial de carácter público no tributario."
+  correcta: 3
+  explicacion: "El art. 289.2 LCSP dispone que las tarifas tendrán la naturaleza de prestación patrimonial de carácter público no tributario y se revisarán en la forma establecida en el contrato."
+  fuente: "LCSP, art. 289.2"
+  cita: "tendrán la naturaleza de prestación patrimonial de carácter público no tributario"
+  dificultad: 2
+
+- id: rv-08-q10
+  enunciado: "Para que una entidad sea medio propio personificado de un poder adjudicador, el artículo 32.2 de la Ley 9/2017 exige, entre otros requisitos, que:"
+  opciones:
+    - "Más del 80 por ciento de su actividad sea en ejercicio de cometidos de quien la controla."
+    - "Más del 50 por ciento de su actividad se realice para cualquier entidad del sector público."
+    - "Al menos el 51 por ciento de su capital sea de titularidad pública, en todo caso."
+    - "Haya sido creada por ley de las Cortes Generales o de una Asamblea autonómica."
+  correcta: 0
+  explicacion: "El art. 32.2.b) exige que más del 80 por ciento de las actividades del ente se lleven a cabo en el ejercicio de los cometidos confiados por el poder adjudicador que lo controla. Si es de Derecho privado, la totalidad de su capital debe ser pública (art. 32.2.c)."
+  fuente: "LCSP, art. 32.2.b)"
+  cita: "Que más del 80 por ciento de las actividades del ente destinatario del encargo se lleven a cabo en el ejercicio de los cometidos que le han sido confiados"
+  dificultad: 3
+
+- id: rv-08-q11
+  enunciado: "Según la disposición adicional vigésima segunda de la Ley 9/2017, las concesiones de obras y de servicios pueden adjudicarse directamente a una sociedad de economía mixta:"
+  opciones:
+    - "En la que el capital privado sea mayoritario, aunque el socio no se eligiera por licitación."
+    - "En la que el socio privado sea una entidad sin ánimo de lucro, sea cual sea su capital."
+    - "Con capital mayoritariamente público, si el socio privado se eligió conforme a la Ley."
+    - "Con cualquier composición de capital, si la concesión no supera los cinco años."
+  correcta: 2
+  explicacion: "La DA 22.ª permite la adjudicación directa a una sociedad de economía mixta en la que concurra mayoritariamente capital público con capital privado, siempre que la elección del socio privado se haya hecho conforme a las normas de adjudicación de la LCSP y no se modifiquen el objeto y condiciones tenidos en cuenta."
+  fuente: "LCSP, DA 22.ª"
+  cita: "podrán adjudicarse directamente a una sociedad de economía mixta en la que concurra mayoritariamente capital público con capital privado"
+  dificultad: 3
+
+- id: rv-08-q12
+  enunciado: "Según la Ley 9/2017, las referencias de la legislación vigente al contrato de gestión de servicios públicos se entenderán realizadas:"
+  opciones:
+    - "Al contrato de servicios, en todo caso y sin excepción alguna."
+    - "Al contrato de concesión de servicios, en la medida en que se adecuen a él."
+    - "Al encargo a medios propios personificados de la Administración."
+    - "Al contrato de concesión de obras, cuando incluya la explotación del servicio."
+  correcta: 1
+  explicacion: "La disposición adicional trigésima cuarta LCSP dispone que esas referencias se entenderán hechas al contrato de concesión de servicios, en la medida en que se adecuen a lo regulado para dicho contrato."
+  fuente: "LCSP, DA 34.ª"
+  cita: "se entenderán realizadas tras la entrada en vigor de la presente Ley al contrato de concesión de servicios"
+  dificultad: 3

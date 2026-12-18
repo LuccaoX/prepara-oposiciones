@@ -1,0 +1,154 @@
+- id: pa-03-q01
+  enunciado: "Según el artículo 128.1 de la Ley 39/2015, el ejercicio de la potestad reglamentaria corresponde:"
+  opciones:
+    - "Exclusivamente al Gobierno de la Nación y a sus Ministros."
+    - "Al Gobierno de la Nación y a las Cortes Generales."
+    - "Al Gobierno de la Nación, a los órganos de Gobierno autonómicos y a los órganos de gobierno locales."
+    - "Al Gobierno de la Nación y a los órganos de Gobierno de las Comunidades Autónomas, pero no a los entes locales."
+  correcta: 2
+  explicacion: "El art. 128.1 LPAC atribuye la potestad reglamentaria al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas y a los órganos de gobierno locales. Las Cortes ejercen la potestad legislativa, no la reglamentaria."
+  fuente: "LPAC, art. 128.1"
+  cita: "El ejercicio de la potestad reglamentaria corresponde al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas, de conformidad con lo establecido en sus respectivos Estatutos, y a los órganos de gobierno locales"
+  dificultad: 1
+
+- id: pa-03-q02
+  enunciado: "En la clasificación doctrinal de los reglamentos, el que desarrolla y completa una ley concreta se denomina:"
+  opciones:
+    - "Reglamento ejecutivo."
+    - "Reglamento independiente."
+    - "Reglamento de necesidad."
+    - "Reglamento organizativo."
+  correcta: 0
+  explicacion: "Los reglamentos ejecutivos desarrollan una ley. Los independientes no desarrollan ninguna ley previa (sobre todo en el ámbito organizativo) y los de necesidad se dictan en situaciones de emergencia."
+  fuente: "Doctrina administrativa"
+  dificultad: 1
+
+- id: pa-03-q03
+  enunciado: "Según el artículo 131 de la Ley 39/2015, para que los reglamentos entren en vigor y produzcan efectos jurídicos:"
+  opciones:
+    - "Basta con su aprobación por el órgano competente."
+    - "Deben comunicarse a las Cortes Generales para su conocimiento."
+    - "Deben notificarse individualmente a los interesados."
+    - "Deben publicarse en el diario oficial correspondiente."
+  correcta: 3
+  explicacion: "El art. 131 LPAC exige que las normas con rango de ley, los reglamentos y disposiciones administrativas se publiquen en el diario oficial correspondiente para que entren en vigor y produzcan efectos jurídicos."
+  fuente: "LPAC, art. 131"
+  cita: "habrán de publicarse en el diario oficial correspondiente para que entren en vigor y produzcan efectos jurídicos."
+  dificultad: 1
+
+- id: pa-03-q04
+  enunciado: "Según el artículo 128.2 de la Ley 39/2015, sin perjuicio de su función de desarrollo o colaboración con la ley, los reglamentos no podrán:"
+  opciones:
+    - "Regular la organización interna de un Departamento ministerial."
+    - "Establecer penas o sanciones."
+    - "Fijar plazos propios de un procedimiento por razón de la materia."
+    - "Desarrollar los preceptos de una ley que los habilite."
+  correcta: 1
+  explicacion: "El art. 128.2 LPAC prohíbe a los reglamentos tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones, así como tributos u otras prestaciones de carácter público. Fijar plazos propios de un procedimiento por razón de la materia lo permite el art. 1.2 LPAC."
+  fuente: "LPAC, art. 128.2"
+  cita: "no podrán tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones"
+  dificultad: 1
+
+- id: pa-03-q05
+  enunciado: "Según el artículo 37.1 de la Ley 39/2015, las resoluciones administrativas de carácter particular no podrán vulnerar lo establecido en una disposición de carácter general:"
+  opciones:
+    - "Salvo que procedan de un órgano de superior jerarquía al que dictó la disposición."
+    - "Salvo que procedan del mismo órgano que dictó la disposición general."
+    - "Salvo que se dicten en el ejercicio de potestades discrecionales motivadas."
+    - "Aunque procedan de un órgano de igual o superior jerarquía al que dictó la disposición."
+  correcta: 3
+  explicacion: "Es el principio de inderogabilidad singular de los reglamentos: ni siquiera el órgano que dictó la disposición, ni uno superior, puede dejarla de aplicar en un caso concreto. Esas resoluciones son nulas (art. 37.2)."
+  fuente: "LPAC, art. 37.1"
+  cita: "aunque aquéllas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general."
+  dificultad: 2
+
+- id: pa-03-q06
+  enunciado: "Según el artículo 129.1 de la Ley 39/2015, es uno de los principios de buena regulación:"
+  opciones:
+    - "La proporcionalidad."
+    - "La jerarquía."
+    - "La desconcentración."
+    - "La celeridad."
+  correcta: 0
+  explicacion: "Los principios de buena regulación son necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Jerarquía y desconcentración son principios de organización (art. 103.1 CE); la celeridad rige el impulso del procedimiento (art. 71 LPAC)."
+  fuente: "LPAC, art. 129.1"
+  cita: "actuarán de acuerdo con los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, y eficiencia."
+  dificultad: 2
+
+- id: pa-03-q07
+  enunciado: "Según el artículo 23 de la Ley del Gobierno, los reglamentos que impongan nuevas obligaciones a quienes desempeñen una actividad económica o profesional preverán el comienzo de su vigencia:"
+  opciones:
+    - "A los veinte días de su completa publicación en el BOE."
+    - "El 1 de enero siguiente a su aprobación."
+    - "El 2 de enero o el 1 de julio siguientes a su aprobación."
+    - "El 1 de enero o el 1 de julio siguientes a su publicación."
+  correcta: 2
+  explicacion: "El art. 23 LG fija el 2 de enero o el 1 de julio siguientes a su aprobación. No se aplica a los reales decretos-leyes ni cuando la transposición de directivas u otras razones justificadas lo aconsejen."
+  fuente: "LG, art. 23"
+  cita: "preverán el comienzo de su vigencia el 2 de enero o el 1 de julio siguientes a su aprobación."
+  dificultad: 2
+
+- id: pa-03-q08
+  enunciado: "Según el artículo 26.2 de la Ley del Gobierno, la consulta pública previa a la elaboración de un reglamento debe durar:"
+  opciones:
+    - "Al menos diez días hábiles."
+    - "Al menos quince días naturales."
+    - "Al menos quince días hábiles."
+    - "Al menos un mes."
+  correcta: 1
+  explicacion: "El art. 26.2 LG exige un tiempo suficiente, que en ningún caso será inferior a quince días naturales. Los quince días hábiles son el mínimo de la audiencia e información pública sobre el texto (art. 26.6)."
+  fuente: "LG, art. 26.2"
+  cita: "deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales."
+  dificultad: 2
+
+- id: pa-03-q09
+  enunciado: "Según el artículo 26.6 de la Ley del Gobierno, el plazo mínimo de la audiencia e información públicas en la elaboración de reglamentos es de:"
+  opciones:
+    - "Diez días hábiles, reducible a cinco por urgencia."
+    - "Veinte días hábiles, reducible a diez si se motiva."
+    - "Quince días naturales, sin posibilidad de reducción."
+    - "Quince días hábiles, reducible a siete si se motiva."
+  correcta: 3
+  explicacion: "El plazo mínimo es de 15 días hábiles y puede reducirse hasta un mínimo de siete días hábiles cuando razones debidamente motivadas lo justifiquen, o en la tramitación urgente."
+  fuente: "LG, art. 26.6"
+  cita: "El plazo mínimo de esta audiencia e información públicas será de 15 días hábiles, y podrá ser reducido hasta un mínimo de siete días hábiles"
+  dificultad: 2
+
+- id: pa-03-q10
+  enunciado: "Según el artículo 129.4 de la Ley 39/2015, las habilitaciones para el desarrollo reglamentario de una ley:"
+  opciones:
+    - "Se confieren en general al Gobierno; atribuirlas directamente a los ministros es excepcional."
+    - "Se confieren con carácter general a los ministros competentes por razón de la materia regulada."
+    - "Solo pueden conferirse al Consejo de Ministros, nunca a los titulares de los departamentos."
+    - "Se confieren indistintamente al Gobierno o a los órganos directivos de los Ministerios."
+  correcta: 0
+  explicacion: "Las habilitaciones se confieren con carácter general al Gobierno o Consejo de Gobierno respectivo; la atribución directa a ministros, consejeros u otros órganos dependientes es excepcional y debe justificarse en la ley habilitante."
+  fuente: "LPAC, art. 129.4"
+  cita: "Las habilitaciones para el desarrollo reglamentario de una ley serán conferidas, con carácter general, al Gobierno o Consejo de Gobierno respectivo."
+  dificultad: 3
+
+- id: pa-03-q11
+  enunciado: "Según el artículo 112.3 de la Ley 39/2015, contra las disposiciones administrativas de carácter general:"
+  opciones:
+    - "Cabe recurso de alzada ante el superior del órgano que las dictó."
+    - "No cabe recurso en vía administrativa."
+    - "Cabe recurso potestativo de reposición en el plazo de un mes."
+    - "Cabe recurso extraordinario de revisión en todo caso."
+  correcta: 1
+  explicacion: "Contra los reglamentos no cabe recurso en vía administrativa; se impugnan ante la jurisdicción contencioso-administrativa. Los recursos contra un acto que se funden solo en la nulidad de una disposición general pueden interponerse directamente ante el órgano que dictó la disposición."
+  fuente: "LPAC, art. 112.3"
+  cita: "Contra las disposiciones administrativas de carácter general no cabrá recurso en vía administrativa."
+  dificultad: 3
+
+- id: pa-03-q12
+  enunciado: "Según el artículo 27.2 de la Ley del Gobierno, la tramitación urgente de un proyecto de real decreto implica, entre otras cosas, que:"
+  opciones:
+    - "La audiencia e información públicas sobre el texto duran al menos veinte días."
+    - "Se suprime el trámite de audiencia e información públicas sobre el texto."
+    - "Los plazos se reducen a la mitad y no es precisa la consulta pública previa."
+    - "El proyecto no necesita el informe de la Secretaría General Técnica del Ministerio."
+  correcta: 2
+  explicacion: "La urgencia reduce los plazos a la mitad y suprime la consulta pública previa, pero se mantiene la audiencia o información pública sobre el texto, con un plazo de siete días. Los informes preceptivos, como el de la Secretaría General Técnica, se siguen pidiendo, aunque su falta de emisión en plazo no impide continuar el procedimiento."
+  fuente: "LG, art. 27.2"
+  cita: "No será preciso el trámite de consulta pública previsto en el artículo 26.2"
+  dificultad: 3

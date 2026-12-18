@@ -1,0 +1,154 @@
+- id: nt-04-q01
+  enunciado: "Un asistente de IA incluye en un informe la referencia a un artículo de una ley que justifica la conclusión. ¿Qué debe hacerse antes de usar el informe?"
+  opciones:
+    - "Nada, porque el asistente cita la fuente."
+    - "Comprobar la referencia en la fuente original."
+    - "Pedir al asistente que confirme que es correcta."
+    - "Quitar la referencia para evitar responsabilidades."
+  correcta: 1
+  explicacion: "Los asistentes pueden generar contenido incorrecto con apariencia convincente, incluidas referencias inexistentes. Microsoft aconseja comprobar hechos, cifras, nombres, fechas y referencias comparándolos con el material de origen; preguntar al propio asistente no es una comprobación independiente."
+  fuente: "Soporte de Microsoft: Evaluar la claridad, precisión, tono y contexto de la salida de Copilot"
+  dificultad: 1
+
+- id: nt-04-q02
+  enunciado: "Según el artículo 15.1 del Esquema Nacional de Seguridad, el personal relacionado con los sistemas de información deberá ser:"
+  opciones:
+    - "Formado e informado de sus deberes, obligaciones y responsabilidades en materia de seguridad."
+    - "Certificado por un organismo externo antes de acceder a los sistemas de información."
+    - "Exclusivamente personal funcionario de carrera del propio organismo."
+    - "Autorizado de forma individual por el Centro Criptológico Nacional."
+  correcta: 0
+  explicacion: "El art. 15.1 del ENS dispone que el personal, propio o ajeno, relacionado con los sistemas de información deberá ser formado e informado de sus deberes, obligaciones y responsabilidades en materia de seguridad."
+  fuente: "ENS, art. 15.1"
+  cita: "deberá ser formado e informado de sus deberes, obligaciones y responsabilidades en materia de seguridad"
+  dificultad: 1
+
+- id: nt-04-q03
+  enunciado: "Según la medida mp.s.3 del ENS (protección de la navegación web), la normativa de utilización de la navegación definirá:"
+  opciones:
+    - "La lista de sitios web que cada empleado debe visitar."
+    - "El navegador concreto que debe instalarse en cada equipo."
+    - "El uso que se autoriza y las limitaciones de uso personal."
+    - "La prohibición total de cualquier uso personal de internet."
+  correcta: 2
+  explicacion: "La medida mp.s.3.1 del ENS establece una normativa de utilización que define el uso que se autoriza y las limitaciones de uso personal; en particular, concreta el uso permitido de conexiones cifradas."
+  fuente: "ENS, anexo II, medida mp.s.3"
+  cita: "Se establecerá una normativa de utilización, definiendo el uso que se autoriza y las limitaciones de uso personal."
+  dificultad: 1
+
+- id: nt-04-q04
+  enunciado: "El Reglamento de Inteligencia Artificial prohíbe los sistemas de IA que evalúan o clasifican a las personas por su comportamiento social cuando provocan un trato perjudicial. ¿Cómo llama a esa puntuación?"
+  opciones:
+    - "Perfil de riesgo."
+    - "Índice de confianza."
+    - "Calificación crediticia."
+    - "Puntuación ciudadana."
+  correcta: 3
+  explicacion: "El art. 5.1 c) del RIA prohíbe evaluar o clasificar a personas por su comportamiento social o sus características personales cuando la puntuación ciudadana resultante provoque un trato perjudicial o desfavorable en contextos ajenos o injustificado o desproporcionado."
+  fuente: "RIA, art. 5.1 c)"
+  cita: "de forma que la puntuación ciudadana resultante provoque una o varias de las situaciones siguientes"
+  dificultad: 1
+
+- id: nt-04-q05
+  enunciado: "Un funcionario quiere pegar en un asistente de IA no autorizado por su organización un expediente con datos de ciudadanos. Según la LOPDGDD, ¿qué deber afecta a todas las personas que intervienen en el tratamiento?"
+  opciones:
+    - "El deber de inscribir el asistente en el registro de actividades."
+    - "El deber de confidencialidad."
+    - "El deber de solicitar autorización a cada ciudadano afectado."
+    - "El deber de comunicarlo al Defensor del Pueblo."
+  correcta: 1
+  explicacion: "El art. 5.1 LOPDGDD sujeta al deber de confidencialidad del art. 5.1.f) RGPD a los responsables y encargados del tratamiento y a todas las personas que intervengan en cualquier fase de este. Introducir los datos en un servicio no autorizado los comunica a un tercero."
+  fuente: "LOPDGDD, art. 5.1"
+  cita: "todas las personas que intervengan en cualquier fase de este estarán sujetas al deber de confidencialidad"
+  dificultad: 2
+
+- id: nt-04-q06
+  enunciado: "Según el artículo 53.12 del TREBEP, sobre los asuntos que conozcan por razón de su cargo, los empleados públicos:"
+  opciones:
+    - "Mantendrán la debida discreción."
+    - "Podrán difundirlos si no son materias clasificadas."
+    - "Deberán informar de ellos a sus representantes."
+    - "Podrán usarlos libremente en herramientas externas."
+  correcta: 0
+  explicacion: "El art. 53.12 TREBEP obliga a guardar secreto de las materias clasificadas o cuya difusión esté prohibida y a mantener la debida discreción sobre los asuntos que conozcan por razón de su cargo, sin usar esa información en beneficio propio o de terceros."
+  fuente: "TREBEP, art. 53.12"
+  cita: "mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo"
+  dificultad: 2
+
+- id: nt-04-q07
+  enunciado: "Una sede electrónica incorpora un asistente conversacional de IA para atender a la ciudadanía. Según el artículo 50 del RIA, ¿de qué debe informarse a las personas?"
+  opciones:
+    - "Del nombre del proveedor que desarrolló el sistema."
+    - "Del coste del sistema para la Administración."
+    - "De que están interactuando con un sistema de IA."
+    - "De los datos con los que se entrenó el modelo."
+  correcta: 2
+  explicacion: "El art. 50.1 del RIA exige que los sistemas de IA destinados a interactuar directamente con personas físicas se diseñen de forma que estas sepan que interactúan con un sistema de IA, salvo que resulte evidente para una persona razonablemente informada."
+  fuente: "RIA, art. 50.1"
+  cita: "estén informadas de que están interactuando con un sistema de IA"
+  dificultad: 2
+
+- id: nt-04-q08
+  enunciado: "Según el artículo 5 del RIA, ¿qué uso de la IA en los lugares de trabajo está prohibido, salvo por motivos médicos o de seguridad?"
+  opciones:
+    - "Redactar borradores de correos electrónicos."
+    - "Resumir las reuniones grabadas."
+    - "Traducir documentos a otras lenguas."
+    - "Inferir las emociones de las personas."
+  correcta: 3
+  explicacion: "El art. 5.1 f) del RIA prohíbe los sistemas de IA para inferir las emociones de una persona física en los lugares de trabajo y en los centros educativos, excepto cuando estén destinados a usarse por motivos médicos o de seguridad."
+  fuente: "RIA, art. 5.1 f)"
+  cita: "inferir las emociones de una persona física en los lugares de trabajo y en los centros educativos"
+  dificultad: 2
+
+- id: nt-04-q09
+  enunciado: "¿Qué principio del artículo 5 del RGPD exige tratar los datos personales con una seguridad adecuada, incluida la protección contra el tratamiento no autorizado?"
+  opciones:
+    - "Minimización de datos."
+    - "Integridad y confidencialidad."
+    - "Limitación de la finalidad."
+    - "Exactitud."
+  correcta: 1
+  explicacion: "El art. 5.1 f) RGPD exige que los datos se traten garantizando una seguridad adecuada, incluida la protección contra el tratamiento no autorizado o ilícito y contra su pérdida, destrucción o daño accidental: es el principio de integridad y confidencialidad."
+  fuente: "RGPD, art. 5.1 f)"
+  cita: "incluida la protección contra el tratamiento no autorizado o ilícito"
+  dificultad: 2
+
+- id: nt-04-q10
+  enunciado: "Según el artículo 22.1 del RGPD, todo interesado tiene derecho a no ser objeto de una decisión que produzca efectos jurídicos en él cuando esté basada:"
+  opciones:
+    - "En datos obtenidos de fuentes accesibles al público, como boletines oficiales."
+    - "En un informe elaborado con ayuda de un asistente de IA."
+    - "En un procedimiento tramitado íntegramente por medios electrónicos."
+    - "Únicamente en el tratamiento automatizado, incluida la elaboración de perfiles."
+  correcta: 3
+  explicacion: "El art. 22.1 RGPD reconoce el derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles, que produzca efectos jurídicos o afecte significativamente de modo similar. Un informe preparado con ayuda de IA y revisado por una persona que decide no es una decisión únicamente automatizada."
+  fuente: "RGPD, art. 22.1"
+  cita: "a no ser objeto de una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles"
+  dificultad: 3
+
+- id: nt-04-q11
+  enunciado: "¿A qué llama el RIA «sesgo de automatización»?"
+  opciones:
+    - "A la posible tendencia a confiar automáticamente o en exceso en los resultados del sistema."
+    - "A los prejuicios que contienen los datos con los que se entrenó el modelo de IA."
+    - "A la sustitución progresiva del personal por sistemas automáticos en la organización."
+    - "A la preferencia del sistema por las respuestas más rápidas frente a las más exactas."
+  correcta: 0
+  explicacion: "Al regular la supervisión humana de los sistemas de alto riesgo, el art. 14.4 b) del RIA describe el sesgo de automatización como la posible tendencia a confiar automáticamente o en exceso en los resultados de salida de un sistema de IA, en particular cuando aporta recomendaciones para que una persona decida."
+  fuente: "RIA, art. 14.4 b)"
+  cita: "posible tendencia a confiar automáticamente o en exceso en los resultados de salida"
+  dificultad: 3
+
+- id: nt-04-q12
+  enunciado: "Según el artículo 50.4 del RIA, ¿cuándo NO es obligatorio divulgar que un texto publicado para informar al público sobre asuntos de interés público ha sido generado por IA?"
+  opciones:
+    - "Cuando el texto tiene menos de una página y no incluye imágenes."
+    - "Cuando se publica solo en la intranet de la organización y no en su web."
+    - "Cuando ha tenido revisión humana o control editorial con responsable editorial."
+    - "Cuando el sistema de IA se ha contratado a un proveedor establecido en la Unión Europea."
+  correcta: 2
+  explicacion: "La obligación de divulgar que el texto se ha generado o manipulado artificialmente no se aplica, entre otros casos, cuando el contenido ha sido sometido a revisión humana o control editorial y una persona física o jurídica tiene la responsabilidad editorial de la publicación."
+  fuente: "RIA, art. 50.4"
+  cita: "haya sido sometido a un proceso de revisión humana o de control editorial"
+  dificultad: 3

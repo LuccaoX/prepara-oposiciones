@@ -1,0 +1,155 @@
+- id: fd-02-q01
+  enunciado: "Según el artículo 48 del TREBEP, el permiso por asuntos particulares de los funcionarios es de:"
+  opciones:
+    - "Cinco días al año."
+    - "Seis días al año."
+    - "Tres días al año."
+    - "Ocho días al año."
+  correcta: 1
+  explicacion: "El art. 48.k) concede seis días al año por asuntos particulares. Cada Administración puede añadir días por antigüedad (disposición adicional decimotercera)."
+  fuente: "TREBEP, art. 48.k)"
+  cita: "Por asuntos particulares, seis días al año."
+  dificultad: 1
+
+- id: fd-02-q02
+  enunciado: "Según el artículo 50.1 del TREBEP, las vacaciones retribuidas de los funcionarios son, por cada año natural, de:"
+  opciones:
+    - "Treinta días naturales."
+    - "Veinticinco días hábiles."
+    - "Un mes natural."
+    - "Veintidós días hábiles."
+  correcta: 3
+  explicacion: "El art. 50.1 reconoce veintidós días hábiles por año natural, o los que correspondan proporcionalmente si el tiempo de servicio fue menor."
+  fuente: "TREBEP, art. 50.1"
+  cita: "unas vacaciones retribuidas de veintidós días hábiles"
+  dificultad: 1
+
+- id: fd-02-q03
+  enunciado: "Según el artículo 48.l) del TREBEP, el permiso por matrimonio o por registro o constitución formalizada de pareja de hecho es de:"
+  opciones:
+    - "Quince días."
+    - "Diez días."
+    - "Veinte días."
+    - "Siete días."
+  correcta: 0
+  explicacion: "El art. 48.l) fija quince días tanto para el matrimonio como para el registro o constitución formalizada por documento público de pareja de hecho."
+  fuente: "TREBEP, art. 48.l)"
+  cita: "Por matrimonio o registro o constitución formalizada por documento público de pareja de hecho, quince días."
+  dificultad: 1
+
+- id: fd-02-q04
+  enunciado: "Según el artículo 47 bis del TREBEP, la prestación del servicio mediante teletrabajo:"
+  opciones:
+    - "Es obligatoria cuando el puesto puede desempeñarse íntegramente a distancia."
+    - "Excluye la prestación presencial durante todo el tiempo que esté autorizada."
+    - "Debe ser expresamente autorizada y es compatible con la modalidad presencial."
+    - "Se entiende autorizada si la Administración no responde en el plazo de un mes."
+  correcta: 2
+  explicacion: "El art. 47 bis.2 exige autorización expresa y declara el teletrabajo compatible con la modalidad presencial. Además, es voluntario y reversible salvo supuestos excepcionales debidamente justificados."
+  fuente: "TREBEP, art. 47 bis.2"
+  cita: "La prestación del servicio mediante teletrabajo habrá de ser expresamente autorizada y será compatible con la modalidad presencial."
+  dificultad: 1
+
+- id: fd-02-q05
+  enunciado: "Según el artículo 48.f) del TREBEP, el permiso por lactancia corresponde por un hijo:"
+  opciones:
+    - "Menor de doce meses, con una hora de ausencia que puede dividirse en dos fracciones."
+    - "Menor de nueve meses, con una hora de ausencia que puede dividirse en dos fracciones."
+    - "Menor de doce meses, con dos horas de ausencia que no pueden dividirse."
+    - "Menor de dieciséis meses, con media hora de ausencia al inicio de la jornada."
+  correcta: 0
+  explicacion: "El art. 48.f) reconoce, por lactancia de un hijo menor de doce meses, una hora de ausencia divisible en dos fracciones, sustituible por una reducción de jornada o acumulable en jornadas completas."
+  fuente: "TREBEP, art. 48.f)"
+  cita: "Por lactancia de un hijo menor de doce meses tendrán derecho a una hora de ausencia del trabajo que podrá dividir en dos fracciones."
+  dificultad: 2
+
+- id: fd-02-q06
+  enunciado: "Por enfermedad grave con hospitalización de un familiar dentro del segundo grado de consanguinidad o afinidad, el artículo 48.a) del TREBEP concede un permiso de:"
+  opciones:
+    - "Cinco días hábiles."
+    - "Cuatro días hábiles."
+    - "Dos días hábiles."
+    - "Tres días hábiles."
+  correcta: 1
+  explicacion: "El art. 48.a) concede cinco días hábiles si se trata del cónyuge, la pareja de hecho, parientes de primer grado o un conviviente que requiera cuidado, y cuatro días hábiles si es un familiar de segundo grado."
+  fuente: "TREBEP, art. 48.a)"
+  cita: "de un familiar dentro del segundo grado de consanguinidad o afinidad, el permiso será de cuatro días hábiles."
+  dificultad: 2
+
+- id: fd-02-q07
+  enunciado: "A efectos de las vacaciones de los funcionarios, según el artículo 50.1 del TREBEP, los sábados:"
+  opciones:
+    - "Se consideran días hábiles en todo caso, sea cual sea el horario del funcionario."
+    - "Se consideran días hábiles solo si el funcionario presta servicio habitualmente ese día."
+    - "Computan como medio día hábil, sin perjuicio de las adaptaciones para horarios especiales."
+    - "No se consideran días hábiles, sin perjuicio de las adaptaciones para horarios especiales."
+  correcta: 3
+  explicacion: "El art. 50.1 establece que no se considerarán como días hábiles los sábados, sin perjuicio de las adaptaciones que se establezcan para los horarios especiales."
+  fuente: "TREBEP, art. 50.1"
+  cita: "no se considerarán como días hábiles los sábados, sin perjuicio de las adaptaciones que se establezcan para los horarios especiales."
+  dificultad: 2
+
+- id: fd-02-q08
+  enunciado: "Según el artículo 50.3 del TREBEP, el funcionario puede solicitar una compensación económica por las vacaciones devengadas y no disfrutadas:"
+  opciones:
+    - "Cuando renuncia voluntariamente a su condición de funcionario."
+    - "Cuando las necesidades del servicio le impiden disfrutarlas en el año natural."
+    - "Cuando su relación de servicios concluye por causas ajenas a su voluntad."
+    - "Cuando lo autoriza el Subsecretario del departamento por razones justificadas."
+  correcta: 2
+  explicacion: "Las vacaciones no pueden sustituirse por dinero. Solo cuando la relación de servicios concluye por causas ajenas a la voluntad del funcionario (por ejemplo, jubilación por incapacidad permanente o fallecimiento) puede pedirse compensación. En la renuncia voluntaria debe garantizarse el disfrute de las vacaciones devengadas."
+  fuente: "TREBEP, art. 50.3"
+  cita: "en los casos de conclusión de la relación de servicios de los funcionarios públicos por causas ajenas a la voluntad de estos, tendrán derecho a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas"
+  dificultad: 2
+
+- id: fd-02-q09
+  enunciado: "En el permiso por nacimiento regulado en el artículo 49.a) del TREBEP, el descanso obligatorio de cada progenitor consiste en:"
+  opciones:
+    - "Seis semanas ininterrumpidas inmediatamente posteriores al parto, a jornada completa."
+    - "Cuatro semanas ininterrumpidas inmediatamente posteriores al parto, a jornada completa."
+    - "Seis semanas posteriores al parto, que pueden disfrutarse a tiempo parcial."
+    - "Diez semanas, que pueden distribuirse hasta que el hijo cumpla doce meses."
+  correcta: 0
+  explicacion: "El ordinal 1.º del art. 49.a) fija como descanso obligatorio seis semanas ininterrumpidas inmediatamente posteriores al parto, a jornada completa. Las demás semanas sí pueden distribuirse y, si el servicio lo permite, disfrutarse a tiempo parcial."
+  fuente: "TREBEP, art. 49.a)"
+  cita: "Descanso obligatorio: seis semanas ininterrumpidas inmediatamente posteriores al parto, que serán obligatorias y habrán de disfrutarse a jornada completa."
+  dificultad: 2
+
+- id: fd-02-q10
+  enunciado: "Según el artículo 49.d) del TREBEP, la funcionaria víctima de violencia de género o sexual que reduce su jornada mantiene sus retribuciones íntegras cuando la reducción es:"
+  opciones:
+    - "De la mitad de la jornada o menos."
+    - "De un tercio de la jornada o menos."
+    - "De un cuarto de la jornada o menos."
+    - "De cualquier duración, sin límite."
+  correcta: 1
+  explicacion: "El art. 49.d) dispone que la funcionaria mantendrá sus retribuciones íntegras cuando reduzca su jornada en un tercio o menos. Si la reducción es mayor, se aplica la disminución proporcional de la retribución."
+  fuente: "TREBEP, art. 49.d)"
+  cita: "la funcionaria pública mantendrá sus retribuciones íntegras cuando reduzca su jornada en un tercio o menos."
+  dificultad: 3
+
+- id: fd-02-q11
+  enunciado: "Para atender el cuidado de un familiar de primer grado por enfermedad muy grave, el artículo 48.i) del TREBEP permite solicitar una reducción de jornada:"
+  opciones:
+    - "Hasta el cincuenta por ciento, sin retribución y por un máximo de tres meses."
+    - "De al menos la mitad, con retribuciones íntegras, hasta el alta médica."
+    - "Hasta un tercio, con carácter retribuido y por un máximo de un mes."
+    - "Hasta el cincuenta por ciento, con carácter retribuido y por un máximo de un mes."
+  correcta: 3
+  explicacion: "El art. 48.i) permite una reducción de hasta el cincuenta por ciento de la jornada, retribuida, por el plazo máximo de un mes; si hay varios titulares, el mes puede prorratearse entre ellos."
+  fuente: "TREBEP, art. 48.i)"
+  cita: "una reducción de hasta el cincuenta por ciento de la jornada laboral, con carácter retribuido, por razones de enfermedad muy grave, y por el plazo máximo de un mes."
+  dificultad: 3
+
+- id: fd-02-q12
+  enunciado: "Según la disposición adicional decimotercera del TREBEP, las Administraciones pueden establecer días adicionales de asuntos particulares por antigüedad:"
+  opciones:
+    - "Hasta dos al cumplir el quinto trienio y uno más por cada trienio a partir del sexto."
+    - "Hasta cuatro, en función del tiempo de servicios prestados."
+    - "Hasta dos al cumplir el sexto trienio y, como máximo, uno más por trienio a partir del octavo."
+    - "Uno por cada trienio cumplido, sin límite máximo."
+  correcta: 2
+  explicacion: "La disposición adicional decimotercera permite hasta dos días adicionales al cumplir el sexto trienio, incrementándose como máximo en un día por cada trienio cumplido a partir del octavo. Los «hasta cuatro días» por antigüedad son de vacaciones (disposición adicional decimocuarta)."
+  fuente: "TREBEP, disposición adicional decimotercera"
+  cita: "hasta dos días adicionales de permiso por asuntos particulares al cumplir el sexto trienio, incrementándose, como máximo, en un día adicional por cada trienio cumplido a partir del octavo."
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: pr-06-q01
+  enunciado: "Según el artículo 52.1 de la Ley General Presupuestaria, las transferencias de crédito son:"
+  opciones:
+    - "Incrementos de crédito derivados de ingresos no previstos."
+    - "Incorporaciones de remanentes del ejercicio anterior."
+    - "Traspasos de dotaciones entre créditos."
+    - "Aumentos de créditos declarados ampliables."
+  correcta: 2
+  explicacion: "El art. 52.1 LGP las define como traspasos de dotaciones entre créditos. Por eso no alteran el importe total del presupuesto. Los incrementos por ingresos no previstos son generaciones (art. 53)."
+  fuente: "LGP, art. 52.1"
+  cita: "Las transferencias son traspasos de dotaciones entre créditos."
+  dificultad: 1
+
+- id: pr-06-q02
+  enunciado: "Según el artículo 53.1 de la Ley General Presupuestaria, las generaciones son modificaciones que incrementan los créditos como consecuencia de:"
+  opciones:
+    - "La realización de determinados ingresos no previstos o superiores a los contemplados en el presupuesto inicial."
+    - "La baja en otros créditos del mismo programa o de otros programas del mismo servicio presupuestario."
+    - "La existencia de remanentes de crédito del ejercicio anterior no afectados a obligaciones reconocidas."
+    - "La necesidad de atender obligaciones derivadas de normas con rango de ley relacionadas en el estado de gastos."
+  correcta: 0
+  explicacion: "La generación nace de ingresos no previstos o superiores a los previstos. La baja en otros créditos es propia de las transferencias; los remanentes, de las incorporaciones; las obligaciones legales relacionadas en el estado de gastos, de las ampliaciones."
+  fuente: "LGP, art. 53.1"
+  cita: "Las generaciones son modificaciones que incrementan los créditos como consecuencia de la realización de determinados ingresos no previstos o superiores a los contemplados en el presupuesto inicial."
+  dificultad: 1
+
+- id: pr-06-q03
+  enunciado: "¿Cuál de las siguientes figuras NO está entre las modificaciones de crédito que enumera el artículo 51 de la Ley General Presupuestaria?"
+  opciones:
+    - "Las generaciones de crédito."
+    - "Las incorporaciones de crédito."
+    - "Las ampliaciones de crédito."
+    - "Las retenciones de crédito."
+  correcta: 3
+  explicacion: "El art. 51 LGP enumera transferencias, generaciones, ampliaciones, créditos extraordinarios y suplementos de crédito, e incorporaciones. La retención de crédito es una operación de gestión, no una modificación."
+  fuente: "LGP, art. 51"
+  cita: "a) Transferencias. b) Generaciones. c) Ampliaciones. d) Créditos extraordinarios y suplementos de crédito. e) Incorporaciones."
+  dificultad: 1
+
+- id: pr-06-q04
+  enunciado: "Según el artículo 54.1 de la Ley General Presupuestaria, tienen excepcionalmente la condición de ampliables los créditos destinados:"
+  opciones:
+    - "A atenciones protocolarias y representativas."
+    - "Al pago de pensiones de Clases Pasivas del Estado."
+    - "A subvenciones nominativas a entidades privadas."
+    - "A gastos corrientes en bienes y servicios."
+  correcta: 1
+  explicacion: "El art. 54.1 LGP declara ampliables los créditos para pensiones de Clases Pasivas, los de obligaciones específicas derivadas de normas con rango de ley relacionados de modo taxativo en el estado de gastos y los de la Deuda del Estado y sus organismos autónomos."
+  fuente: "LGP, art. 54.1"
+  cita: "Excepcionalmente tendrán la condición de ampliables los créditos destinados al pago de pensiones de Clases Pasivas del Estado"
+  dificultad: 1
+
+- id: pr-06-q05
+  enunciado: "Según el artículo 52.1.a) de la Ley General Presupuestaria, NO podrán realizarse transferencias de crédito:"
+  opciones:
+    - "Desde créditos para operaciones corrientes a créditos para operaciones de capital."
+    - "Desde créditos para operaciones de capital a créditos para operaciones corrientes."
+    - "Entre créditos del mismo programa, aunque se creen créditos nuevos."
+    - "Entre créditos de un mismo capítulo dentro de una misma sección."
+  correcta: 1
+  explicacion: "El art. 52.1.a) prohíbe transferir desde créditos para operaciones financieras al resto y desde operaciones de capital a operaciones corrientes. El sentido contrario (de corriente a capital) no está prohibido."
+  fuente: "LGP, art. 52.1.a)"
+  cita: "ni desde créditos para operaciones de capital a créditos para operaciones corrientes"
+  dificultad: 2
+
+- id: pr-06-q06
+  enunciado: "Según el artículo 52.1.c) de la Ley General Presupuestaria, con carácter general las transferencias de crédito no minorarán:"
+  opciones:
+    - "Créditos generados por ventas de bienes en el ejercicio."
+    - "Créditos incorporados desde el ejercicio anterior."
+    - "Créditos de programas de apoyo de servicios horizontales."
+    - "Créditos extraordinarios o créditos suplementados o ampliados."
+  correcta: 3
+  explicacion: "El art. 52.1.c) impide minorar créditos extraordinarios o créditos que se hayan suplementado o ampliado en el ejercicio, salvo los ampliables de la Seguridad Social y los de la sección 06 Deuda Pública."
+  fuente: "LGP, art. 52.1.c)"
+  cita: "No minorarán créditos extraordinarios o créditos que se hayan suplementado o ampliado en el ejercicio."
+  dificultad: 2
+
+- id: pr-06-q07
+  enunciado: "Según el artículo 53.3 de la Ley General Presupuestaria, con carácter general, la generación de crédito solo podrá realizarse cuando:"
+  opciones:
+    - "Lo autorice expresamente una norma con rango de ley."
+    - "Exista dictamen favorable del Consejo de Estado."
+    - "Se hayan efectuado los ingresos que la justifican."
+    - "Se haya agotado el Fondo de Contingencia del ejercicio."
+  correcta: 2
+  explicacion: "La regla es que la generación exige que los ingresos ya se hayan efectuado. Como excepción, en organismos autónomos y Seguridad Social, para las aportaciones del art. 53.2.a), basta el reconocimiento del derecho o un compromiso firme de aportación."
+  fuente: "LGP, art. 53.3"
+  cita: "La generación sólo podrá realizarse cuando se hayan efectuado los correspondientes ingresos que la justifican."
+  dificultad: 2
+
+- id: pr-06-q08
+  enunciado: "Según el artículo 53.4 de la Ley General Presupuestaria, los ingresos procedentes de reembolso de préstamos únicamente podrán dar lugar a generaciones en:"
+  opciones:
+    - "Los créditos destinados a la concesión de nuevos préstamos."
+    - "Los créditos destinados a amortizar la Deuda Pública."
+    - "Los créditos para operaciones corrientes del mismo servicio."
+    - "Los créditos de la misma naturaleza que el gasto original."
+  correcta: 0
+  explicacion: "El reembolso de préstamos solo genera crédito para conceder nuevos préstamos. La regla de la misma naturaleza se aplica a las ventas de bienes y servicios, y la de la misma naturaleza económica, a las enajenaciones de inmovilizado."
+  fuente: "LGP, art. 53.4"
+  cita: "Los ingresos procedentes de reembolso de préstamos únicamente podrán dar lugar a generaciones en aquellos créditos destinados a la concesión de nuevos préstamos."
+  dificultad: 2
+
+- id: pr-06-q09
+  enunciado: "Según el artículo 54.3 de la Ley General Presupuestaria, las ampliaciones de crédito que afecten a operaciones del presupuesto del Estado se financiarán:"
+  opciones:
+    - "Con emisión de Deuda Pública o con baja en créditos financieros."
+    - "Con cargo al remanente de tesorería del ejercicio anterior."
+    - "Con el Fondo de Contingencia o con baja en otros créditos no financieros."
+    - "Con los mayores ingresos obtenidos sobre los inicialmente previstos."
+  correcta: 2
+  explicacion: "En el Estado, las ampliaciones se financian con el Fondo de Contingencia o con baja en otros créditos del presupuesto no financiero. El remanente de tesorería y los mayores ingresos son vías previstas para los organismos autónomos y la Seguridad Social."
+  fuente: "LGP, art. 54.3"
+  cita: "Las ampliaciones de crédito que afecten a operaciones del presupuesto del Estado se financiarán con cargo al Fondo de Contingencia"
+  dificultad: 2
+
+- id: pr-06-q10
+  enunciado: "Según el artículo 63.1 de la Ley General Presupuestaria, ¿cuál de estas generaciones de crédito pueden autorizar los titulares de los ministerios?"
+  opciones:
+    - "La derivada de enajenaciones de inmovilizado."
+    - "La derivada de ventas de bienes en el presupuesto del Estado."
+    - "La derivada de ingresos legalmente afectados en el Estado."
+    - "La derivada de reembolsos de préstamos."
+  correcta: 3
+  explicacion: "Los ministros autorizan las generaciones de las letras a), d) y f) del art. 53.2: aportaciones, reembolsos de préstamos y reintegros de pagos indebidos. Las de enajenación de inmovilizado y, en el presupuesto del Estado, las de ventas e ingresos afectados corresponden al Ministro de Hacienda (art. 62.1.b)."
+  fuente: "LGP, arts. 62.1.b) y 63.1.b)"
+  cita: "Generaciones de crédito en los supuestos contemplados en los párrafos a), d) y f) del apartado 2 del artículo 53 de esta ley"
+  dificultad: 3
+
+- id: pr-06-q11
+  enunciado: "Según el artículo 54.4 de la Ley General Presupuestaria, ¿pueden ampliarse créditos que hayan sido previamente minorados?"
+  opciones:
+    - "No, salvo excepciones como la Seguridad Social o la sección de Deuda Pública."
+    - "Sí, siempre que la ampliación la autorice el Ministro de Hacienda."
+    - "Sí, siempre que la ampliación se financie con el Fondo de Contingencia."
+    - "Sí, si la minoración se produjo en un ejercicio anterior al corriente."
+  correcta: 0
+  explicacion: "La regla es que no pueden ampliarse créditos previamente minorados. Las excepciones son la Seguridad Social, la sección 06 Deuda Pública (si no reduce la capacidad de financiación del Estado) y las minoraciones por traspaso de competencias a las Comunidades Autónomas."
+  fuente: "LGP, art. 54.4"
+  cita: "No podrán ampliarse créditos que hayan sido previamente minorados, salvo en el ámbito de las entidades que integran el sistema de la Seguridad Social"
+  dificultad: 3
+
+- id: pr-06-q12
+  enunciado: "Según el artículo 52.2 de la Ley General Presupuestaria, las restricciones a las transferencias de crédito NO afectan a las que se realicen:"
+  opciones:
+    - "Para incrementar los créditos destinados a gastos de personal."
+    - "Como consecuencia de reorganizaciones administrativas."
+    - "Para crear nuevas subvenciones nominativas a particulares."
+    - "Desde créditos que hayan sido ampliados en el mismo ejercicio."
+  correcta: 1
+  explicacion: "El art. 52.2 excluye de las restricciones, entre otras, las transferencias por reorganizaciones administrativas o traspasos de competencias a las Comunidades Autónomas, las derivadas de convenios y las que se hagan desde el programa de imprevistos. Crear subvenciones nominativas por transferencia está limitado por el art. 52.3."
+  fuente: "LGP, art. 52.2"
+  cita: "Las anteriores restricciones no afectarán a las transferencias de crédito que hayan de realizarse como consecuencia de reorganizaciones administrativas"
+  dificultad: 3

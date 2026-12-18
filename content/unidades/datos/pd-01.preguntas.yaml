@@ -1,0 +1,155 @@
+- id: pd-01-q01
+  enunciado: "Según el artículo 4.1 del RGPD, se entiende por «datos personales» toda información sobre:"
+  opciones:
+    - "Una persona física identificada o identificable."
+    - "Una persona física o jurídica identificada."
+    - "Una persona física identificada, exclusivamente."
+    - "Cualquier persona, física o jurídica, identificable."
+  correcta: 0
+  explicacion: "El art. 4.1 RGPD define los datos personales como toda información sobre una persona física identificada o identificable («el interesado»). Las personas jurídicas no quedan protegidas como tales, y basta con que la persona sea identificable, no es necesario que esté ya identificada."
+  fuente: "RGPD, art. 4.1"
+  cita: "«datos personales»: toda información sobre una persona física identificada o identificable («el interesado»)"
+  dificultad: 1
+
+- id: pd-01-q02
+  enunciado: "Según su artículo 99, el Reglamento general de protección de datos es aplicable a partir del:"
+  opciones:
+    - "27 de abril de 2016."
+    - "25 de mayo de 2016."
+    - "25 de mayo de 2018."
+    - "6 de diciembre de 2018."
+  correcta: 2
+  explicacion: "El RGPD es de 27 de abril de 2016 y entró en vigor a los veinte días de su publicación, pero el art. 99.2 dispone que será aplicable a partir del 25 de mayo de 2018."
+  fuente: "RGPD, art. 99.2"
+  cita: "Será aplicable a partir del 25 de mayo de 2018."
+  dificultad: 1
+
+- id: pd-01-q03
+  enunciado: "La Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, derogó:"
+  opciones:
+    - "La Ley Orgánica 5/1992, de 29 de octubre."
+    - "La Ley Orgánica 15/1999, de 13 de diciembre."
+    - "La Ley 19/2013, de 9 de diciembre."
+    - "La Ley Orgánica 1/1982, de 5 de mayo."
+  correcta: 1
+  explicacion: "La disposición derogatoria única de la LOPDGDD deroga la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal (con las salvedades que la propia disposición indica). La Ley 19/2013 es la de transparencia y sigue vigente."
+  fuente: "LOPDGDD, disposición derogatoria única"
+  cita: "queda derogada la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal."
+  dificultad: 1
+
+- id: pd-01-q04
+  enunciado: "Según el artículo 4.8 del RGPD, el «encargado del tratamiento» es la persona física o jurídica, autoridad pública, servicio u otro organismo que:"
+  opciones:
+    - "Solo o junto con otros, determina los fines y medios del tratamiento."
+    - "Recibe una comunicación de datos personales, sea o no un tercero."
+    - "Supervisa con total independencia la aplicación del Reglamento."
+    - "Trata datos personales por cuenta del responsable del tratamiento."
+  correcta: 3
+  explicacion: "El encargado trata datos por cuenta del responsable (art. 4.8). Quien determina los fines y medios es el responsable (art. 4.7); quien recibe la comunicación de datos es el destinatario (art. 4.9); la supervisión independiente corresponde a la autoridad de control."
+  fuente: "RGPD, art. 4.8"
+  cita: "que trate datos personales por cuenta del responsable del tratamiento"
+  dificultad: 1
+
+- id: pd-01-q05
+  enunciado: "¿A cuál de los siguientes tratamientos NO se aplica el RGPD, según su artículo 2.2?"
+  opciones:
+    - "Al tratamiento no automatizado de datos contenidos en un fichero."
+    - "Al efectuado por una persona física en actividades exclusivamente domésticas."
+    - "Al realizado por una autoridad pública en el ejercicio de sus funciones."
+    - "Al tratamiento parcialmente automatizado que realiza una pequeña empresa."
+  correcta: 1
+  explicacion: "El art. 2.2.c) excluye el tratamiento efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas. El tratamiento no automatizado de datos contenidos en un fichero sí está incluido (art. 2.1), y el RGPD se aplica a las autoridades públicas y a las empresas de cualquier tamaño."
+  fuente: "RGPD, art. 2.2.c)"
+  cita: "efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas"
+  dificultad: 2
+
+- id: pd-01-q06
+  enunciado: "Según el artículo 2.2 de la LOPDGDD, esta ley orgánica no será de aplicación a los tratamientos:"
+  opciones:
+    - "De datos personales de menores de catorce años."
+    - "Realizados por las Administraciones Públicas en general."
+    - "De categorías especiales de datos, como los de salud."
+    - "Sometidos a la normativa sobre materias clasificadas."
+  correcta: 3
+  explicacion: "El art. 2.2 LOPDGDD excluye los tratamientos excluidos por el art. 2.2 RGPD, los de datos de personas fallecidas (sin perjuicio del art. 3) y los sometidos a la normativa sobre protección de materias clasificadas. Los datos de menores, las Administraciones Públicas y las categorías especiales sí están dentro de su ámbito."
+  fuente: "LOPDGDD, art. 2.2.c)"
+  cita: "A los tratamientos sometidos a la normativa sobre protección de materias clasificadas."
+  dificultad: 2
+
+- id: pd-01-q07
+  enunciado: "Según el artículo 4.5 del RGPD, la «seudonimización» es:"
+  opciones:
+    - "Tratar datos de modo que no puedan atribuirse a un interesado sin información adicional guardada por separado."
+    - "El marcado de los datos de carácter personal conservados con el fin de limitar su tratamiento en el futuro."
+    - "La destrucción definitiva de toda la información que permitiría identificar al interesado en el futuro."
+    - "Toda forma de tratamiento automatizado que evalúa aspectos personales de una persona física concreta."
+  correcta: 0
+  explicacion: "La seudonimización es el tratamiento de datos de manera que ya no puedan atribuirse a un interesado sin utilizar información adicional, que figura por separado y sujeta a medidas técnicas y organizativas. El marcado de datos conservados es la «limitación del tratamiento» (art. 4.3) y la evaluación automatizada de aspectos personales es la «elaboración de perfiles» (art. 4.4)."
+  fuente: "RGPD, art. 4.5"
+  cita: "el tratamiento de datos personales de manera tal que ya no puedan atribuirse a un interesado sin utilizar información adicional"
+  dificultad: 2
+
+- id: pd-01-q08
+  enunciado: "Según el artículo 4.11 del RGPD, el consentimiento del interesado es toda manifestación de voluntad:"
+  opciones:
+    - "Libre, expresa, informada y por escrito."
+    - "Libre, específica, previa y por escrito."
+    - "Libre, específica, informada e inequívoca."
+    - "Expresa, informada, inequívoca y gratuita."
+  correcta: 2
+  explicacion: "El art. 4.11 exige una manifestación de voluntad libre, específica, informada e inequívoca, prestada mediante una declaración o una clara acción afirmativa. No exige forma escrita. El art. 6.1 LOPDGDD reproduce la misma definición."
+  fuente: "RGPD, art. 4.11"
+  cita: "toda manifestación de voluntad libre, específica, informada e inequívoca por la que el interesado acepta"
+  dificultad: 2
+
+- id: pd-01-q09
+  enunciado: "Según el artículo 3.2 del RGPD, el Reglamento se aplica a un responsable no establecido en la Unión que trate datos de interesados que residan en ella cuando las actividades estén relacionadas con:"
+  opciones:
+    - "Cualquier dato de ciudadanos de la Unión, residan donde residan."
+    - "La oferta de bienes o servicios en la Unión, solo si son de pago."
+    - "Únicamente las transferencias de datos a terceros países."
+    - "La oferta de bienes o servicios a esos interesados, gratuitos o no."
+  correcta: 3
+  explicacion: "El art. 3.2.a) se refiere a la oferta de bienes o servicios a dichos interesados en la Unión, independientemente de si se les requiere su pago; la letra b) añade el control de su comportamiento en la medida en que tenga lugar en la Unión. El criterio es que residan en la Unión, no su nacionalidad."
+  fuente: "RGPD, art. 3.2"
+  cita: "la oferta de bienes o servicios a dichos interesados en la Unión, independientemente de si a estos se les requiere su pago"
+  dificultad: 2
+
+- id: pd-01-q10
+  enunciado: "Si una persona fallecida hubiese prohibido expresamente el acceso a sus datos personales, según el artículo 3.1 de la LOPDGDD:"
+  opciones:
+    - "Sus herederos podrán acceder igualmente a los datos de carácter patrimonial del causante."
+    - "Nadie podrá acceder a ninguno de sus datos, tampoco sus herederos ni el Ministerio Fiscal."
+    - "La prohibición solo vincula a las personas vinculadas al fallecido por razones de hecho."
+    - "La prohibición no produce efectos frente a los familiares que sean también herederos."
+  correcta: 0
+  explicacion: "Como excepción, los familiares y herederos no pueden acceder a los datos, ni pedir su rectificación o supresión, si el fallecido lo prohibió expresamente o lo establece una ley; pero esa prohibición no afecta al derecho de los herederos a acceder a los datos de carácter patrimonial del causante."
+  fuente: "LOPDGDD, art. 3.1"
+  cita: "Dicha prohibición no afectará al derecho de los herederos a acceder a los datos de carácter patrimonial del causante."
+  dificultad: 3
+
+- id: pd-01-q11
+  enunciado: "Según la disposición final primera de la LOPDGDD, ¿cuál de las siguientes partes tiene carácter de ley ordinaria?"
+  opciones:
+    - "El Título II, sobre principios de protección de datos."
+    - "El Título III, sobre los derechos de las personas."
+    - "El Título IX, sobre el régimen sancionador."
+    - "Los artículos 52 y 53, sobre la actividad investigadora."
+  correcta: 2
+  explicacion: "Tienen carácter de ley ordinaria, entre otros, los Títulos IV, VII (salvo los arts. 52 y 53, que son orgánicos), VIII y IX. Los Títulos II y III, que desarrollan el derecho fundamental, tienen carácter orgánico."
+  fuente: "LOPDGDD, disposición final primera"
+  cita: "No obstante, tienen carácter de ley ordinaria: – El Título IV, – el Título VII, salvo los artículos 52 y 53, que tienen carácter orgánico, – el Título VIII, – el Título IX,"
+  dificultad: 3
+
+- id: pd-01-q12
+  enunciado: "Según el artículo 2.3 de la LOPDGDD, se rigen por su legislación específica, si la hubiere, y supletoriamente por el RGPD y la propia ley orgánica, entre otros, los tratamientos:"
+  opciones:
+    - "Realizados por una persona física en actividades domésticas."
+    - "Derivados del Registro Civil y de los Registros de la Propiedad."
+    - "De datos de personas fallecidas, a petición de sus herederos."
+    - "Realizados por los órganos judiciales en sus procesos."
+  correcta: 1
+  explicacion: "El art. 2.3 cita los tratamientos del régimen electoral general, de las instituciones penitenciarias y los derivados del Registro Civil y de los Registros de la Propiedad y Mercantiles. Las actividades domésticas están excluidas del RGPD; los datos de fallecidos están excluidos salvo el art. 3; los tratamientos judiciales se rigen por el RGPD y la LOPDGDD, sin perjuicio de la LOPJ (art. 2.4)."
+  fuente: "LOPDGDD, art. 2.3"
+  cita: "los tratamientos derivados del Registro Civil, los Registros de la Propiedad y Mercantiles"
+  dificultad: 3

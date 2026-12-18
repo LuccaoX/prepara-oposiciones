@@ -1,0 +1,155 @@
+- id: pr-01-q01
+  enunciado: "Según el artículo 32 de la Ley General Presupuestaria, los Presupuestos Generales del Estado constituyen la expresión:"
+  opciones:
+    - "Cifrada, conjunta y sistemática de los ingresos y gastos de los tres ejercicios siguientes."
+    - "Contable, ordenada y sistemática de los derechos y obligaciones reconocidos el año anterior."
+    - "Cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio."
+    - "Cifrada y separada de los ingresos y gastos de la Administración General del Estado."
+  correcta: 2
+  explicacion: "El art. 32 LGP define los PGE como la expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por los órganos y entidades del sector público estatal. Los tres ejercicios siguientes son el horizonte de los escenarios plurianuales, no del presupuesto."
+  fuente: "LGP, art. 32"
+  cita: "constituyen la expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio"
+  dificultad: 1
+
+- id: pr-01-q02
+  enunciado: "Según el artículo 134.2 de la Constitución, los Presupuestos Generales del Estado tendrán carácter:"
+  opciones:
+    - "Anual."
+    - "Bienal."
+    - "Trienal."
+    - "Plurianual."
+  correcta: 0
+  explicacion: "El art. 134.2 CE dice que los PGE tendrán carácter anual. La plurianualidad es el marco a medio plazo en el que se encuadran (art. 5 LOEPSF), pero cada presupuesto es anual."
+  fuente: "CE, art. 134.2"
+  cita: "Los Presupuestos Generales del Estado tendrán carácter anual"
+  dificultad: 1
+
+- id: pr-01-q03
+  enunciado: "El artículo 134.2 de la Constitución exige que los Presupuestos Generales del Estado incluyan la totalidad de los gastos e ingresos del sector público estatal. ¿Qué principio presupuestario clásico recoge esta exigencia?"
+  opciones:
+    - "El principio de especialidad cualitativa."
+    - "El principio de no afectación."
+    - "El principio de presupuesto bruto."
+    - "El principio de universalidad."
+  correcta: 3
+  explicacion: "Que todos los ingresos y gastos figuren en el presupuesto es el principio de universalidad. La especialidad cualitativa se refiere a la finalidad de cada crédito; la no afectación, a que los ingresos financien el conjunto de los gastos; el presupuesto bruto, a que se consignen por su importe íntegro."
+  fuente: "CE, art. 134.2"
+  cita: "incluirán la totalidad de los gastos e ingresos del sector público estatal"
+  dificultad: 1
+
+- id: pr-01-q04
+  enunciado: "Según el artículo 3.2 de la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, la estabilidad presupuestaria de las Administraciones Públicas es:"
+  opciones:
+    - "La situación de equilibrio o de déficit estructural limitado."
+    - "La situación de equilibrio o superávit estructural."
+    - "La posición de equilibrio financiero de sus cuentas."
+    - "La ausencia de déficit en términos de caja al cierre."
+  correcta: 1
+  explicacion: "El art. 3.2 LOEPSF la define como la situación de equilibrio o superávit estructural. La «posición de equilibrio financiero» es la definición del art. 3.3 para las entidades empresariales y demás sujetos del art. 2.2."
+  fuente: "LOEPSF, art. 3.2"
+  cita: "Se entenderá por estabilidad presupuestaria de las Administraciones Públicas la situación de equilibrio o superávit estructural."
+  dificultad: 1
+
+- id: pr-01-q05
+  enunciado: "Según el artículo 46 de la Ley General Presupuestaria, los actos administrativos que adquieran compromisos de gasto por cuantía superior al importe de los créditos autorizados son:"
+  opciones:
+    - "Nulos de pleno derecho."
+    - "Anulables a instancia de la Intervención."
+    - "Válidos, aunque generan responsabilidad."
+    - "Irregulares, pero no invalidantes."
+  correcta: 0
+  explicacion: "El art. 46 LGP establece que los créditos son limitativos y que son nulos de pleno derecho los actos administrativos y las disposiciones generales con rango inferior a ley que incumplan esa limitación, sin perjuicio de las responsabilidades del título VII."
+  fuente: "LGP, art. 46"
+  cita: "siendo nulos de pleno derecho los actos administrativos y las disposiciones generales con rango inferior a ley que incumplan esta limitación"
+  dificultad: 3
+
+- id: pr-01-q06
+  enunciado: "¿Cuál de los siguientes NO figura entre los principios de programación presupuestaria del artículo 26.1 de la Ley General Presupuestaria?"
+  opciones:
+    - "La lealtad institucional."
+    - "La plurianualidad."
+    - "La sostenibilidad financiera."
+    - "La unidad de caja."
+  correcta: 3
+  explicacion: "El art. 26.1 LGP enumera siete principios: estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia en la asignación y utilización de los recursos públicos, responsabilidad y lealtad institucional. La unidad de caja no está en esa lista."
+  fuente: "LGP, art. 26.1"
+  cita: "estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia en la asignación y utilización de los recursos públicos, responsabilidad y lealtad institucional"
+  dificultad: 2
+
+- id: pr-01-q07
+  enunciado: "Según el artículo 49.2 de la Ley General Presupuestaria, los créditos para gastos que el último día del ejercicio no estén afectados al cumplimiento de obligaciones ya reconocidas:"
+  opciones:
+    - "Se incorporan de forma automática al ejercicio siguiente."
+    - "Pasan a dotar el Fondo de Contingencia del año siguiente."
+    - "Quedan anulados de pleno derecho, salvo incorporación."
+    - "Quedan prorrogados hasta el 31 de marzo del año siguiente."
+  correcta: 2
+  explicacion: "El art. 49.2 LGP dispone que esos créditos quedarán anulados de pleno derecho, sin perjuicio de las incorporaciones del art. 58. Es la especialidad temporal: la incorporación no es automática, solo procede en los casos del art. 58."
+  fuente: "LGP, art. 49.2"
+  cita: "no estén afectados al cumplimiento de obligaciones ya reconocidas, quedarán anulados de pleno derecho"
+  dificultad: 2
+
+- id: pr-01-q08
+  enunciado: "Según el artículo 27.3 de la Ley General Presupuestaria, los recursos del Estado se destinarán a satisfacer el conjunto de sus obligaciones, salvo que su afectación a fines determinados se establezca:"
+  opciones:
+    - "Por orden del Ministro de Hacienda."
+    - "Por ley."
+    - "Por real decreto del Consejo de Ministros."
+    - "Por acuerdo de la Comisión de Políticas de Gasto."
+  correcta: 1
+  explicacion: "Es el principio de no afectación: los recursos financian el conjunto de las obligaciones, salvo que por ley se establezca su afectación a fines determinados. Una norma reglamentaria no basta."
+  fuente: "LGP, art. 27.3"
+  cita: "salvo que por ley se establezca su afectación a fines determinados"
+  dificultad: 2
+
+- id: pr-01-q09
+  enunciado: "La Ley Orgánica 2/2012 define como «la capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit, deuda pública y morosidad de deuda comercial» el principio de:"
+  opciones:
+    - "Estabilidad presupuestaria."
+    - "Plurianualidad."
+    - "Eficiencia en la asignación de los recursos."
+    - "Sostenibilidad financiera."
+  correcta: 3
+  explicacion: "Es la definición de sostenibilidad financiera del art. 4.2 LOEPSF. La estabilidad presupuestaria es la situación de equilibrio o superávit estructural (art. 3.2)."
+  fuente: "LOEPSF, art. 4.2"
+  cita: "Se entenderá por sostenibilidad financiera la capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit, deuda pública y morosidad de deuda comercial"
+  dificultad: 2
+
+- id: pr-01-q10
+  enunciado: "Según el artículo 27.4 de la Ley General Presupuestaria, ¿pueden atenderse obligaciones mediante minoración de los derechos a liquidar o ya ingresados?"
+  opciones:
+    - "No, salvo que la ley lo autorice de modo expreso."
+    - "Sí, cuando lo autorice el Ministro de Hacienda."
+    - "Sí, si ambas operaciones son del mismo capítulo."
+    - "No, en ningún caso y sin excepción alguna."
+  correcta: 0
+  explicacion: "Es el principio de presupuesto bruto: derechos y obligaciones se aplican por su importe íntegro, sin compensarse, salvo que la ley lo autorice de modo expreso. El propio art. 27.4 recoge además algunas excepciones legales, como las devoluciones de ingresos indebidos."
+  fuente: "LGP, art. 27.4"
+  cita: "sin que puedan atenderse obligaciones mediante minoración de los derechos a liquidar o ya ingresados, salvo que la ley lo autorice de modo expreso"
+  dificultad: 2
+
+- id: pr-01-q11
+  enunciado: "Según el artículo 27.2 de la Ley General Presupuestaria, el carácter limitativo y vinculante de los créditos presupuestarios será el correspondiente:"
+  opciones:
+    - "Siempre al nivel de capítulo de la clasificación económica."
+    - "Al nivel de especificación con que aparezcan los créditos."
+    - "Siempre al nivel de programa de la clasificación por programas."
+    - "Al nivel de sección de la clasificación orgánica del gasto."
+  correcta: 1
+  explicacion: "El art. 27.2 LGP vincula los créditos al nivel de especificación con que aparezcan. Ese nivel varía según el tipo de crédito y de entidad (concepto, artículo, capítulo, grupo de programas...), como detallan los arts. 43 y 44."
+  fuente: "LGP, art. 27.2"
+  cita: "El carácter limitativo y vinculante de dichos créditos será el correspondiente al nivel de especificación con que aparezcan en aquéllos."
+  dificultad: 3
+
+- id: pr-01-q12
+  enunciado: "Según el artículo 8.2 de la Ley Orgánica 2/2012 (principio de responsabilidad), respecto de los compromisos de las Comunidades Autónomas, el Estado:"
+  opciones:
+    - "Responderá de ellos de forma subsidiaria."
+    - "Los asumirá si lo aprecia el Congreso."
+    - "No los asumirá ni responderá de ellos."
+    - "Responderá de ellos de forma solidaria."
+  correcta: 2
+  explicacion: "El art. 8.2 LOEPSF dice que el Estado no asumirá ni responderá de los compromisos de las Comunidades Autónomas, de las Corporaciones Locales ni de sus entes dependientes, sin perjuicio de las garantías financieras mutuas para la realización conjunta de proyectos específicos."
+  fuente: "LOEPSF, art. 8.2"
+  cita: "El Estado no asumirá ni responderá de los compromisos de las Comunidades Autónomas"
+  dificultad: 3

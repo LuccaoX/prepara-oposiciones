@@ -1,0 +1,155 @@
+- id: pa-10-q01
+  enunciado: "Según el artículo 58 de la Ley 39/2015, los procedimientos se iniciarán de oficio por acuerdo del órgano competente, bien por propia iniciativa o como consecuencia de:"
+  opciones:
+    - "Solicitud del interesado, informe preceptivo o denuncia."
+    - "Orden superior, petición razonada de otros órganos o denuncia."
+    - "Orden superior, queja de un ciudadano o recurso administrativo."
+    - "Petición razonada, declaración responsable o comunicación previa."
+  correcta: 1
+  explicacion: "La iniciación de oficio puede derivar de propia iniciativa, orden superior, petición razonada de otros órganos o denuncia. La solicitud del interesado es la otra forma de iniciación (art. 54)."
+  fuente: "LPAC, art. 58"
+  cita: "bien por propia iniciativa o como consecuencia de orden superior, a petición razonada de otros órganos o por denuncia."
+  dificultad: 1
+
+- id: pa-10-q02
+  enunciado: "Según el artículo 68.1 de la Ley 39/2015, si la solicitud de iniciación no reúne los requisitos exigidos, se requerirá al interesado para que la subsane en el plazo de:"
+  opciones:
+    - "Cinco días, con indicación de que, si no lo hace, se archivará sin más trámite."
+    - "Quince días, con indicación de que, si no lo hace, se declarará la caducidad."
+    - "Diez días, con indicación de que, si no lo hace, se le tendrá por desistido."
+    - "Diez días, con indicación de que, si no lo hace, se desestimará la solicitud."
+  correcta: 2
+  explicacion: "El plazo de subsanación es de diez días, con la advertencia de que, si no lo hace, se le tendrá por desistido de su petición, previa resolución dictada en los términos del art. 21."
+  fuente: "LPAC, art. 68.1"
+  cita: "se requerirá al interesado para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición"
+  dificultad: 1
+
+- id: pa-10-q03
+  enunciado: "Según el artículo 63.1 de la Ley 39/2015, los procedimientos de naturaleza sancionadora:"
+  opciones:
+    - "Se inician siempre de oficio y separan la fase instructora de la sancionadora."
+    - "Podrán iniciarse de oficio o a solicitud de la persona perjudicada por la infracción."
+    - "Se iniciarán de oficio y serán instruidos y resueltos por el mismo órgano."
+    - "Se iniciarán siempre por denuncia de un particular o a petición de otro órgano."
+  correcta: 0
+  explicacion: "Los procedimientos sancionadores se inician siempre de oficio por acuerdo del órgano competente y establecen la debida separación entre la fase instructora y la sancionadora, encomendadas a órganos distintos."
+  fuente: "LPAC, art. 63.1"
+  cita: "Los procedimientos de naturaleza sancionadora se iniciarán siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos."
+  dificultad: 1
+
+- id: pa-10-q04
+  enunciado: "Según el artículo 69.3 de la Ley 39/2015, las declaraciones responsables y las comunicaciones permiten el reconocimiento o ejercicio de un derecho o el inicio de una actividad:"
+  opciones:
+    - "Desde que la Administración compruebe los datos declarados por el interesado."
+    - "Desde que transcurra un mes sin oposición de la Administración."
+    - "Desde que se notifique al interesado la conformidad del órgano."
+    - "Desde el día de su presentación, sin perjuicio de su comprobación."
+  correcta: 3
+  explicacion: "Permiten el reconocimiento o ejercicio del derecho o el inicio de la actividad desde el día de su presentación, sin perjuicio de las facultades de comprobación, control e inspección de las Administraciones."
+  fuente: "LPAC, art. 69.3"
+  cita: "Las declaraciones responsables y las comunicaciones permitirán, el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde el día de su presentación"
+  dificultad: 1
+
+- id: pa-10-q05
+  enunciado: "Según el artículo 61 de la Ley 39/2015, la petición razonada de iniciación formulada por un órgano sin competencia para iniciar el procedimiento:"
+  opciones:
+    - "Vincula al órgano competente, que debe iniciar el procedimiento en todo caso."
+    - "Equivale a una orden superior a efectos de la iniciación del procedimiento."
+    - "Solo puede formularse en procedimientos sancionadores."
+    - "No vincula, pero deben comunicarse los motivos de la no iniciación."
+  correcta: 3
+  explicacion: "La petición razonada no vincula al órgano competente, que debe comunicar al órgano que la formuló los motivos por los que, en su caso, no procede la iniciación."
+  fuente: "LPAC, art. 61.2"
+  cita: "La petición no vincula al órgano competente para iniciar el procedimiento, si bien deberá comunicar al órgano que la hubiera formulado los motivos por los que, en su caso, no procede la iniciación."
+  dificultad: 2
+
+- id: pa-10-q06
+  enunciado: "Según el artículo 56.2 de la Ley 39/2015, las medidas provisionales adoptadas antes de la iniciación del procedimiento deben confirmarse, modificarse o levantarse en el acuerdo de iniciación, que deberá efectuarse dentro de:"
+  opciones:
+    - "Los diez días siguientes a su adopción."
+    - "Los quince días siguientes a su adopción."
+    - "El mes siguiente a su adopción."
+    - "Los tres días siguientes a su notificación."
+  correcta: 1
+  explicacion: "El acuerdo de iniciación debe dictarse en los quince días siguientes a la adopción de las medidas. Si no se inicia el procedimiento en ese plazo, o el acuerdo no se pronuncia expresamente sobre ellas, quedan sin efecto."
+  fuente: "LPAC, art. 56.2"
+  cita: "que deberá efectuarse dentro de los quince días siguientes a su adopción"
+  dificultad: 2
+
+- id: pa-10-q07
+  enunciado: "Según el artículo 57 de la Ley 39/2015, la acumulación de procedimientos:"
+  opciones:
+    - "Exige que tramite y resuelva el mismo órgano, y el acuerdo no es recurrible."
+    - "Solo procede a solicitud de todos los interesados en los procedimientos afectados."
+    - "Puede acordarse aunque los procedimientos correspondan a órganos distintos."
+    - "Es recurrible en alzada ante el superior jerárquico del órgano que la acuerda."
+  correcta: 0
+  explicacion: "Puede acordarse de oficio o a instancia de parte entre procedimientos con identidad sustancial o íntima conexión, siempre que sea el mismo órgano quien deba tramitar y resolver. Contra el acuerdo de acumulación no procede recurso alguno."
+  fuente: "LPAC, art. 57"
+  cita: "siempre que sea el mismo órgano quien deba tramitar y resolver el procedimiento. Contra el acuerdo de acumulación no procederá recurso alguno."
+  dificultad: 2
+
+- id: pa-10-q08
+  enunciado: "Según el artículo 62.1 de la Ley 39/2015, se entiende por denuncia el acto por el que pone en conocimiento de un órgano administrativo un hecho que pudiera justificar la iniciación de oficio de un procedimiento:"
+  opciones:
+    - "Únicamente un órgano administrativo con funciones de inspección."
+    - "Únicamente quien resulte directamente perjudicado por ese hecho."
+    - "Cualquier persona, en cumplimiento o no de una obligación legal."
+    - "Únicamente un funcionario, en cumplimiento de su deber legal."
+  correcta: 2
+  explicacion: "La denuncia puede presentarla cualquier persona, cumpla o no con ello una obligación legal. Cuando la propuesta procede de un órgano sin competencia para iniciar, se trata de una petición razonada (art. 61)."
+  fuente: "LPAC, art. 62.1"
+  cita: "Se entiende por denuncia, el acto por el que cualquier persona, en cumplimiento o no de una obligación legal, pone en conocimiento de un órgano administrativo la existencia de un determinado hecho"
+  dificultad: 2
+
+- id: pa-10-q09
+  enunciado: "Según el artículo 69.6 de la Ley 39/2015, para iniciar una misma actividad u obtener el reconocimiento de un mismo derecho:"
+  opciones:
+    - "Pueden exigirse a la vez declaración responsable y comunicación."
+    - "Siempre debe exigirse una autorización previa además de la declaración."
+    - "Solo es exigible una declaración responsable o una comunicación."
+    - "La Administración elige libremente cuántos documentos exigir."
+  correcta: 2
+  explicacion: "Únicamente es exigible una declaración responsable o una comunicación, sin que quepa exigir ambas acumulativamente."
+  fuente: "LPAC, art. 69.6"
+  cita: "Únicamente será exigible, bien una declaración responsable, bien una comunicación para iniciar una misma actividad u obtener el reconocimiento de un mismo derecho o facultad para su ejercicio, sin que sea posible la exigencia de ambas acumulativamente."
+  dificultad: 2
+
+- id: pa-10-q10
+  enunciado: "Según el artículo 68.2 de la Ley 39/2015, el plazo de subsanación de la solicitud podrá ampliarse prudencialmente hasta cinco días cuando la aportación de documentos presente dificultades especiales, salvo en:"
+  opciones:
+    - "Los procedimientos selectivos o de concurrencia competitiva."
+    - "Los procedimientos de responsabilidad patrimonial de la Administración."
+    - "Los procedimientos iniciados por personas jurídicas o entidades."
+    - "Los procedimientos tramitados por vía de urgencia."
+  correcta: 0
+  explicacion: "La ampliación de hasta cinco días, a petición del interesado o a iniciativa del órgano, no cabe en los procedimientos selectivos o de concurrencia competitiva."
+  fuente: "LPAC, art. 68.2"
+  cita: "Siempre que no se trate de procedimientos selectivos o de concurrencia competitiva, este plazo podrá ser ampliado prudencialmente, hasta cinco días"
+  dificultad: 3
+
+- id: pa-10-q11
+  enunciado: "Según el artículo 68.4 de la Ley 39/2015, si una persona obligada a relacionarse electrónicamente presenta su solicitud presencialmente, se le requerirá para que la subsane mediante su presentación electrónica y se considerará fecha de presentación:"
+  opciones:
+    - "La de la presentación presencial inicial."
+    - "La del requerimiento de subsanación por la Administración."
+    - "La de la resolución que admita la solicitud."
+    - "Aquella en que se haya realizado la subsanación."
+  correcta: 3
+  explicacion: "A estos efectos se considera como fecha de presentación de la solicitud aquella en la que se haya realizado la subsanación, no la de la presentación en papel."
+  fuente: "LPAC, art. 68.4"
+  cita: "se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación."
+  dificultad: 3
+
+- id: pa-10-q12
+  enunciado: "Según el artículo 56.1 de la Ley 39/2015, iniciado el procedimiento, las medidas provisionales podrá adoptarlas:"
+  opciones:
+    - "El órgano instructor, sin necesidad de motivación."
+    - "El órgano competente para resolver, de forma motivada."
+    - "El superior jerárquico del órgano que inició el procedimiento."
+    - "Solo el juez de lo contencioso-administrativo, a petición de parte."
+  correcta: 1
+  explicacion: "Iniciado el procedimiento, las adopta el órgano competente para resolver, de oficio o a instancia de parte y de forma motivada, según los principios de proporcionalidad, efectividad y menor onerosidad. Antes de la iniciación puede hacerlo el órgano competente para iniciar o instruir (art. 56.2)."
+  fuente: "LPAC, art. 56.1"
+  cita: "Iniciado el procedimiento, el órgano administrativo competente para resolver, podrá adoptar, de oficio o a instancia de parte y de forma motivada, las medidas provisionales que estime oportunas"
+  dificultad: 3

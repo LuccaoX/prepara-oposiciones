@@ -1,0 +1,155 @@
+- id: pa-07-q01
+  enunciado: "Según su artículo 1.1, ¿cuál de las siguientes materias es objeto de la Ley 39/2015?"
+  opciones:
+    - "La organización y funcionamiento de la Administración General del Estado."
+    - "Las relaciones interadministrativas y los convenios entre Administraciones."
+    - "Los requisitos de validez y eficacia de los actos administrativos."
+    - "Los principios de la potestad sancionadora de las Administraciones."
+  correcta: 2
+  explicacion: "La LPAC regula los requisitos de validez y eficacia de los actos, el procedimiento administrativo común (incluidos el sancionador y el de responsabilidad) y los principios de la iniciativa legislativa y la potestad reglamentaria. Las otras materias corresponden a la Ley 40/2015."
+  fuente: "LPAC, art. 1.1"
+  cita: "La presente Ley tiene por objeto regular los requisitos de validez y eficacia de los actos administrativos"
+  dificultad: 1
+
+- id: pa-07-q02
+  enunciado: "Según el artículo 2.3 de la Ley 39/2015, tienen la consideración de Administraciones Públicas, junto a la AGE, las Administraciones autonómicas y las Entidades Locales:"
+  opciones:
+    - "Los organismos públicos y entidades de derecho público vinculados o dependientes."
+    - "Las entidades de derecho privado vinculadas o dependientes de las Administraciones."
+    - "Las Corporaciones de Derecho Público, como los colegios profesionales."
+    - "Todas las entidades que integran el sector público institucional."
+  correcta: 0
+  explicacion: "Son Administraciones Públicas la AGE, las de las Comunidades Autónomas, las Entidades Locales y los organismos públicos y entidades de derecho público del art. 2.2.a). Las entidades de derecho privado y las Universidades forman parte del sector público institucional, pero no son Administraciones Públicas."
+  fuente: "LPAC, art. 2.3"
+  cita: "así como los organismos públicos y entidades de derecho público previstos en la letra a) del apartado 2 anterior."
+  dificultad: 1
+
+- id: pa-07-q03
+  enunciado: "Según el artículo 8.1 de la Ley 40/2015, la competencia de los órganos administrativos es:"
+  opciones:
+    - "Renunciable, previa autorización del superior jerárquico."
+    - "Transferible mediante encomienda de gestión."
+    - "Delegable en todo caso, sin excepciones."
+    - "Irrenunciable, salvo los casos de delegación o avocación."
+  correcta: 3
+  explicacion: "La competencia es irrenunciable y se ejerce por los órganos que la tienen atribuida como propia, salvo los casos de delegación o avocación. La encomienda de gestión no cede la titularidad de la competencia."
+  fuente: "LRJSP, art. 8.1"
+  cita: "La competencia es irrenunciable y se ejercerá por los órganos administrativos que la tengan atribuida como propia, salvo los casos de delegación o avocación"
+  dificultad: 1
+
+- id: pa-07-q04
+  enunciado: "Según el artículo 24.1 de la Ley 40/2015, la recusación podrá promoverse por los interesados:"
+  opciones:
+    - "Solo antes del trámite de audiencia a los interesados."
+    - "En cualquier momento de la tramitación del procedimiento."
+    - "Solo en el plazo de diez días desde la iniciación del procedimiento."
+    - "Solo al interponer recurso contra la resolución que le ponga fin."
+  correcta: 1
+  explicacion: "El art. 24.1 permite promover la recusación en cualquier momento de la tramitación del procedimiento. Además, puede alegarse al recurrir el acto que ponga fin al procedimiento (art. 24.5)."
+  fuente: "LRJSP, art. 24.1"
+  cita: "podrá promoverse recusación por los interesados en cualquier momento de la tramitación del procedimiento."
+  dificultad: 1
+
+- id: pa-07-q05
+  enunciado: "Según el artículo 9.2 de la Ley 40/2015, en ningún caso podrán ser objeto de delegación las competencias relativas a:"
+  opciones:
+    - "La firma de las resoluciones de los órganos dependientes."
+    - "La adopción de disposiciones de carácter general."
+    - "La tramitación de procedimientos que requieran un informe preceptivo."
+    - "La gestión de actividades de carácter material o técnico."
+  correcta: 1
+  explicacion: "No pueden delegarse, entre otras, la adopción de disposiciones de carácter general y la resolución de recursos en el órgano que dictó el acto. Que haya un informe preceptivo no impide delegar, salvo que ya se haya emitido (art. 9.5)."
+  fuente: "LRJSP, art. 9.2.b)"
+  cita: "b) La adopción de disposiciones de carácter general."
+  dificultad: 2
+
+- id: pa-07-q06
+  enunciado: "Según el artículo 23.2 de la Ley 40/2015, es motivo de abstención el parentesco con cualquiera de los interesados:"
+  opciones:
+    - "De consanguinidad dentro del segundo grado o de afinidad dentro del cuarto."
+    - "De consanguinidad o afinidad dentro del tercer grado, en ambos casos."
+    - "De consanguinidad dentro del cuarto grado, pero no el de afinidad."
+    - "De consanguinidad dentro del cuarto grado o de afinidad dentro del segundo."
+  correcta: 3
+  explicacion: "El art. 23.2.b) incluye el vínculo matrimonial o situación asimilable y el parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo."
+  fuente: "LRJSP, art. 23.2.b)"
+  cita: "el parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo"
+  dificultad: 2
+
+- id: pa-07-q07
+  enunciado: "Según el artículo 12.2 de la Ley 40/2015, la delegación de firma:"
+  opciones:
+    - "No altera la competencia del órgano delegante y no necesita publicarse para ser válida."
+    - "Transfiere la competencia al órgano delegado y debe publicarse en el boletín oficial."
+    - "No altera la competencia, pero debe publicarse en el boletín oficial para ser válida."
+    - "Transfiere el ejercicio de la competencia y es revocable solo por el superior."
+  correcta: 0
+  explicacion: "La delegación de firma no altera la competencia del órgano delegante y para su validez no es necesaria su publicación. En cambio, la delegación de competencias sí debe publicarse (art. 9.3)."
+  fuente: "LRJSP, art. 12.2"
+  cita: "La delegación de firma no alterará la competencia del órgano delegante y para su validez no será necesaria su publicación."
+  dificultad: 2
+
+- id: pa-07-q08
+  enunciado: "Según la disposición adicional primera de la Ley 39/2015, se rigen por su normativa específica y supletoriamente por esta Ley:"
+  opciones:
+    - "Los procedimientos de reclamación de responsabilidad patrimonial."
+    - "Los procedimientos de revisión de oficio de actos nulos."
+    - "Las actuaciones y procedimientos de aplicación de los tributos."
+    - "Los procedimientos sancionadores de cualquier Administración."
+  correcta: 2
+  explicacion: "La disposición adicional primera incluye, entre otros, las actuaciones y procedimientos de aplicación de los tributos en materia tributaria y aduanera. La responsabilidad patrimonial, la revisión de oficio y el procedimiento sancionador general están regulados en la propia LPAC."
+  fuente: "LPAC, disposición adicional primera.2.a)"
+  cita: "a) Las actuaciones y procedimientos de aplicación de los tributos en materia tributaria y aduanera, así como su revisión en vía administrativa."
+  dificultad: 2
+
+- id: pa-07-q09
+  enunciado: "Según el artículo 10.2 de la Ley 40/2015, el acuerdo de avocación:"
+  opciones:
+    - "Debe publicarse en el boletín oficial antes de producir efectos."
+    - "Es recurrible en alzada ante el superior del órgano que avoca."
+    - "Puede adoptarse verbalmente, sin necesidad de motivación."
+    - "Debe ser motivado y no cabe recurso contra él."
+  correcta: 3
+  explicacion: "La avocación se realiza mediante acuerdo motivado notificado a los interesados antes de la resolución final o a la vez. No cabe recurso contra él, aunque puede impugnarse en el recurso que se interponga contra la resolución del procedimiento."
+  fuente: "LRJSP, art. 10.2"
+  cita: "Contra el acuerdo de avocación no cabrá recurso, aunque podrá impugnarse en el que, en su caso, se interponga contra la resolución del procedimiento."
+  dificultad: 2
+
+- id: pa-07-q10
+  enunciado: "Según el artículo 24 de la Ley 40/2015, si el recusado niega la causa de recusación alegada, su superior resolverá:"
+  opciones:
+    - "Al día siguiente, sin necesidad de recabar informes ni comprobaciones."
+    - "En tres días, previos los informes y comprobaciones que considere oportunos."
+    - "En el plazo de diez días, previa audiencia del recusante y del recusado."
+    - "En el plazo de un mes, previo informe del servicio jurídico del Departamento."
+  correcta: 1
+  explicacion: "El recusado manifiesta al día siguiente si se da o no en él la causa. Si la niega, el superior resuelve en tres días, previos los informes y comprobaciones que considere oportunos. Contra esa resolución no cabe recurso."
+  fuente: "LRJSP, art. 24.4"
+  cita: "Si el recusado niega la causa de recusación, el superior resolverá en el plazo de tres días, previos los informes y comprobaciones que considere oportunos."
+  dificultad: 3
+
+- id: pa-07-q11
+  enunciado: "Según el artículo 1.2 de la Ley 39/2015, la inclusión de trámites adicionales o distintos a los previstos en esta Ley:"
+  opciones:
+    - "Solo puede hacerse mediante ley, de manera motivada."
+    - "Puede hacerse por real decreto, previo dictamen del Consejo de Estado."
+    - "Puede hacerse por orden ministerial si lo exige la materia."
+    - "Está prohibida en todo caso para garantizar un procedimiento común."
+  correcta: 0
+  explicacion: "Solo mediante ley, cuando resulte eficaz, proporcionado y necesario, y de manera motivada, pueden incluirse trámites adicionales o distintos. Por reglamento solo pueden establecerse especialidades sobre órganos, plazos, formas de iniciación y terminación, publicación e informes."
+  fuente: "LPAC, art. 1.2"
+  cita: "Solo mediante ley, cuando resulte eficaz, proporcionado y necesario para la consecución de los fines propios del procedimiento, y de manera motivada, podrán incluirse trámites adicionales o distintos a los contemplados en esta Ley."
+  dificultad: 3
+
+- id: pa-07-q12
+  enunciado: "Según el artículo 9.5 de la Ley 40/2015, la competencia para resolver un procedimiento:"
+  opciones:
+    - "No puede delegarse nunca si la norma reguladora exige un informe preceptivo."
+    - "Puede delegarse en cualquier momento, aunque ya se haya emitido el dictamen preceptivo."
+    - "No puede delegarse una vez emitido en el procedimiento un dictamen o informe preceptivo."
+    - "Solo puede delegarse antes de que el interesado presente la solicitud."
+  correcta: 2
+  explicacion: "Que la norma prevea un dictamen o informe preceptivo no impide delegar la competencia para resolver; pero no puede delegarse una vez que, en el procedimiento concreto, ese dictamen o informe se haya emitido."
+  fuente: "LRJSP, art. 9.5"
+  cita: "no podrá delegarse la competencia para resolver un procedimiento una vez que en el correspondiente procedimiento se haya emitido un dictamen o informe preceptivo acerca del mismo."
+  dificultad: 3

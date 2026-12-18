@@ -1,0 +1,155 @@
+- id: pa-05-q01
+  enunciado: "Según el artículo 39.1 de la Ley 39/2015, los actos de las Administraciones sujetos al Derecho Administrativo se presumirán válidos y producirán efectos:"
+  opciones:
+    - "Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa."
+    - "Desde su notificación al interesado, en todo caso y sin excepciones."
+    - "Desde su publicación en el diario oficial que corresponda a la Administración."
+    - "Desde que adquieran firmeza por no haber sido recurridos en plazo."
+  correcta: 0
+  explicacion: "El art. 39.1 establece la presunción de validez y la eficacia desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa. La eficacia puede quedar demorada cuando esté supeditada a notificación, publicación o aprobación superior (art. 39.2)."
+  fuente: "LPAC, art. 39.1"
+  cita: "se presumirán válidos y producirán efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa."
+  dificultad: 1
+
+- id: pa-05-q02
+  enunciado: "Según el artículo 40.2 de la Ley 39/2015, toda notificación deberá ser cursada dentro del plazo de:"
+  opciones:
+    - "Cinco días a partir de la fecha en que el acto haya sido dictado."
+    - "Quince días a partir de la fecha en que el acto haya sido dictado."
+    - "Diez días a partir de la fecha en que el acto haya sido dictado."
+    - "Diez días a partir de la fecha en que el acto haya sido firmado."
+  correcta: 2
+  explicacion: "El plazo para cursar la notificación es de diez días a partir de la fecha en que el acto haya sido dictado."
+  fuente: "LPAC, art. 40.2"
+  cita: "Toda notificación deberá ser cursada dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado"
+  dificultad: 1
+
+- id: pa-05-q03
+  enunciado: "Según el artículo 42.2 de la Ley 39/2015, si el interesado no se halla en su domicilio cuando se entrega una notificación en papel, podrá hacerse cargo de ella:"
+  opciones:
+    - "Solo un familiar mayor de edad que conviva con el interesado."
+    - "Cualquier persona mayor de dieciséis años que se encuentre en el domicilio."
+    - "Cualquier persona mayor de dieciocho años que acredite su parentesco."
+    - "Cualquier persona mayor de catorce años que esté allí y se identifique."
+  correcta: 3
+  explicacion: "Puede hacerse cargo cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad; no se exige parentesco ni mayoría de edad."
+  fuente: "LPAC, art. 42.2"
+  cita: "podrá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad."
+  dificultad: 1
+
+- id: pa-05-q04
+  enunciado: "Según el artículo 43.2 de la Ley 39/2015, cuando la notificación electrónica sea obligatoria o la haya elegido el interesado, se entenderá rechazada si no se accede a su contenido en:"
+  opciones:
+    - "Diez días hábiles desde la puesta a disposición."
+    - "Diez días naturales desde la puesta a disposición."
+    - "Quince días naturales desde el envío del aviso."
+    - "Cinco días hábiles desde el envío del aviso."
+  correcta: 1
+  explicacion: "La notificación electrónica se entiende rechazada cuando transcurren diez días naturales desde su puesta a disposición sin que se acceda a su contenido."
+  fuente: "LPAC, art. 43.2"
+  cita: "se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido."
+  dificultad: 1
+
+- id: pa-05-q05
+  enunciado: "Según el artículo 44 de la Ley 39/2015, cuando los interesados sean desconocidos o, intentada la notificación, no se hubiese podido practicar, la notificación se hará:"
+  opciones:
+    - "Mediante anuncio en el tablón de edictos del Ayuntamiento del último domicilio."
+    - "Por medio de un anuncio publicado en el «Boletín Oficial del Estado»."
+    - "Mediante anuncio en el boletín oficial de la provincia del último domicilio."
+    - "Por medio de un anuncio en la sede electrónica del órgano que dictó el acto."
+  correcta: 1
+  explicacion: "La notificación infructuosa se hace mediante anuncio en el BOE. Los anuncios en el boletín autonómico o provincial, en el tablón del Ayuntamiento o en el Consulado son previos y facultativos."
+  fuente: "LPAC, art. 44"
+  cita: "la notificación se hará por medio de un anuncio publicado en el «Boletín Oficial del Estado»."
+  dificultad: 2
+
+- id: pa-05-q06
+  enunciado: "Según el artículo 39.3 de la Ley 39/2015, podrá otorgarse excepcionalmente eficacia retroactiva a los actos:"
+  opciones:
+    - "Que impongan sanciones, si la infracción ya estaba tipificada cuando se cometió."
+    - "Que lo acuerde motivadamente el órgano competente por razones de interés público."
+    - "Que se dicten en ejercicio de potestades discrecionales y estén motivados."
+    - "Que sustituyan a actos anulados o que produzcan efectos favorables."
+  correcta: 3
+  explicacion: "Cabe la retroactividad de los actos dictados en sustitución de actos anulados y de los que produzcan efectos favorables al interesado, siempre que los supuestos de hecho existieran ya y no se lesionen derechos o intereses legítimos de otras personas."
+  fuente: "LPAC, art. 39.3"
+  cita: "podrá otorgarse eficacia retroactiva a los actos cuando se dicten en sustitución de actos anulados, así como cuando produzcan efectos favorables al interesado"
+  dificultad: 2
+
+- id: pa-05-q07
+  enunciado: "Según el artículo 42.2 de la Ley 39/2015, si nadie se hace cargo de una notificación en papel en el domicilio, el intento se repetirá:"
+  opciones:
+    - "Por una sola vez y en una hora distinta dentro de los tres días siguientes."
+    - "Hasta tres veces, en días distintos, dentro de la semana siguiente."
+    - "Por una sola vez, a la misma hora, dentro de los cinco días siguientes."
+    - "Por una sola vez y en una hora distinta dentro de los diez días siguientes."
+  correcta: 0
+  explicacion: "El segundo intento se hace por una sola vez, en una hora distinta y dentro de los tres días siguientes. Si el primero fue antes de las quince horas, el segundo debe ser después, y viceversa, con al menos tres horas de diferencia."
+  fuente: "LPAC, art. 42.2"
+  cita: "intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes."
+  dificultad: 2
+
+- id: pa-05-q08
+  enunciado: "Según el artículo 41.2 de la Ley 39/2015, en ningún caso se efectuarán por medios electrónicos las notificaciones:"
+  opciones:
+    - "Dirigidas a personas físicas no obligadas a relacionarse electrónicamente."
+    - "De actos que pongan fin a la vía administrativa."
+    - "Que contengan medios de pago a favor de los obligados, como cheques."
+    - "Que se refieran a procedimientos de naturaleza sancionadora."
+  correcta: 2
+  explicacion: "No se notifican electrónicamente las que acompañen elementos no susceptibles de conversión en formato electrónico ni las que contengan medios de pago a favor de los obligados, tales como cheques. Las personas físicas no obligadas pueden elegir el medio, pero eso no impide la vía electrónica."
+  fuente: "LPAC, art. 41.2"
+  cita: "Las que contengan medios de pago a favor de los obligados, tales como cheques."
+  dificultad: 2
+
+- id: pa-05-q09
+  enunciado: "Según el artículo 45.1 de la Ley 39/2015, en los procedimientos selectivos o de concurrencia competitiva, la publicación de los actos:"
+  opciones:
+    - "Es facultativa y no sustituye a la notificación individual."
+    - "Debe hacerse siempre en el «Boletín Oficial del Estado»."
+    - "Solo procede si hay más de cien participantes en el procedimiento selectivo."
+    - "Surte efectos de notificación en el medio que indique la convocatoria."
+  correcta: 3
+  explicacion: "En estos procedimientos la publicación surte los efectos de la notificación. La convocatoria debe indicar el medio de las sucesivas publicaciones, y carecen de validez las que se hagan en lugares distintos."
+  fuente: "LPAC, art. 45.1.b)"
+  cita: "la convocatoria del procedimiento deberá indicar el medio donde se efectuarán las sucesivas publicaciones, careciendo de validez las que se lleven a cabo en lugares distintos."
+  dificultad: 2
+
+- id: pa-05-q10
+  enunciado: "Según el artículo 40.3 de la Ley 39/2015, una notificación que contiene el texto íntegro del acto pero omite la indicación de los recursos procedentes:"
+  opciones:
+    - "Es nula de pleno derecho y debe repetirse en el plazo de diez días desde su práctica."
+    - "Surte efecto desde que el interesado muestre conocer su contenido o interponga recurso."
+    - "Surte efecto desde la fecha en que se dictó el acto, como si fuera completa."
+    - "No produce efecto alguno hasta que se dicte un nuevo acto con todos los requisitos."
+  correcta: 1
+  explicacion: "Las notificaciones defectuosas que contengan el texto íntegro surten efecto a partir de la fecha en que el interesado realice actuaciones que supongan el conocimiento del contenido y alcance del acto, o interponga cualquier recurso que proceda."
+  fuente: "LPAC, art. 40.3"
+  cita: "surtirán efecto a partir de la fecha en que el interesado realice actuaciones que supongan el conocimiento del contenido y alcance de la resolución o acto objeto de la notificación, o interponga cualquier recurso que proceda."
+  dificultad: 3
+
+- id: pa-05-q11
+  enunciado: "Según el artículo 41.7 de la Ley 39/2015, cuando el interesado fuera notificado por distintos cauces, se tomará como fecha de notificación:"
+  opciones:
+    - "La de aquella que se hubiera producido en primer lugar."
+    - "La de la notificación electrónica, en todo caso."
+    - "La de aquella que se hubiera producido en último lugar."
+    - "La que resulte más favorable al interesado."
+  correcta: 0
+  explicacion: "El art. 41.7 dispone que se tomará la fecha de la notificación que se hubiera producido en primer lugar, sea cual sea el cauce."
+  fuente: "LPAC, art. 41.7"
+  cita: "se tomará como fecha de notificación la de aquélla que se hubiera producido en primer lugar."
+  dificultad: 3
+
+- id: pa-05-q12
+  enunciado: "Según el artículo 100 de la Ley 39/2015, ¿cuál de los siguientes es un medio de ejecución forzosa de los actos administrativos?"
+  opciones:
+    - "La sanción pecuniaria."
+    - "La caducidad del procedimiento."
+    - "La multa coercitiva."
+    - "La suspensión cautelar."
+  correcta: 2
+  explicacion: "Los medios de ejecución forzosa son el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas. La multa coercitiva es independiente de las sanciones y compatible con ellas (art. 103.2)."
+  fuente: "LPAC, art. 100.1"
+  cita: "c) Multa coercitiva."
+  dificultad: 3

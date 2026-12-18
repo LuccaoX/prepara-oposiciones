@@ -1,0 +1,155 @@
+- id: pa-06-q01
+  enunciado: "Según el artículo 47.1 de la Ley 39/2015, son nulos de pleno derecho los actos que lesionen:"
+  opciones:
+    - "Cualquier derecho subjetivo reconocido por las leyes ordinarias."
+    - "Los derechos y libertades susceptibles de amparo constitucional."
+    - "Los intereses legítimos de los interesados en el procedimiento."
+    - "Los principios rectores de la política social y económica."
+  correcta: 1
+  explicacion: "El art. 47.1.a) declara nulos los actos que lesionen los derechos y libertades susceptibles de amparo constitucional. La lesión de otros derechos o intereses produce, en general, anulabilidad."
+  fuente: "LPAC, art. 47.1.a)"
+  cita: "Los que lesionen los derechos y libertades susceptibles de amparo constitucional."
+  dificultad: 1
+
+- id: pa-06-q02
+  enunciado: "Según el artículo 48.1 de la Ley 39/2015, son anulables los actos de la Administración que incurran en:"
+  opciones:
+    - "Incompetencia manifiesta por razón de la materia o del territorio."
+    - "Un contenido imposible, aunque no cause perjuicio a nadie."
+    - "Infracción penal o se dicten como consecuencia de ella."
+    - "Cualquier infracción del ordenamiento, incluida la desviación de poder."
+  correcta: 3
+  explicacion: "La anulabilidad es la regla general: cualquier infracción del ordenamiento, incluida la desviación de poder. Las otras tres opciones son causas de nulidad de pleno derecho del art. 47.1."
+  fuente: "LPAC, art. 48.1"
+  cita: "Son anulables los actos de la Administración que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder."
+  dificultad: 1
+
+- id: pa-06-q03
+  enunciado: "Según el artículo 52.1 de la Ley 39/2015, la Administración podrá convalidar, subsanando los vicios de que adolezcan:"
+  opciones:
+    - "Los actos anulables."
+    - "Los actos nulos de pleno derecho."
+    - "Tanto los actos nulos como los anulables."
+    - "Las disposiciones generales nulas."
+  correcta: 0
+  explicacion: "Solo los actos anulables pueden convalidarse. Los actos nulos de pleno derecho no son convalidables."
+  fuente: "LPAC, art. 52.1"
+  cita: "La Administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan."
+  dificultad: 1
+
+- id: pa-06-q04
+  enunciado: "Según el artículo 47.1 de la Ley 39/2015, un acto que tenga un contenido imposible es:"
+  opciones:
+    - "Anulable, si causa indefensión."
+    - "Válido, pero ineficaz."
+    - "Nulo de pleno derecho."
+    - "Convalidable por el superior."
+  correcta: 2
+  explicacion: "El art. 47.1.c) incluye entre los actos nulos de pleno derecho los que tengan un contenido imposible."
+  fuente: "LPAC, art. 47.1.c)"
+  cita: "Los que tengan un contenido imposible."
+  dificultad: 1
+
+- id: pa-06-q05
+  enunciado: "Según el artículo 47.1.b) de la Ley 39/2015, son nulos de pleno derecho los actos dictados por órgano manifiestamente incompetente por razón:"
+  opciones:
+    - "De la jerarquía o del territorio."
+    - "De la materia, del territorio o de la jerarquía."
+    - "Del grado o de la cuantía."
+    - "De la materia o del territorio."
+  correcta: 3
+  explicacion: "Solo la incompetencia manifiesta por razón de la materia o del territorio produce nulidad. La incompetencia jerárquica no figura en el art. 47.1.b) y puede convalidarse por el superior (art. 52.3)."
+  fuente: "LPAC, art. 47.1.b)"
+  cita: "Los dictados por órgano manifiestamente incompetente por razón de la materia o del territorio."
+  dificultad: 2
+
+- id: pa-06-q06
+  enunciado: "Según el artículo 48.2 de la Ley 39/2015, el defecto de forma solo determinará la anulabilidad cuando:"
+  opciones:
+    - "Lo aprecie el superior jerárquico del órgano que dictó el acto al revisarlo."
+    - "Falten requisitos formales indispensables para su fin o se cause indefensión."
+    - "El interesado lo alegue en el trámite de audiencia del procedimiento de que se trate."
+    - "Afecte a un acto dictado en el ejercicio de una potestad discrecional o sancionadora."
+  correcta: 1
+  explicacion: "El defecto de forma solo anula el acto si este carece de los requisitos formales indispensables para alcanzar su fin o da lugar a la indefensión de los interesados. En otro caso es una irregularidad no invalidante."
+  fuente: "LPAC, art. 48.2"
+  cita: "el defecto de forma sólo determinará la anulabilidad cuando el acto carezca de los requisitos formales indispensables para alcanzar su fin o dé lugar a la indefensión de los interesados."
+  dificultad: 2
+
+- id: pa-06-q07
+  enunciado: "Según el artículo 48.3 de la Ley 39/2015, la realización de actuaciones administrativas fuera del tiempo establecido para ellas:"
+  opciones:
+    - "Solo implica anulabilidad si lo impone la naturaleza del término o plazo."
+    - "Determina en todo caso la nulidad de pleno derecho de la actuación tardía."
+    - "Determina siempre la anulabilidad del acto, aunque no cause perjuicio."
+    - "Es una irregularidad que nunca afecta a la validez del acto dictado."
+  correcta: 0
+  explicacion: "El art. 48.3 solo prevé la anulabilidad cuando lo imponga la naturaleza del término o plazo. En los demás casos, el retraso no invalida el acto, sin perjuicio de otras responsabilidades."
+  fuente: "LPAC, art. 48.3"
+  cita: "La realización de actuaciones administrativas fuera del tiempo establecido para ellas sólo implicará la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo."
+  dificultad: 2
+
+- id: pa-06-q08
+  enunciado: "Según el artículo 47.1.e) de la Ley 39/2015, es nulo de pleno derecho el acto dictado:"
+  opciones:
+    - "Sin el informe facultativo que el órgano había decidido solicitar."
+    - "Fuera del plazo máximo establecido para resolver el procedimiento."
+    - "Prescindiendo total y absolutamente del procedimiento legalmente establecido."
+    - "Con omisión del trámite de información pública cuando no era preceptivo."
+  correcta: 2
+  explicacion: "La nulidad exige prescindir total y absolutamente del procedimiento legalmente establecido, o de las reglas esenciales para la formación de la voluntad de los órganos colegiados."
+  fuente: "LPAC, art. 47.1.e)"
+  cita: "Los dictados prescindiendo total y absolutamente del procedimiento legalmente establecido"
+  dificultad: 2
+
+- id: pa-06-q09
+  enunciado: "Según el artículo 51 de la Ley 39/2015, el órgano que declare la nulidad o anule las actuaciones:"
+  opciones:
+    - "Podrá conservar los actos y trámites que estime oportunos, si lo pide el interesado."
+    - "Retrotraerá siempre el procedimiento a su inicio, sin conservar ningún trámite."
+    - "Dispondrá siempre la conservación de lo que no habría variado sin la infracción."
+    - "Solo conservará los actos favorables al interesado que ya hayan sido notificados."
+  correcta: 2
+  explicacion: "El art. 51 obliga a disponer siempre la conservación de aquellos actos y trámites cuyo contenido se hubiera mantenido igual de no haberse cometido la infracción."
+  fuente: "LPAC, art. 51"
+  cita: "dispondrá siempre la conservación de aquellos actos y trámites cuyo contenido se hubiera mantenido igual de no haberse cometido la infracción."
+  dificultad: 2
+
+- id: pa-06-q10
+  enunciado: "Según el artículo 52.3 de la Ley 39/2015, si el vicio de un acto consistiera en incompetencia no determinante de nulidad, la convalidación podrá realizarla:"
+  opciones:
+    - "El órgano competente, cuando sea superior jerárquico del que dictó el acto."
+    - "El mismo órgano que dictó el acto, ratificándolo en un plazo de diez días."
+    - "Cualquier órgano de la misma Administración, previa audiencia del interesado."
+    - "El Consejo de Estado u órgano consultivo autonómico equivalente."
+  correcta: 0
+  explicacion: "La convalidación por incompetencia no determinante de nulidad corresponde al órgano competente cuando sea superior jerárquico del que dictó el acto viciado."
+  fuente: "LPAC, art. 52.3"
+  cita: "la convalidación podrá realizarse por el órgano competente cuando sea superior jerárquico del que dictó el acto viciado."
+  dificultad: 3
+
+- id: pa-06-q11
+  enunciado: "Según el artículo 50 de la Ley 39/2015, los actos nulos o anulables que contengan los elementos constitutivos de otro distinto:"
+  opciones:
+    - "Deben ser revisados de oficio en todo caso."
+    - "Se convalidan automáticamente desde su fecha."
+    - "Se conservan solo en la parte no viciada."
+    - "Producirán los efectos de este otro acto."
+  correcta: 3
+  explicacion: "Es la conversión de actos viciados: si el acto contiene los elementos constitutivos de otro distinto, produce los efectos de este. No debe confundirse con la conservación (art. 51) ni con la convalidación (art. 52)."
+  fuente: "LPAC, art. 50"
+  cita: "Los actos nulos o anulables que, sin embargo, contengan los elementos constitutivos de otro distinto producirán los efectos de éste."
+  dificultad: 3
+
+- id: pa-06-q12
+  enunciado: "Según el artículo 47.2 de la Ley 39/2015, son nulas de pleno derecho las disposiciones administrativas que establezcan:"
+  opciones:
+    - "Especialidades del procedimiento referidas a plazos propios por razón de la materia."
+    - "La retroactividad de normas sancionadoras no favorables o restrictivas de derechos."
+    - "Efectos retroactivos favorables a los interesados en un procedimiento en curso."
+    - "Requisitos de desarrollo de una ley previa que las habilite expresamente para ello."
+  correcta: 1
+  explicacion: "El art. 47.2 declara nulas las disposiciones que vulneren la Constitución, las leyes u otras de rango superior, las que regulen materias reservadas a la Ley y las que establezcan la retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
+  fuente: "LPAC, art. 47.2"
+  cita: "las que establezcan la retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
+  dificultad: 3

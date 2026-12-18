@@ -1,0 +1,154 @@
+- id: ue-01-q01
+  enunciado: "Según el artículo 13 del Tratado de la Unión Europea, ¿cuál de los siguientes NO es una institución de la Unión?"
+  opciones:
+    - "El Tribunal de Cuentas."
+    - "El Banco Central Europeo."
+    - "El Comité de las Regiones."
+    - "El Consejo Europeo."
+  correcta: 2
+  explicacion: "Las siete instituciones son el Parlamento Europeo, el Consejo Europeo, el Consejo, la Comisión, el Tribunal de Justicia de la Unión Europea, el Banco Central Europeo y el Tribunal de Cuentas. El Comité de las Regiones, como el Comité Económico y Social, es un órgano consultivo que asiste al Parlamento, al Consejo y a la Comisión."
+  fuente: "TUE, art. 13"
+  cita: "estarán asistidos por un Comité Económico y Social y por un Comité de las Regiones que ejercerán funciones consultivas"
+  dificultad: 1
+
+- id: ue-01-q02
+  enunciado: "Según el artículo 1 del TUE, el Tratado de la Unión Europea y el Tratado de Funcionamiento de la Unión Europea:"
+  opciones:
+    - "Tienen el mismo valor jurídico."
+    - "Tienen distinto valor: prevalece el TUE."
+    - "Tienen distinto valor: prevalece el TFUE."
+    - "Tienen el valor que fije el Consejo Europeo."
+  correcta: 0
+  explicacion: "El art. 1 TUE dice que la Unión se fundamenta en ambos Tratados y que «Ambos Tratados tienen el mismo valor jurídico». El art. 1.2 TFUE lo repite."
+  fuente: "TUE, art. 1"
+  cita: "Ambos Tratados tienen el mismo valor jurídico."
+  dificultad: 1
+
+- id: ue-01-q03
+  enunciado: "¿Cuál de los siguientes es uno de los valores en los que se fundamenta la Unión según el artículo 2 del TUE?"
+  opciones:
+    - "La economía social de mercado."
+    - "El respeto de la dignidad humana."
+    - "El principio de subsidiariedad."
+    - "La cooperación leal entre Estados."
+  correcta: 1
+  explicacion: "Los valores del art. 2 son el respeto de la dignidad humana, la libertad, la democracia, la igualdad, el Estado de Derecho y el respeto de los derechos humanos. La economía social de mercado aparece entre los objetivos (art. 3.3), la subsidiariedad rige el ejercicio de las competencias (art. 5) y la cooperación leal es un principio del art. 4.3."
+  fuente: "TUE, art. 2"
+  cita: "La Unión se fundamenta en los valores de respeto de la dignidad humana, libertad, democracia, igualdad, Estado de Derecho y respeto de los derechos humanos"
+  dificultad: 1
+
+- id: ue-01-q04
+  enunciado: "¿En qué fecha entró en vigor el Tratado de Lisboa?"
+  opciones:
+    - "El 13 de diciembre de 2007."
+    - "El 1 de noviembre de 1993."
+    - "El 1 de enero de 2008."
+    - "El 1 de diciembre de 2009."
+  correcta: 3
+  explicacion: "El Tratado de Lisboa se firmó el 13 de diciembre de 2007 y entró en vigor el 1 de diciembre de 2009, una vez ratificado por todos los Estados. El 1 de noviembre de 1993 es la entrada en vigor del Tratado de Maastricht."
+  fuente: "Portal oficial de la Unión Europea, historia de la UE (2000-2009)"
+  dificultad: 1
+
+- id: ue-01-q05
+  enunciado: "Según el artículo 3 del TFUE, la Unión dispone de competencia exclusiva en:"
+  opciones:
+    - "La política comercial común."
+    - "La protección de los consumidores."
+    - "Los transportes."
+    - "La protección civil."
+  correcta: 0
+  explicacion: "Son competencias exclusivas la unión aduanera, las normas sobre competencia necesarias para el mercado interior, la política monetaria de los Estados cuya moneda es el euro, la conservación de los recursos biológicos marinos y la política comercial común. Consumidores y transportes son competencias compartidas (art. 4); la protección civil es de apoyo (art. 6)."
+  fuente: "TFUE, art. 3.1"
+  cita: "d) la conservación de los recursos biológicos marinos dentro de la política pesquera común; e) la política comercial común."
+  dificultad: 2
+
+- id: ue-01-q06
+  enunciado: "Según el artículo 5.1 del TUE, el ejercicio de las competencias de la Unión se rige por los principios de:"
+  opciones:
+    - "Atribución y subsidiariedad."
+    - "Atribución y proporcionalidad."
+    - "Subsidiariedad y proporcionalidad."
+    - "Primacía y efecto directo."
+  correcta: 2
+  explicacion: "El art. 5.1 distingue: la delimitación de las competencias se rige por el principio de atribución; su ejercicio, por los principios de subsidiariedad y proporcionalidad."
+  fuente: "TUE, art. 5.1"
+  cita: "El ejercicio de las competencias de la Unión se rige por los principios de subsidiariedad y proporcionalidad."
+  dificultad: 2
+
+- id: ue-01-q07
+  enunciado: "Según el artículo 49 del TUE, el Estado europeo que quiera ingresar en la Unión dirige su solicitud:"
+  opciones:
+    - "Al Consejo Europeo, que se pronuncia por consenso."
+    - "A la Comisión, que decide previa aprobación del Parlamento Europeo."
+    - "Al Parlamento Europeo, que decide por mayoría de sus miembros."
+    - "Al Consejo, que se pronuncia por unanimidad."
+  correcta: 3
+  explicacion: "La solicitud se dirige al Consejo, que se pronuncia por unanimidad después de consultar a la Comisión y previa aprobación del Parlamento Europeo (por mayoría de sus miembros). Después, el acuerdo de adhesión debe ser ratificado por todos los Estados."
+  fuente: "TUE, art. 49"
+  cita: "El Estado solicitante dirigirá su solicitud al Consejo, que se pronunciará por unanimidad"
+  dificultad: 2
+
+- id: ue-01-q08
+  enunciado: "Según el artículo 6 del TFUE, ¿en cuál de estos ámbitos la Unión solo tiene competencia para apoyar, coordinar o complementar la acción de los Estados miembros?"
+  opciones:
+    - "El medio ambiente."
+    - "El turismo."
+    - "La unión aduanera."
+    - "La energía."
+  correcta: 1
+  explicacion: "El turismo figura en el art. 6 TFUE junto con la salud humana, la industria, la cultura, la educación, la protección civil y la cooperación administrativa. El medio ambiente y la energía son competencias compartidas (art. 4) y la unión aduanera es exclusiva (art. 3)."
+  fuente: "TFUE, art. 6"
+  cita: "a) la protección y mejora de la salud humana; b) la industria; c) la cultura; d) el turismo;"
+  dificultad: 2
+
+- id: ue-01-q09
+  enunciado: "Según el artículo 50 del TUE, si no se celebra acuerdo de retirada, los Tratados dejan de aplicarse al Estado que se retira:"
+  opciones:
+    - "A los dos años de notificar al Consejo Europeo su intención, salvo prórroga."
+    - "Al año de notificar al Consejo su intención, sin posible prórroga."
+    - "A los dos años de notificar a la Comisión su intención, sin posible prórroga."
+    - "A los cinco años de notificar al Parlamento su intención, salvo prórroga."
+  correcta: 0
+  explicacion: "El Estado notifica su intención al Consejo Europeo. Los Tratados dejan de aplicarse desde la entrada en vigor del acuerdo de retirada o, en su defecto, a los dos años de la notificación, salvo que el Consejo Europeo, de acuerdo con ese Estado, decida por unanimidad prorrogar el plazo."
+  fuente: "TUE, art. 50.2 y 50.3"
+  cita: "o, en su defecto, a los dos años de la notificación a que se refiere el apartado 2, salvo si el Consejo Europeo, de acuerdo con dicho Estado, decide por unanimidad prorrogar dicho plazo"
+  dificultad: 2
+
+- id: ue-01-q10
+  enunciado: "Según el artículo 7 del TUE, constatar que un Estado miembro ha cometido una violación grave y persistente de los valores del artículo 2 corresponde:"
+  opciones:
+    - "Al Consejo, por mayoría de cuatro quintos de sus miembros."
+    - "Al Tribunal de Justicia, a instancia de la Comisión."
+    - "Al Consejo, por mayoría cualificada."
+    - "Al Consejo Europeo, por unanimidad."
+  correcta: 3
+  explicacion: "La violación grave y persistente la constata el Consejo Europeo por unanimidad, previa aprobación del Parlamento Europeo (art. 7.2). La mayoría de cuatro quintos del Consejo sirve para constatar solo un «riesgo claro» de violación (art. 7.1), y la mayoría cualificada del Consejo, para suspender después derechos del Estado (art. 7.3)."
+  fuente: "TUE, art. 7.2"
+  cita: "El Consejo Europeo, por unanimidad y a propuesta de un tercio de los Estados miembros o de la Comisión y previa aprobación del Parlamento Europeo, podrá constatar la existencia de una violación grave y persistente"
+  dificultad: 3
+
+- id: ue-01-q11
+  enunciado: "Según el artículo 2.2 del TFUE, en los ámbitos de competencia compartida los Estados miembros ejercerán su competencia:"
+  opciones:
+    - "Solo si la Unión los faculta expresamente para ello."
+    - "Únicamente para aplicar los actos adoptados por la Unión."
+    - "En la medida en que la Unión no haya ejercido la suya."
+    - "Siempre que su actuación no armonice las legislaciones."
+  correcta: 2
+  explicacion: "En la competencia compartida legislan la Unión y los Estados; estos ejercen su competencia en la medida en que la Unión no haya ejercido la suya. Actuar solo si la Unión los faculta o para aplicar actos de la Unión es lo propio de las competencias exclusivas (art. 2.1)."
+  fuente: "TFUE, art. 2.2"
+  cita: "Los Estados miembros ejercerán su competencia en la medida en que la Unión no haya ejercido la suya."
+  dificultad: 3
+
+- id: ue-01-q12
+  enunciado: "Según el artículo 5.3 del TUE, el principio de subsidiariedad se aplica:"
+  opciones:
+    - "A todas las competencias de la Unión, sin excepción."
+    - "En los ámbitos que no sean de competencia exclusiva de la Unión."
+    - "Solo a las competencias de apoyo, coordinación o complemento."
+    - "Solo a las competencias exclusivas de la Unión."
+  correcta: 1
+  explicacion: "En virtud de la subsidiariedad, en los ámbitos que no sean de su competencia exclusiva, la Unión intervendrá solo si los objetivos no pueden alcanzarse de manera suficiente por los Estados miembros y pueden alcanzarse mejor a escala de la Unión. En las competencias exclusivas solo actúa la Unión."
+  fuente: "TUE, art. 5.3"
+  cita: "En virtud del principio de subsidiariedad, en los ámbitos que no sean de su competencia exclusiva, la Unión intervendrá sólo en caso de que"
+  dificultad: 3

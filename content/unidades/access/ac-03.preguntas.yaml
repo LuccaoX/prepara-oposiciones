@@ -1,0 +1,143 @@
+- id: ac-03-q01
+  enunciado: "En una consulta, ¿qué criterio devuelve los registros cuyo campo PaísRegión empieza por la letra U?"
+  opciones:
+    - 'No como "U*"'
+    - 'Como "U*"'
+    - 'Como "*U"'
+    - 'Como "U?"'
+  correcta: 1
+  explicacion: 'Como "U*" devuelve los valores que empiezan por U, porque el asterisco representa cualquier número de caracteres. Como "*U" devuelve los que terminan en U, Como "U?" solo los de dos caracteres que empiezan por U y No como "U*" los que no empiezan por U.'
+  fuente: "Soporte de Microsoft: ejemplos de criterios de consulta"
+  dificultad: 1
+
+- id: ac-03-q02
+  enunciado: "¿Qué tipo de consulta pide al usuario un valor cada vez que se ejecuta y lo usa como criterio?"
+  opciones:
+    - "Consulta de totales."
+    - "Consulta de actualización."
+    - "Consulta de parámetros."
+    - "Consulta de referencias cruzadas."
+  correcta: 2
+  explicacion: "La consulta de parámetros pide los valores al ejecutarse y los usa para crear los criterios. La petición se escribe entre corchetes en la fila Criterios, por ejemplo [¿Qué ciudad?]."
+  fuente: "Soporte de Microsoft: introducción a las consultas"
+  dificultad: 1
+
+- id: ac-03-q03
+  enunciado: "¿Qué tipo de consulta de acción añade los registros de su resultado a una tabla que ya existe?"
+  opciones:
+    - "Consulta de datos anexados."
+    - "Consulta de creación de tabla."
+    - "Consulta de actualización."
+    - "Consulta de selección."
+  correcta: 0
+  explicacion: "La consulta de datos anexados recupera datos de una o varias tablas y los agrega a otra tabla existente. La de creación de tabla crea una tabla nueva y la de actualización cambia valores de registros existentes."
+  fuente: "Soporte de Microsoft: introducción a las consultas"
+  dificultad: 1
+
+- id: ac-03-q04
+  enunciado: "¿Qué tipo de consulta recupera datos de las tablas para verlos o usarlos, sin modificarlos?"
+  opciones:
+    - "Consulta de eliminación."
+    - "Consulta de datos anexados."
+    - "Consulta de creación de tabla."
+    - "Consulta de selección."
+  correcta: 3
+  explicacion: "Una consulta de selección recupera los datos y los pone a disposición para verlos, imprimirlos o usarlos como origen de formularios e informes. Las consultas de acción (creación de tabla, datos anexados, actualización y eliminación) modifican datos."
+  fuente: "Soporte de Microsoft: conceptos básicos sobre bases de datos"
+  dificultad: 1
+
+- id: ac-03-q05
+  enunciado: "En un campo numérico Precio, ¿qué registros devuelve el criterio Entre 50 y 100?"
+  opciones:
+    - "Los de precio de 50 a 100, ambos incluidos."
+    - "Los de precio mayor que 50 y menor que 100, sin incluirlos."
+    - "Los de precio igual a 50 o igual a 100."
+    - "Los de precio menor que 50 o mayor que 100."
+  correcta: 0
+  explicacion: "El operador Entre filtra un intervalo incluyendo los extremos: Entre 50 y 100 equivale a >=50 y <=100. Para excluir los extremos se usaría >50 y <100."
+  fuente: "Soporte de Microsoft: ejemplos de criterios de consulta"
+  dificultad: 2
+
+- id: ac-03-q06
+  enunciado: 'En la cuadrícula de diseño se escribe "Madrid" en la fila Criterios del campo Ciudad y >1000 en la misma fila del campo Importe. ¿Qué registros devuelve la consulta?'
+  opciones:
+    - "Los de Madrid y también los de importe superior a 1000, aunque no sean de Madrid."
+    - "Solo los de Madrid, porque el primer criterio anula el segundo."
+    - "Ninguno: dos criterios en la misma fila producen un error."
+    - "Los de Madrid cuyo importe es superior a 1000."
+  correcta: 3
+  explicacion: "Los criterios escritos en la misma fila Criterios para distintos campos se combinan con el operador Y: se tienen que cumplir los dos. Para que baste con uno, el segundo se escribe en la fila o."
+  fuente: "Soporte de Microsoft: ejemplos de criterios de consulta"
+  dificultad: 2
+
+- id: ac-03-q07
+  enunciado: "En un criterio sobre un campo Fecha/Hora, ¿con qué carácter se escriben delimitadas las fechas para que Access no las confunda con texto?"
+  opciones:
+    - "Comillas dobles: \"02/02/2026\""
+    - "Corchetes: [02/02/2026]"
+    - "Almohadillas: #02/02/2026#"
+    - "Paréntesis: (02/02/2026)"
+  correcta: 2
+  explicacion: "Los valores de fecha se rodean con el carácter # para que Access los distinga de las cadenas de texto, que van entre comillas. Los corchetes se usan para nombres de campo y para las peticiones de parámetros."
+  fuente: "Soporte de Microsoft: ejemplos de criterios de consulta"
+  dificultad: 2
+
+- id: ac-03-q08
+  enunciado: "En una consulta de totales se quiere obtener el importe total de cada provincia. ¿Qué se elige en la fila Total de los campos Provincia e Importe?"
+  opciones:
+    - "Provincia: Suma; Importe: Agrupar por."
+    - "Provincia: Agrupar por; Importe: Suma."
+    - "Provincia: Cuenta; Importe: Suma."
+    - "Provincia: Agrupar por; Importe: Cuenta."
+  correcta: 1
+  explicacion: "El campo por el que se agrupa (Provincia) lleva Agrupar por y el campo que se resume (Importe) lleva la función de agregado Suma. Cuenta contaría los registros en lugar de sumar importes."
+  fuente: "Soporte de Microsoft: introducción a las consultas (consulta de totales)"
+  dificultad: 2
+
+- id: ac-03-q09
+  enunciado: "Se quiere filtrar por el campo Ciudad pero sin que la ciudad aparezca en el resultado de la consulta. ¿Qué se hace?"
+  opciones:
+    - "Se borra el campo Ciudad de la cuadrícula y se escribe el criterio en otro campo."
+    - "Se escribe el criterio en la fila o en lugar de en la fila Criterios."
+    - "Se ordena el campo Ciudad y se oculta la columna en la hoja de datos."
+    - "Se escribe el criterio en Ciudad y se desactiva su casilla Mostrar."
+  correcta: 3
+  explicacion: "No es necesario mostrar un campo para usarlo con un criterio: se escribe el criterio en su fila Criterios y se desactiva la casilla de la fila Mostrar."
+  fuente: "Soporte de Microsoft: introducción a las consultas"
+  dificultad: 2
+
+- id: ac-03-q10
+  enunciado: "Se ejecuta una consulta de creación de tabla con el nombre Pedidos 2026 y ya existe una tabla con ese nombre. ¿Qué hace Access?"
+  opciones:
+    - "Añade los registros nuevos al final de la tabla existente."
+    - "Elimina la tabla existente antes de crear la nueva."
+    - "Crea la tabla nueva con el nombre Pedidos 2026 (2)."
+    - "Cancela la consulta sin hacer cambios."
+  correcta: 1
+  explicacion: "Si ya hay una tabla con el mismo nombre, Access la elimina antes de ejecutar la consulta de creación de tabla. Para añadir registros a una tabla existente se usa una consulta de datos anexados."
+  fuente: "Soporte de Microsoft: introducción a las consultas (consulta de creación de tabla)"
+  dificultad: 3
+
+- id: ac-03-q11
+  enunciado: "Tras ejecutar por error una consulta de eliminación, ¿cómo se recuperan los registros borrados?"
+  opciones:
+    - "Desde una copia de seguridad: no se pueden deshacer."
+    - "Con Deshacer en la barra de herramientas de acceso rápido."
+    - "Pulsando Esc dos veces en la hoja de datos de la tabla."
+    - "Con Compactar y reparar base de datos."
+  correcta: 0
+  explicacion: "Las consultas de acción no se pueden deshacer: los valores eliminados o cambiados no se restauran con Deshacer. Por eso se recomienda hacer una copia de seguridad antes de ejecutarlas."
+  fuente: "Soporte de Microsoft: proteger los datos con procesos de copia de seguridad y restauración"
+  dificultad: 3
+
+- id: ac-03-q12
+  enunciado: '¿Qué valores devuelve el criterio Como "Chi??" en un campo de texto?'
+  opciones:
+    - "Todos los que empiezan por «Chi», sea cual sea su longitud."
+    - "Los que contienen «Chi» en cualquier posición."
+    - "Los de cinco caracteres que empiezan por «Chi», como China o Chile."
+    - "Los que terminan en «Chi» precedido de dos caracteres."
+  correcta: 2
+  explicacion: "La interrogación representa un único carácter, así que Chi?? exige exactamente dos caracteres después de «Chi»: cinco en total, como China o Chile. Para cualquier longitud se usaría el asterisco: Como \"Chi*\"."
+  fuente: "Soporte de Microsoft: ejemplos de criterios de consulta"
+  dificultad: 3

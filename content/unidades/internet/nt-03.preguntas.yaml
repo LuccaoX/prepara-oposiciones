@@ -1,0 +1,147 @@
+- id: nt-03-q01
+  enunciado: "Según Microsoft, los asistentes como Copilot se basan en modelos de lenguaje grandes (LLM). ¿Por qué hay que revisar siempre sus respuestas?"
+  opciones:
+    - "Porque solo funcionan bien con textos escritos en inglés."
+    - "Porque predicen palabras y a veces generan contenido incorrecto."
+    - "Porque copian literalmente páginas web sin modificarlas."
+    - "Porque sus respuestas dejan de ser válidas a las 24 horas de generarse."
+  correcta: 1
+  explicacion: "Los LLM están entrenados para predecir las palabras y frases siguientes y, en ocasiones, pueden generar contenido sesgado, ofensivo, dañino o incorrecto. Por eso Microsoft aconseja revisar y verificar siempre las respuestas."
+  fuente: "Soporte de Microsoft: Obtener mejores respuestas de Copilot"
+  dificultad: 1
+
+- id: nt-03-q02
+  enunciado: "¿Cuáles son los cuatro elementos de una buena indicación (prompt) según Microsoft?"
+  opciones:
+    - "Saludo, petición, plazo y firma."
+    - "Pregunta, idioma, longitud y formato."
+    - "Objetivo, contexto, fuente y expectativas."
+    - "Tema, destinatario, prioridad y fecha."
+  correcta: 2
+  explicacion: "Microsoft resume una buena indicación en cuatro elementos: objetivo (qué se quiere), contexto (por qué y para quién), fuente (con qué información) y expectativas (cómo debe ser la respuesta)."
+  fuente: "Soporte de Microsoft: Escribir una solicitud excelente en Microsoft Copilot"
+  dificultad: 1
+
+- id: nt-03-q03
+  enunciado: "Según Microsoft, ¿cómo debe considerarse el borrador o resumen que genera Copilot?"
+  opciones:
+    - "Como un punto de partida que hay que revisar."
+    - "Como un documento definitivo listo para enviar."
+    - "Como una fuente oficial que no necesita contraste."
+    - "Como un texto que solo puede usarse dentro de Copilot."
+  correcta: 0
+  explicacion: "El resultado de Copilot es solo un punto de partida: ayuda a crear contenido más rápido, pero no reemplaza la responsabilidad de revisarlo antes de compartirlo o de actuar a partir de él."
+  fuente: "Soporte de Microsoft: Evaluar la claridad, precisión, tono y contexto de la salida de Copilot"
+  dificultad: 1
+
+- id: nt-03-q04
+  enunciado: "En el contexto de los asistentes de IA, ¿qué es una indicación o «prompt»?"
+  opciones:
+    - "El aviso que muestra el asistente cuando detecta un error."
+    - "La licencia que permite usar el asistente en la organización."
+    - "El registro de actividad que consulta el administrador."
+    - "La petición que se escribe al asistente para que haga algo."
+  correcta: 3
+  explicacion: "Las indicaciones o consultas son la forma en que se pide al asistente que haga algo, como crear, resumir, editar o transformar un contenido, escrito en lenguaje sencillo pero claro."
+  fuente: "Soporte de Microsoft: Escribir una solicitud excelente en Microsoft Copilot"
+  dificultad: 1
+
+- id: nt-03-q05
+  enunciado: "Para obtener mejores resultados de Copilot, ¿cómo recomienda Microsoft formular las instrucciones?"
+  opciones:
+    - "Con frases muy cortas y sin contexto, para no confundirlo."
+    - "Siempre en inglés, aunque se quiera la respuesta en español."
+    - "En positivo: decir qué hacer en lugar de qué no hacer."
+    - "Con la misma petición repetida varias veces en el mensaje."
+  correcta: 2
+  explicacion: "Microsoft aconseja dar instrucciones positivas, porque Copilot está diseñado para actuar: decirle qué hacer es más eficaz que decirle qué no hacer. También recomienda incluir detalles y contexto."
+  fuente: "Soporte de Microsoft: Obtener mejores respuestas de Copilot"
+  dificultad: 2
+
+- id: nt-03-q06
+  enunciado: "Según Microsoft, al usar Microsoft Copilot Chat con la cuenta profesional, ¿qué ocurre con las indicaciones y las respuestas?"
+  opciones:
+    - "Se publican de forma anónima para mejorar el servicio."
+    - "Se borran al instante y nadie, ni el administrador, puede consultarlas."
+    - "Se usan para entrenar los modelos básicos de IA de Microsoft."
+    - "No se usan para entrenar los modelos básicos y quedan registradas."
+  correcta: 3
+  explicacion: "Con la cuenta profesional, Copilot Chat ofrece protección de datos empresariales: las indicaciones y respuestas no se usan para entrenar los modelos básicos, se cifran durante la sesión y quedan registradas, de modo que el administrador de TI puede consultarlas con herramientas de auditoría."
+  fuente: "Soporte de Microsoft: Protección de datos al usar Microsoft Copilot Chat"
+  dificultad: 2
+
+- id: nt-03-q07
+  enunciado: "Al revisar un texto generado por Copilot, ¿qué supone comprobar su «precisión» según Microsoft?"
+  opciones:
+    - "Contrastar hechos, cifras, fechas y referencias con la fuente."
+    - "Contar las palabras para que no supere la extensión pedida."
+    - "Comprobar que el tono es adecuado para el destinatario."
+    - "Verificar que no falta ningún punto importante para el lector."
+  correcta: 0
+  explicacion: "La precisión consiste en comprobar todos los detalles (hechos, cifras, nombres, fechas y referencias) comparando la salida con el material de origen. El tono se revisa en el criterio de ajuste al público y los puntos que faltan, en el de contexto."
+  fuente: "Soporte de Microsoft: Evaluar la claridad, precisión, tono y contexto de la salida de Copilot"
+  dificultad: 2
+
+- id: nt-03-q08
+  enunciado: "Según el Reglamento (UE) 2024/1689 de Inteligencia Artificial, ¿qué hace un «sistema de IA»?"
+  opciones:
+    - "Ejecuta solo instrucciones programadas paso a paso, sin autonomía."
+    - "Infiere de la información de entrada cómo generar resultados de salida."
+    - "Almacena datos personales en servidores de la Unión Europea."
+    - "Sustituye a las personas en la toma de decisiones administrativas."
+  correcta: 1
+  explicacion: "El art. 3.1 del RIA define el sistema de IA como un sistema basado en una máquina, diseñado para funcionar con distintos niveles de autonomía, que infiere de la información de entrada que recibe la manera de generar resultados de salida, como predicciones, contenidos, recomendaciones o decisiones."
+  fuente: "Reglamento (UE) 2024/1689 (RIA), art. 3.1"
+  cita: "infiere de la información de entrada que recibe la manera de generar resultados de salida, como predicciones, contenidos, recomendaciones o decisiones"
+  dificultad: 2
+
+- id: nt-03-q09
+  enunciado: "Un organismo público contrata a una empresa un asistente de IA y lo pone a disposición de su personal. Según el RIA, ¿qué papel tiene ese organismo?"
+  opciones:
+    - "Proveedor, porque ofrece el sistema a sus empleados."
+    - "Importador, porque el sistema procede de otra empresa."
+    - "Responsable del despliegue, porque lo utiliza bajo su propia autoridad."
+    - "Ninguno, porque el RIA no se aplica a las autoridades públicas."
+  correcta: 2
+  explicacion: "El art. 3.4 del RIA define al responsable del despliegue como la persona física o jurídica, autoridad pública, órgano u organismo que utilice un sistema de IA bajo su propia autoridad, salvo en una actividad personal no profesional. El proveedor es quien desarrolla el sistema y lo comercializa con su nombre o marca."
+  fuente: "Reglamento (UE) 2024/1689 (RIA), art. 3.4"
+  cita: "que utilice un sistema de IA bajo su propia autoridad"
+  dificultad: 2
+
+- id: nt-03-q10
+  enunciado: "Según el artículo 3 del RIA, la «alfabetización en materia de IA» consiste en:"
+  opciones:
+    - "Las capacidades, los conocimientos y la comprensión para un despliegue informado de los sistemas de IA."
+    - "La obligación de que todo el personal obtenga un título oficial en inteligencia artificial."
+    - "La traducción de los sistemas de IA a todas las lenguas oficiales de la Unión Europea."
+    - "El registro público de los sistemas de IA que usa cada organización en su actividad."
+  correcta: 0
+  explicacion: "El art. 3.56 del RIA define la alfabetización en materia de IA como las capacidades, los conocimientos y la comprensión que permiten llevar a cabo un despliegue informado de los sistemas de IA y tomar conciencia de sus oportunidades, riesgos y posibles perjuicios."
+  fuente: "Reglamento (UE) 2024/1689 (RIA), art. 3.56"
+  cita: "las capacidades, los conocimientos y la comprensión que permiten a los proveedores, responsables del despliegue y demás personas afectadas"
+  dificultad: 3
+
+- id: nt-03-q11
+  enunciado: "Tras su modificación por el Reglamento (UE) 2026/1744, ¿qué dispone el artículo 4 del RIA sobre la alfabetización en IA del personal?"
+  opciones:
+    - "Que todo el personal debe aprobar un examen oficial antes de usar cualquier sistema de IA."
+    - "Que solo los proveedores, y no quienes usan los sistemas, deben formar a su personal."
+    - "Que la alfabetización en IA es una responsabilidad exclusiva de cada empleado público."
+    - "Que proveedores y responsables del despliegue adoptarán medidas para apoyar su promoción."
+  correcta: 3
+  explicacion: "El nuevo artículo 4 del RIA, redactado por el Reglamento (UE) 2026/1744, dispone que los proveedores y responsables del despliegue adoptarán medidas para apoyar la promoción de la alfabetización en materia de IA de su personal y de quienes manejen los sistemas en su nombre."
+  fuente: "Reglamento (UE) 2026/1744, art. 1.5 (nuevo art. 4 del RIA)"
+  cita: "adoptarán medidas para apoyar la promoción de la alfabetización en materia de IA de su personal"
+  dificultad: 3
+
+- id: nt-03-q12
+  enunciado: "Según los consejos de Microsoft para escribir indicaciones, ¿por qué importa el orden de las instrucciones?"
+  opciones:
+    - "Porque Copilot ignora todo lo que va después de la primera frase."
+    - "Porque es probable que las últimas partes reciban más énfasis."
+    - "Porque el asistente solo lee las instrucciones escritas entre comillas."
+    - "Porque cada instrucción debe ir en un mensaje separado."
+  correcta: 1
+  explicacion: "Microsoft indica que el orden de las instrucciones puede afectar a la respuesta: es probable que las últimas partes de una consulta se recalquen más que las primeras. Las comillas sirven para marcar el texto que hay que escribir o modificar."
+  fuente: "Soporte de Microsoft: Obtener mejores respuestas de Copilot"
+  dificultad: 3

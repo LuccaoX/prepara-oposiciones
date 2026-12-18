@@ -1,0 +1,155 @@
+- id: fp-06-q01
+  enunciado: "A efectos de la reserva de plazas en el empleo público, tienen la consideración de personas con discapacidad aquellas a quienes se haya reconocido un grado de discapacidad:"
+  opciones:
+    - "Igual o superior al 25 por ciento."
+    - "Superior al 50 por ciento."
+    - "Igual o superior al 33 por ciento."
+    - "Igual o superior al 45 por ciento."
+  correcta: 2
+  explicacion: "El art. 59.1 TREBEP remite al art. 4.2 de la Ley General de derechos de las personas con discapacidad, que fija un grado igual o superior al 33 por ciento."
+  fuente: "LGDPD, art. 4.2"
+  cita: "tendrán la consideración de personas con discapacidad aquellas a quienes se les haya reconocido un grado de discapacidad igual o superior al 33 por ciento."
+  dificultad: 1
+
+- id: fp-06-q02
+  enunciado: "Según el artículo 59 del TREBEP, en las ofertas de empleo público se reservará para personas con discapacidad un cupo:"
+  opciones:
+    - "No inferior al cinco por ciento de las vacantes."
+    - "No inferior al siete por ciento de las vacantes."
+    - "No inferior al diez por ciento de las vacantes."
+    - "No inferior al dos por ciento de las vacantes."
+  correcta: 1
+  explicacion: "El art. 59.1 TREBEP, aplicable a todas las Administraciones, fija un cupo no inferior al siete por ciento. El diez por ciento es la reserva propia de la Administración del Estado (art. 108.4 RDL 6/2023) y el cinco por ciento es la cifra antigua del RD 2271/2004."
+  fuente: "TREBEP, art. 59.1"
+  cita: "se reservará un cupo no inferior al siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad"
+  dificultad: 1
+
+- id: fp-06-q03
+  enunciado: "Según el Real Decreto 2271/2004, la adaptación de tiempos para aspirantes con discapacidad consiste en:"
+  opciones:
+    - "La concesión de un tiempo adicional para realizar los ejercicios."
+    - "El aplazamiento de la fecha de celebración del examen."
+    - "La división del ejercicio en dos sesiones de días distintos."
+    - "La ampliación del plazo para presentar la solicitud."
+  correcta: 0
+  explicacion: "El art. 8.3 del RD 2271/2004 define la adaptación de tiempos como la concesión de un tiempo adicional para la realización de los ejercicios."
+  fuente: "RD 2271/2004, art. 8.3"
+  cita: "La adaptación de tiempos consiste en la concesión de un tiempo adicional para la realización de los ejercicios."
+  dificultad: 1
+
+- id: fp-06-q04
+  enunciado: "En una convocatoria ordinaria con plazas reservadas para personas con discapacidad, al finalizar el proceso se elabora:"
+  opciones:
+    - "Dos relaciones de aprobados separadas, una por cada turno."
+    - "Una relación con los aprobados del turno de reserva en primer lugar."
+    - "Una relación ordenada por fecha de presentación de la solicitud."
+    - "Una relación única de aprobados ordenada por la puntuación total."
+  correcta: 3
+  explicacion: "El art. 3.3 del RD 2271/2004 exige una relación única con todos los que hayan superado las pruebas, ordenados por la puntuación total con independencia del turno. Esa relación determina la petición y adjudicación de destinos."
+  fuente: "RD 2271/2004, art. 3.3"
+  cita: "se elaborará una relación única en la que se incluirán todos los candidatos que hayan superado todas las pruebas selectivas, ordenados por la puntuación total obtenida"
+  dificultad: 1
+
+- id: fp-06-q05
+  enunciado: "Según el Real Decreto-ley 6/2023, en la oferta de empleo público de la Administración del Estado se reservará para personas con discapacidad un porcentaje no inferior al:"
+  opciones:
+    - "Diez por ciento de las plazas convocadas."
+    - "Siete por ciento de las plazas convocadas."
+    - "Cinco por ciento de las plazas convocadas."
+    - "Quince por ciento de las plazas convocadas."
+  correcta: 0
+  explicacion: "El art. 108.4 RDL 6/2023 eleva la reserva en la Administración del Estado a un porcentaje no inferior al diez por ciento. El siete por ciento es el mínimo básico del art. 59 TREBEP para todas las Administraciones."
+  fuente: "Real Decreto-ley 6/2023, art. 108.4"
+  cita: "se reservará un porcentaje no inferior al diez por ciento de las plazas convocadas para ser cubiertas entre personas con discapacidad"
+  dificultad: 2
+
+- id: fp-06-q06
+  enunciado: "Dentro de la reserva para personas con discapacidad, ¿qué parte de las plazas ofertadas se destina, como mínimo, a personas con discapacidad intelectual?"
+  opciones:
+    - "Al menos el uno por ciento."
+    - "Al menos el tres por ciento."
+    - "Al menos el dos por ciento."
+    - "Al menos el cinco por ciento."
+  correcta: 2
+  explicacion: "Tanto el art. 59.1 TREBEP como el art. 108.4 RDL 6/2023 dicen que al menos el dos por ciento de las plazas ofertadas será para personas que acrediten discapacidad intelectual."
+  fuente: "Real Decreto-ley 6/2023, art. 108.4"
+  cita: "al menos el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual"
+  dificultad: 2
+
+- id: fp-06-q07
+  enunciado: "Según el Real Decreto 2271/2004, las adaptaciones de tiempo y medios solicitadas por un aspirante con discapacidad:"
+  opciones:
+    - "Se conceden siempre que el aspirante acredite un grado del 33 por ciento."
+    - "Se aplican automáticamente a todos los aspirantes del turno de reserva."
+    - "Las decide de oficio el órgano de selección, sin necesidad de petición previa."
+    - "Solo se conceden si la discapacidad guarda relación directa con la prueba."
+  correcta: 3
+  explicacion: "El art. 8.5 del RD 2271/2004 dice que la adaptación no se otorgará de forma automática, sino únicamente cuando la discapacidad guarde relación directa con la prueba. Además, hay que pedirla en la solicitud de participación (art. 8.2)."
+  fuente: "RD 2271/2004, art. 8.5"
+  cita: "La adaptación no se otorgará de forma automática, sino únicamente en aquellos casos en que la discapacidad guarde relación directa con la prueba a realizar."
+  dificultad: 2
+
+- id: fp-06-q08
+  enunciado: "Un aspirante del cupo de reserva supera los ejercicios pero no obtiene plaza, y su puntuación es superior a la de otros aspirantes del sistema general. Según el Real Decreto 2271/2004:"
+  opciones:
+    - "Pierde cualquier derecho derivado del proceso selectivo."
+    - "Se incluye por su orden de puntuación en el sistema de acceso general."
+    - "Queda en reserva para la siguiente convocatoria del mismo cuerpo."
+    - "Obtiene plaza automáticamente en la siguiente oferta de empleo."
+  correcta: 1
+  explicacion: "El art. 3.2 del RD 2271/2004 dice que será incluido por su orden de puntuación en el sistema de acceso general."
+  fuente: "RD 2271/2004, art. 3.2"
+  cita: "será incluido por su orden de puntuación en el sistema de acceso general."
+  dificultad: 2
+
+- id: fp-06-q09
+  enunciado: "Según el Real Decreto 2271/2004, quien ingresa por el cupo de reserva puede pedir la alteración del orden de prelación para elegir plaza por motivos de:"
+  opciones:
+    - "Dependencia personal, dificultades de desplazamiento u otras análogas."
+    - "Antigüedad en el empleo público o existencia de cargas familiares."
+    - "Preferencia por un destino situado en su localidad de residencia."
+    - "Mayor grado de discapacidad que el resto de aspirantes del cupo."
+  correcta: 0
+  explicacion: "El art. 9 del RD 2271/2004 admite esa petición por dependencia personal, dificultades de desplazamiento u otras análogas, debidamente acreditadas, y el órgano convocante solo hará la mínima modificación del orden necesaria."
+  fuente: "RD 2271/2004, art. 9"
+  cita: "por motivos de dependencia personal, dificultades de desplazamiento u otras análogas"
+  dificultad: 2
+
+- id: fp-06-q10
+  enunciado: "Según el Real Decreto-ley 6/2023, el acceso a las plazas reservadas a personas con discapacidad intelectual se lleva a cabo mediante:"
+  opciones:
+    - "El sistema de concurso, con valoración exclusiva de los méritos."
+    - "Las mismas pruebas del turno general, con tiempo adicional."
+    - "Una entrevista personal seguida de un periodo de prácticas evaluable."
+    - "La convocatoria de pruebas selectivas específicas e independientes."
+  correcta: 3
+  explicacion: "El art. 113.3 RDL 6/2023 dice que el acceso a esas plazas, con grado igual o superior al 33 %, se hará mediante la convocatoria de pruebas selectivas específicas e independientes."
+  fuente: "Real Decreto-ley 6/2023, art. 113.3"
+  cita: "se llevará a cabo mediante la convocatoria de pruebas selectivas específicas e independientes."
+  dificultad: 3
+
+- id: fp-06-q11
+  enunciado: "Según el Real Decreto 2271/2004, ¿quién se encarga de valorar, realizar y financiar la adaptación del puesto de trabajo de un empleado con discapacidad?"
+  opciones:
+    - "El órgano convocante del proceso selectivo."
+    - "El ministerio u organismo al que esté adscrito el puesto."
+    - "El órgano de selección que calificó las pruebas."
+    - "El propio empleado, que después recibe una ayuda pública."
+  correcta: 1
+  explicacion: "El art. 10.2 del RD 2271/2004 atribuye la valoración, realización y financiación de las adaptaciones al ministerio u organismo al que esté adscrito el puesto, sin perjuicio de subvenciones u otras ayudas."
+  fuente: "RD 2271/2004, art. 10.2"
+  cita: "El ministerio u organismo al que esté adscrito el puesto de trabajo será el encargado de la valoración, la realización y la financiación de las adaptaciones"
+  dificultad: 3
+
+- id: fp-06-q12
+  enunciado: "Según el Real Decreto-ley 6/2023, las unidades de inclusión del personal con discapacidad que existen en cada departamento ministerial quedan adscritas:"
+  opciones:
+    - "Al Gabinete del Ministro del departamento."
+    - "A la Comisión Superior de Personal."
+    - "A la Subsecretaría del departamento."
+    - "Al Registro Central de Personal."
+  correcta: 2
+  explicacion: "La disposición adicional decimoquinta del RDL 6/2023 integra estas unidades en cada departamento ministerial y las adscribe a la Subsecretaría a través de alguno de sus órganos directivos."
+  fuente: "Real Decreto-ley 6/2023, disposición adicional decimoquinta"
+  cita: "quedarán adscritas a la Subsecretaría a través de alguno de sus órganos directivos dependientes"
+  dificultad: 3

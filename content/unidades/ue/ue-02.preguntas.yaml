@@ -1,0 +1,155 @@
+- id: ue-02-q01
+  enunciado: "Según el artículo 15.1 del TUE, el Consejo Europeo:"
+  opciones:
+    - "Ejerce, junto con el Parlamento, la función legislativa."
+    - "No ejerce función legislativa alguna."
+    - "Ejerce la función legislativa en política exterior."
+    - "Aprueba por sí solo el presupuesto anual de la Unión."
+  correcta: 1
+  explicacion: "El Consejo Europeo da a la Unión los impulsos necesarios y define sus orientaciones y prioridades políticas generales, pero «No ejercerá función legislativa alguna». La función legislativa y la presupuestaria las ejercen conjuntamente el Parlamento Europeo y el Consejo."
+  fuente: "TUE, art. 15.1"
+  cita: "No ejercerá función legislativa alguna."
+  dificultad: 1
+
+- id: ue-02-q02
+  enunciado: "Según el artículo 15.2 del TUE, el Consejo Europeo está compuesto por:"
+  opciones:
+    - "Un representante de cada Estado miembro, de rango ministerial."
+    - "Los ministros de Asuntos Exteriores de los Estados y el Alto Representante."
+    - "Los Jefes de Estado o de Gobierno y los Presidentes del Parlamento y de la Comisión."
+    - "Los Jefes de Estado o de Gobierno, su Presidente y el Presidente de la Comisión."
+  correcta: 3
+  explicacion: "El Consejo Europeo lo forman los Jefes de Estado o de Gobierno de los Estados miembros, su Presidente y el Presidente de la Comisión; el Alto Representante participa en sus trabajos. Un representante de rango ministerial por Estado es la composición del Consejo (art. 16.2)."
+  fuente: "TUE, art. 15.2"
+  cita: "El Consejo Europeo estará compuesto por los Jefes de Estado o de Gobierno de los Estados miembros, así como por su Presidente y por el Presidente de la Comisión."
+  dificultad: 1
+
+- id: ue-02-q03
+  enunciado: "Según el artículo 15.5 del TUE, el Presidente del Consejo Europeo es elegido para un mandato de:"
+  opciones:
+    - "Dos años y medio, renovable una sola vez."
+    - "Seis meses, por rotación entre los Estados."
+    - "Cinco años, renovable una sola vez."
+    - "Dos años y medio, no renovable."
+  correcta: 0
+  explicacion: "El Consejo Europeo elige a su Presidente por mayoría cualificada para dos años y medio, renovable una sola vez. La rotación semestral es propia de la presidencia de las formaciones del Consejo."
+  fuente: "TUE, art. 15.5"
+  cita: "El Consejo Europeo elegirá a su Presidente por mayoría cualificada para un mandato de dos años y medio, que podrá renovarse una sola vez."
+  dificultad: 1
+
+- id: ue-02-q04
+  enunciado: "Según el artículo 16.2 del TUE, el Consejo está compuesto por:"
+  opciones:
+    - "Los Jefes de Estado o de Gobierno de los Estados miembros."
+    - "Un comisario por cada Estado miembro."
+    - "Un representante de cada Estado miembro, de rango ministerial."
+    - "Los Representantes Permanentes de los Estados miembros."
+  correcta: 2
+  explicacion: "El Consejo está compuesto por un representante de cada Estado miembro, de rango ministerial, facultado para comprometer a su Gobierno y para ejercer el derecho de voto. Los Representantes Permanentes forman el COREPER, que prepara sus trabajos."
+  fuente: "TUE, art. 16.2"
+  cita: "El Consejo estará compuesto por un representante de cada Estado miembro, de rango ministerial"
+  dificultad: 1
+
+- id: ue-02-q05
+  enunciado: "Según el artículo 16.4 del TUE, desde el 1 de noviembre de 2014 la mayoría cualificada del Consejo se define como un mínimo del:"
+  opciones:
+    - "72 % de los miembros del Consejo, al menos veinte, que representen el 65 % de la población."
+    - "65 % de los miembros del Consejo, al menos quince, que representen el 55 % de la población."
+    - "55 % de los miembros del Consejo, al menos doce, que representen el 35 % de la población."
+    - "55 % de los miembros del Consejo, al menos quince, que representen el 65 % de la población."
+  correcta: 3
+  explicacion: "La regla general es el 55 % de los miembros del Consejo, al menos quince, que representen Estados con al menos el 65 % de la población de la Unión. El 72 % de los miembros se exige cuando el Consejo no actúa a propuesta de la Comisión o del Alto Representante (art. 238.2 TFUE)."
+  fuente: "TUE, art. 16.4"
+  cita: "la mayoría cualificada se definirá como un mínimo del 55 % de los miembros del Consejo que incluya al menos a quince de ellos y represente a Estados miembros que reúnan como mínimo el 65 % de la población de la Unión"
+  dificultad: 2
+
+- id: ue-02-q06
+  enunciado: "Según el artículo 16.4 del TUE, la minoría de bloqueo en el Consejo estará compuesta por al menos:"
+  opciones:
+    - "Tres miembros del Consejo."
+    - "Cuatro miembros del Consejo."
+    - "Cinco miembros del Consejo."
+    - "Seis miembros del Consejo."
+  correcta: 1
+  explicacion: "Una minoría de bloqueo estará compuesta por al menos cuatro miembros del Consejo; a falta de ella, la mayoría cualificada se considera alcanzada."
+  fuente: "TUE, art. 16.4"
+  cita: "Una minoría de bloqueo estará compuesta por al menos cuatro miembros del Consejo"
+  dificultad: 2
+
+- id: ue-02-q07
+  enunciado: "Según el artículo 18.3 del TUE, ¿quién preside el Consejo de Asuntos Exteriores?"
+  opciones:
+    - "El Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad."
+    - "El Presidente del Consejo Europeo, asistido por el Secretario General del Consejo."
+    - "El ministro de Asuntos Exteriores del Estado que ejerza la presidencia rotatoria."
+    - "El Presidente de la Comisión o el comisario de Relaciones Exteriores."
+  correcta: 0
+  explicacion: "El Alto Representante preside el Consejo de Asuntos Exteriores. Las demás formaciones las presiden los Estados miembros por rotación igual (art. 16.9 TUE)."
+  fuente: "TUE, art. 18.3"
+  cita: "El Alto Representante presidirá el Consejo de Asuntos Exteriores."
+  dificultad: 2
+
+- id: ue-02-q08
+  enunciado: "Según el artículo 16.7 del TUE, ¿qué órgano se encarga de preparar los trabajos del Consejo?"
+  opciones:
+    - "El Consejo de Asuntos Generales."
+    - "El Servicio Europeo de Acción Exterior."
+    - "El Comité de Representantes Permanentes."
+    - "El Comité Económico y Social Europeo."
+  correcta: 2
+  explicacion: "Un Comité de Representantes Permanentes de los Gobiernos de los Estados miembros (COREPER) prepara los trabajos del Consejo. El Consejo de Asuntos Generales prepara las reuniones del Consejo Europeo, no las del Consejo."
+  fuente: "TUE, art. 16.7"
+  cita: "Un Comité de Representantes Permanentes de los Gobiernos de los Estados miembros se encargará de preparar los trabajos del Consejo."
+  dificultad: 2
+
+- id: ue-02-q09
+  enunciado: "Según el artículo 16.8 del TUE, el Consejo se reunirá en público:"
+  opciones:
+    - "Siempre, sea cual sea el asunto que trate."
+    - "Cuando delibere y vote sobre un proyecto de acto legislativo."
+    - "Solo cuando así lo acuerde por unanimidad."
+    - "Cuando lo soliciten el Parlamento Europeo o la Comisión."
+  correcta: 1
+  explicacion: "El Consejo se reúne en público cuando delibera y vota sobre un proyecto de acto legislativo; por eso cada sesión se divide en una parte dedicada a los actos legislativos y otra a las actividades no legislativas."
+  fuente: "TUE, art. 16.8"
+  cita: "El Consejo se reunirá en público cuando delibere y vote sobre un proyecto de acto legislativo."
+  dificultad: 2
+
+- id: ue-02-q10
+  enunciado: "Según el artículo 238.2 del TFUE, cuando el Consejo no actúe a propuesta de la Comisión o del Alto Representante, la mayoría cualificada exige como mínimo:"
+  opciones:
+    - "El 55 % de los miembros del Consejo que representen el 65 % de la población."
+    - "El 65 % de los miembros del Consejo que representen el 72 % de la población."
+    - "La unanimidad de los miembros del Consejo presentes o representados."
+    - "El 72 % de los miembros del Consejo que representen el 65 % de la población."
+  correcta: 3
+  explicacion: "En ese caso el porcentaje de miembros sube del 55 % al 72 %, y se mantiene el requisito de población del 65 %."
+  fuente: "TFUE, art. 238.2"
+  cita: "la mayoría cualificada se definirá como un mínimo del 72 % de los miembros del Consejo que represente a Estados miembros que reúnan como mínimo el 65 % de la población de la Unión"
+  dificultad: 3
+
+- id: ue-02-q11
+  enunciado: "Según el artículo 235.1 del TFUE, cuando el Consejo Europeo se pronuncia por votación:"
+  opciones:
+    - "Su Presidente y el Presidente de la Comisión no participan en la votación."
+    - "Su Presidente dispone de voto de calidad para dirimir los empates."
+    - "Votan todos sus miembros, incluidos su Presidente y el de la Comisión."
+    - "La abstención de un miembro presente impide adoptar acuerdos por unanimidad."
+  correcta: 0
+  explicacion: "El Presidente del Consejo Europeo y el Presidente de la Comisión no participan en las votaciones. Además, la abstención de los miembros presentes o representados no impide adoptar los acuerdos que requieren unanimidad."
+  fuente: "TFUE, art. 235.1"
+  cita: "El Presidente del Consejo Europeo y el Presidente de la Comisión no participarán en las votaciones del Consejo Europeo cuando éste se pronuncie por votación."
+  dificultad: 3
+
+- id: ue-02-q12
+  enunciado: "Según el artículo 238.1 del TFUE, cuando el Consejo deba adoptar un acuerdo por mayoría simple, se pronunciará por:"
+  opciones:
+    - "Mayoría de los votos emitidos."
+    - "Mayoría de los miembros presentes."
+    - "Mayoría de los miembros que lo componen."
+    - "Mayoría de los Estados con el 50 % de la población."
+  correcta: 2
+  explicacion: "La mayoría simple del Consejo es la mayoría de los miembros que lo componen. La mayoría de los votos emitidos es la regla general del Parlamento Europeo (art. 231 TFUE)."
+  fuente: "TFUE, art. 238.1"
+  cita: "Cuando deba adoptar un acuerdo por mayoría simple, el Consejo se pronunciará por mayoría de los miembros que lo componen."
+  dificultad: 3

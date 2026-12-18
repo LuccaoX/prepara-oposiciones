@@ -1,0 +1,155 @@
+- id: rv-10-q01
+  enunciado: "Según el artículo 67.1 de la Ley 39/2015, el derecho a reclamar en un procedimiento de responsabilidad patrimonial prescribe:"
+  opciones:
+    - "A los seis meses de producido el hecho o acto lesivo o de manifestarse su efecto."
+    - "A los cuatro años de producido el hecho o acto lesivo o de manifestarse su efecto."
+    - "Al año de producido el hecho o acto lesivo o de manifestarse su efecto lesivo."
+    - "A los dos años de producido el hecho o acto lesivo o de manifestarse su efecto."
+  correcta: 2
+  explicacion: "El art. 67.1 LPAC fija un año desde que se produjo el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo."
+  fuente: "LPAC, art. 67.1"
+  cita: "El derecho a reclamar prescribirá al año de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo."
+  dificultad: 1
+
+- id: rv-10-q02
+  enunciado: "Un funcionario causa un daño a un particular en el ejercicio de sus funciones. Según el artículo 36.1 de la Ley 40/2015, el particular debe exigir la indemnización:"
+  opciones:
+    - "Directamente a la Administración Pública correspondiente."
+    - "Directamente al funcionario, y subsidiariamente a la Administración."
+    - "Al funcionario y a la Administración, solidariamente y a su elección."
+    - "Ante el orden penal, en todo caso."
+  correcta: 0
+  explicacion: "El art. 36.1 LRJSP dispone que los particulares exigirán directamente a la Administración Pública correspondiente las indemnizaciones por los daños causados por las autoridades y personal a su servicio. Después, la Administración repite contra el empleado si hubo dolo, o culpa o negligencia graves."
+  fuente: "LRJSP, art. 36.1"
+  cita: "los particulares exigirán directamente a la Administración Pública correspondiente las indemnizaciones por los daños y perjuicios causados por las autoridades y personal a su servicio."
+  dificultad: 1
+
+- id: rv-10-q03
+  enunciado: "Según el artículo 34.3 de la Ley 40/2015, la cuantía de la indemnización se calculará con referencia:"
+  opciones:
+    - "Al día en que se presentó la reclamación."
+    - "Al día en que la lesión efectivamente se produjo."
+    - "Al día en que se dicte la resolución que ponga fin al procedimiento."
+    - "Al día en que el daño se manifestó por primera vez al interesado."
+  correcta: 1
+  explicacion: "El art. 34.3 toma como referencia el día en que la lesión efectivamente se produjo, sin perjuicio de su actualización a la fecha en que se ponga fin al procedimiento y de los intereses de demora."
+  fuente: "LRJSP, art. 34.3"
+  cita: "La cuantía de la indemnización se calculará con referencia al día en que la lesión efectivamente se produjo"
+  dificultad: 1
+
+- id: rv-10-q04
+  enunciado: "La resolución administrativa de un procedimiento de responsabilidad patrimonial:"
+  opciones:
+    - "Es recurrible en alzada ante el superior jerárquico."
+    - "Solo es recurrible ante el orden civil si la relación era privada."
+    - "Requiere la confirmación del Consejo de Ministros."
+    - "Pone fin a la vía administrativa."
+  correcta: 3
+  explicacion: "El art. 114.1.e) LPAC dispone que pone fin a la vía administrativa la resolución de los procedimientos de responsabilidad patrimonial, cualquiera que fuese el tipo de relación, pública o privada, de que derive. Después cabe el recurso contencioso-administrativo (art. 2.e LJCA)."
+  fuente: "LPAC, art. 114.1.e)"
+  cita: "e) La resolución administrativa de los procedimientos de responsabilidad patrimonial, cualquiera que fuese el tipo de relación, pública o privada, de que derive."
+  dificultad: 1
+
+- id: rv-10-q05
+  enunciado: "La Administración que ha indemnizado a un lesionado exigirá de oficio a sus autoridades y personal la responsabilidad en que hubieran incurrido por:"
+  opciones:
+    - "Cualquier grado de culpa, por leve que sea."
+    - "Dolo únicamente."
+    - "Funcionamiento anormal del servicio, aunque no haya culpa."
+    - "Dolo, o culpa o negligencia graves."
+  correcta: 3
+  explicacion: "El art. 36.2 LRJSP limita la acción de regreso a los casos de dolo, o culpa o negligencia graves, previa instrucción del procedimiento correspondiente."
+  fuente: "LRJSP, art. 36.2"
+  cita: "la responsabilidad en que hubieran incurrido por dolo, o culpa o negligencia graves, previa instrucción del correspondiente procedimiento."
+  dificultad: 2
+
+- id: rv-10-q06
+  enunciado: "En caso de daños de carácter físico o psíquico a las personas, el plazo de un año para reclamar responsabilidad patrimonial empieza a computarse desde:"
+  opciones:
+    - "La curación o la determinación del alcance de las secuelas."
+    - "El día en que se produjo el hecho que causó el daño."
+    - "El día en que el interesado presentó la primera queja."
+    - "La notificación del informe médico de la Administración."
+  correcta: 0
+  explicacion: "El art. 67.1 LPAC dispone que, en caso de daños de carácter físico o psíquico a las personas, el plazo empezará a computarse desde la curación o la determinación del alcance de las secuelas."
+  fuente: "LPAC, art. 67.1"
+  cita: "el plazo empezará a computarse desde la curación o la determinación del alcance de las secuelas."
+  dificultad: 2
+
+- id: rv-10-q07
+  enunciado: "En un procedimiento de responsabilidad patrimonial es preceptivo solicitar dictamen del Consejo de Estado u órgano consultivo autonómico cuando la indemnización reclamada sea, al menos, de:"
+  opciones:
+    - "30.000 euros."
+    - "6.000 euros."
+    - "50.000 euros."
+    - "100.000 euros."
+  correcta: 2
+  explicacion: "El art. 81.2 LPAC lo exige cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 50.000 euros o a la que establezca la legislación autonómica, y en los casos que disponga la Ley Orgánica del Consejo de Estado."
+  fuente: "LPAC, art. 81.2"
+  cita: "Cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 50.000 euros"
+  dificultad: 2
+
+- id: rv-10-q08
+  enunciado: "Transcurridos seis meses desde que se inició un procedimiento de responsabilidad patrimonial sin que se haya notificado resolución expresa ni formalizado acuerdo:"
+  opciones:
+    - "Se entenderá estimada la reclamación por silencio administrativo positivo."
+    - "Podrá entenderse que la resolución es contraria a la indemnización."
+    - "Se producirá la caducidad del procedimiento y el archivo de las actuaciones."
+    - "La Administración deberá abonar una indemnización provisional al reclamante."
+  correcta: 1
+  explicacion: "El art. 91.3 LPAC dispone que, transcurridos seis meses sin resolución expresa notificada ni acuerdo formalizado, podrá entenderse que la resolución es contraria a la indemnización del particular. Es coherente con el silencio desestimatorio del art. 24.1."
+  fuente: "LPAC, art. 91.3"
+  cita: "podrá entenderse que la resolución es contraria a la indemnización del particular."
+  dificultad: 2
+
+- id: rv-10-q09
+  enunciado: "Según el artículo 34.4 de la Ley 40/2015, la indemnización puede sustituirse por una compensación en especie o abonarse mediante pagos periódicos:"
+  opciones:
+    - "Por decisión unilateral de la Administración, cuando convenga al interés público."
+    - "Solo cuando la cuantía supere los 50.000 euros y lo pida el interesado."
+    - "Solo si lo autoriza el Consejo de Estado en su dictamen preceptivo."
+    - "Cuando convenga al interés público y exista acuerdo con el interesado."
+  correcta: 3
+  explicacion: "El art. 34.4 lo permite cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado."
+  fuente: "LRJSP, art. 34.4"
+  cita: "siempre que exista acuerdo con el interesado."
+  dificultad: 2
+
+- id: rv-10-q10
+  enunciado: "En el procedimiento para exigir la responsabilidad a las autoridades y personal al servicio de la Administración, el trámite de audiencia tiene un plazo de:"
+  opciones:
+    - "Quince días."
+    - "Diez días."
+    - "Cinco días."
+    - "Veinte días."
+  correcta: 1
+  explicacion: "El art. 36.4 LRJSP fija alegaciones durante quince días, prueba durante quince días, audiencia durante diez días, propuesta de resolución en cinco días y resolución en cinco días."
+  fuente: "LRJSP, art. 36.4"
+  cita: "c) Audiencia durante un plazo de diez días."
+  dificultad: 3
+
+- id: rv-10-q11
+  enunciado: "En el ámbito de la Administración General del Estado, los procedimientos de responsabilidad patrimonial se resuelven, con carácter general, por:"
+  opciones:
+    - "El Ministro respectivo."
+    - "El Consejo de Ministros."
+    - "El Subsecretario del Departamento."
+    - "El Consejo de Estado."
+  correcta: 0
+  explicacion: "El art. 92 LPAC atribuye la resolución al Ministro respectivo, o al Consejo de Ministros en los casos del art. 32.3 LRJSP (actos legislativos) o cuando una ley así lo disponga. El Consejo de Estado dictamina, pero no resuelve."
+  fuente: "LPAC, art. 92"
+  cita: "los procedimientos de responsabilidad patrimonial se resolverán por el Ministro respectivo"
+  dificultad: 3
+
+- id: rv-10-q12
+  enunciado: "La cuantía de la indemnización se actualiza a la fecha en que se ponga fin al procedimiento con arreglo a:"
+  opciones:
+    - "El Índice de Precios de Consumo, fijado por el Instituto Nacional de Estadística."
+    - "El interés legal del dinero fijado en la Ley de Presupuestos."
+    - "El Índice de Garantía de la Competitividad, fijado por el Instituto Nacional de Estadística."
+    - "El índice que fije el Consejo de Ministros cada año."
+  correcta: 2
+  explicacion: "El art. 34.3 LRJSP actualiza la indemnización con arreglo al Índice de Garantía de la Competitividad, fijado por el INE, sin perjuicio de los intereses de demora en el pago. No se usa el IPC."
+  fuente: "LRJSP, art. 34.3"
+  cita: "con arreglo al Índice de Garantía de la Competitividad, fijado por el Instituto Nacional de Estadística"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: fp-01-q01
+  enunciado: "Según el artículo 8.2 del TREBEP, el personal laboral al servicio de las Administraciones Públicas puede ser:"
+  opciones:
+    - "Fijo, por tiempo indefinido o temporal."
+    - "Fijo o eventual, según su nombramiento."
+    - "Fijo, interino o de confianza."
+    - "Temporal o de carrera, según su contrato."
+  correcta: 0
+  explicacion: "El art. 8.2.c) TREBEP habla de «Personal laboral, ya sea fijo, por tiempo indefinido o temporal». Eventual e interino son otras clases distintas de empleado público (art. 8.2.b y d)."
+  fuente: "TREBEP, art. 8.2.c)"
+  cita: "Personal laboral, ya sea fijo, por tiempo indefinido o temporal."
+  dificultad: 1
+
+- id: fp-01-q02
+  enunciado: "Según el TREBEP, son empleados públicos quienes desempeñan funciones ______ en las Administraciones Públicas al servicio de los intereses generales."
+  opciones:
+    - "permanentes"
+    - "retribuidas"
+    - "estatutarias"
+    - "profesionales"
+  correcta: 1
+  explicacion: "El art. 8.1 TREBEP define a los empleados públicos como quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales. El carácter permanente es propio solo de los funcionarios de carrera (art. 9.1)."
+  fuente: "TREBEP, art. 8.1"
+  cita: "Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales."
+  dificultad: 1
+
+- id: fp-01-q03
+  enunciado: "Según el artículo 103.3 de la Constitución, el acceso a la función pública se regulará por ley de acuerdo con los principios de:"
+  opciones:
+    - "Igualdad y publicidad."
+    - "Eficacia y jerarquía."
+    - "Mérito y capacidad."
+    - "Objetividad e imparcialidad."
+  correcta: 2
+  explicacion: "El art. 103.3 CE dice que la ley regulará «el acceso a la función pública de acuerdo con los principios de mérito y capacidad». Eficacia y jerarquía son principios de actuación de la Administración del art. 103.1."
+  fuente: "CE, art. 103.3"
+  cita: "el acceso a la función pública de acuerdo con los principios de mérito y capacidad"
+  dificultad: 1
+
+- id: fp-01-q04
+  enunciado: "Según la Ley 30/1984, ¿quién dirige la política de personal y ejerce la potestad reglamentaria en materia de función pública de la Administración del Estado?"
+  opciones:
+    - "La Comisión Superior de Personal."
+    - "El Consejo Superior de la Función Pública."
+    - "Los Subsecretarios de cada Ministerio."
+    - "El Gobierno."
+  correcta: 3
+  explicacion: "El art. 3.1 LMRFP atribuye al Gobierno la dirección de la política de personal y la función ejecutiva y la potestad reglamentaria en materia de función pública de la Administración del Estado. La Comisión Superior de Personal solo coordina, documenta y asesora."
+  fuente: "LMRFP, art. 3.1"
+  cita: "El Gobierno dirige la política de personal y ejerce la función ejecutiva y la potestad reglamentaria en materia de función pública de la Administración del Estado."
+  dificultad: 1
+
+- id: fp-01-q05
+  enunciado: "Según el TREBEP, la condición de personal eventual:"
+  opciones:
+    - "Se adquiere tras superar un concurso de méritos."
+    - "No puede constituir mérito para el acceso a la Función Pública."
+    - "Se puntúa como mérito en los procesos de promoción interna."
+    - "Permite ejercer funciones que impliquen potestades públicas."
+  correcta: 1
+  explicacion: "El art. 12.4 TREBEP dice que la condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna. Su nombramiento y cese son libres (art. 12.3), sin proceso selectivo."
+  fuente: "TREBEP, art. 12.4"
+  cita: "La condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna."
+  dificultad: 2
+
+- id: fp-01-q06
+  enunciado: "Según el artículo 9.2 del TREBEP, las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas corresponden exclusivamente:"
+  opciones:
+    - "Al personal directivo profesional."
+    - "Al personal laboral fijo."
+    - "A los funcionarios públicos."
+    - "A los empleados públicos de cualquier clase."
+  correcta: 2
+  explicacion: "El art. 9.2 TREBEP reserva esas funciones exclusivamente a los funcionarios públicos, en los términos que establezca la ley de desarrollo de cada Administración."
+  fuente: "TREBEP, art. 9.2"
+  cita: "corresponden exclusivamente a los funcionarios públicos"
+  dificultad: 2
+
+- id: fp-01-q07
+  enunciado: "¿A cuál de los siguientes colectivos se aplica el TREBEP directamente solo cuando así lo disponga su legislación específica?"
+  opciones:
+    - "Al personal funcionario de las entidades locales."
+    - "Al personal de las Universidades Públicas."
+    - "Al personal de los organismos públicos estatales."
+    - "Al personal del Centro Nacional de Inteligencia."
+  correcta: 3
+  explicacion: "El art. 4.g) TREBEP incluye al personal del Centro Nacional de Inteligencia entre el personal con legislación específica propia. Las entidades locales, las Universidades Públicas y los organismos públicos están en el ámbito general del art. 2.1."
+  fuente: "TREBEP, art. 4"
+  cita: "Personal del Centro Nacional de Inteligencia."
+  dificultad: 2
+
+- id: fp-01-q08
+  enunciado: "Las disposiciones del TREBEP que constituyen las bases del régimen estatutario de los funcionarios se dictan al amparo del artículo de la Constitución:"
+  opciones:
+    - "149.1.18.ª"
+    - "149.1.7.ª"
+    - "149.1.13.ª"
+    - "149.1.1.ª"
+  correcta: 0
+  explicacion: "La disposición final primera del TREBEP cita el art. 149.1.18.ª CE para las bases del régimen estatutario de los funcionarios. El 149.1.7.ª se invoca para la legislación laboral y el 149.1.13.ª para la planificación general de la actividad económica."
+  fuente: "TREBEP, disposición final primera"
+  cita: "Las disposiciones de este Estatuto se dictan al amparo del artículo 149.1.18.ª de la Constitución, constituyendo aquellas bases del régimen estatutario de los funcionarios"
+  dificultad: 2
+
+- id: fp-01-q09
+  enunciado: "Según la Ley 30/1984, la Comisión Superior de Personal es:"
+  opciones:
+    - "El órgano que aprueba la oferta de empleo de la Administración del Estado."
+    - "Un órgano de cooperación entre la AGE y las comunidades autónomas."
+    - "Un órgano colegiado de coordinación, documentación y asesoramiento."
+    - "Un órgano de negociación con las organizaciones sindicales."
+  correcta: 2
+  explicacion: "El art. 9 LMRFP la configura como órgano colegiado de coordinación, documentación y asesoramiento para la elaboración de la política de personal de la Administración del Estado. La oferta de empleo la aprueba el Gobierno (art. 3.2.g)."
+  fuente: "LMRFP, art. 9"
+  cita: "La Comisión Superior de Personal se configura como un Organo colegiado de coordinación, documentación y asesoramiento"
+  dificultad: 2
+
+- id: fp-01-q10
+  enunciado: "Según el Real Decreto 2169/1984, ¿cuál de estas competencias NO corresponde a los Ministros respecto de los funcionarios destinados en su Departamento?"
+  opciones:
+    - "Proveer los puestos de libre designación."
+    - "Convocar y resolver los concursos de provisión."
+    - "Proponer la relación de puestos de trabajo."
+    - "Imponer la sanción de separación del servicio."
+  correcta: 3
+  explicacion: "El art. 9.3 del RD 2169/1984 atribuye a los Ministros el ejercicio de las potestades disciplinarias «excepto la separación del servicio». Las otras tres competencias sí figuran en ese artículo (apartados 1, 2 y 4)."
+  fuente: "RD 2169/1984, art. 9"
+  cita: "El ejercicio de las potestades disciplinarias, excepto la separación del servicio"
+  dificultad: 3
+
+- id: fp-01-q11
+  enunciado: "El libro segundo del Real Decreto-ley 6/2023, dedicado a la función pública:"
+  opciones:
+    - "No es básico y se aplica exclusivamente a la Administración del Estado."
+    - "Es básico y se aplica a todas las Administraciones Públicas."
+    - "Es básico, pero solo para el personal laboral de las comunidades autónomas."
+    - "Solo se aplica a las entidades locales que se adhieran expresamente."
+  correcta: 0
+  explicacion: "Según su disposición final séptima, el libro segundo no tiene carácter básico y se aplica exclusivamente a la Administración del Estado como norma de desarrollo del TREBEP."
+  fuente: "Real Decreto-ley 6/2023, disposición final séptima.2"
+  cita: "no tienen carácter básico, aplicándose exclusivamente a la Administración del Estado como norma de desarrollo del texto refundido"
+  dificultad: 3
+
+- id: fp-01-q12
+  enunciado: "Según el Real Decreto 2169/1984, ejercer la jefatura y asumir la inspección de personal en cada Ministerio corresponde:"
+  opciones:
+    - "Al Ministro del Departamento."
+    - "Al Subsecretario del Ministerio."
+    - "Al Secretario de Estado de cada área."
+    - "A la Comisión Superior de Personal."
+  correcta: 1
+  explicacion: "El art. 10.1 del RD 2169/1984 atribuye a los Subsecretarios, en el ejercicio de la superior dirección sobre los funcionarios del Ministerio, la jefatura y la inspección de personal."
+  fuente: "RD 2169/1984, art. 10.1"
+  cita: "Ejercer la jefatura y asumir la inspección de personal."
+  dificultad: 3

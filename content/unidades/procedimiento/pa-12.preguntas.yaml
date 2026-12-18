@@ -1,0 +1,155 @@
+- id: pa-12-q01
+  enunciado: "Según el artículo 84.1 de la Ley 39/2015, ¿cuál de las siguientes pone fin al procedimiento?"
+  opciones:
+    - "La declaración de caducidad."
+    - "La propuesta de resolución."
+    - "El trámite de audiencia."
+    - "La acumulación a otro procedimiento."
+  correcta: 0
+  explicacion: "Ponen fin al procedimiento la resolución, el desistimiento, la renuncia al derecho (cuando no esté prohibida) y la declaración de caducidad; también la imposibilidad material de continuarlo por causas sobrevenidas (art. 84.2)."
+  fuente: "LPAC, art. 84.1"
+  cita: "Pondrán fin al procedimiento la resolución, el desistimiento, la renuncia al derecho en que se funde la solicitud, cuando tal renuncia no esté prohibida por el ordenamiento jurídico, y la declaración de caducidad."
+  dificultad: 1
+
+- id: pa-12-q02
+  enunciado: "Según el artículo 93 de la Ley 39/2015, la Administración podrá desistir, motivadamente, en los supuestos y con los requisitos previstos en las Leyes:"
+  opciones:
+    - "En cualquier procedimiento, sea cual sea su forma de iniciación."
+    - "Solo en los procedimientos iniciados a solicitud del interesado."
+    - "Solo en los procedimientos de naturaleza sancionadora."
+    - "En los procedimientos iniciados de oficio."
+  correcta: 3
+  explicacion: "El desistimiento por la Administración solo cabe en los procedimientos iniciados de oficio, de forma motivada y en los supuestos y con los requisitos previstos en las Leyes."
+  fuente: "LPAC, art. 93"
+  cita: "En los procedimientos iniciados de oficio, la Administración podrá desistir, motivadamente, en los supuestos y con los requisitos previstos en las Leyes."
+  dificultad: 1
+
+- id: pa-12-q03
+  enunciado: "Según el artículo 95.1 de la Ley 39/2015, en los procedimientos iniciados a solicitud del interesado, cuando se paralicen por causa imputable a él, la Administración le advertirá de que se producirá la caducidad transcurridos:"
+  opciones:
+    - "Diez días."
+    - "Seis meses."
+    - "Tres meses."
+    - "Un mes."
+  correcta: 2
+  explicacion: "La Administración advierte al interesado de que, transcurridos tres meses, se producirá la caducidad. Consumido ese plazo sin que reanude la tramitación, se acuerda el archivo de las actuaciones."
+  fuente: "LPAC, art. 95.1"
+  cita: "la Administración le advertirá que, transcurridos tres meses, se producirá la caducidad del procedimiento."
+  dificultad: 1
+
+- id: pa-12-q04
+  enunciado: "Según el artículo 94.1 de la Ley 39/2015, todo interesado podrá:"
+  opciones:
+    - "Renunciar a sus derechos en todo caso, aunque lo prohíba el ordenamiento."
+    - "Desistir de su solicitud o, si no está prohibido, renunciar a sus derechos."
+    - "Desistir solo si lo autoriza expresamente el órgano competente para resolver."
+    - "Desistir solo antes de que se abra el trámite de audiencia del procedimiento."
+  correcta: 1
+  explicacion: "Todo interesado puede desistir de su solicitud o, cuando ello no esté prohibido por el ordenamiento jurídico, renunciar a sus derechos. La Administración acepta de plano el desistimiento o la renuncia (art. 94.4)."
+  fuente: "LPAC, art. 94.1"
+  cita: "Todo interesado podrá desistir de su solicitud o, cuando ello no esté prohibido por el ordenamiento jurídico, renunciar a sus derechos."
+  dificultad: 1
+
+- id: pa-12-q05
+  enunciado: "Según el artículo 88.2 de la Ley 39/2015, en los procedimientos tramitados a solicitud del interesado, la resolución:"
+  opciones:
+    - "Puede agravar su situación inicial si así lo exige el interés público concurrente."
+    - "Puede resolver sobre peticiones distintas de las formuladas, sin audiencia previa."
+    - "Será congruente con sus peticiones y nunca podrá agravar su situación inicial."
+    - "Debe estimar íntegramente la solicitud si no hay oposición de terceros."
+  correcta: 2
+  explicacion: "La resolución debe ser congruente con las peticiones del interesado, sin que en ningún caso pueda agravar su situación inicial, sin perjuicio de que la Administración inicie de oficio un nuevo procedimiento si procede."
+  fuente: "LPAC, art. 88.2"
+  cita: "la resolución será congruente con las peticiones formuladas por éste, sin que en ningún caso pueda agravar su situación inicial"
+  dificultad: 2
+
+- id: pa-12-q06
+  enunciado: "Según el artículo 94.4 de la Ley 39/2015, la Administración aceptará de plano el desistimiento o la renuncia y declarará concluso el procedimiento salvo que terceros interesados personados insten su continuación en el plazo de:"
+  opciones:
+    - "Diez días desde que fueron notificados del desistimiento o renuncia."
+    - "Quince días desde que fueron notificados del desistimiento o renuncia."
+    - "Un mes desde la presentación del escrito de desistimiento o renuncia."
+    - "Cinco días desde la presentación del escrito de desistimiento o renuncia."
+  correcta: 0
+  explicacion: "Los terceros interesados personados pueden instar la continuación del procedimiento en el plazo de diez días desde que fueron notificados del desistimiento o renuncia."
+  fuente: "LPAC, art. 94.4"
+  cita: "instasen éstos su continuación en el plazo de diez días desde que fueron notificados del desistimiento o renuncia."
+  dificultad: 2
+
+- id: pa-12-q07
+  enunciado: "Según el artículo 95.3 de la Ley 39/2015, la caducidad del procedimiento:"
+  opciones:
+    - "Produce por sí sola la prescripción de las acciones del particular afectado."
+    - "No produce por sí sola la prescripción, pero no interrumpe su plazo."
+    - "Interrumpe el plazo de prescripción de las acciones de la Administración."
+    - "Impide iniciar un nuevo procedimiento con el mismo objeto en todo caso."
+  correcta: 1
+  explicacion: "La caducidad no produce por sí sola la prescripción de las acciones del particular o de la Administración, pero los procedimientos caducados no interrumpen el plazo de prescripción. Si no ha prescrito, puede iniciarse un nuevo procedimiento."
+  fuente: "LPAC, art. 95.3"
+  cita: "La caducidad no producirá por sí sola la prescripción de las acciones del particular o de la Administración, pero los procedimientos caducados no interrumpirán el plazo de prescripción."
+  dificultad: 2
+
+- id: pa-12-q08
+  enunciado: "Según el artículo 87 de la Ley 39/2015, cuando se acuerden actuaciones complementarias antes de resolver, estas deberán practicarse en un plazo no superior a:"
+  opciones:
+    - "Diez días, y los interesados podrán alegar en cinco."
+    - "Un mes, y los interesados podrán alegar en quince días."
+    - "Treinta días, y los interesados podrán alegar en diez."
+    - "Quince días, y los interesados podrán alegar en siete."
+  correcta: 3
+  explicacion: "Las actuaciones complementarias se practican en un plazo no superior a quince días; los interesados tienen siete días para alegar tras su finalización, y el plazo para resolver queda suspendido hasta su terminación."
+  fuente: "LPAC, art. 87"
+  cita: "Las actuaciones complementarias deberán practicarse en un plazo no superior a quince días."
+  dificultad: 2
+
+- id: pa-12-q09
+  enunciado: "Según el artículo 88.5 de la Ley 39/2015, la Administración:"
+  opciones:
+    - "Puede abstenerse de resolver si los preceptos aplicables son oscuros o insuficientes."
+    - "Debe archivar sin resolver las solicitudes manifiestamente infundadas."
+    - "Puede abstenerse de resolver cuando la ley no regule el caso planteado."
+    - "No puede abstenerse de resolver so pretexto de silencio u oscuridad legal."
+  correcta: 3
+  explicacion: "En ningún caso puede abstenerse de resolver so pretexto de silencio, oscuridad o insuficiencia de los preceptos legales, aunque puede acordar la inadmisión de solicitudes de reconocimiento de derechos no previstos en el ordenamiento o manifiestamente carentes de fundamento."
+  fuente: "LPAC, art. 88.5"
+  cita: "En ningún caso podrá la Administración abstenerse de resolver so pretexto de silencio, oscuridad o insuficiencia de los preceptos legales aplicables al caso"
+  dificultad: 2
+
+- id: pa-12-q10
+  enunciado: "Según el artículo 85.3 de la Ley 39/2015, cuando la sanción tenga únicamente carácter pecuniario, el reconocimiento de responsabilidad o el pago voluntario dan lugar a reducciones sobre el importe de la sanción propuesta de:"
+  opciones:
+    - "Exactamente el 50 %, no acumulables entre sí."
+    - "Al menos el 20 %, acumulables entre sí."
+    - "Como máximo el 20 %, no acumulables entre sí."
+    - "Al menos el 10 %, acumulables entre sí."
+  correcta: 1
+  explicacion: "Se aplican reducciones de, al menos, el 20 %, acumulables entre sí, que deben figurar en la notificación de iniciación y quedan condicionadas al desistimiento o renuncia de cualquier acción o recurso en vía administrativa. El porcentaje puede incrementarse reglamentariamente."
+  fuente: "LPAC, art. 85.3"
+  cita: "aplicará reducciones de, al menos, el 20 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí."
+  dificultad: 3
+
+- id: pa-12-q11
+  enunciado: "Según el artículo 95.2 de la Ley 39/2015, la simple inactividad del interesado en la cumplimentación de trámites que no sean indispensables para dictar resolución:"
+  opciones:
+    - "No permite acordar la caducidad: solo pierde el derecho a ese trámite."
+    - "Permite acordar la caducidad tras la advertencia de tres meses."
+    - "Permite tenerlo por desistido de su solicitud sin más trámite."
+    - "Suspende el plazo máximo para resolver hasta que cumpla el trámite pendiente."
+  correcta: 0
+  explicacion: "No puede acordarse la caducidad por la simple inactividad en trámites no indispensables para resolver: esa inactividad solo produce la pérdida del derecho al trámite."
+  fuente: "LPAC, art. 95.2"
+  cita: "No podrá acordarse la caducidad por la simple inactividad del interesado en la cumplimentación de trámites, siempre que no sean indispensables para dictar resolución."
+  dificultad: 3
+
+- id: pa-12-q12
+  enunciado: "Según el artículo 86.3 de la Ley 39/2015, requerirán en todo caso la aprobación expresa del Consejo de Ministros u órgano equivalente de las Comunidades Autónomas:"
+  opciones:
+    - "Todos los acuerdos que pongan fin a procedimientos de responsabilidad patrimonial."
+    - "Los acuerdos celebrados con personas de Derecho privado."
+    - "Los acuerdos que versen sobre materias de la competencia directa de dicho órgano."
+    - "Los acuerdos cuya cuantía supere los cincuenta mil euros."
+  correcta: 2
+  explicacion: "Solo requieren aprobación expresa del Consejo de Ministros, u órgano autonómico equivalente, los acuerdos que versen sobre materias de su competencia directa."
+  fuente: "LPAC, art. 86.3"
+  cita: "Requerirán en todo caso la aprobación expresa del Consejo de Ministros u órgano equivalente de las Comunidades Autónomas, los acuerdos que versen sobre materias de la competencia directa de dicho órgano."
+  dificultad: 3

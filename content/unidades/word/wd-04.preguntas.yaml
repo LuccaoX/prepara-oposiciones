@@ -1,0 +1,143 @@
+- id: wd-04-q01
+  enunciado: "¿Cuál es el formato de archivo predeterminado con el que Word para Microsoft 365 guarda los documentos?"
+  opciones:
+    - ".doc"
+    - ".docx"
+    - ".dotx"
+    - ".rtf"
+  correcta: 1
+  explicacion: ".docx es el formato predeterminado de documento de Word, basado en XML, desde Word 2007. .doc es el formato de Word 97-2003, .dotx es una plantilla y .rtf es formato de texto enriquecido."
+  fuente: "Soporte de Microsoft: formatos de archivo para guardar documentos"
+  dificultad: 1
+
+- id: wd-04-q02
+  enunciado: "¿Qué tecla abre directamente el cuadro de diálogo Guardar como en Word?"
+  opciones:
+    - "F2"
+    - "F7"
+    - "F5"
+    - "F12"
+  correcta: 3
+  explicacion: "F12 muestra el cuadro Guardar como. F2 mueve el texto seleccionado, F5 abre el cuadro Ir a y F7 abre el panel Editor para revisar ortografía y gramática."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (teclas de función)"
+  dificultad: 1
+
+- id: wd-04-q03
+  enunciado: "Con el control de cambios activado y la vista Todas las marcas, ¿cómo se muestra el texto que se ha eliminado?"
+  opciones:
+    - "Tachado."
+    - "Subrayado."
+    - "Resaltado en amarillo."
+    - "En cursiva y entre corchetes."
+  correcta: 0
+  explicacion: "Con Control de cambios activado, las eliminaciones se marcan con un tachado y las adiciones con un subrayado, en un color distinto para cada autor."
+  fuente: "Soporte de Microsoft: realizar un seguimiento de los cambios en Word"
+  dificultad: 1
+
+- id: wd-04-q04
+  enunciado: "Word se ha cerrado inesperadamente por un corte de luz. Al volver a abrirlo, ¿qué muestra para recuperar el trabajo?"
+  opciones:
+    - "El cuadro Guardar como, con el documento sin nombre."
+    - "La pestaña Revisar, con los cambios pendientes."
+    - "El panel Recuperación de documentos."
+    - "Un aviso para restaurar Windows a un punto anterior."
+  correcta: 2
+  explicacion: "Cuando la aplicación se cierra inesperadamente, la próxima vez que se abre aparece el panel Recuperación de documentos con los archivos de Autorrecuperación disponibles. Conviene guardar inmediatamente la versión que se quiera conservar."
+  fuente: "Soporte de Microsoft: recuperar los archivos y documentos de Word"
+  dificultad: 1
+
+- id: wd-04-q05
+  enunciado: "En Archivo > Imprimir, Impresión personalizada, ¿qué hay que escribir en el cuadro Páginas para imprimir la página 3 y las páginas de la 4 a la 6?"
+  opciones:
+    - "3; 4:6"
+    - "3 y 4/6"
+    - "3, 4-6"
+    - "3+4-6"
+  correcta: 2
+  explicacion: "Los números de página y los intervalos se escriben separados por comas, y cada intervalo con un guion: 3, 4-6 imprime la página 3 y las páginas de la 4 a la 6."
+  fuente: "Soporte de Microsoft: imprimir un documento en Word para Windows"
+  dificultad: 2
+
+- id: wd-04-q06
+  enunciado: "Un documento contiene macros de VBA que se quieren conservar. ¿Con qué formato debe guardarse?"
+  opciones:
+    - "Documento habilitado para macros (.docm)."
+    - "Documento de Word, el predeterminado (.docx)."
+    - "Plantilla de Word para nuevos documentos (.dotx)."
+    - "Formato de texto enriquecido (.rtf)."
+  correcta: 0
+  explicacion: ".docm es el formato de documento basado en XML que conserva el código de macros de VBA. El formato predeterminado .docx no guarda macros, y .dotx es una plantilla sin macros (con macros sería .dotm)."
+  fuente: "Soporte de Microsoft: formatos de archivo para guardar documentos"
+  dificultad: 2
+
+- id: wd-04-q07
+  enunciado: "Para un suscriptor de Microsoft 365, ¿cuándo está activado por defecto el Autoguardado en Word?"
+  opciones:
+    - "En cualquier documento, también en los guardados en el disco C:."
+    - "Solo en documentos con formato .doc."
+    - "Solo después de activarlo en Archivo > Opciones > Avanzadas."
+    - "Cuando el archivo está almacenado en OneDrive o SharePoint."
+  correcta: 3
+  explicacion: "El Autoguardado está habilitado por defecto cuando el archivo está en OneDrive, OneDrive para la Empresa o SharePoint Online. Si el archivo está en una ruta local como C:\\, en un servidor de archivos o en un formato antiguo como .doc, está desactivado."
+  fuente: "Soporte de Microsoft: ¿Qué es el Autoguardado?"
+  dificultad: 2
+
+- id: wd-04-q08
+  enunciado: "Un documento guardado en OneDrive con Autoguardado activado se ha modificado por error. ¿Qué función permite abrir y restaurar una versión anterior?"
+  opciones:
+    - "Deshacer en la barra de herramientas de acceso rápido."
+    - "Historial de versiones."
+    - "Comparar documentos, en la pestaña Revisar."
+    - "Inspeccionar documento."
+  correcta: 1
+  explicacion: "El Historial de versiones, al que se llega haciendo clic en el nombre del archivo en la barra de título, permite abrir una versión anterior y restaurarla. Inspeccionar documento busca datos ocultos y Comparar muestra diferencias entre dos documentos."
+  fuente: "Soporte de Microsoft: ¿Qué es el Autoguardado?"
+  dificultad: 2
+
+- id: wd-04-q09
+  enunciado: "Se quiere que nadie pueda abrir un documento sin conocer una contraseña. ¿Qué opción de Archivo > Información > Proteger documento se usa?"
+  opciones:
+    - "Cifrar con contraseña."
+    - "Restringir edición."
+    - "Abrir siempre como de solo lectura."
+    - "Marcar como final."
+  correcta: 0
+  explicacion: "Cifrar con contraseña exige la contraseña para abrir el documento. Restringir edición permite abrirlo pero limita los cambios, y Abrir siempre como de solo lectura lo abre en solo lectura, aunque el usuario puede habilitar la edición."
+  fuente: "Soporte de Microsoft: proteger documentos de Word"
+  dificultad: 2
+
+- id: wd-04-q10
+  enunciado: "¿Qué ocurre al hacer doble clic, en el Explorador de archivos, sobre una plantilla de Word (.dotx)?"
+  opciones:
+    - "Se abre la plantilla para modificarla."
+    - "Se abre en modo de solo lectura y no se puede guardar."
+    - "Se crea un documento nuevo basado en la plantilla."
+    - "Se convierte la plantilla en un documento .docx."
+  correcta: 2
+  explicacion: "Una plantilla sirve de modelo: al abrirla con doble clic, Word crea un documento nuevo sin nombre basado en ella, y la plantilla no cambia. Para modificar la propia plantilla hay que abrirla desde Word con Archivo > Abrir."
+  fuente: "Soporte de Microsoft: plantillas de Word"
+  dificultad: 3
+
+- id: wd-04-q11
+  enunciado: "En un documento con revisiones se elige la vista de marcado Sin marcas y se guarda. ¿Qué ocurre con las revisiones?"
+  opciones:
+    - "Quedan aceptadas todas de forma definitiva."
+    - "Siguen en el documento hasta que se acepten o rechacen."
+    - "Quedan rechazadas todas de forma definitiva."
+    - "Se convierten en comentarios en el margen."
+  correcta: 1
+  explicacion: "Ocultar los cambios no los quita del documento: Sin marcas solo muestra cómo quedaría. Para eliminar las marcas hay que usar Aceptar o Rechazar, del grupo Cambios de la pestaña Revisar."
+  fuente: "Soporte de Microsoft: realizar un seguimiento de los cambios en Word"
+  dificultad: 3
+
+- id: wd-04-q12
+  enunciado: "¿Cómo se impide que otros usuarios desactiven el control de cambios de un documento?"
+  opciones:
+    - "Con Archivo > Información > Inspeccionar documento."
+    - "Activando la vista de marcado Original."
+    - "Guardando el documento en formato .dotx."
+    - "Con Bloquear seguimiento, que pide una contraseña."
+  correcta: 3
+  explicacion: "En Revisar > Control de cambios, la opción Bloquear seguimiento usa una contraseña para evitar que otros desactiven el control de cambios. Original solo cambia lo que se ve en pantalla."
+  fuente: "Soporte de Microsoft: realizar un seguimiento de los cambios en Word"
+  dificultad: 3

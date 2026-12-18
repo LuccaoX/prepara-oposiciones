@@ -1,0 +1,155 @@
+- id: pr-07-q01
+  enunciado: "Cuando deba realizarse con cargo al Presupuesto del Estado un gasto que no pueda demorarse hasta el ejercicio siguiente y no exista crédito adecuado, procede tramitar:"
+  opciones:
+    - "Un suplemento de crédito."
+    - "Un crédito extraordinario."
+    - "Una ampliación de crédito."
+    - "Una incorporación de crédito."
+  correcta: 1
+  explicacion: "El art. 55.1 LGP prevé el crédito extraordinario o el suplementario para gastos inaplazables. Si no existe crédito adecuado se crea uno nuevo (crédito extraordinario); si existe pero es insuficiente y no ampliable, se suplementa (suplemento de crédito)."
+  fuente: "LGP, art. 55.1"
+  cita: "algún gasto que no pueda demorarse hasta el ejercicio siguiente, y no exista crédito adecuado o sea insuficiente y no ampliable el consignado"
+  dificultad: 1
+
+- id: pr-07-q02
+  enunciado: "Según el artículo 60.1 de la Ley General Presupuestaria, los anticipos de Tesorería tienen un límite máximo en cada ejercicio del:"
+  opciones:
+    - "2 % de los créditos autorizados al Estado por la Ley de Presupuestos."
+    - "0,5 % de los créditos autorizados al Estado por la Ley de Presupuestos."
+    - "3 % de los créditos autorizados al Estado por la Ley de Presupuestos."
+    - "1 % de los créditos autorizados al Estado por la Ley de Presupuestos."
+  correcta: 3
+  explicacion: "El límite de los anticipos de Tesorería es el uno por ciento de los créditos autorizados al Estado por la Ley de PGE. El 2 % es el importe del Fondo de Contingencia (art. 50)."
+  fuente: "LGP, art. 60.1"
+  cita: "con el límite máximo en cada ejercicio del uno por ciento de los créditos autorizados al Estado por la Ley de Presupuestos Generales del Estado"
+  dificultad: 1
+
+- id: pr-07-q03
+  enunciado: "Según el artículo 58 de la Ley General Presupuestaria, las incorporaciones de crédito permiten incorporar a los créditos de un ejercicio:"
+  opciones:
+    - "Los remanentes de crédito del ejercicio anterior."
+    - "Los ingresos no previstos del ejercicio corriente."
+    - "Las dotaciones del Fondo de Contingencia del ejercicio."
+    - "Las dotaciones de otro programa del mismo servicio."
+  correcta: 0
+  explicacion: "La incorporación lleva al ejercicio corriente remanentes del ejercicio anterior, como excepción a su anulación (art. 49), solo en los casos tasados del art. 58. Los ingresos no previstos dan lugar a generaciones; mover dotaciones entre programas es una transferencia."
+  fuente: "LGP, art. 58"
+  cita: "se podrán incorporar a los correspondientes créditos de un ejercicio los remanentes de crédito del ejercicio anterior"
+  dificultad: 1
+
+- id: pr-07-q04
+  enunciado: "Según el artículo 50 de la Ley General Presupuestaria, el Fondo de Contingencia de ejecución presupuestaria tendrá un importe del:"
+  opciones:
+    - "1 % del total de gastos para operaciones no financieras."
+    - "3 % del total de gastos para operaciones no financieras."
+    - "2 % del total de gastos para operaciones no financieras."
+    - "2 % del total de gastos para operaciones financieras."
+  correcta: 2
+  explicacion: "El Fondo equivale al dos por ciento del total de gastos para operaciones no financieras, excluidos los destinados a financiar a Comunidades Autónomas y entidades locales por sus sistemas de financiación."
+  fuente: "LGP, art. 50.1"
+  cita: "por importe del dos por ciento del total de gastos para operaciones no financieras"
+  dificultad: 1
+
+- id: pr-07-q05
+  enunciado: "Según el artículo 55.2 de la Ley General Presupuestaria, ¿en cuál de estos casos debe remitirse un proyecto de ley a las Cortes Generales?"
+  opciones:
+    - "Crédito extraordinario para obligaciones del ejercicio financiado con el Fondo de Contingencia."
+    - "Ampliación de un crédito destinado al pago de pensiones de Clases Pasivas del Estado."
+    - "Incorporación de remanentes de créditos extraordinarios concedidos en el último mes."
+    - "Crédito extraordinario para obligaciones del ejercicio financiado con baja en otros créditos."
+  correcta: 3
+  explicacion: "Requieren ley los créditos extraordinarios y suplementos para obligaciones del propio ejercicio financiados con baja en otros créditos, los de obligaciones de ejercicios anteriores sin crédito anulado y los que afectan a operaciones financieras. Si se financian con el Fondo de Contingencia y son obligaciones del ejercicio, los autoriza el Consejo de Ministros (art. 55.3)."
+  fuente: "LGP, art. 55.2"
+  cita: "Cuando se trate de créditos extraordinarios o suplementarios para atender obligaciones del propio ejercicio cuando se financien con baja en otros créditos."
+  dificultad: 2
+
+- id: pr-07-q06
+  enunciado: "Según el artículo 55.3 de la Ley General Presupuestaria, el Consejo de Ministros autoriza los créditos extraordinarios y suplementos de crédito para obligaciones del ejercicio corriente cuando se financian:"
+  opciones:
+    - "Con cargo al Fondo de Contingencia."
+    - "Con emisión de Deuda Pública."
+    - "Con baja en otros créditos del presupuesto."
+    - "Con cargo al remanente de tesorería."
+  correcta: 0
+  explicacion: "Con el Fondo de Contingencia los autoriza el Consejo de Ministros. Si se financian con baja en otros créditos o afectan a operaciones financieras (que se financian con Deuda Pública), hace falta un proyecto de ley (art. 55.2)."
+  fuente: "LGP, art. 55.3"
+  cita: "El Consejo de Ministros autorizará los créditos extraordinarios y suplementos de crédito para atender obligaciones del ejercicio corriente o de ejercicios anteriores si se hubiera anulado crédito en el ejercicio de procedencia, cuando se financien con cargo al Fondo de Contingencia."
+  dificultad: 2
+
+- id: pr-07-q07
+  enunciado: "Según el artículo 50 de la Ley General Presupuestaria, ¿cuál de las siguientes modificaciones NO puede financiarse con el Fondo de Contingencia?"
+  opciones:
+    - "Las ampliaciones de crédito."
+    - "Las transferencias de crédito."
+    - "Los suplementos de crédito."
+    - "Las incorporaciones de crédito."
+  correcta: 1
+  explicacion: "El Fondo únicamente financia ampliaciones (art. 54), créditos extraordinarios y suplementos (art. 55) e incorporaciones (art. 58). Las transferencias se financian con baja en el crédito de origen."
+  fuente: "LGP, art. 50.1"
+  cita: "El Fondo únicamente financiará, cuando proceda, las siguientes modificaciones de crédito"
+  dificultad: 2
+
+- id: pr-07-q08
+  enunciado: "Según el artículo 60.3 de la Ley General Presupuestaria, si las Cortes Generales no aprueban el proyecto de ley de concesión del crédito extraordinario que dio lugar a un anticipo de Tesorería, el anticipo se cancelará:"
+  opciones:
+    - "Con cargo al Fondo de Contingencia del ejercicio presupuestario siguiente."
+    - "Mediante una emisión de Deuda Pública a corto plazo."
+    - "Con cargo a los créditos cuya minoración ocasione menos trastornos."
+    - "Mediante el reintegro de las cantidades por sus perceptores."
+  correcta: 2
+  explicacion: "El Gobierno, a propuesta del Ministro de Hacienda, cancela el anticipo con cargo a los créditos del departamento u organismo autónomo cuya minoración ocasione menos trastornos para el servicio público."
+  fuente: "LGP, art. 60.3"
+  cita: "cuya minoración ocasione menos trastornos para el servicio público"
+  dificultad: 2
+
+- id: pr-07-q09
+  enunciado: "Según el artículo 56.2 de la Ley General Presupuestaria, los créditos extraordinarios y suplementarios de los organismos autónomos únicamente pueden financiarse:"
+  opciones:
+    - "Con remanente de tesorería no aplicado o con mayores ingresos sobre los previstos."
+    - "Con cargo al Fondo de Contingencia o con baja en otros créditos no financieros."
+    - "Con emisión de Deuda Pública o con baja en otros créditos de naturaleza financiera."
+    - "Con anticipos de Tesorería concedidos por el Gobierno al organismo autónomo."
+  correcta: 0
+  explicacion: "En los organismos autónomos solo caben el remanente de tesorería del ejercicio anterior no aplicado y los mayores ingresos sobre los previstos inicialmente. El Fondo de Contingencia y la Deuda Pública son vías de financiación del presupuesto del Estado (art. 55.1)."
+  fuente: "LGP, art. 56.2"
+  cita: "únicamente podrá realizarse con cargo a la parte del remanente de tesorería al fin del ejercicio anterior que no haya sido aplicada en el presupuesto del organismo, o con mayores ingresos sobre los previstos inicialmente"
+  dificultad: 2
+
+- id: pr-07-q10
+  enunciado: "Según el artículo 60.1.a) de la Ley General Presupuestaria, puede concederse un anticipo de Tesorería cuando, iniciada la tramitación de un crédito extraordinario o suplemento de crédito, haya dictaminado favorablemente:"
+  opciones:
+    - "La Intervención General de la Administración del Estado."
+    - "El Consejo de Estado."
+    - "La Dirección General de Presupuestos."
+    - "La Comisión de Presupuestos del Congreso."
+  correcta: 1
+  explicacion: "El primer supuesto del art. 60.1 exige el dictamen favorable del Consejo de Estado en el expediente del crédito extraordinario o suplemento. El segundo es que se haya promulgado una ley cuyas obligaciones exijan ese crédito."
+  fuente: "LGP, art. 60.1.a)"
+  cita: "una vez iniciada la tramitación de los expedientes de concesión de créditos extraordinarios o de suplementos de crédito, hubiera dictaminado favorablemente el Consejo de Estado"
+  dificultad: 3
+
+- id: pr-07-q11
+  enunciado: "Según el artículo 58.d) de la Ley General Presupuestaria, pueden incorporarse los remanentes de los créditos extraordinarios y suplementos de crédito concedidos mediante norma con rango de ley:"
+  opciones:
+    - "En el último trimestre del ejercicio presupuestario anterior."
+    - "En el último semestre del ejercicio presupuestario anterior."
+    - "En cualquier momento del ejercicio presupuestario anterior."
+    - "En el último mes del ejercicio presupuestario anterior."
+  correcta: 3
+  explicacion: "El art. 58.d) se refiere a los concedidos por ley en el último mes del ejercicio anterior. El último trimestre aparece en otra figura: la generación excepcional con ingresos del último trimestre del ejercicio anterior (art. 53.5)."
+  fuente: "LGP, art. 58.d)"
+  cita: "que hayan sido concedidos mediante norma con rango de ley en el último mes del ejercicio presupuestario anterior"
+  dificultad: 3
+
+- id: pr-07-q12
+  enunciado: "Según el artículo 56.3 de la Ley General Presupuestaria, el Presidente o Director de un organismo autónomo puede autorizar créditos extraordinarios o suplementarios hasta un importe del:"
+  opciones:
+    - "20 % del capítulo del presupuesto inicial, sin superar 1.000.000 de euros."
+    - "10 % del capítulo del presupuesto inicial, sin superar 1.000.000 de euros."
+    - "10 % del capítulo del presupuesto inicial, sin superar 500.000 euros."
+    - "2 % del presupuesto inicial de gastos del organismo, sin límite fijo."
+  correcta: 2
+  explicacion: "Al Presidente o Director le corresponde hasta el 10 % del capítulo y sin superar 500.000 euros (excluidos personal y los créditos del art. 44.2). Por encima, hasta el 20 % y 1.000.000 de euros, autoriza el Ministro de Hacienda; en los demás casos, el Consejo de Ministros."
+  fuente: "LGP, art. 56.3"
+  cita: "A los Presidentes o Directores de los organismos hasta un importe del 10 % del correspondiente capítulo de su presupuesto inicial de gastos, cuando no supere la cuantía de 500.000 euros"
+  dificultad: 3

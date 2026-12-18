@@ -1,0 +1,155 @@
+- id: rv-03-q01
+  enunciado: "El plazo para interponer recurso de alzada contra un acto expreso es de:"
+  opciones:
+    - "Quince días hábiles."
+    - "Un mes."
+    - "Dos meses."
+    - "Tres meses."
+  correcta: 1
+  explicacion: "El art. 122.1 fija un mes si el acto es expreso; transcurrido ese plazo, la resolución es firme a todos los efectos. Tres meses es el plazo máximo para resolver la alzada."
+  fuente: "LPAC, art. 122.1"
+  cita: "El plazo para la interposición del recurso de alzada será de un mes, si el acto fuera expreso."
+  dificultad: 1
+
+- id: rv-03-q02
+  enunciado: "El plazo máximo para dictar y notificar la resolución del recurso de alzada es de:"
+  opciones:
+    - "Un mes."
+    - "Dos meses."
+    - "Seis meses."
+    - "Tres meses."
+  correcta: 3
+  explicacion: "El art. 122.2 establece un plazo máximo de tres meses para resolver la alzada. El de la reposición es de un mes (art. 124.2)."
+  fuente: "LPAC, art. 122.2"
+  cita: "El plazo máximo para dictar y notificar la resolución será de tres meses."
+  dificultad: 1
+
+- id: rv-03-q03
+  enunciado: "El recurso potestativo de reposición se interpone:"
+  opciones:
+    - "Ante el mismo órgano que dictó el acto."
+    - "Ante el órgano superior jerárquico del que dictó el acto."
+    - "Ante el Consejo de Estado u órgano consultivo autonómico."
+    - "Ante el Juzgado de lo Contencioso-administrativo."
+  correcta: 0
+  explicacion: "Según el art. 123.1, los actos que ponen fin a la vía administrativa pueden recurrirse potestativamente en reposición ante el mismo órgano que los hubiera dictado. Ante el superior jerárquico se interpone la alzada."
+  fuente: "LPAC, art. 123.1"
+  cita: "podrán ser recurridos potestativamente en reposición ante el mismo órgano que los hubiera dictado"
+  dificultad: 1
+
+- id: rv-03-q04
+  enunciado: "El plazo máximo para dictar y notificar la resolución del recurso de reposición es de:"
+  opciones:
+    - "Tres meses."
+    - "Quince días."
+    - "Un mes."
+    - "Dos meses."
+  correcta: 2
+  explicacion: "El art. 124.2 fija un mes para resolver la reposición, frente a los tres meses de la alzada."
+  fuente: "LPAC, art. 124.2"
+  cita: "El plazo máximo para dictar y notificar la resolución del recurso será de un mes."
+  dificultad: 1
+
+- id: rv-03-q05
+  enunciado: "Si el recurso de alzada se presenta ante el órgano que dictó el acto, este deberá remitirlo al competente:"
+  opciones:
+    - "En un mes, con su informe y el expediente original completo."
+    - "En cinco días, con copia del escrito de recurso y del acto recurrido."
+    - "Inmediatamente, sin informe y sin acompañar el expediente."
+    - "En diez días, con su informe y una copia completa y ordenada del expediente."
+  correcta: 3
+  explicacion: "El art. 121.2 obliga al órgano que dictó el acto a remitir el recurso al competente en el plazo de diez días, con su informe y una copia completa y ordenada del expediente; su titular es responsable directo de ello."
+  fuente: "LPAC, art. 121.2"
+  cita: "éste deberá remitirlo al competente en el plazo de diez días, con su informe y con una copia completa y ordenada del expediente."
+  dificultad: 2
+
+- id: rv-03-q06
+  enunciado: "A efectos del recurso de alzada, los Tribunales y órganos de selección del personal se consideran dependientes:"
+  opciones:
+    - "Del órgano al que estén adscritos o, en su defecto, del que nombró a su presidente."
+    - "Del Ministro del Departamento convocante, en todo caso y sin excepción."
+    - "Del órgano que haya convocado el proceso selectivo o, en su defecto, del Ministro."
+    - "Del órgano que haya nombrado al secretario del tribunal o, en su defecto, al vocal."
+  correcta: 0
+  explicacion: "El art. 121.1 dispone que estos órganos se consideran dependientes del órgano al que estén adscritos o, en su defecto, del que haya nombrado al presidente de los mismos."
+  fuente: "LPAC, art. 121.1"
+  cita: "se considerarán dependientes del órgano al que estén adscritos o, en su defecto, del que haya nombrado al presidente de los mismos."
+  dificultad: 2
+
+- id: rv-03-q07
+  enunciado: "Contra la resolución de un recurso de alzada:"
+  opciones:
+    - "Cabe recurso potestativo de reposición en el plazo de un mes."
+    - "No cabe otro recurso administrativo, salvo el extraordinario de revisión."
+    - "Cabe un segundo recurso de alzada ante el Ministro del Departamento."
+    - "No cabe ningún recurso posterior, ni administrativo ni judicial."
+  correcta: 1
+  explicacion: "El art. 122.3 dispone que contra la resolución de un recurso de alzada no cabrá ningún otro recurso administrativo, salvo el extraordinario de revisión en los casos del art. 125.1. Sí cabe el recurso contencioso-administrativo, porque la resolución de la alzada pone fin a la vía administrativa."
+  fuente: "LPAC, art. 122.3"
+  cita: "Contra la resolución de un recurso de alzada no cabrá ningún otro recurso administrativo, salvo el recurso extraordinario de revisión"
+  dificultad: 2
+
+- id: rv-03-q08
+  enunciado: "Cuando el recurso extraordinario de revisión se funda en un error de hecho que resulta de los propios documentos del expediente, debe interponerse dentro de:"
+  opciones:
+    - "Los tres meses siguientes al conocimiento del error."
+    - "Los cuatro años siguientes a la fecha en que se dictó la resolución."
+    - "Los cuatro años siguientes a la fecha de notificación de la resolución."
+    - "El año siguiente a la notificación de la resolución."
+  correcta: 2
+  explicacion: "Para la causa a) del art. 125.1 el plazo es de cuatro años siguientes a la fecha de la notificación de la resolución impugnada. Para las demás causas es de tres meses desde el conocimiento de los documentos o la firmeza de la sentencia."
+  fuente: "LPAC, art. 125.2"
+  cita: "dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada."
+  dificultad: 2
+
+- id: rv-03-q09
+  enunciado: "Un interesado interpone recurso potestativo de reposición. Según el artículo 123.2 de la Ley 39/2015, podrá interponer recurso contencioso-administrativo:"
+  opciones:
+    - "Cuando la reposición se resuelva expresamente o se desestime por silencio."
+    - "En cualquier momento, aunque la reposición siga pendiente de resolver."
+    - "Solo después de interponer también el recurso de alzada que proceda."
+    - "Solo cuando la reposición se resuelva expresamente y se le notifique."
+  correcta: 0
+  explicacion: "El art. 123.2 impide interponer el contencioso hasta que la reposición sea resuelta expresamente o se haya producido su desestimación presunta."
+  fuente: "LPAC, art. 123.2"
+  cita: "No se podrá interponer recurso contencioso-administrativo hasta que sea resuelto expresamente o se haya producido la desestimación presunta del recurso de reposición interpuesto."
+  dificultad: 2
+
+- id: rv-03-q10
+  enunciado: "Un interesado interpone recurso de alzada contra la desestimación por silencio de su solicitud, en una materia no excluida por la ley. Si el órgano no dicta y notifica resolución en plazo, el recurso:"
+  opciones:
+    - "Se entenderá desestimado, quedando abierta la vía contencioso-administrativa."
+    - "Caducará y se archivarán las actuaciones."
+    - "Se entenderá desestimado y no cabrá recurso alguno."
+    - "Se entenderá estimado."
+  correcta: 3
+  explicacion: "El art. 24.1, párrafo tercero, establece que cuando el recurso de alzada se haya interpuesto contra la desestimación por silencio de una solicitud, se entenderá estimado si llegado el plazo de resolución no se dicta y notifica resolución expresa, salvo en las materias del párrafo anterior."
+  fuente: "LPAC, art. 24.1"
+  cita: "se entenderá estimado el mismo si, llegado el plazo de resolución, el órgano administrativo competente no dictase y notificase resolución expresa"
+  dificultad: 3
+
+- id: rv-03-q11
+  enunciado: "Es causa del recurso extraordinario de revisión que en la resolución hayan influido esencialmente documentos o testimonios:"
+  opciones:
+    - "Declarados falsos por sentencia judicial firme anterior a la resolución, exclusivamente."
+    - "Denunciados como falsos ante el Ministerio Fiscal."
+    - "Declarados falsos por sentencia judicial firme, anterior o posterior a la resolución."
+    - "Declarados falsos por resolución administrativa firme."
+  correcta: 2
+  explicacion: "El art. 125.1.c) exige que los documentos o testimonios hayan sido declarados falsos por sentencia judicial firme, anterior o posterior a aquella resolución. No basta la denuncia ni una resolución administrativa."
+  fuente: "LPAC, art. 125.1.c)"
+  cita: "documentos o testimonios declarados falsos por sentencia judicial firme, anterior o posterior a aquella resolución."
+  dificultad: 3
+
+- id: rv-03-q12
+  enunciado: "Transcurridos tres meses desde la interposición del recurso extraordinario de revisión sin haberse dictado y notificado resolución:"
+  opciones:
+    - "Se entenderá estimado por silencio administrativo positivo."
+    - "Se entenderá desestimado y quedará expedita la vía contencioso-administrativa."
+    - "Se producirá la caducidad del procedimiento y el archivo de actuaciones."
+    - "Deberá solicitarse dictamen del Consejo de Estado antes de resolver."
+  correcta: 1
+  explicacion: "El art. 126.3 dispone que, pasados tres meses sin resolución notificada, el recurso extraordinario de revisión se entenderá desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa."
+  fuente: "LPAC, art. 126.3"
+  cita: "se entenderá desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa."
+  dificultad: 3

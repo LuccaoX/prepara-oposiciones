@@ -1,0 +1,155 @@
+- id: ue-06-q01
+  enunciado: "Según el artículo 93 de la Constitución, la celebración de tratados por los que se atribuya a una organización o institución internacional el ejercicio de competencias derivadas de la Constitución se autoriza mediante:"
+  opciones:
+    - "Ley ordinaria de las Cortes Generales."
+    - "Ley orgánica."
+    - "Real decreto acordado en Consejo de Ministros."
+    - "Referéndum consultivo de todos los ciudadanos."
+  correcta: 1
+  explicacion: "El art. 93 CE exige ley orgánica. Por esta vía se autorizaron la adhesión de España a las Comunidades Europeas (Ley Orgánica 10/1985) y la ratificación del Tratado de Lisboa (Ley Orgánica 1/2008)."
+  fuente: "CE, art. 93"
+  cita: "Mediante ley orgánica se podrá autorizar la celebración de tratados por los que se atribuya a una organización o institución internacional el ejercicio de competencias derivadas de la Constitución."
+  dificultad: 1
+
+- id: ue-06-q02
+  enunciado: "Según el artículo 1 de la Ley 8/1994, la Comisión Mixta para la Unión Europea es una comisión:"
+  opciones:
+    - "Del Congreso de los Diputados."
+    - "Del Senado."
+    - "Del Gobierno y de las Comunidades Autónomas."
+    - "Del Congreso de los Diputados y del Senado."
+  correcta: 3
+  explicacion: "Es una Comisión Mixta del Congreso de los Diputados y del Senado, creada para que las Cortes Generales participen en las propuestas legislativas de la Comisión Europea y dispongan de la más amplia información sobre las actividades de la Unión."
+  fuente: "Ley 8/1994, art. 1"
+  cita: "Se establece una Comisión Mixta del Congreso de los Diputados y del Senado, denominada Comisión Mixta para la Unión Europea"
+  dificultad: 1
+
+- id: ue-06-q03
+  enunciado: "Según el artículo 1 de la Ley 2/1997, la Conferencia para Asuntos Relacionados con las Comunidades Europeas es:"
+  opciones:
+    - "Un órgano de cooperación entre el Estado y las Comunidades Autónomas."
+    - "Una comisión permanente del Senado para asuntos autonómicos."
+    - "Un órgano consultivo de la Comisión Europea en materia regional."
+    - "Una unidad de la Representación Permanente ante la Unión Europea."
+  correcta: 0
+  explicacion: "La Ley 2/1997 la define como un órgano de cooperación entre el Estado y las Comunidades Autónomas para articular su participación en los asuntos europeos, en particular en la formación de la voluntad del Estado y en la ejecución del Derecho europeo."
+  fuente: "Ley 2/1997, art. 1.1"
+  cita: "es un órgano de cooperación entre el Estado y las Comunidades Autónomas para articular adecuadamente la concurrencia de éstas en las cuestiones propias de su participación en los asuntos comunitarios europeos"
+  dificultad: 1
+
+- id: ue-06-q04
+  enunciado: "Según el artículo 4 de la Ley 8/1994, el Gobierno comparece ante el Pleno del Congreso de los Diputados para informar de lo decidido y debatir con los Grupos:"
+  opciones:
+    - "Antes de cada reunión del Consejo de la Unión Europea."
+    - "Al inicio de cada presidencia semestral del Consejo."
+    - "Después de cada Consejo Europeo, ordinario o extraordinario."
+    - "Una vez al año, al presentar el informe general de la Comisión."
+  correcta: 2
+  explicacion: "El Gobierno comparece ante el Pleno del Congreso con posterioridad a cada Consejo Europeo, ordinario o extraordinario. Las comparecencias previas a las reuniones del Consejo se hacen ante la Comisión Mixta, no ante el Pleno."
+  fuente: "Ley 8/1994, art. 4"
+  cita: "El Gobierno comparecerá ante el Pleno del Congreso de los Diputados, con posterioridad a cada Consejo Europeo, ordinario o extraordinario, para informar sobre lo allí decidido"
+  dificultad: 1
+
+- id: ue-06-q05
+  enunciado: "Según el artículo 5.3 de la Ley 8/1994, los dictámenes motivados sobre subsidiariedad aprobados por la Comisión Mixta o por los Plenos se remiten a los Presidentes del Parlamento Europeo, del Consejo y de la Comisión en el plazo máximo de:"
+  opciones:
+    - "Cuatro semanas desde la transmisión del proyecto."
+    - "Seis semanas desde la publicación del acto."
+    - "Tres meses desde la transmisión del proyecto."
+    - "Ocho semanas desde la transmisión del proyecto."
+  correcta: 3
+  explicacion: "El plazo es de ocho semanas desde que el proyecto de acto legislativo europeo se transmitió a las Cámaras. Cuatro semanas es el plazo de los Parlamentos autonómicos y seis semanas, el de la Comisión Mixta para pedir al Gobierno el recurso de anulación."
+  fuente: "Ley 8/1994, art. 5.3"
+  cita: "en el plazo máximo de ocho semanas desde que fue transmitido el proyecto de acto legislativo europeo a las Cámaras"
+  dificultad: 2
+
+- id: ue-06-q06
+  enunciado: "Según el artículo 6.2 de la Ley 8/1994, para que se tenga en consideración, el dictamen motivado de un Parlamento autonómico sobre subsidiariedad debe recibirse en el Congreso o en el Senado en el plazo de:"
+  opciones:
+    - "Dos semanas desde la remisión de la iniciativa europea."
+    - "Cuatro semanas desde la remisión de la iniciativa europea."
+    - "Seis semanas desde la remisión de la iniciativa europea."
+    - "Ocho semanas desde la remisión de la iniciativa europea."
+  correcta: 1
+  explicacion: "Las Cámaras remiten las iniciativas legislativas europeas a los Parlamentos autonómicos, cuyos dictámenes deben recibirse en cuatro semanas desde esa remisión para ser tenidos en consideración."
+  fuente: "Ley 8/1994, art. 6.2"
+  cita: "deberá haber sido recibido en el Congreso de los Diputados o en el Senado en el plazo de cuatro semanas desde la remisión de la iniciativa legislativa europea por las Cortes Generales"
+  dificultad: 2
+
+- id: ue-06-q07
+  enunciado: "Según el artículo 7 de la Ley 8/1994, el recurso de anulación ante el Tribunal de Justicia por infracción del principio de subsidiariedad que acuerde pedir la Comisión Mixta lo interpone:"
+  opciones:
+    - "La propia Comisión Mixta, en nombre de las Cortes Generales."
+    - "El Presidente del Congreso, sin intervención del Gobierno."
+    - "El Gobierno, que puede descartarlo de forma motivada."
+    - "El Defensor del Pueblo, a instancia de ambas Cámaras."
+  correcta: 2
+  explicacion: "En las seis semanas siguientes a la publicación del acto, la Comisión Mixta puede solicitar del Gobierno la interposición del recurso. El Gobierno puede descartarlo de forma motivada y debe justificarlo ante la Comisión Mixta si esta lo pide."
+  fuente: "Ley 8/1994, art. 7"
+  cita: "la Comisión Mixta para la Unión Europea podrá solicitar del Gobierno la interposición ante el Tribunal de Justicia de un recurso de anulación contra dicho acto por infracción del principio de subsidiariedad"
+  dificultad: 2
+
+- id: ue-06-q08
+  enunciado: "Según el artículo 2 de la Ley 8/1994, la Presidencia de la Comisión Mixta para la Unión Europea corresponde:"
+  opciones:
+    - "Al Presidente del Congreso o al diputado o senador en quien delegue."
+    - "Al Presidente del Senado o al diputado o senador en quien delegue."
+    - "Al diputado o senador que elija la propia Comisión Mixta por mayoría."
+    - "Al miembro del Gobierno responsable de los asuntos europeos."
+  correcta: 0
+  explicacion: "La preside el Presidente del Congreso de los Diputados o el diputado o senador en quien este delegue con carácter permanente. Sus acuerdos se adoptan por mayoría simple de los miembros presentes."
+  fuente: "Ley 8/1994, art. 2"
+  cita: "La Presidencia de la Comisión corresponderá al Presidente del Congreso de los Diputados o al diputado o senador en quien éste delegue con carácter permanente."
+  dificultad: 2
+
+- id: ue-06-q09
+  enunciado: "Según el Acuerdo de la Conferencia de 9 de diciembre de 2004 sobre la representación autonómica en las formaciones del Consejo de la Unión Europea, el representante autonómico incorporado a la delegación española:"
+  opciones:
+    - "Asume la jefatura de la delegación en los asuntos autonómicos."
+    - "Representa solo a la Comunidad Autónoma que lo ha propuesto."
+    - "Asiste como observador, sin formar parte de la delegación."
+    - "Es miembro de pleno derecho y representa a todas las Comunidades."
+  correcta: 3
+  explicacion: "Es miembro de pleno derecho de la delegación española a todos los efectos y representa al conjunto de las Comunidades Autónomas. Puede pedir la palabra al jefe de delegación, pero la responsabilidad última de las negociaciones corresponde siempre a este."
+  fuente: "Acuerdo CARCE de 9-12-2004 sobre representación autonómica en el Consejo, apartado 5.1"
+  cita: "El representante autonómico será miembro de pleno derecho de la delegación española a todos los efectos. Representará al conjunto de las Comunidades Autónomas."
+  dificultad: 2
+
+- id: ue-06-q10
+  enunciado: "Según el artículo 95.1 de la Constitución, la celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución exige:"
+  opciones:
+    - "La previa revisión constitucional."
+    - "Su autorización mediante ley orgánica."
+    - "La autorización del Congreso por tres quintos."
+    - "Un referéndum consultivo previo."
+  correcta: 0
+  explicacion: "Hace falta reformar antes la Constitución; el Gobierno o cualquiera de las Cámaras pueden pedir al Tribunal Constitucional que declare si existe contradicción (art. 95.2). Así se hizo en 1992, cuando se reformó el art. 13.2 para reconocer el sufragio pasivo de los extranjeros en las elecciones municipales."
+  fuente: "CE, art. 95.1"
+  cita: "La celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución exigirá la previa revisión constitucional."
+  dificultad: 3
+
+- id: ue-06-q11
+  enunciado: "Según el Acuerdo de la Conferencia de 9 de diciembre de 2004 sobre la Consejería para Asuntos Autonómicos en la Representación Permanente de España ante la Unión Europea, los nombramientos de los consejeros autonómicos tienen una vigencia de:"
+  opciones:
+    - "Un año, prorrogable por otro año más."
+    - "Cinco años, sin posibilidad de prórroga."
+    - "Tres años, prorrogables por períodos anuales."
+    - "Seis meses, coincidiendo con cada presidencia."
+  correcta: 2
+  explicacion: "Los nombramientos tienen una vigencia limitada a tres años y pueden prorrogarse por períodos anuales, previa conformidad de la Conferencia. Las Comunidades establecen por consenso un sistema que garantice la sucesión de consejeros propuestos por distintas Comunidades."
+  fuente: "Acuerdo CARCE de 9-12-2004 sobre la Consejería para Asuntos Autonómicos, apartado I.5"
+  cita: "Los nombramientos de los consejeros tendrán una vigencia temporal limitada a tres años. Podrán ser objeto de prórroga, por períodos anuales"
+  dificultad: 3
+
+- id: ue-06-q12
+  enunciado: "Según la Declaración n.º 17 aneja al Acta Final del Tratado de Lisboa, la primacía de los Tratados y del Derecho de la Unión sobre el Derecho de los Estados miembros:"
+  opciones:
+    - "Está recogida de forma expresa en el artículo 4 del Tratado de la Unión."
+    - "Resulta de una jurisprudencia reiterada del Tribunal de Justicia."
+    - "Se limita a los reglamentos y no alcanza a las directivas."
+    - "Depende de que cada Estado la reconozca en su Constitución."
+  correcta: 1
+  explicacion: "La Declaración recuerda que, con arreglo a una jurisprudencia reiterada del Tribunal de Justicia, los Tratados y el Derecho adoptado por la Unión priman sobre el Derecho de los Estados miembros. El dictamen del Servicio Jurídico del Consejo que la acompaña señala que los Tratados no mencionan la primacía y cita como primera sentencia Costa/ENEL (1964)."
+  fuente: "Declaración n.º 17 relativa a la primacía, aneja al Acta Final del Tratado de Lisboa"
+  cita: "con arreglo a una jurisprudencia reiterada del Tribunal de Justicia de la Unión Europea, los Tratados y el Derecho adoptado por la Unión sobre la base de los mismos priman sobre el Derecho de los Estados miembros"
+  dificultad: 3

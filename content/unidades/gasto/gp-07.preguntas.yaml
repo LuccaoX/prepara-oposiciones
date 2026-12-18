@@ -1,0 +1,155 @@
+- id: gp-07-q01
+  enunciado: "Según el artículo 33 de la Ley 33/1987, de Presupuestos Generales del Estado para 1988, las pagas extraordinarias de los funcionarios del Estado se devengan:"
+  opciones:
+    - "El último día hábil de los meses de junio y diciembre."
+    - "Por sextas partes, al final de cada mes del semestre."
+    - "El primer día hábil de los meses de junio y diciembre."
+    - "El día 1 de julio y el día 1 de enero."
+  correcta: 2
+  explicacion: "Se devengan el primer día hábil de junio y de diciembre, con referencia a la situación y derechos del funcionario en esas fechas, salvo las excepciones del propio artículo."
+  fuente: "Ley 33/1987, art. 33"
+  cita: "se devengarán el primer día hábil de los meses de junio y diciembre"
+  dificultad: 1
+
+- id: gp-07-q02
+  enunciado: "Según el Decreto 680/1974, el pago de las retribuciones del personal en activo de la Administración del Estado mediante transferencia a cuenta o mediante cheque nominativo se hace:"
+  opciones:
+    - "A opción de los interesados."
+    - "Según decida el habilitado de cada centro."
+    - "Mediante transferencia, sin posibilidad de cheque."
+    - "Según lo que fije cada año la Ley de Presupuestos."
+  correcta: 0
+  explicacion: "El art. 1 deja la elección al interesado entre la transferencia a una cuenta a su nombre y el cheque nominativo emitido por la entidad de crédito, y le permite cambiar de opción en cualquier momento."
+  fuente: "Decreto 680/1974, art. 1"
+  cita: "se hará a opción de los interesados por uno de los procedimientos siguientes"
+  dificultad: 1
+
+- id: gp-07-q03
+  enunciado: "Según la Orden de 30 de julio de 1992, cuando los derechos económicos se deban liquidar por días efectivos, el importe diario equivale a:"
+  opciones:
+    - "Un treintaiunavo del importe mensual."
+    - "La parte proporcional según los días naturales del mes."
+    - "Un trescientos sesenta y cincoavo del importe anual."
+    - "Un treintavo del importe mensual."
+  correcta: 3
+  explicacion: "El apartado 8 fija, a estos solos efectos, un importe diario de un treintavo del importe mensual de cada concepto retributivo, tenga el mes 28, 30 o 31 días."
+  fuente: "Orden de 30 de julio de 1992, apartado 8"
+  cita: "el importe diario equivalente a un treintavo del importe mensual del concepto retributivo correspondiente"
+  dificultad: 1
+
+- id: gp-07-q04
+  enunciado: "Según la Instrucción de operatoria contable en la ejecución del gasto del Estado, el pago de las retribuciones del personal en activo de la Administración General del Estado se efectúa:"
+  opciones:
+    - "Directamente por el Tesoro a cada empleado, sin intermediarios."
+    - "A través de las nóminas formuladas por los habilitados."
+    - "Mediante anticipos de caja fija de cada departamento."
+    - "Mediante pagos a justificar librados cada trimestre."
+  correcta: 1
+  explicacion: "La regla 66 dispone que se efectúa, en todos los casos, a través de las nóminas formuladas por los habilitados, en las que deben figurar todos los empleados en activo con derecho al cobro."
+  fuente: "Instrucción de operatoria contable, regla 66.1"
+  cita: "se efectuará, en todos los casos, a través de las nóminas formuladas por los correspondientes habilitados"
+  dificultad: 1
+
+- id: gp-07-q05
+  enunciado: "Según el artículo 34 de la Ley 33/1987, como regla general, las retribuciones de los funcionarios del Estado de carácter fijo y periodicidad mensual se hacen efectivas:"
+  opciones:
+    - "Por días, según los días efectivamente trabajados en el mes."
+    - "Por mensualidades completas, según la situación del primer día hábil del mes."
+    - "Por mensualidades completas, según la situación del último día del mes."
+    - "Por quincenas, según la situación al inicio de cada una."
+  correcta: 1
+  explicacion: "La regla general es la mensualidad completa, de acuerdo con la situación y derechos del funcionario el primer día hábil del mes. Solo en los supuestos tasados se liquida por días."
+  fuente: "Ley 33/1987, art. 34"
+  cita: "se harán efectivas por mensualidades completas y de acuerdo con la situación y derechos del funcionario referidos al primer día hábil del mes"
+  dificultad: 2
+
+- id: gp-07-q06
+  enunciado: "Según la regla 69 de la Instrucción de operatoria contable, los habilitados deben presentar los documentos OK o ADOK de las nóminas en la oficina de contabilidad:"
+  opciones:
+    - "Antes del día 5 de cada mes."
+    - "Con quince días de antelación al vencimiento."
+    - "Antes del día 7 de cada mes."
+    - "Dentro del mes siguiente al del pago."
+  correcta: 2
+  explicacion: "Los presentan antes del día 7 de cada mes, junto con los resúmenes de nómina. Además, el pago de las nóminas debe hacerse al menos cinco días antes del vencimiento (regla 69.4)."
+  fuente: "Instrucción de operatoria contable, regla 69.2"
+  cita: "antes del día 7 de cada mes"
+  dificultad: 2
+
+- id: gp-07-q07
+  enunciado: "Según la regla 67 de la Instrucción de operatoria contable, para las retribuciones de personal de carácter fijo y vencimiento periódico, al inicio del ejercicio el servicio gestor formula:"
+  opciones:
+    - "Un documento AD por el importe que prevea gastar en el ejercicio."
+    - "Un documento OK por el importe de la nómina de enero."
+    - "Un documento RC por el importe del crédito inicial del capítulo."
+    - "Un documento ADOK por el importe de cada mes del ejercicio."
+  correcta: 0
+  explicacion: "Se expide un AD por el gasto previsto en el ejercicio, que puede estimarse a partir de la nómina de enero y se ajusta con AD positivos o negativos. Por razones justificadas se admite también un ADOK por cada nómina aprobada."
+  fuente: "Instrucción de operatoria contable, regla 67.1"
+  cita: "al inicio del ejercicio, el Servicio gestor competente formulará un documento AD por el importe que se prevea gastar"
+  dificultad: 2
+
+- id: gp-07-q08
+  enunciado: "Según el Decreto 680/1974, las habilitaciones o pagadurías remiten las cuentas justificativas de los pagos de retribuciones del personal en activo:"
+  opciones:
+    - "Al Tribunal de Cuentas, dentro del trimestre siguiente al pago."
+    - "A la Intervención Delegada, antes del día 7 del mes siguiente."
+    - "A la Dirección General del Tesoro, junto con la nómina del mes."
+    - "Al órgano que reconoció la obligación, en el mes siguiente al pago."
+  correcta: 3
+  explicacion: "Se remiten al órgano que reconoció la obligación dentro del mes siguiente al del pago. Una vez aprobadas, quedan a disposición del Tribunal de Cuentas y de la Intervención Delegada."
+  fuente: "Decreto 680/1974, art. 6.3"
+  cita: "remitirán las cuentas justificativas al órgano que reconoció la obligación, dentro del mes siguiente a aquel en que se produjo el pago"
+  dificultad: 2
+
+- id: gp-07-q09
+  enunciado: "Según el artículo 34 de la Ley 33/1987, se liquidan por días las retribuciones mensuales de los funcionarios del Estado, entre otros casos:"
+  opciones:
+    - "En el mes de cambio de puesto dentro de la AGE."
+    - "En el mes en que se reconoce un nuevo trienio."
+    - "En el mes de toma de posesión del primer destino."
+    - "En el mes en que el funcionario se jubila por edad."
+  correcta: 2
+  explicacion: "La toma de posesión del primer destino es uno de los supuestos de liquidación por días. El cambio de puesto solo lo es si supone pasar a otra Administración, y el cese por jubilación se excluye expresamente."
+  fuente: "Ley 33/1987, art. 34.a)"
+  cita: "En el mes de toma de posesión del primer destino en un Cuerpo o Escala"
+  dificultad: 2
+
+- id: gp-07-q10
+  enunciado: "Según el artículo 33 de la Ley 33/1987, cuando el funcionario cesa en el servicio activo por jubilación, a efectos de la última paga extraordinaria los días del mes en que se produce el cese:"
+  opciones:
+    - "No se computan."
+    - "Se computan por días, a razón de un treintavo."
+    - "Se computan en proporción a seis meses."
+    - "Se computan como de un mes completo."
+  correcta: 3
+  explicacion: "En el cese, la última paga se devenga el día del cese en proporción al tiempo servido; pero si es por jubilación, fallecimiento o retiro, los días de ese mes se computan como un mes completo."
+  fuente: "Ley 33/1987, art. 33.d)"
+  cita: "los días del mes en que se produce dicho cese se computarán como de un mes completo"
+  dificultad: 3
+
+- id: gp-07-q11
+  enunciado: "Según el artículo 8 del Decreto 680/1974, las obligaciones del Estado por retribuciones del personal en activo se consideran extinguidas:"
+  opciones:
+    - "Cuando se transfiere a la cuenta del perceptor o se cobra el cheque."
+    - "Cuando el Tesoro transfiere el importe líquido a la cuenta de la Habilitación."
+    - "Cuando el órgano competente aprueba la cuenta justificativa del libramiento."
+    - "Cuando la oficina de contabilidad registra el documento OK de la nómina."
+  correcta: 0
+  explicacion: "La obligación se extingue con el pago final al perceptor: transferencia a su cuenta o cobro efectivo del cheque nominativo. La transferencia a la Habilitación no extingue la deuda, porque la Habilitación es solo un agente mediador."
+  fuente: "Decreto 680/1974, art. 8"
+  cita: "desde el momento en que queden efectuadas las transferencias a las cuentas corrientes de los perceptores, o sean hechos efectivos los cheques nominativos"
+  dificultad: 3
+
+- id: gp-07-q12
+  enunciado: "Según la disposición final tercera del Decreto 680/1974, las Habilitaciones y Pagadurías de Personal:"
+  opciones:
+    - "Son apoderados de los funcionarios que cobran a través de ellas."
+    - "Las dirigen funcionarios de carrera, no representantes del personal."
+    - "Están a cargo de quien elijan los funcionarios de la dependencia."
+    - "Pueden encomendarse a las entidades de crédito colaboradoras del Tesoro."
+  correcta: 1
+  explicacion: "Están a cargo de funcionarios de carrera cuyo nombramiento y remoción dependen exclusivamente de la potestad administrativa, por lo que no tienen el carácter de representantes de los funcionarios."
+  fuente: "Decreto 680/1974, disposición final tercera"
+  cita: "las Habilitaciones y Pagadurías de Personal estarán a cargo de funcionarios de carrera"
+  dificultad: 3

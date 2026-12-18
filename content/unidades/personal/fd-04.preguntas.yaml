@@ -1,0 +1,155 @@
+- id: fd-04-q01
+  enunciado: "Según el artículo 16.2 del TREBEP, la carrera profesional es:"
+  opciones:
+    - "El ascenso desde un cuerpo o escala de un Subgrupo a otro superior."
+    - "La progresión de grado, categoría o escalón sin cambiar de puesto de trabajo."
+    - "El conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional."
+    - "El procedimiento por el que se mide y valora la conducta profesional y el rendimiento."
+  correcta: 2
+  explicacion: "El art. 16.2 define la carrera profesional como el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad. Las demás opciones describen la promoción interna vertical, la carrera horizontal y la evaluación del desempeño."
+  fuente: "TREBEP, art. 16.2"
+  cita: "La carrera profesional es el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad."
+  dificultad: 1
+
+- id: fd-04-q02
+  enunciado: "Según el artículo 18.2 del TREBEP, para participar en la promoción interna el funcionario debe tener una antigüedad de, al menos:"
+  opciones:
+    - "Dos años de servicio activo en el Subgrupo inferior."
+    - "Tres años de servicio activo en el Subgrupo inferior."
+    - "Cinco años de servicio activo en el Subgrupo inferior."
+    - "Un año de servicio activo en el Subgrupo inferior."
+  correcta: 0
+  explicacion: "El art. 18.2 exige poseer los requisitos de ingreso, una antigüedad de al menos dos años de servicio activo en el Subgrupo inferior (o Grupo, si no tiene Subgrupo) y superar las pruebas selectivas."
+  fuente: "TREBEP, art. 18.2"
+  cita: "tener una antigüedad de, al menos, dos años de servicio activo en el inferior Subgrupo"
+  dificultad: 1
+
+- id: fd-04-q03
+  enunciado: "Según la Ley 30/1984 y el Reglamento General de Ingreso, los puestos de trabajo se clasifican en:"
+  opciones:
+    - "28 niveles."
+    - "24 niveles."
+    - "36 niveles."
+    - "30 niveles."
+  correcta: 3
+  explicacion: "Los arts. 21.1.a) de la Ley 30/1984 y 70.1 del RGI clasifican los puestos de trabajo en 30 niveles."
+  fuente: "RGI, art. 70.1"
+  cita: "Los puestos de trabajo se clasifican en 30 niveles."
+  dificultad: 1
+
+- id: fd-04-q04
+  enunciado: "Según el artículo 16.3 del TREBEP, la carrera vertical consiste en:"
+  opciones:
+    - "La progresión de grado, categoría o escalón sin necesidad de cambiar de puesto."
+    - "El ascenso en la estructura de puestos de trabajo por los procedimientos de provisión."
+    - "El ascenso desde un cuerpo o escala de un Subgrupo a otro superior."
+    - "El acceso a cuerpos o escalas del mismo Subgrupo profesional."
+  correcta: 1
+  explicacion: "La carrera vertical es el ascenso en la estructura de puestos de trabajo por los procedimientos de provisión (art. 16.3.b). Las otras opciones son la carrera horizontal y la promoción interna vertical y horizontal."
+  fuente: "TREBEP, art. 16.3.b)"
+  cita: "Carrera vertical, que consiste en el ascenso en la estructura de puestos de trabajo por los procedimientos de provisión establecidos en el capítulo III del título V de este Estatuto."
+  dificultad: 2
+
+- id: fd-04-q05
+  enunciado: "Según el artículo 70.2 del Reglamento General de Ingreso, el grado personal se adquiere por el desempeño de uno o más puestos del nivel correspondiente durante:"
+  opciones:
+    - "Dos años continuados o tres con interrupción."
+    - "Tres años continuados o cuatro con interrupción."
+    - "Dos años continuados o cuatro con interrupción."
+    - "Un año continuado o dos con interrupción."
+  correcta: 0
+  explicacion: "El grado personal se consolida con dos años continuados o tres con interrupción en puestos del nivel correspondiente, cualquiera que fuera el sistema de provisión."
+  fuente: "RGI, art. 70.2; Ley 30/1984, art. 21.1.d)"
+  cita: "durante dos años continuados o tres con interrupción"
+  dificultad: 2
+
+- id: fd-04-q06
+  enunciado: "Según la disposición transitoria sexta del Real Decreto-ley 6/2023, el intervalo de niveles de los puestos del subgrupo C2 va:"
+  opciones:
+    - "Del nivel 16 al nivel 22."
+    - "Del nivel 9 al nivel 18."
+    - "Del nivel 14 al nivel 18."
+    - "Del nivel 12 al nivel 20."
+  correcta: 2
+  explicacion: "La disposición transitoria sexta del RDL 6/2023 fija para el subgrupo C2 los niveles 14 a 18 (para C1, 16 a 22). El intervalo 9-18 es el que el RGI de 1995 asignaba al antiguo grupo D."
+  fuente: "RDL 6/2023, disposición transitoria sexta"
+  cita: "Grupo C2. | 14 | 18"
+  dificultad: 2
+
+- id: fd-04-q07
+  enunciado: "Según el artículo 74 del Reglamento General de Ingreso, la promoción interna se efectuará mediante el sistema de:"
+  opciones:
+    - "Concurso de méritos o libre designación."
+    - "Concurso-oposición, exclusivamente."
+    - "Concurso, oposición o concurso-oposición, indistintamente."
+    - "Oposición o concurso-oposición."
+  correcta: 3
+  explicacion: "El art. 74.1 RGI dispone que la promoción interna se efectuará mediante oposición o concurso-oposición, con sujeción a los principios de igualdad, mérito, capacidad y publicidad. Concurso y libre designación son sistemas de provisión de puestos, no de promoción interna."
+  fuente: "RGI, art. 74.1"
+  cita: "La promoción interna se efectuará mediante el sistema de oposición o concurso-oposición"
+  dificultad: 2
+
+- id: fd-04-q08
+  enunciado: "Según el artículo 122 del Real Decreto-ley 6/2023, la carrera horizontal del personal funcionario de la Administración del Estado se organiza en:"
+  opciones:
+    - "Cuatro tramos, con cinco años de permanencia para el primero y seis para los siguientes."
+    - "Cuatro tramos, con seis años de permanencia para el primero y cinco para los siguientes."
+    - "Cinco tramos, con cinco años de permanencia mínima en cada uno de ellos."
+    - "Tres tramos, con seis años de permanencia mínima en cada uno de ellos."
+  correcta: 0
+  explicacion: "El art. 122.2 establece 4 tramos en cada grupo o subgrupo, con ascensos consecutivos y un periodo mínimo de cinco años de servicios efectivos para el primer tramo y de seis años para los siguientes."
+  fuente: "RDL 6/2023, art. 122.2"
+  cita: "un periodo mínimo de cinco años de servicios efectivos en el caso del primer tramo y de seis años en los siguientes."
+  dificultad: 3
+
+- id: fd-04-q09
+  enunciado: "Según el artículo 79 del Reglamento General de Ingreso, las plazas convocadas para promoción interna que quedan desiertas porque los aspirantes no alcanzan la puntuación mínima:"
+  opciones:
+    - "Se acumulan siempre a las de acceso libre de la misma convocatoria, sin excepción."
+    - "Se acumulan a las de acceso libre, salvo en convocatorias independientes de promoción interna."
+    - "Se ofertan de nuevo en la siguiente convocatoria de promoción interna que se publique."
+    - "Se amortizan y desaparecen de la relación de puestos de trabajo del departamento."
+  correcta: 1
+  explicacion: "El art. 79 RGI ordena acumular las vacantes desiertas de promoción interna a las de acceso libre, salvo en el caso de convocatorias independientes de promoción interna."
+  fuente: "RGI, art. 79"
+  cita: "se acumularán a las que se ofrezcan al resto de los aspirantes de acceso libre, salvo en el caso de convocatorias independientes de promoción interna."
+  dificultad: 2
+
+- id: fd-04-q10
+  enunciado: "Según el artículo 20.1 del TREBEP, la evaluación del desempeño es el procedimiento mediante el cual:"
+  opciones:
+    - "Se asigna a cada puesto de trabajo su nivel y su complemento de destino."
+    - "Se cubren los puestos de trabajo vacantes por el sistema de concurso de méritos."
+    - "Se reconoce y anota el grado personal consolidado por cada funcionario de carrera."
+    - "Se mide y valora la conducta profesional y el rendimiento o el logro de resultados."
+  correcta: 3
+  explicacion: "El art. 20.1 define la evaluación del desempeño como el procedimiento mediante el cual se mide y valora la conducta profesional y el rendimiento o el logro de resultados."
+  fuente: "TREBEP, art. 20.1"
+  cita: "La evaluación del desempeño es el procedimiento mediante el cual se mide y valora la conducta profesional y el rendimiento o el logro de resultados."
+  dificultad: 1
+
+- id: fd-04-q11
+  enunciado: "Según la disposición adicional vigesimosegunda de la Ley 30/1984, quien no tenga la titulación exigida puede promocionar desde el antiguo grupo D (hoy C2) al grupo C (hoy C1) si acredita:"
+  opciones:
+    - "Cinco años de antigüedad en el grupo D, o tres años y un curso específico de formación."
+    - "Ocho años de antigüedad en el grupo D, o cuatro años y un curso específico de formación."
+    - "Diez años de antigüedad en el grupo D, o cinco años y un curso específico de formación."
+    - "Diez años de antigüedad en el grupo D, sin ninguna otra alternativa posible."
+  correcta: 2
+  explicacion: "La disposición adicional vigesimosegunda exige la titulación correspondiente o una antigüedad de diez años en un cuerpo o escala del grupo D, o de cinco años y la superación de un curso específico de formación al que se accede por criterios objetivos. El sistema es el concurso-oposición."
+  fuente: "Ley 30/1984, disposición adicional vigesimosegunda"
+  cita: "una antigüedad de diez años en un cuerpo o escala del grupo D, o de cinco años y la superación de un curso específico de formación"
+  dificultad: 3
+
+- id: fd-04-q12
+  enunciado: "Un funcionario con grado personal 15 obtiene un puesto de nivel 18. Según el artículo 70.2 del Reglamento General de Ingreso, tras dos años de servicios continuados en ese puesto consolidará:"
+  opciones:
+    - "El grado 18."
+    - "El grado 17."
+    - "El grado 16."
+    - "Ningún grado, porque el puesto supera el suyo en más de dos niveles."
+  correcta: 1
+  explicacion: "Cuando el puesto es superior en más de dos niveles al grado personal (aquí, tres), se consolida cada dos años de servicios continuados el grado superior en dos niveles al que se tenía (15 + 2 = 17), sin superar nunca el nivel del puesto."
+  fuente: "RGI, art. 70.2"
+  cita: "consolidarán cada dos años de servicios continuados el grado superior en dos niveles al que poseyesen"
+  dificultad: 3

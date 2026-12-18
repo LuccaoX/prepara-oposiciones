@@ -1,0 +1,155 @@
+- id: rv-09-q01
+  enunciado: "Según el artículo 106.2 de la Constitución, los particulares tienen derecho a ser indemnizados por toda lesión que sea consecuencia del funcionamiento de los servicios públicos, salvo en los casos de:"
+  opciones:
+    - "Fuerza mayor."
+    - "Caso fortuito."
+    - "Funcionamiento normal de los servicios."
+    - "Daños causados por personal laboral."
+  correcta: 0
+  explicacion: "El art. 106.2 CE solo exceptúa los casos de fuerza mayor. La Administración responde tanto por el funcionamiento normal como por el anormal (art. 32.1 LRJSP)."
+  fuente: "CE, art. 106.2"
+  cita: "salvo en los casos de fuerza mayor, siempre que la lesión sea consecuencia del funcionamiento de los servicios públicos."
+  dificultad: 1
+
+- id: rv-09-q02
+  enunciado: "Según el artículo 32.2 de la Ley 40/2015, el daño alegado en una reclamación de responsabilidad patrimonial habrá de ser, en todo caso:"
+  opciones:
+    - "Grave, permanente y causado por funcionamiento anormal."
+    - "Efectivo, previsible e imputable a un funcionario concreto."
+    - "Superior a 600 euros y acreditado mediante informe pericial."
+    - "Efectivo, evaluable económicamente e individualizado."
+  correcta: 3
+  explicacion: "El art. 32.2 LRJSP exige que el daño sea efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas. No se exige culpa ni funcionamiento anormal, ni una cuantía mínima."
+  fuente: "LRJSP, art. 32.2"
+  cita: "el daño alegado habrá de ser efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas."
+  dificultad: 1
+
+- id: rv-09-q03
+  enunciado: "La responsabilidad patrimonial de las Administraciones públicas surge cuando la lesión es consecuencia del funcionamiento de los servicios públicos:"
+  opciones:
+    - "Únicamente anormal."
+    - "Normal o anormal."
+    - "Anormal y culpable."
+    - "Normal, solo si así lo prevé una ley."
+  correcta: 1
+  explicacion: "El art. 32.1 LRJSP habla del funcionamiento normal o anormal de los servicios públicos, por eso se dice que la responsabilidad es objetiva."
+  fuente: "LRJSP, art. 32.1"
+  cita: "siempre que la lesión sea consecuencia del funcionamiento normal o anormal de los servicios públicos"
+  dificultad: 1
+
+- id: rv-09-q04
+  enunciado: "Según el artículo 149.1.18.ª de la Constitución, la competencia sobre el sistema de responsabilidad de todas las Administraciones públicas corresponde:"
+  opciones:
+    - "A las Comunidades Autónomas, cada una en su territorio."
+    - "A cada Administración, respecto de su propia actividad."
+    - "Al Estado, como competencia exclusiva."
+    - "A las Entidades locales, en materia de servicios municipales."
+  correcta: 2
+  explicacion: "El art. 149.1.18.ª CE incluye entre las competencias exclusivas del Estado «el sistema de responsabilidad de todas las Administraciones públicas». Por eso el régimen es unitario."
+  fuente: "CE, art. 149.1.18.ª"
+  cita: "el sistema de responsabilidad de todas las Administraciones públicas."
+  dificultad: 1
+
+- id: rv-09-q05
+  enunciado: "Según el artículo 32.1 de la Ley 40/2015, la anulación en vía administrativa o judicial de un acto administrativo:"
+  opciones:
+    - "Genera siempre derecho a indemnización a favor del interesado."
+    - "No presupone, por sí misma, derecho a la indemnización."
+    - "Genera derecho a indemnización solo si la anulación es judicial."
+    - "Excluye en todo caso el derecho a indemnización."
+  correcta: 1
+  explicacion: "El art. 32.1, párrafo segundo, dice que la anulación de actos o disposiciones no presupone, por sí misma, derecho a la indemnización: hay que acreditar los requisitos de la responsabilidad."
+  fuente: "LRJSP, art. 32.1"
+  cita: "no presupone, por sí misma, derecho a la indemnización."
+  dificultad: 2
+
+- id: rv-09-q06
+  enunciado: "Cuando de la gestión derivada de fórmulas conjuntas de actuación entre varias Administraciones públicas se derive responsabilidad, las Administraciones intervinientes responden frente al particular:"
+  opciones:
+    - "De forma solidaria, en todo caso."
+    - "De forma mancomunada, según su participación en la financiación."
+    - "Solo la que haya iniciado la actuación conjunta."
+    - "Solo la de mayor nivel territorial."
+  correcta: 0
+  explicacion: "El art. 33.1 LRJSP establece la responsabilidad solidaria frente al particular en todo caso; el instrumento regulador puede distribuir la responsabilidad entre ellas internamente."
+  fuente: "LRJSP, art. 33.1"
+  cita: "las Administraciones intervinientes responderán frente al particular, en todo caso, de forma solidaria."
+  dificultad: 2
+
+- id: rv-09-q07
+  enunciado: "Según el artículo 34.1 de la Ley 40/2015, no son indemnizables los daños que se deriven de hechos o circunstancias:"
+  opciones:
+    - "Producidos por el funcionamiento normal de los servicios públicos."
+    - "Causados por personal interino o temporal al servicio de la Administración."
+    - "Producidos en el ejercicio de potestades discrecionales de la Administración."
+    - "Imprevisibles o inevitables según el estado de la ciencia o de la técnica."
+  correcta: 3
+  explicacion: "El art. 34.1 excluye los llamados riesgos del desarrollo: daños de hechos que no se hubiesen podido prever o evitar según el estado de los conocimientos de la ciencia o de la técnica existentes en el momento de producirse, sin perjuicio de las prestaciones que establezcan las leyes."
+  fuente: "LRJSP, art. 34.1"
+  cita: "No serán indemnizables los daños que se deriven de hechos o circunstancias que no se hubiesen podido prever o evitar según el estado de los conocimientos de la ciencia o de la técnica"
+  dificultad: 2
+
+- id: rv-09-q08
+  enunciado: "Si la lesión es consecuencia de la aplicación de una ley declarada inconstitucional, procede la indemnización cuando el particular:"
+  opciones:
+    - "Lo solicite en el año siguiente a la entrada en vigor de la ley después anulada."
+    - "Haya interpuesto recurso de amparo ante el Tribunal Constitucional contra la ley."
+    - "Alegó la inconstitucionalidad en un recurso desestimado por sentencia firme."
+    - "Acredite que la ley le causó un daño especial, grave y desproporcionado."
+  correcta: 2
+  explicacion: "El art. 32.4 LRJSP exige que el particular haya obtenido, en cualquier instancia, sentencia firme desestimatoria de un recurso contra la actuación que ocasionó el daño, siempre que hubiera alegado la inconstitucionalidad posteriormente declarada."
+  fuente: "LRJSP, art. 32.4"
+  cita: "siempre que se hubiera alegado la inconstitucionalidad posteriormente declarada."
+  dificultad: 2
+
+- id: rv-09-q09
+  enunciado: "Según el artículo 32.7 de la Ley 40/2015, la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia se regirá por:"
+  opciones:
+    - "La Ley Orgánica del Poder Judicial."
+    - "La propia Ley 40/2015, sin especialidades."
+    - "La Ley de Enjuiciamiento Civil."
+    - "La Ley Orgánica del Tribunal Constitucional."
+  correcta: 0
+  explicacion: "El art. 32.7 remite a la Ley Orgánica 6/1985, del Poder Judicial. El art. 121 CE reconoce la indemnización por error judicial y por funcionamiento anormal de la Administración de Justicia."
+  fuente: "LRJSP, art. 32.7"
+  cita: "La responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia se regirá por la Ley Orgánica 6/1985"
+  dificultad: 2
+
+- id: rv-09-q10
+  enunciado: "Cuando varias Administraciones concurren en la producción del daño fuera de una fórmula conjunta de actuación, la responsabilidad se fija para cada una atendiendo a los criterios de:"
+  opciones:
+    - "Población, presupuesto y número de empleados públicos afectados."
+    - "Antigüedad de la competencia, jerarquía y territorio."
+    - "Participación en la financiación, en exclusiva."
+    - "Competencia, interés público tutelado e intensidad de la intervención."
+  correcta: 3
+  explicacion: "El art. 33.2 LRJSP usa los criterios de competencia, interés público tutelado e intensidad de la intervención; si no es posible determinarla, la responsabilidad es solidaria. La mayor participación en la financiación sirve para fijar qué Administración tramita en las fórmulas conjuntas (art. 33.3)."
+  fuente: "LRJSP, art. 33.2"
+  cita: "atendiendo a los criterios de competencia, interés público tutelado e intensidad de la intervención."
+  dificultad: 3
+
+- id: rv-09-q11
+  enunciado: "Además de la sentencia firme desestimatoria previa, para indemnizar daños causados por una norma contraria al Derecho de la Unión Europea el artículo 32.5 de la Ley 40/2015 exige, entre otros requisitos, que:"
+  opciones:
+    - "La norma haya sido aprobada por el Consejo de Ministros."
+    - "El incumplimiento esté suficientemente caracterizado."
+    - "La Comisión Europea haya iniciado un procedimiento de infracción."
+    - "El daño supere los 50.000 euros."
+  correcta: 1
+  explicacion: "El art. 32.5 exige además que la norma tenga por objeto conferir derechos a los particulares, que el incumplimiento esté suficientemente caracterizado y que exista relación de causalidad directa entre el incumplimiento y el daño."
+  fuente: "LRJSP, art. 32.5"
+  cita: "b) El incumplimiento ha de estar suficientemente caracterizado."
+  dificultad: 3
+
+- id: rv-09-q12
+  enunciado: "Los daños causados a terceros durante la ejecución de un contrato administrativo son responsabilidad de la Administración, y no del contratista, cuando:"
+  opciones:
+    - "El contratista sea una pequeña o mediana empresa sin seguro de responsabilidad."
+    - "El daño se produzca en un bien de dominio público de la propia Administración."
+    - "Sean consecuencia inmediata y directa de una orden de la Administración."
+    - "El contrato se haya adjudicado sin publicidad por procedimiento negociado."
+  correcta: 2
+  explicacion: "El art. 196.2 LCSP hace responsable a la Administración cuando los daños son consecuencia inmediata y directa de una orden suya, o de los vicios del proyecto en el contrato de obras. En los demás casos, indemniza el contratista (art. 196.1)."
+  fuente: "LCSP, art. 196.2"
+  cita: "Cuando tales daños y perjuicios hayan sido ocasionados como consecuencia inmediata y directa de una orden de la Administración, será esta responsable"
+  dificultad: 3

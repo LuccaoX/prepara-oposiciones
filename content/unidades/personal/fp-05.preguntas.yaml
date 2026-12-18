@@ -1,0 +1,155 @@
+- id: fp-05-q01
+  enunciado: "Según el artículo 61.6 del TREBEP, los sistemas selectivos de funcionarios de carrera son:"
+  opciones:
+    - "La oposición y el concurso-oposición."
+    - "La oposición, el concurso y la libre designación."
+    - "El concurso y el concurso-oposición."
+    - "La oposición y la entrevista curricular."
+  correcta: 0
+  explicacion: "El art. 61.6 TREBEP fija como sistemas de los funcionarios de carrera la oposición y el concurso-oposición. El concurso solo puede aplicarse por ley y con carácter excepcional; la libre designación es una forma de provisión de puestos, no de selección."
+  fuente: "TREBEP, art. 61.6"
+  cita: "Los sistemas selectivos de funcionarios de carrera serán los de oposición y concurso-oposición"
+  dificultad: 1
+
+- id: fp-05-q02
+  enunciado: "Según el artículo 60.2 del TREBEP, ¿quién NO puede formar parte de un órgano de selección?"
+  opciones:
+    - "Un funcionario de carrera de un cuerpo distinto al convocado."
+    - "Un funcionario con titulación superior a la exigida."
+    - "Un funcionario interino."
+    - "Un funcionario destinado en otro Departamento ministerial."
+  correcta: 2
+  explicacion: "El art. 60.2 TREBEP excluye al personal de elección o de designación política, a los funcionarios interinos y al personal eventual. Que el miembro sea de otro cuerpo o tenga titulación superior no lo impide."
+  fuente: "TREBEP, art. 60.2"
+  cita: "El personal de elección o de designación política, los funcionarios interinos y el personal eventual no podrán formar parte de los órganos de selección."
+  dificultad: 1
+
+- id: fp-05-q03
+  enunciado: "Según el Real Decreto 364/1995, la solicitud para participar en un proceso de ingreso debe presentarse en el plazo de:"
+  opciones:
+    - "Quince días hábiles desde la publicación de la convocatoria."
+    - "Veinte días naturales desde el siguiente a la publicación de la convocatoria."
+    - "Diez días hábiles desde el siguiente a la publicación de la convocatoria."
+    - "Un mes desde la publicación de la convocatoria."
+  correcta: 1
+  explicacion: "El art. 18.1 del RD 364/1995 fija veinte días naturales a partir del siguiente al de publicación de la convocatoria en el BOE. Diez días hábiles es el plazo para subsanar tras la lista de admitidos (art. 20.1)."
+  fuente: "RD 364/1995, art. 18.1"
+  cita: "deberá presentarse en el plazo de veinte días naturales a partir del siguiente al de publicación de la convocatoria respectiva"
+  dificultad: 1
+
+- id: fp-05-q04
+  enunciado: "Según el Real Decreto 364/1995, ¿cuál es el sistema ordinario de ingreso del personal funcionario en la AGE?"
+  opciones:
+    - "El concurso-oposición."
+    - "El concurso de méritos."
+    - "La libre designación."
+    - "La oposición."
+  correcta: 3
+  explicacion: "El art. 4.1 del RD 364/1995 dice que la oposición será el sistema ordinario de ingreso, salvo que por la naturaleza de las funciones sea más adecuado el concurso-oposición y, excepcionalmente, el concurso."
+  fuente: "RD 364/1995, art. 4.1"
+  cita: "La oposición será el sistema ordinario de ingreso"
+  dificultad: 1
+
+- id: fp-05-q05
+  enunciado: "Según el TREBEP, el sistema de concurso, que consiste únicamente en la valoración de méritos, puede aplicarse a la selección de funcionarios de carrera:"
+  opciones:
+    - "Cuando lo decida motivadamente la convocatoria."
+    - "Siempre que se trate de cuerpos del Subgrupo C2."
+    - "Solo en virtud de ley y con carácter excepcional."
+    - "Cuando el número de aspirantes sea muy elevado."
+  correcta: 2
+  explicacion: "El art. 61.6 TREBEP dice que solo en virtud de ley podrá aplicarse, con carácter excepcional, el sistema de concurso. El art. 114.6 RDL 6/2023 lo reitera para la Administración del Estado."
+  fuente: "TREBEP, art. 61.6"
+  cita: "Sólo en virtud de ley podrá aplicarse, con carácter excepcional, el sistema de concurso que consistirá únicamente en la valoración de méritos."
+  dificultad: 2
+
+- id: fp-05-q06
+  enunciado: "Según el Real Decreto 364/1995, los Tribunales de selección estarán constituidos por:"
+  opciones:
+    - "Un número impar de miembros, funcionarios de carrera, no inferior a cinco."
+    - "Un número impar de miembros, no inferior a tres, de cualquier clase de personal."
+    - "Un número par de miembros, funcionarios de carrera, no inferior a cuatro."
+    - "Un número impar de miembros, funcionarios de carrera, no inferior a siete."
+  correcta: 0
+  explicacion: "El art. 11 del RD 364/1995 exige un número impar de miembros, funcionarios de carrera, no inferior a cinco, con igual número de suplentes y titulación igual o superior a la exigida para el ingreso."
+  fuente: "RD 364/1995, art. 11"
+  cita: "Estarán constituidos por un número impar de miembros, funcionarios de carrera, no inferior a cinco"
+  dificultad: 2
+
+- id: fp-05-q07
+  enunciado: "Según el artículo 61.3 del TREBEP, cuando un proceso selectivo incluye la valoración de méritos, a esta se le otorgará:"
+  opciones:
+    - "Como máximo, el cuarenta por ciento de la puntuación total del proceso."
+    - "Una puntuación decisiva, si así lo establece expresamente la convocatoria."
+    - "Valor únicamente para deshacer los empates entre aspirantes aprobados."
+    - "Una puntuación proporcionada que nunca decida por sí sola el resultado."
+  correcta: 3
+  explicacion: "El art. 61.3 TREBEP solo permite otorgar a los méritos una puntuación proporcionada que no determinará, en ningún caso, por sí misma el resultado del proceso selectivo. El TREBEP no fija un porcentaje máximo."
+  fuente: "TREBEP, art. 61.3"
+  cita: "sólo podrán otorgar a dicha valoración una puntuación proporcionada que no determinará, en ningún caso, por sí misma el resultado del proceso selectivo."
+  dificultad: 2
+
+- id: fp-05-q08
+  enunciado: "Según el Real Decreto 364/1995, desde la total conclusión de un ejercicio hasta el comienzo del siguiente deberá transcurrir un plazo:"
+  opciones:
+    - "Mínimo de cuarenta y ocho horas y máximo de treinta días naturales."
+    - "Mínimo de setenta y dos horas y máximo de cuarenta y cinco días naturales."
+    - "Mínimo de veinticuatro horas y máximo de dos meses."
+    - "Mínimo de setenta y dos horas y máximo de tres meses."
+  correcta: 1
+  explicacion: "El art. 16.j) del RD 364/1995 fija un mínimo de setenta y dos horas y un máximo de cuarenta y cinco días naturales entre ejercicios."
+  fuente: "RD 364/1995, art. 16.j)"
+  cita: "deberá transcurrir un plazo mínimo de setenta y dos horas y máximo de cuarenta y cinco días naturales."
+  dificultad: 2
+
+- id: fp-05-q09
+  enunciado: "Según el Real Decreto 364/1995, la resolución que aprueba la lista de admitidos y excluidos señalará un plazo para subsanación de:"
+  opciones:
+    - "Veinte días naturales."
+    - "Quince días hábiles."
+    - "Cinco días hábiles."
+    - "Diez días hábiles."
+  correcta: 3
+  explicacion: "El art. 20.1 del RD 364/1995 prevé un plazo de diez días hábiles para subsanación. La propia resolución debe dictarse en el plazo máximo de un mes desde que expira el plazo de solicitudes."
+  fuente: "RD 364/1995, art. 20.1"
+  cita: "señalándose un plazo de diez días hábiles para subsanación"
+  dificultad: 2
+
+- id: fp-05-q10
+  enunciado: "Según el Real Decreto-ley 6/2023, ¿cuál de estas personas puede formar parte de un órgano de selección de la Administración del Estado?"
+  opciones:
+    - "Una persona que tenga la consideración de alto cargo del Estado."
+    - "Un funcionario de carrera formado en técnicas de selección."
+    - "Un trabajador con contrato laboral temporal en el mismo ministerio."
+    - "Un funcionario interino con amplia experiencia en la materia."
+  correcta: 1
+  explicacion: "El art. 115.2 RDL 6/2023 excluye a los altos cargos, al personal de elección o designación política, a los funcionarios interinos, al personal laboral no fijo y al personal eventual. La formación en técnicas de selección, que organiza el INAP, se valora para formar estos órganos (art. 115.5)."
+  fuente: "Real Decreto-ley 6/2023, art. 115.2"
+  cita: "No podrán formar parte de los órganos de selección quienes tengan la consideración de alto cargo"
+  dificultad: 3
+
+- id: fp-05-q11
+  enunciado: "Según el Real Decreto 364/1995, no pueden formar parte de los órganos de selección los funcionarios que hayan realizado tareas de preparación de aspirantes a pruebas selectivas:"
+  opciones:
+    - "En los dos años anteriores a la publicación de la convocatoria."
+    - "En los tres años anteriores a la publicación de la convocatoria."
+    - "En los cinco años anteriores a la publicación de la convocatoria."
+    - "En el año natural anterior a la publicación de la convocatoria."
+  correcta: 2
+  explicacion: "El art. 13.2 del RD 364/1995 fija ese impedimento para quienes hayan preparado aspirantes en los cinco años anteriores a la publicación de la convocatoria."
+  fuente: "RD 364/1995, art. 13.2"
+  cita: "hubiesen realizado tareas de preparación de aspirantes a pruebas selectivas en los cinco años anteriores a la publicación de la correspondiente convocatoria."
+  dificultad: 3
+
+- id: fp-05-q12
+  enunciado: "Según el Real Decreto-ley 6/2023, en el sistema de concurso-oposición:"
+  opciones:
+    - "Solo se valora la fase de concurso a quien ha superado la fase de oposición."
+    - "La fase de concurso se celebra en primer lugar y tiene carácter eliminatorio."
+    - "La puntuación de la fase de concurso puede decidir por sí sola el resultado."
+    - "Los méritos se valoran a todos los aspirantes admitidos."
+  correcta: 0
+  explicacion: "El art. 114.7 RDL 6/2023 dice que para la valoración de la fase de concurso será necesario haber superado la fase de oposición, y que su puntuación nunca determinará por sí sola el resultado."
+  fuente: "Real Decreto-ley 6/2023, art. 114.7"
+  cita: "Para la valoración de la fase de concurso será necesario haber superado la fase de oposición."
+  dificultad: 3

@@ -93,7 +93,7 @@ function review(app, session) {
     const chosen = rows.filter((r) => r.q && fn(r));
     list.replaceChildren(...(chosen.length ? chosen.map((r) => h("article", { class: "card" },
       h("p", { class: "q-number" }, `Pregunta ${r.i + 1}`),
-      questionView(r.q, { chosen: r.chosen, reveal: true, disabled: true }),
+      questionView(r.q, { chosen: r.chosen, reveal: true, disabled: true, contextOpen: false }),
       explanation(r.q, r.chosen))) : [h("p", { class: "hint" }, "Ninguna.")]));
   }
   show(filters[0][1], buttons[0]);

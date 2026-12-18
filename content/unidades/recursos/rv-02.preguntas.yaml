@@ -1,0 +1,155 @@
+- id: rv-02-q01
+  enunciado: "Según el artículo 112.3 de la Ley 39/2015, contra las disposiciones administrativas de carácter general:"
+  opciones:
+    - "Cabe recurso de alzada ante el órgano superior al que las aprobó."
+    - "Cabe recurso potestativo de reposición en el plazo de un mes."
+    - "Solo cabe el recurso extraordinario de revisión."
+    - "No cabe recurso en vía administrativa."
+  correcta: 3
+  explicacion: "El art. 112.3 dispone que contra las disposiciones administrativas de carácter general no cabrá recurso en vía administrativa; se impugnan directamente ante la jurisdicción contencioso-administrativa."
+  fuente: "LPAC, art. 112.3"
+  cita: "Contra las disposiciones administrativas de carácter general no cabrá recurso en vía administrativa."
+  dificultad: 1
+
+- id: rv-02-q02
+  enunciado: "Como regla general, la interposición de un recurso administrativo:"
+  opciones:
+    - "No suspende la ejecución del acto impugnado."
+    - "Suspende automáticamente la ejecución del acto impugnado."
+    - "Suspende la ejecución solo si el recurso es de alzada."
+    - "Suspende la ejecución hasta que se dicte la audiencia."
+  correcta: 0
+  explicacion: "El art. 117.1 establece que la interposición de cualquier recurso, salvo que una disposición establezca lo contrario, no suspenderá la ejecución del acto impugnado."
+  fuente: "LPAC, art. 117.1"
+  cita: "La interposición de cualquier recurso, excepto en los casos en que una disposición establezca lo contrario, no suspenderá la ejecución del acto impugnado."
+  dificultad: 1
+
+- id: rv-02-q03
+  enunciado: "Si el recurrente califica erróneamente su recurso administrativo, según el artículo 115.2 de la Ley 39/2015:"
+  opciones:
+    - "El recurso se inadmitirá por defecto de forma."
+    - "No es obstáculo para su tramitación, siempre que se deduzca su verdadero carácter."
+    - "Se le requerirá para que lo subsane en diez días, con archivo si no lo hace."
+    - "Se tramitará siempre como recurso potestativo de reposición."
+  correcta: 1
+  explicacion: "El art. 115.2 dice que el error o la ausencia de la calificación del recurso por parte del recurrente no será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter."
+  fuente: "LPAC, art. 115.2"
+  cita: "El error o la ausencia de la calificación del recurso por parte del recurrente no será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter."
+  dificultad: 1
+
+- id: rv-02-q04
+  enunciado: "Según el artículo 114.1 de la Ley 39/2015, ponen fin a la vía administrativa:"
+  opciones:
+    - "Las resoluciones de los órganos que tengan superior jerárquico."
+    - "Todos los actos de trámite que produzcan indefensión."
+    - "Las resoluciones de los recursos de alzada."
+    - "Las propuestas de resolución de los órganos instructores."
+  correcta: 2
+  explicacion: "El art. 114.1.a) incluye las resoluciones de los recursos de alzada. Agotan la vía las resoluciones de órganos que carecen de superior jerárquico, no las de los que lo tienen."
+  fuente: "LPAC, art. 114.1.a)"
+  cita: "a) Las resoluciones de los recursos de alzada."
+  dificultad: 1
+
+- id: rv-02-q05
+  enunciado: "Se solicita la suspensión de la ejecución del acto recurrido. La ejecución se entenderá suspendida si el órgano competente no ha dictado y notificado resolución expresa en el plazo de:"
+  opciones:
+    - "Un mes desde que la solicitud tuvo entrada en su registro electrónico."
+    - "Diez días desde que la solicitud tuvo entrada en su registro electrónico."
+    - "Tres meses desde la interposición del recurso."
+    - "Quince días desde la interposición del recurso."
+  correcta: 0
+  explicacion: "El art. 117.3 dispone que la ejecución se entenderá suspendida si transcurre un mes desde que la solicitud de suspensión tuvo entrada en el registro electrónico del órgano competente sin resolución expresa notificada."
+  fuente: "LPAC, art. 117.3"
+  cita: "La ejecución del acto impugnado se entenderá suspendida si transcurrido un mes desde que la solicitud de suspensión haya tenido entrada en el registro electrónico"
+  dificultad: 2
+
+- id: rv-02-q06
+  enunciado: "¿Cuál de las siguientes es una causa de inadmisión de los recursos administrativos según el artículo 116 de la Ley 39/2015?"
+  opciones:
+    - "Haber calificado erróneamente el recurso."
+    - "Ser incompetente el órgano, cuando el competente pertenezca a la misma Administración."
+    - "No haber aportado documentos nuevos con el escrito de recurso."
+    - "Carecer el recurso manifiestamente de fundamento."
+  correcta: 3
+  explicacion: "El art. 116.e) incluye carecer el recurso manifiestamente de fundamento. La incompetencia solo es causa de inadmisión cuando el órgano competente pertenece a otra Administración, y el error de calificación no impide tramitar el recurso (art. 115.2)."
+  fuente: "LPAC, art. 116"
+  cita: "e) Carecer el recurso manifiestamente de fundamento."
+  dificultad: 2
+
+- id: rv-02-q07
+  enunciado: "Cuando en la resolución de un recurso hayan de tenerse en cuenta hechos o documentos nuevos, se pondrán de manifiesto a los interesados para que formulen alegaciones en un plazo:"
+  opciones:
+    - "No inferior a cinco días ni superior a diez."
+    - "No inferior a diez días ni superior a quince."
+    - "De quince días hábiles en todo caso."
+    - "No inferior a diez días ni superior a veinte."
+  correcta: 1
+  explicacion: "El art. 118.1 fija un plazo no inferior a diez días ni superior a quince, igual que el trámite de audiencia del procedimiento (art. 82.2)."
+  fuente: "LPAC, art. 118.1"
+  cita: "en un plazo no inferior a diez días ni superior a quince, formulen las alegaciones"
+  dificultad: 2
+
+- id: rv-02-q08
+  enunciado: "Según el artículo 112.1 de la Ley 39/2015, los actos de trámite son recurribles en alzada o reposición cuando:"
+  opciones:
+    - "Los dicta un órgano colegiado o lo autoriza expresamente el instructor del procedimiento."
+    - "Lo pide el interesado y lo autoriza el órgano que debe resolver el procedimiento."
+    - "Deciden el fondo, impiden continuar o causan indefensión o perjuicio irreparable."
+    - "Afectan a una pluralidad indeterminada de personas o a derechos fundamentales."
+  correcta: 2
+  explicacion: "El art. 112.1 admite recurso contra los actos de trámite que deciden directa o indirectamente el fondo del asunto, determinan la imposibilidad de continuar el procedimiento o producen indefensión o perjuicio irreparable a derechos e intereses legítimos. La oposición a los demás se alega en la resolución final."
+  fuente: "LPAC, art. 112.1"
+  cita: "si estos últimos deciden directa o indirectamente el fondo del asunto, determinan la imposibilidad de continuar el procedimiento, producen indefensión o perjuicio irreparable a derechos e intereses legítimos"
+  dificultad: 2
+
+- id: rv-02-q09
+  enunciado: "En el ámbito estatal, los actos de los órganos directivos con nivel de Director general o superior ponen fin a la vía administrativa:"
+  opciones:
+    - "En relación con las competencias que tengan atribuidas en materia de personal."
+    - "En relación con las competencias que tengan atribuidas en materia de contratación."
+    - "En relación con todas las competencias que tengan atribuidas."
+    - "Solo cuando resuelvan procedimientos de responsabilidad patrimonial."
+  correcta: 0
+  explicacion: "El art. 114.2.c) limita este efecto a los actos de órganos directivos con nivel de Director general o superior en relación con las competencias que tengan atribuidas en materia de personal."
+  fuente: "LPAC, art. 114.2.c)"
+  cita: "Los emanados de los órganos directivos con nivel de Director general o superior, en relación con las competencias que tengan atribuidas en materia de personal."
+  dificultad: 2
+
+- id: rv-02-q10
+  enunciado: "Según el artículo 119.3 de la Ley 39/2015, el órgano que resuelve el recurso:"
+  opciones:
+    - "Solo puede pronunciarse sobre las cuestiones que haya alegado el recurrente."
+    - "Puede agravar la situación del recurrente si así lo exige el interés público."
+    - "Debe resolver sobre el fondo aunque aprecie un vicio de forma en el procedimiento."
+    - "Decide todas las cuestiones, sin poder agravar la situación inicial del recurrente."
+  correcta: 3
+  explicacion: "El art. 119.3 obliga a decidir cuantas cuestiones de forma y de fondo plantee el procedimiento, hayan sido o no alegadas (oyendo antes a los interesados), pero la resolución será congruente con lo pedido y nunca puede agravar la situación inicial. Ante un vicio de forma se ordena la retroacción (art. 119.2)."
+  fuente: "LPAC, art. 119.3"
+  cita: "sin que en ningún caso pueda agravarse su situación inicial."
+  dificultad: 3
+
+- id: rv-02-q11
+  enunciado: "Según el artículo 112.2 de la Ley 39/2015, el recurso de alzada puede ser sustituido por otros procedimientos de impugnación, reclamación, conciliación, mediación y arbitraje:"
+  opciones:
+    - "Por reglamento, en cualquier materia, ante el superior jerárquico del que dictó el acto."
+    - "Por ley, en ámbitos determinados, ante órganos no sometidos a instrucciones jerárquicas."
+    - "Por acuerdo del Consejo de Ministros, ante comisiones de expertos independientes."
+    - "Por ley, en cualquier materia, ante el mismo órgano que dictó el acto recurrido."
+  correcta: 1
+  explicacion: "Solo las leyes pueden sustituir la alzada, en supuestos o ámbitos sectoriales determinados y cuando la especificidad de la materia lo justifique, ante órganos colegiados o Comisiones específicas no sometidas a instrucciones jerárquicas."
+  fuente: "LPAC, art. 112.2"
+  cita: "ante órganos colegiados o Comisiones específicas no sometidas a instrucciones jerárquicas"
+  dificultad: 3
+
+- id: rv-02-q12
+  enunciado: "Un recurso contra un acto administrativo que se funda únicamente en la nulidad de la disposición de carácter general que aplica:"
+  opciones:
+    - "Debe interponerse siempre ante el órgano que dictó el acto."
+    - "Es inadmisible, porque contra las disposiciones no cabe recurso administrativo."
+    - "Puede interponerse directamente ante el órgano que dictó la disposición."
+    - "Debe interponerse ante el Consejo de Estado."
+  correcta: 2
+  explicacion: "El art. 112.3, párrafo segundo, permite interponer directamente ante el órgano que dictó la disposición los recursos contra un acto que se funden únicamente en la nulidad de una disposición administrativa de carácter general."
+  fuente: "LPAC, art. 112.3"
+  cita: "podrán interponerse directamente ante el órgano que dictó dicha disposición."
+  dificultad: 3

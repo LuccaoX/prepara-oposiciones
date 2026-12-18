@@ -1,0 +1,155 @@
+- id: fd-08-q01
+  enunciado: "Según el artículo 47 del RRD, en la Administración del Estado la sanción de separación del servicio la impone:"
+  opciones:
+    - "El Ministro del departamento en el que está destinado el funcionario."
+    - "El Subsecretario del departamento en el que está destinado el funcionario."
+    - "El Consejo de Ministros, oída previamente la Comisión Superior de Personal."
+    - "El Secretario de Estado competente en materia de función pública."
+  correcta: 2
+  explicacion: "El art. 47.1 RRD atribuye la separación del servicio al Consejo de Ministros, que oye previamente a la Comisión Superior de Personal. Los Ministros y Secretarios de Estado imponen la suspensión de funciones y el traslado, y el Subsecretario, el apercibimiento."
+  fuente: "RRD, art. 47.1"
+  cita: "El Consejo de Ministros, a propuesta del Ministro de la Presidencia, quien con carácter previo oirá a la Comisión Superior de Personal, para imponer la separación del servicio."
+  dificultad: 1
+
+- id: fd-08-q02
+  enunciado: "Según el artículo 98.1 del TREBEP, la imposición de sanciones por faltas leves se llevará a cabo:"
+  opciones:
+    - "Mediante expediente ordinario con pliego de cargos y propuesta de resolución."
+    - "Por procedimiento sumario con audiencia al interesado."
+    - "Sin ningún trámite, por resolución directa del superior jerárquico."
+    - "Por procedimiento sumario y sin necesidad de audiencia al interesado."
+  correcta: 1
+  explicacion: "El art. 98.1 TREBEP prevé un procedimiento sumario con audiencia al interesado. Las faltas muy graves y graves solo pueden sancionarse mediante el procedimiento previamente establecido."
+  fuente: "TREBEP, art. 98.1"
+  cita: "La imposición de sanciones por faltas leves se llevará a cabo por procedimiento sumario con audiencia al interesado."
+  dificultad: 1
+
+- id: fd-08-q03
+  enunciado: "Según el artículo 27 del RRD, el procedimiento disciplinario se iniciará:"
+  opciones:
+    - "Siempre de oficio, por acuerdo del órgano competente."
+    - "De oficio o a solicitud del propio funcionario afectado."
+    - "Siempre a raíz de una denuncia presentada por escrito."
+    - "De oficio o a solicitud de la Junta de Personal."
+  correcta: 0
+  explicacion: "El procedimiento se inicia siempre de oficio, por acuerdo del órgano competente, por propia iniciativa o como consecuencia de orden superior, moción razonada de los subordinados o denuncia. La denuncia es un motivo para que el órgano actúe de oficio, no una forma de iniciación a instancia de parte."
+  fuente: "RRD, art. 27"
+  cita: "El procedimiento se iniciará siempre de oficio, por acuerdo del órgano competente"
+  dificultad: 1
+
+- id: fd-08-q04
+  enunciado: "Según el artículo 98.3 del TREBEP, la suspensión provisional como medida cautelar en la tramitación de un expediente disciplinario no puede exceder de:"
+  opciones:
+    - "Tres meses, salvo paralización del procedimiento imputable al interesado."
+    - "Seis meses, sin excepción alguna."
+    - "Un año, prorrogable por otros seis meses."
+    - "Seis meses, salvo paralización del procedimiento imputable al interesado."
+  correcta: 3
+  explicacion: "El art. 98.3 fija un máximo de 6 meses, salvo en caso de paralización del procedimiento imputable al interesado. Si la suspensión se acuerda durante un procedimiento judicial, puede durar lo que la prisión provisional u otras medidas judiciales que impidan trabajar."
+  fuente: "TREBEP, art. 98.3"
+  cita: "La suspensión provisional como medida cautelar en la tramitación de un expediente disciplinario no podrá exceder de 6 meses, salvo en caso de paralización del procedimiento imputable al interesado."
+  dificultad: 1
+
+- id: fd-08-q05
+  enunciado: "Según el artículo 30 del RRD, el Instructor del expediente disciplinario debe ser:"
+  opciones:
+    - "Un funcionario de un cuerpo o escala de igual o superior grupo al del inculpado."
+    - "Un funcionario de un cuerpo o escala de grupo estrictamente superior al del inculpado."
+    - "Un funcionario del mismo departamento y de igual o superior nivel de puesto."
+    - "Un funcionario o un trabajador laboral fijo destinado en la Subsecretaría."
+  correcta: 0
+  explicacion: "El art. 30 RRD exige que el Instructor sea un funcionario público perteneciente a un cuerpo o escala de igual o superior grupo al del inculpado. Si depende de otro departamento, hace falta la autorización previa de su Subsecretario."
+  fuente: "RRD, art. 30"
+  cita: "que deberá ser un funcionario público perteneciente a un cuerpo o escala de igual o superior grupo al del inculpado"
+  dificultad: 2
+
+- id: fd-08-q06
+  enunciado: "Según el artículo 35 del RRD, el Instructor formulará el pliego de cargos en un plazo no superior a:"
+  opciones:
+    - "Diez días desde la incoación del procedimiento."
+    - "Dos meses desde la declaración del inculpado."
+    - "Un mes desde la incoación del procedimiento."
+    - "Quince días desde la notificación al inculpado."
+  correcta: 2
+  explicacion: "El pliego de cargos se formula en un plazo no superior a un mes desde la incoación, ampliable a petición del Instructor por causas justificadas."
+  fuente: "RRD, art. 35.1"
+  cita: "en un plazo no superior a un mes, contados a partir de la incoación del procedimiento, el Instructor formulará el correspondiente pliego de cargos"
+  dificultad: 2
+
+- id: fd-08-q07
+  enunciado: "Según el artículo 36 del RRD, el inculpado dispone, para contestar al pliego de cargos, de un plazo de:"
+  opciones:
+    - "Cinco días."
+    - "Diez días."
+    - "Quince días."
+    - "Un mes."
+  correcta: 1
+  explicacion: "El pliego de cargos se notifica concediendo diez días para contestarlo, aportar documentos y proponer pruebas. Diez días es también el plazo para la vista del expediente y para alegar frente a la propuesta de resolución."
+  fuente: "RRD, art. 36"
+  cita: "concediéndosele un plazo de diez días para que pueda contestarlo"
+  dificultad: 2
+
+- id: fd-08-q08
+  enunciado: "Según el artículo 98.3 del TREBEP, el funcionario en suspensión provisional tiene derecho a percibir durante ella:"
+  opciones:
+    - "La totalidad de sus retribuciones, tanto básicas como complementarias, sin reducción."
+    - "Ninguna retribución mientras dure la suspensión, ni básica ni complementaria."
+    - "Las retribuciones básicas y el complemento de destino correspondiente a su grado."
+    - "Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo."
+  correcta: 3
+  explicacion: "El suspenso provisional percibe las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo. Si la suspensión no llega a ser firme, la Administración le restituye la diferencia."
+  fuente: "TREBEP, art. 98.3"
+  cita: "El funcionario suspenso provisional tendrá derecho a percibir durante la suspensión las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo."
+  dificultad: 2
+
+- id: fd-08-q09
+  enunciado: "Según el artículo 98.2 del TREBEP, en el procedimiento disciplinario la fase instructora y la sancionadora:"
+  opciones:
+    - "Se encomiendan a órganos distintos."
+    - "Corresponden al mismo órgano, asistido por un secretario."
+    - "Las asume el Instructor bajo la supervisión del Subsecretario."
+    - "Se acumulan en el órgano que acordó la incoación."
+  correcta: 0
+  explicacion: "El art. 98.2 exige la debida separación entre la fase instructora y la sancionadora, encomendándose a órganos distintos."
+  fuente: "TREBEP, art. 98.2"
+  cita: "En el procedimiento quedará establecida la debida separación entre la fase instructora y la sancionadora, encomendándose a órganos distintos."
+  dificultad: 2
+
+- id: fd-08-q10
+  enunciado: "Según el artículo 94.3 del TREBEP, si de la instrucción de un procedimiento disciplinario resultan indicios fundados de criminalidad:"
+  opciones:
+    - "Se archiva el procedimiento y se remiten las actuaciones al juzgado de guardia."
+    - "El procedimiento continúa hasta su resolución y después se informa al Ministerio Fiscal."
+    - "Se suspende su tramitación y se pone en conocimiento del Ministerio Fiscal."
+    - "Se suspende hasta que el interesado preste declaración ante el juez."
+  correcta: 2
+  explicacion: "El art. 94.3 TREBEP ordena suspender la tramitación y ponerlo en conocimiento del Ministerio Fiscal. Además, los hechos declarados probados por resoluciones judiciales firmes vinculan a la Administración."
+  fuente: "TREBEP, art. 94.3"
+  cita: "se suspenderá su tramitación poniéndolo en conocimiento del Ministerio Fiscal."
+  dificultad: 3
+
+- id: fd-08-q11
+  enunciado: "Según el artículo 45.2 del RRD, la resolución que pone fin al procedimiento disciplinario:"
+  opciones:
+    - "Puede aceptar hechos nuevos si se descubren después de formularse la propuesta de resolución."
+    - "Debe mantener en todo caso la misma valoración jurídica que hizo el Instructor en su propuesta."
+    - "Debe dictarse en el plazo de un mes, también cuando la sanción sea la separación del servicio."
+    - "No puede aceptar hechos distintos de los del pliego y la propuesta, aunque sí valorarlos de otro modo."
+  correcta: 3
+  explicacion: "La resolución debe ser motivada y no puede aceptar hechos distintos de los que sirvieron de base al pliego de cargos y a la propuesta de resolución, sin perjuicio de su distinta valoración jurídica. Se dicta en diez días, salvo en caso de separación del servicio (art. 45.1)."
+  fuente: "RRD, art. 45.2"
+  cita: "en ella no se podrán aceptar hechos distintos de los que sirvieron de base al pliego de cargos y a la propuesta de resolución, sin perjuicio de su distinta valoración jurídica."
+  dificultad: 3
+
+- id: fd-08-q12
+  enunciado: "Según el artículo 51 del RRD, a efectos de reincidencia, las sanciones disciplinarias canceladas:"
+  opciones:
+    - "Se computan durante los tres años siguientes a su cancelación."
+    - "No se computan nunca, como tampoco las que hubieran podido cancelarse."
+    - "Se computan solo si se impusieron por faltas muy graves."
+    - "No se computan, salvo las que pudieron cancelarse y no se cancelaron."
+  correcta: 1
+  explicacion: "El art. 51 RRD dispone que en ningún caso se computarán a efectos de reincidencia las sanciones canceladas o que hubieran podido serlo."
+  fuente: "RRD, art. 51"
+  cita: "En ningún caso se computarán a efectos de reincidencia las sanciones canceladas o que hubieran podido serlo."
+  dificultad: 3

@@ -173,6 +173,11 @@ def test_build_writes_site(project: Path) -> None:
     assert '"index.html"' in sw
 
 
+def test_app_asks_search_engines_not_to_index_it() -> None:
+    html = (ROOT / "app" / "index.html").read_text(encoding="utf-8")
+    assert '<meta name="robots" content="noindex, nofollow">' in html
+
+
 def test_unmapped_units_are_drafts_left_out(project: Path) -> None:
     draft = project / "content" / "unidades" / "constitucion" / "ce-09.md"
     draft.write_text("---\nid: ce-09\n---\nA medio escribir.\n", encoding="utf-8")
@@ -197,3 +202,110 @@ def test_repository_content_is_valid() -> None:
     build.validate(content)
     assert {"age-c2-auxiliar", "age-c1-administrativo"} <= set(content.oposiciones)
     assert all(w.startswith("draft unit") for w in content.warnings)
+
+
+def test_lists_and_boxes_render_as_written() -> None:
+    body = ("Las fechas:\n- una\n- otra\n\n"
+            "> **Clave:**\n> - primera\n> - segunda\n\n> **Ojo:**\n> - tercera\n")
+    html = build.markdown.markdown(build.prepare_markdown(body), extensions=["tables", "sane_lists"])
+    assert html.count("<blockquote>") == 2
+    assert html.count("<ul>") == 3
+    assert html.count("<li>") == 5
+    assert "\n- " not in html and "<p>- " not in html
+
+
+def exam_question(n: int, **overrides: object) -> dict:
+    """Return a valid past-exam question, with optional overrides."""
+    data = {"n": n, "enunciado": f"Pregunta {n}", "correcta": n % 4,
+            "opciones": [f"A{n}", f"B{n}", f"C{n}", f"D{n}"]}
+    data.update(overrides)
+    return data
+
+
+def exam_data() -> dict:
+    """A valid C2 past exam: a table for part 1, an annulled question in part 2."""
+    second = [exam_question(1), exam_question(2, anulada=True), exam_question(3)]
+    del second[1]["correcta"]
+    return {
+        "id": "inap-c2-conv2025",
+        "oposicion": "age-c2-auxiliar",
+        "titulo": "Convocatoria 2025",
+        "convocatoria": "Resolución de prueba (BOE-A-2025-1)",
+        "fecha": "2026-05-23",
+        "minutos": 90,
+        "modelo": "A",
+        "cuestionario": "https://example.org/c.pdf",
+        "plantilla": "https://example.org/p.pdf",
+        "contextos": [{"id": "t1", "titulo": "Tabla para las preguntas 1 y 2",
+                       "tabla": {"columnas": ["Oficina", "Solicitudes"],
+                                 "filas": [["Lugo", "1.234"], ["Ourense", 98]]}}],
+        "partes": [
+            {"id": "p1", "nombre": "Primera parte",
+             "preguntas": [exam_question(1, contexto="t1"),
+                           exam_question(2, contexto="t1")],
+             "reserva": [exam_question(1)]},
+            {"id": "p2", "nombre": "Segunda parte", "preguntas": second,
+             "reserva": [exam_question(1)]},
+        ],
+    }
+
+
+def write_exam(project: Path, exam: dict) -> None:
+    """Write a past exam into the fixture project."""
+    folder = project / "content" / "examenes"
+    folder.mkdir(exist_ok=True)
+    (folder / f"{exam['id']}.yaml").write_text(
+        yaml.safe_dump(exam, allow_unicode=True), encoding="utf-8")
+
+
+def test_build_writes_past_exams(project: Path) -> None:
+    write_exam(project, exam_data())
+    build.build(project, project / "dist")
+    exam = json.loads((project / "dist" / "data" / "examenes" / "inap-c2-conv2025.json")
+                      .read_text(encoding="utf-8"))
+    table = exam["contextos"]["t1"]["tabla"]
+    assert table["filas"] == [["Lugo", "1.234"], ["Ourense", "98"]]
+    assert table["numericas"] == [False, True]
+    assert exam["partes"][1]["preguntas"][1] == {"n": 2, "enunciado": "Pregunta 2",
+                                                 "opciones": ["A2", "B2", "C2", "D2"],
+                                                 "anulada": True}
+    op = json.loads((project / "dist" / "data" / "oposiciones" / "age-c2-auxiliar.json")
+                    .read_text(encoding="utf-8"))
+    entry = op["examenes"][0]
+    assert entry["id"] == "inap-c2-conv2025" and entry["hash"] == exam["hash"]
+    # Two questions in part 1, three in part 2 (the annulled one replaced by a reserve).
+    assert entry["preguntas"] == 5
+    assert entry["supuestos"] == [] and entry["minutos"] == 90
+
+
+@pytest.mark.parametrize(("change", "message"), [
+    (lambda e: e["partes"][0]["preguntas"][0].update(opciones=["A", "A", "B", "C"]),
+     "two options are the same"),
+    (lambda e: e["partes"][0]["preguntas"][1].update(n=3), "number them"),
+    (lambda e: e["partes"][1]["preguntas"][1].update(correcta=1), "either correcta"),
+    (lambda e: e["partes"][0]["preguntas"][0].update(contexto="t9"),
+     "unknown contexto"),
+    (lambda e: e["contextos"][0]["tabla"]["filas"].append(["Vigo", 1.234]),
+     "quoted text"),
+    (lambda e: e["contextos"][0]["tabla"]["filas"].append(["Vigo"]),
+     "must have 2 cells"),
+    (lambda e: e["partes"].pop(), "partes must be"),
+    (lambda e: e.update(titulo="REVISAR"), "unresolved .titulo"),
+    (lambda e: e["partes"][0]["preguntas"][0].update(revisar="Tabla"), "unresolved"),
+    (lambda e: e.update(plantilla="http://example.org/p.pdf"), "https URL"),
+])
+def test_invalid_past_exam_is_reported(project: Path, change, message: str) -> None:
+    exam = exam_data()
+    change(exam)
+    write_exam(project, exam)
+    with pytest.raises(build.BuildError) as exc:
+        build.validate(build.load_content(project / "content"))
+    assert any(message in e for e in exc.value.errors), exc.value.errors
+
+
+def test_repeated_official_options_need_a_nota(project: Path) -> None:
+    exam = exam_data()
+    exam["partes"][0]["preguntas"][0].update(
+        opciones=["A", "B", "C", "B"], nota="El cuadernillo repite la b) en la d).")
+    write_exam(project, exam)
+    build.validate(build.load_content(project / "content"))

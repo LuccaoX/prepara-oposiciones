@@ -1,0 +1,143 @@
+- id: ol-04-q01
+  enunciado: "En Microsoft Teams, ¿qué tipo de canal está disponible para todos los miembros del equipo y es el más habitual?"
+  opciones:
+    - "El canal privado."
+    - "El canal compartido."
+    - "El canal estándar."
+    - "El chat de grupo."
+  correcta: 2
+  explicacion: "Los canales estándar están disponibles para todos los miembros del equipo y son la mayoría de los canales. Los privados son para un público más reducido y los compartidos sirven para colaborar con personas de dentro y fuera del equipo u organización."
+  fuente: "Soporte de Microsoft: Canales estándar, privados o compartidos en Teams"
+  dificultad: 1
+
+- id: ol-04-q02
+  enunciado: "En Teams, ¿quiénes son los invitados de un equipo?"
+  opciones:
+    - "Personas de fuera de la organización a las que invita el propietario."
+    - "Miembros de la organización que aún no han aceptado unirse."
+    - "Personas que solo pueden asistir a las reuniones del equipo."
+    - "Miembros del equipo con permisos de administrador."
+  correcta: 0
+  explicacion: "Los invitados son personas de fuera de la organización, como socios o consultores, a las que invita el propietario del equipo. Tienen menos funcionalidades que los miembros o los propietarios."
+  fuente: "Soporte de Microsoft: Capacidades del propietario, miembro e invitado en Teams"
+  dificultad: 1
+
+- id: ol-04-q03
+  enunciado: "¿Qué estado de presencia de Teams conviene usar para presentar la pantalla sin recibir notificaciones?"
+  opciones:
+    - "Ocupado."
+    - "Aparecer como ausente."
+    - "Vuelvo enseguida."
+    - "No molestar."
+  correcta: 3
+  explicacion: "No molestar es el estado para concentrarse o presentar la pantalla sin recibir notificaciones. Con Ocupado se siguen recibiendo notificaciones."
+  fuente: "Soporte de Microsoft: Cambiar el estado en Teams"
+  dificultad: 1
+
+- id: ol-04-q04
+  enunciado: "En OneDrive con Archivos a petición, ¿qué indica el icono de una nube azul junto a un archivo?"
+  opciones:
+    - "Que el archivo está compartido con otras personas."
+    - "Que el archivo solo está disponible en línea."
+    - "Que el archivo se mantiene siempre en el dispositivo."
+    - "Que el archivo no se ha podido sincronizar."
+  correcta: 1
+  explicacion: "La nube azul indica que el archivo solo está disponible en línea: no ocupa espacio en el equipo, se descarga al abrirlo y no puede abrirse sin conexión. El círculo verde con marca blanca corresponde a «Mantener siempre en este dispositivo»."
+  fuente: "Soporte de Microsoft: Archivos a petición de OneDrive"
+  dificultad: 1
+
+- id: ol-04-q05
+  enunciado: "En Teams, se sube un documento a la conversación de un canal. ¿Dónde se almacena?"
+  opciones:
+    - "En el OneDrive de la persona que lo sube."
+    - "En el buzón de Outlook del propietario del equipo."
+    - "En la carpeta de SharePoint del equipo."
+    - "En el equipo de cada miembro del canal."
+  correcta: 2
+  explicacion: "Los archivos que se cargan en un canal se almacenan en la carpeta de SharePoint del equipo y están en la pestaña Compartido del canal. Los que se envían en un chat se guardan en el OneDrive de quien los envía."
+  fuente: "Soporte de Microsoft: Dónde se almacenan los archivos en Teams"
+  dificultad: 2
+
+- id: ol-04-q06
+  enunciado: "En Teams, se envía un archivo en un chat con dos compañeros. ¿Qué ocurre con ese archivo?"
+  opciones:
+    - "Se guarda en el OneDrive de quien lo envía y solo se comparte con los del chat."
+    - "Se guarda en SharePoint y lo pueden ver todos los miembros de la organización."
+    - "Se guarda en el OneDrive personal de cada participante del chat."
+    - "No se guarda: se borra al cerrar la conversación."
+  correcta: 0
+  explicacion: "Los archivos enviados en un chat se almacenan en el OneDrive (de la cuenta profesional) de quien los envía y solo se comparten con las personas de esa conversación. Teams no se conecta al OneDrive personal."
+  fuente: "Soporte de Microsoft: Dónde se almacenan los archivos en Teams"
+  dificultad: 2
+
+- id: ol-04-q07
+  enunciado: "Se programa una reunión desde el calendario de Teams. ¿Qué ocurre en el calendario de Outlook de quien la programa?"
+  opciones:
+    - "Nada: hay que copiarla a mano en Outlook."
+    - "Aparece solo si se reenvía la invitación por correo."
+    - "Aparece como tarea pendiente, no como reunión."
+    - "La reunión aparece automáticamente."
+  correcta: 3
+  explicacion: "Al programar una reunión en Teams, aparece automáticamente en el calendario de Outlook, y viceversa: las reuniones de Teams creadas desde Outlook también se ven en Teams."
+  fuente: "Soporte de Microsoft: Programar una reunión en Teams"
+  dificultad: 2
+
+- id: ol-04-q08
+  enunciado: "¿Qué afirmación sobre el primer canal de un equipo de Teams es correcta?"
+  opciones:
+    - "Puede eliminarse cuando el equipo tiene otros canales."
+    - "No se puede archivar ni eliminar."
+    - "Es siempre un canal privado del propietario."
+    - "Solo pueden escribir en él los propietarios."
+  correcta: 1
+  explicacion: "Todos los equipos tienen al menos un canal, que se crea con el equipo (antes se llamaba General). Puede cambiarse su nombre, pero no se puede archivar ni eliminar."
+  fuente: "Soporte de Microsoft: Crear un equipo desde cero"
+  dificultad: 2
+
+- id: ol-04-q09
+  enunciado: "En OneDrive para el trabajo, se comparte un archivo con un vínculo cuyo público es «Cualquiera». ¿Quién puede abrirlo?"
+  opciones:
+    - "Solo las personas que se agregaron por su nombre al compartir."
+    - "Solo las personas de la organización que hayan iniciado sesión con su cuenta."
+    - "Cualquiera que reciba el vínculo, sin iniciar sesión, aunque se lo reenvíen."
+    - "Solo quien tenga el vínculo y además conozca la contraseña del propietario."
+  correcta: 2
+  explicacion: "El público «Cualquiera» permite que cualquier persona que reciba el vínculo abra el elemento sin iniciar sesión, incluidas personas de fuera de la organización y aquellas a quienes se lo reenvíen. Por eso el administrador puede restringir esta opción."
+  fuente: "Soporte de Microsoft: Compartir archivos y carpetas de OneDrive"
+  dificultad: 2
+
+- id: ol-04-q10
+  enunciado: "Con una cuenta profesional o educativa, ¿cuándo se eliminan automáticamente los elementos de la Papelera de reciclaje de OneDrive, si el administrador no ha cambiado la configuración?"
+  opciones:
+    - "A los 30 días."
+    - "A los 93 días."
+    - "Al cerrar la sesión."
+    - "Nunca: hay que vaciarla a mano."
+  correcta: 1
+  explicacion: "Con una cuenta profesional o educativa, los elementos de la Papelera de reciclaje se eliminan automáticamente después de 93 días, salvo que el administrador haya cambiado la configuración. Con una cuenta personal de Microsoft, a los 30 días."
+  fuente: "Soporte de Microsoft: Restaurar archivos eliminados en OneDrive"
+  dificultad: 3
+
+- id: ol-04-q11
+  enunciado: "En OneDrive se restaura una versión anterior de un documento desde el Historial de versiones. ¿Qué ocurre?"
+  opciones:
+    - "Se crea una copia aparte y el documento actual no cambia."
+    - "Se borran todas las versiones posteriores a la elegida."
+    - "El documento se convierte en solo lectura para los demás."
+    - "La versión elegida pasa a ser la actual."
+  correcta: 3
+  explicacion: "La versión del documento seleccionada se convierte en la versión actual, y la que era actual pasa a ser una versión anterior en la lista. No se pierden las demás versiones."
+  fuente: "Soporte de Microsoft: Restaurar una versión anterior de un archivo en OneDrive"
+  dificultad: 3
+
+- id: ol-04-q12
+  enunciado: "Durante una reunión de Teams se comparte la pantalla. ¿Qué advierte Microsoft sobre la opción «Ceder el control»?"
+  opciones:
+    - "Solo debe cederse a personas de confianza."
+    - "Solo puede cederse a invitados de fuera de la organización."
+    - "Solo funciona si se comparte una presentación de PowerPoint."
+    - "Al cederlo, termina la reunión para el resto de participantes."
+  correcta: 0
+  explicacion: "Ceder el control permite que otra persona maneje la pantalla compartida. Microsoft advierte que solo debe cederse a personas de confianza, porque quien tiene el control puede enviar órdenes que afecten al sistema. Se recupera con Retirar."
+  fuente: "Soporte de Microsoft: Compartir contenido en reuniones de Teams"
+  dificultad: 3

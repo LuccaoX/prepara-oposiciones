@@ -1,0 +1,1234 @@
+id: inap-c2-oep2324
+oposicion: age-c2-auxiliar
+titulo: OEP 2023-2024
+convocatoria: Resolución de 9 de julio de 2024 (BOE-A-2024-14098)
+fecha: 2024-12-14
+minutos: 90
+modelo: A
+cuestionario: https://sede.inap.gob.es/documents/59312/2364148/CuestionarioAUX-LMODELOAFINAL_TBKCWSFLJK_154AB89SD658.pdf/43be566f-f770-c2c1-72ec-3beb0f787ea6
+plantilla: https://sede.inap.gob.es/documents/59312/2364148/Plantilla+definitiva+respuestas+AUXLI+MODELO+A.pdf/7c186ca9-28f0-fa85-2548-47cacd9285a5
+aviso: 'Preguntas y plantilla de diciembre de 2024: siguen la normativa vigente entonces y alguna respuesta
+  puede haber cambiado con reformas posteriores.'
+contextos:
+- id: t1
+  titulo: Cuadro Biblioteca (preguntas 49 a 54)
+  tabla:
+    columnas: ['Tema: Materia', 'Tema: Clasificación', 'Ubicación: Planta', 'Ubicación: Clasificación',
+      'Ubicación: Pasillo', 'Ubicación: Estanterías', 'Títulos: Total', 'Títulos: En uso']
+    filas:
+    - [Derecho, Económico, '1', A - M, 2 izquierda, 2 a 5, '45', '28']
+    - [Derecho, Económico, '1', N - Z, 3 derecha, 1 a 5, '58', '11']
+    - [Derecho, Laboral, '2', A - G, 1 izquierda, 2 a 4, '39', '17']
+    - [Derecho, Laboral, '2', H - O, 2 derecha, 3 a 5, '62', '9']
+    - [Derecho, Laboral, '2', P - Z, 2 izquierda, 1 a 3, '47', '8']
+    - [Geografía, Física, '2', A - O, 3 derecha, 2 a 4, '55', '15']
+    - [Geografía, Física, '3', P - Z, 1 derecha, 1 a 5, '31', '6']
+    - [Geografía, Política, '3', A - L, 1 izquierda, 1 a 4, '40', '12']
+    - [Geografía, Política, '3', M - Z, 2 derecha, 3 a 5, '53', '20']
+    - [Geografía, Cartografía, '4', A - J, 1 izquierda, 1 a 3, '54', '19']
+- id: t2
+  titulo: Cuadro Laboratorios (preguntas 55 a 60)
+  tabla:
+    columnas: [Profesor, Materia, Día, Hora, Inscritos, Planta, Aula, Capacidad]
+    filas:
+    - [Rubén Gómez, Química, Martes, '10:00', '26', '2', '2', '60']
+    - [Olivia Hidalgo, Biología, Lunes, '12:00', '41', '3', '4', '53']
+    - [Ignacio Benítez, Biotecnología, Miércoles, '11:00', '28', '2', '6', '45']
+    - [Elías Marín, Bioinformática, Jueves, '12:00', '47', '1', '3', '50']
+    - [Marta Torres, Genética, Miércoles, '13:00', '39', '2', '5', '47']
+    - [Sergio Parra, Inmunología, Jueves, '11:00', '45', '3', '7', '55']
+    - [Inés Herrera, Fisiología, Lunes, '10:00', '26', '4', '1', '35']
+    - [Vera Soler, Farmacología, Martes, '12:00', '31', '4', '3', '41']
+    - [Antonio Durán, Bioquímica, Viernes, '13:00', '27', '4', '2', '38']
+    - [Ángel Gutiérrez, Microbiología, Viernes, '12:00', '40', '1', '2', '55']
+partes:
+- id: p1
+  nombre: Primera parte
+  preguntas:
+  - n: 1
+    enunciado: 'Según el artículo 27 de la Constitución Española de 1978, la enseñanza básica es:'
+    opciones:
+    - Obligatoria y gratuita.
+    - Voluntaria y gratuita.
+    - Obligatoria y de pago.
+    - Voluntaria y de pago.
+    correcta: 0
+  - n: 2
+    enunciado: Conforme a lo previsto en la Constitución Española de 1978, ¿qué mayoría se exige en el
+      procedimiento de reforma constitucional contemplado en el artículo 167.1?
+    opciones:
+    - Mayoría de dos tercios de cada una de las Cámaras.
+    - Mayoría de tres quintos de cada una de las Cámaras.
+    - Mayoría de tres quintos del Congreso de los Diputados.
+    - Mayoría de dos tercios del Congreso de los Diputados.
+    correcta: 1
+  - n: 3
+    enunciado: 'Conforme al artículo 75 de la Constitución Española de 1978, las Cámaras funcionan:'
+    opciones:
+    - En Pleno exclusivamente.
+    - En Pleno y en Diputación Permanente.
+    - En Pleno y en Asamblea.
+    - En Pleno y por Comisiones.
+    correcta: 3
+  - n: 4
+    enunciado: 'Conforme a lo previsto en la Constitución Española de 1978, la soberanía nacional reside:'
+    opciones:
+    - En las Cortes Generales.
+    - En el Rey.
+    - En el pueblo español.
+    - En el poder judicial.
+    correcta: 2
+  - n: 5
+    enunciado: 'De acuerdo con el artículo 8 de la Ley 50/1997, de 27 de noviembre, del Gobierno, la Presidencia
+      de la Comisión General de Secretarios de Estado y Subsecretarios corresponde:'
+    opciones:
+    - Al Ministro de la Presidencia o, en su defecto, a un Vicepresidente del Gobierno.
+    - Al Subsecretario de la Presidencia.
+    - A un Vicepresidente del Gobierno o, en su defecto, al Secretario de Estado de la Presidencia.
+    - A un Vicepresidente del Gobierno o, en su defecto, al Ministro de la Presidencia.
+    correcta: 3
+  - n: 6
+    enunciado: ¿Quién nombra, conforme a lo previsto en la Constitución Española de 1978, a los miembros
+      del Tribunal Constitucional?
+    opciones:
+    - El Congreso de los Diputados.
+    - El Senado.
+    - El Rey.
+    - El Gobierno.
+    correcta: 2
+  - n: 7
+    enunciado: Según la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuál de las siguientes facultades
+      podrá ejercer el Presidente del Gobierno en funciones?
+    opciones:
+    - Proponer al Rey la convocatoria de un referéndum consultivo.
+    - Plantear la cuestión de confianza.
+    - Proponer al Rey la disolución de alguna de las Cámaras, o de las Cortes Generales.
+    - Aprobar decretos leyes.
+    correcta: 3
+  - n: 8
+    enunciado: 'De acuerdo con el artículo 7 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso
+      a la información pública y buen gobierno, las Administraciones Públicas, en el ámbito de sus competencias,
+      publicarán la siguiente información de relevancia jurídica:'
+    opciones:
+    - Los documentos que, conforme a la legislación sectorial vigente, deban ser sometidos a un período
+      de información pública durante su tramitación.
+    - Las cuentas anuales que deban rendirse.
+    - Los proyectos de Decreto Ley.
+    - Las retribuciones percibidas por todos los órganos superiores y directivos de la Administración
+      General del Estado.
+    correcta: 0
+  - n: 9
+    enunciado: El IV Plan de Gobierno Abierto de España 2020-2024 se articula en 5 ejes y recoge 10 compromisos.
+      ¿Cuál de los siguientes compromisos permite a cualquier persona conocer el proceso de elaboración
+      de las normas desde el inicio hasta su aprobación?
+    opciones:
+    - Plan de Mejora de la Participación.
+    - Observatorio de Gobierno Abierto.
+    - Huella normativa.
+    - Sistemas preventivos de integridad pública.
+    correcta: 2
+  - n: 10
+    enunciado: ¿Cuántos miembros del Consejo General del Poder Judicial propone el Senado conforme a la
+      Constitución Española de 1978?
+    opciones:
+    - Dos.
+    - Cuatro.
+    - Cinco.
+    - Seis.
+    correcta: 1
+  - n: 11
+    enunciado: 'Conforme a la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, las
+      unidades administrativas a las que se les atribuyan funciones que tengan efectos jurídicos frente
+      a terceros, o cuya actuación tenga carácter preceptivo, tendrán la consideración de:'
+    opciones:
+    - Poderes públicos.
+    - Órganos superiores.
+    - Unidades vinculantes.
+    - Órganos administrativos.
+    correcta: 3
+  - n: 12
+    enunciado: 'Conforme a la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, la
+      estructura de las Delegaciones y Subdelegaciones del Gobierno se fijará por:'
+    opciones:
+    - Real Decreto del Consejo de Ministros.
+    - Real Decreto del Presidente del Gobierno.
+    - Ley ordinaria.
+    - Orden del Ministerio de Política Territorial y Memoria Democrática.
+    correcta: 0
+  - n: 13
+    enunciado: 'Señala el artículo 150 de la Constitucion que "El Estado podrá transferir o delegar en
+      las Comunidades Autónomas facultades correspondientes a materia de titularidad estatal que por su
+      propia naturaleza sean susceptibles de transferencia o delegación". Esta transferencia o delegación
+      se ha de hacer mediante:'
+    opciones:
+    - Ley orgánica.
+    - Ley ordinaria.
+    - Ley marco.
+    - Ley de armonización cuando lo exija el interés general.
+    correcta: 0
+  - n: 14
+    enunciado: ¿De cuántos órganos consta el Tribunal de Justicia de la Unión Europea?
+    opciones:
+    - Uno, el Tribunal de Justicia.
+    - Dos, el Tribunal de Justicia y el Consejo de Abogados.
+    - Dos, el Tribunal General y el Consejo de Abogados.
+    - Dos, el Tribunal de Justicia y el Tribunal General.
+    correcta: 3
+  - n: 15
+    enunciado: 'Según lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector
+      Público, en la Administración General del Estado en el exterior son órganos directivos:'
+    opciones:
+    - El Consejero de Política Exterior, los embajadores y representantes permanentes ante Organizaciones
+      internacionales.
+    - El Consejero Ejecutivo de Política Exterior, los embajadores y representantes permanentes ante Organizaciones
+      internacionales.
+    - Los embajadores y representantes permanentes ante Organizaciones internacionales.
+    - Los embajadores y representantes permanentes ante Organizaciones internacionales y el jefe de la
+      oficina consular.
+    correcta: 2
+  - n: 16
+    enunciado: 'Según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y salvo
+      las excepciones previstas en esa misma ley, la organización de la Administración General del Estado
+      responde:'
+    opciones:
+    - A los principios de división funcional en Departamentos ministeriales, organismos autonomos y entes
+      publicos y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas
+      y Subdelegaciones del Gobierno en las provincias.
+    - A los principios de división funcional en Departamentos ministeriales, en Delegaciones del Gobierno
+      en las Comunidades Autónomas y Subdelegaciones del Gobierno en las provincias.
+    - A los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada
+      en Delegaciones del Gobierno en las Comunidades Autónomas.
+    - A los principios de división funcional en Organizacion Central, Organización Territorial y Administracion
+      General del Estado en el exterior.
+    correcta: 2
+  - n: 17
+    enunciado: 'En relación con el artículo 107 de la Ley 39/2015, de 1 de octubre, del Procedimiento
+      Administrativo Común de las Administraciones Públicas, previa su declaración de lesividad para el
+      interés público, las Administraciones Públicas podrán impugnar ante el orden jurisdiccional contencioso-administrativo:'
+    opciones:
+    - Los actos favorables para los interesados que sean anulables.
+    - Los actos desfavorables para los interesados que sean nulos de pleno derecho.
+    - Los actos favorables y desfavorables para los interesados que sean anulables.
+    - Los actos favorables para los interesados, ya sean nulos de pleno derecho o anulables.
+    correcta: 0
+  - n: 18
+    enunciado: 'De acuerdo con la Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones
+      Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos
+      a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección
+      se encomienda a la Comisión Permanente de Selección, el candidato deberá presentarse para tomar
+      posesión de su puesto de trabajo en el plazo máximo de:'
+    opciones:
+    - Tres días naturales desde el nombramiento.
+    - Tres días hábiles desde el nombramiento.
+    - Cinco días hábiles desde el nombramiento.
+    - Cinco días naturales desde el nombramiento.
+    correcta: 0
+  - n: 19
+    enunciado: 'En lo que respecta a la notificación en papel y, de conformidad con el artículo 42 de
+      la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
+      Públicas, cuando la notificación se practique en el domicilio del interesado, de no hallarse presente,
+      podrá hacerse cargo de la misma:'
+    opciones:
+    - Cualquier persona mayor de doce años que se encuentre en el domicilio y haga constar su identidad.
+    - Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.
+    - Cualquier persona mayor de dieciséis años que se encuentre en el domicilio sin ser necesario hacer
+      constar su identidad.
+    - Cualquier persona mayor de dieciocho años que se encuentre en el domicilio sin ser necesario hacer
+      constar su identidad.
+    correcta: 1
+  - n: 20
+    enunciado: 'Según el texto refundido de la Ley del Estatuto Básico del Empleado Público, las infracciones
+      muy graves prescribirán:'
+    opciones:
+    - A los tres años.
+    - A los dos años.
+    - A los seis meses.
+    - A los seis años.
+    correcta: 0
+  - n: 21
+    enunciado: 'Corresponde a los órganos superiores de la Administración General del Estado, según lo
+      dispuesto en el artículo 55 de la ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:'
+    opciones:
+    - Establecer los planes de actuación de la organización situada bajo su responsabilidad.
+    - Establecer los planes de actuación de la organización situada bajo su responsabilidad, así como
+      su desarrollo y ejecución.
+    - El desarrollo y ejecución de los planes de actuación de la organización.
+    - La evaluación de la gestión realizada por el órgano directivo competente, sin perjuicio del control
+      establecido por la Ley General Presupuestaria.
+    correcta: 0
+  - n: 22
+    enunciado: ¿Qué establece el artículo 3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+      Común de las Administraciones Públicas respecto a la capacidad de obrar de los grupos de afectados?
+    opciones:
+    - No tendrán capacidad de obrar en el procedimiento administrativo.
+    - Tendrán capacidad de obrar cuando una disposición de carácter general así lo declare expresamente.
+    - Tendrán capacidad de obrar cuando un reglamento así lo declare expresamente.
+    - Tendrán capacidad de obrar cuando la ley así lo declare expresamente.
+    correcta: 3
+  - n: 23
+    enunciado: Conforme a la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y
+      Atención a las personas en situación de dependencia, ¿a quién corresponde financiar el nivel mínimo
+      de protección garantizado para cada uno de los beneficiarios del Sistema para la Autonomía y Atención
+      a la Dependencia, según el grado de su dependencia?
+    opciones:
+    - Los Ayuntamientos.
+    - Los Servicios Públicos de Salud.
+    - El Gobierno.
+    - Las Comunidades Autónomas.
+    anulada: true
+  - n: 24
+    enunciado: Según el artículo 2 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, ¿cuál
+      de las siguientes entidades es un organismo público vinculado o dependiente de la Administración
+      General del Estado?
+    opciones:
+    - Sociedades mercantiles.
+    - Autoridades administrativas independientes.
+    - Fondos sin personalidad jurídica.
+    - Entidades Públicas Empresariales.
+    correcta: 3
+  - n: 25
+    enunciado: 'Conforme al artículo 40 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria,
+      en relación con la clasificación económica de los estados de gastos, se distinguen como créditos
+      para operaciones de capital:'
+    opciones:
+    - Los gastos de personal.
+    - El Fondo de Contingencia.
+    - Las transferencias corrientes.
+    - Las inversiones reales.
+    correcta: 3
+  - n: 26
+    enunciado: Según la Ley 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, en
+      cuanto a la tutela judicial efectiva regulada en su artículo 12, ¿quién es la persona legitimada
+      en los litigios sobre acoso sexual y acoso por razón de sexo?
+    opciones:
+    - Cualquier persona física o jurídica.
+    - Cualquier persona física con o sin interés legítimo.
+    - Cualquier persona jurídica con o sin interés legítimo.
+    - La persona acosada.
+    correcta: 3
+  - n: 27
+    enunciado: 'Conforme al artículo 9 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva
+      de las personas trans y para la garantía de los derechos de las personas LGTBI, se constituye el
+      Consejo de Participación de personas LGTBI, órgano dependiente del:'
+    opciones:
+    - Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.
+    - Ministerio de Igualdad.
+    - Ministerio de Derechos Sociales, Consumo y Agenda 2030.
+    - Ministerio de Inclusión, Seguridad Social y Migraciones.
+    correcta: 1
+  - n: 28
+    enunciado: 'De acuerdo con el artículo 29 del texto refundido de la Ley del Estatuto Básico del Empleado
+      Público, las cantidades destinadas a financiar aportaciones a planes de pensiones o contratos de
+      seguros tendrán a todos los efectos la consideración de:'
+    opciones:
+    - Indemnizaciones.
+    - Retribuciones básicas.
+    - Retribuciones diferidas.
+    - Retribuciones complementarias.
+    correcta: 2
+  - n: 29
+    enunciado: 'Según el artículo 2 de la Orden TDF/379/2024, de 26 de abril, para la regulación de especialidades
+      de los procedimientos de provisión de puestos del personal directivo público profesional y las herramientas
+      para su gestión en el marco de lo dispuesto en el Real Decreto-ley 6/2023, de 19 de diciembre, la
+      provisión de puestos de personal directivo público profesional en la Administración del Estado se
+      realizará mediante el sistema de:'
+    opciones:
+    - Concurso.
+    - Adscripción provisional.
+    - Reasignación de efectivos.
+    - Libre designación.
+    correcta: 3
+  - n: 30
+    enunciado: 'El intervalo de niveles en el Subgrupo C2, conforme la Resolución de la Secretaría de
+      Estado de Función Pública, de 7 de mayo de 2024, para la adecuación de los puestos de trabajo a
+      la disposición transitoria sexta del Real Decreto-Ley 6/2023, de 19 de diciembre, es:'
+    opciones:
+    - Nivel mínimo 14 y nivel máximo 18.
+    - Nivel mínimo 12 y nivel máximo 18.
+    - Nivel mínimo 16 y nivel máximo 22.
+    - Nivel mínimo 14 y nivel máximo 20.
+    correcta: 0
+  - n: 31
+    enunciado: Indique cuál de las siguientes palabras es el sinónimo de AGLOMERADO.
+    opciones:
+    - Defecto.
+    - Amalgama.
+    - Avanzado.
+    - Necesario.
+    correcta: 1
+  - n: 32
+    enunciado: Indique cuál de las siguientes palabras es el antónimo de la palabra NULIDAD.
+    opciones:
+    - Competencia.
+    - Triste.
+    - Alzado.
+    - Franco.
+    correcta: 0
+  - n: 33
+    enunciado: Indique cuál de las siguientes palabras es el antónimo de la palabra FÚTIL.
+    opciones:
+    - Aceitoso.
+    - Conjuntado.
+    - Pálido.
+    - Esencial.
+    correcta: 3
+  - n: 34
+    enunciado: Indique cuál de las siguientes palabras es el sinónimo de ALIFAFE.
+    opciones:
+    - Indisposición.
+    - Salvar.
+    - Terruño.
+    - Cita.
+    correcta: 0
+  - n: 35
+    enunciado: Indique cuál de las siguientes palabras es el antónimo de la palabra EMBUSTE.
+    opciones:
+    - Yuca.
+    - Gracia.
+    - Verdad.
+    - Modo.
+    correcta: 2
+  - n: 36
+    enunciado: Indique cuál de las siguientes palabras contiene un error ortográfico.
+    opciones:
+    - Varniz.
+    - Baño.
+    - Pátina.
+    - Grabar.
+    correcta: 0
+  - n: 37
+    enunciado: Indique cuál de las siguientes palabras es el sinónimo de LAPSO.
+    opciones:
+    - Traumático.
+    - Transcurso.
+    - Falaz.
+    - Numeroso.
+    correcta: 1
+  - n: 38
+    enunciado: 'Dadas las siguientes equivalencias: a=0001, b=0010, c=0100, d=1000, e=0011, f=0101 ¿Qué
+      serie de letras corresponde a la siguiente serie de números?: 0001010001000010'
+    opciones:
+    - faeb
+    - accb
+    - baed
+    - ecbd
+    correcta: 1
+  - n: 39
+    enunciado: Indique cuál de las siguientes palabras contiene un error ortográfico.
+    opciones:
+    - Giñapo.
+    - Saya.
+    - Tramoya.
+    - Ajonjolí.
+    correcta: 0
+  - n: 40
+    enunciado: Tenemos 12 bolas en una bolsa de las cuales 4 son rojas, 3 son verdes y 5 son azules. Si
+      seleccionamos una bola al azar, ¿cuál es la probabilidad de que sea roja?
+    opciones:
+    - 12,50 %
+    - 25,10 %
+    - 41,15 %
+    - 33,33 %
+    correcta: 3
+  - n: 41
+    enunciado: Indique cuál de las siguientes palabras contiene un error ortográfico.
+    opciones:
+    - Harapo.
+    - Jabalí.
+    - Halgama.
+    - Jirón.
+    correcta: 2
+  - n: 42
+    enunciado: 'Dadas las siguientes equivalencias: d=0101, k=0110, l=1101, p=1010, r=0010, t=1001 ¿Qué
+      serie de letras corresponde a la siguiente serie de números?: 1010010110011101'
+    opciones:
+    - pdtl
+    - klpd
+    - rdkl
+    - tdkr
+    correcta: 0
+  - n: 43
+    enunciado: 'Dadas las siguientes equivalencias: g=1001, i=1011, b=0010, r=1101, a=0011, x=0100. ¿Qué
+      serie de letras corresponde a la siguiente serie de números?: 1011001110010010'
+    opciones:
+    - axig
+    - iixb
+    - iagb
+    - gxai
+    correcta: 2
+  - n: 44
+    enunciado: Si el número total de empleados de una oficina es 73 y 12 están en el departamento comercial,
+      ¿qué porcentaje suponen el resto de los empleados de los otros departamentos?
+    opciones:
+    - 92,55 %
+    - 64,15 %
+    - 83,56 %
+    - 79,85 %
+    correcta: 2
+  - n: 45
+    enunciado: Indique cuál de los siguientes números continúa la secuencia 5, 1, 5, 2, 10, 3, _
+    opciones:
+    - '13'
+    - '17'
+    - '33'
+    - '30'
+    correcta: 3
+  - n: 46
+    enunciado: 'Indique cuál de los siguientes números continúa la secuencia: 48, 2, 24, 2, 12, 2, _'
+    opciones:
+    - '5'
+    - '11'
+    - '6'
+    - '15'
+    correcta: 2
+  - n: 47
+    enunciado: Se sortean 5 teléfonos móviles, 3 tabletas, y 1 ordenador portátil. Si somos 9 personas
+      y recibiremos un objeto cada uno, ¿qué probabilidad tenemos de que nos toque el ordenador portátil?
+    opciones:
+    - 15,90 %
+    - 13,33 %
+    - 11,11 %
+    - 10,25 %
+    correcta: 2
+  - n: 48
+    enunciado: 'Indique cuál de los siguientes números continúa la secuencia: 32, -3, 29, 5, 34, -2, _'
+    opciones:
+    - '29'
+    - '36'
+    - '28'
+    - '32'
+    correcta: 3
+  - n: 49
+    enunciado: 'Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación
+      se refiere al nombre del título, ¿en cuál de las siguientes ubicaciones, habría que colocar este
+      libro? Tema: Derecho Económico. Nombre: "Trabajo temporal. Tributación".'
+    opciones:
+    - 'Planta: 1. Pasillo: 2 izquierda. Estanterías: 2 a 5.'
+    - 'Planta: 1. Pasillo: 3 derecha. Estanterías: 2 a 5.'
+    - 'Planta: 2. Pasillo: 2 derecha. Estanterías: 3 a 5.'
+    - 'Planta: 1. Pasillo: 3 derecha. Estanterías: 1 a 5.'
+    correcta: 3
+    contexto: t1
+  - n: 50
+    enunciado: Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación
+      se refiere al nombre del título, ¿cuál de los siguientes títulos se ubicará en la planta 3, pasillo
+      1 izquierda, estanterías 1 a 4?
+    opciones:
+    - 'Tema: Derecho económico. Nombre: "Leyes aduaneras de la Unión Europea".'
+    - 'Tema: Geografía política. Nombre: "Agricultura en el sur de Europa".'
+    - 'Tema: Geografía física. Nombre: "Picos más altos de España.'
+    - 'Tema: Derecho laboral. Nombre: "Contratos y acuerdos laborales".'
+    correcta: 1
+    contexto: t1
+  - n: 51
+    enunciado: Según los datos del cuadro Biblioteca, cuál de los siguientes temas tiene un mayor número
+      total de títulos?
+    opciones:
+    - Geografía Física.
+    - Derecho Laboral.
+    - Derecho Económico.
+    - Geografía Política.
+    correcta: 1
+    contexto: t1
+  - n: 52
+    enunciado: Según los datos del cuadro Biblioteca, ¿cuál de los siguientes temas tiene un número total
+      de títulos superior a la media de títulos por tema?
+    opciones:
+    - Geografía Política.
+    - Geografía Cartografía.
+    - Derecho Económico.
+    - Geografía Física.
+    correcta: 2
+    contexto: t1
+  - n: 53
+    enunciado: 'Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación
+      se refiere al nombre del título, ¿en cuál de las siguientes ubicaciones, habría que colocar este
+      libro? Tema: Geografía física. Nombre: "Cordilleras asiáticas".'
+    opciones:
+    - 'Planta: 3 Pasillo: 1 derecha. Estanterías: 1 a 4.'
+    - 'Planta: 2 Pasillo: 2 derecha. Estanterías: 3 a 5.'
+    - 'Planta: 2. Pasillo: 3 derecha. Estanterías: 2 a 4.'
+    - 'Planta: 3 Pasillo: 1 derecha. Estanterías: 1 a 5.'
+    correcta: 2
+    contexto: t1
+  - n: 54
+    enunciado: Según los datos del cuadro Biblioteca, siendo que la columna Clasificación de ubicación
+      se refiere al nombre del título, ¿cuál de los siguientes títulos se ubicará en la planta 2, pasillo
+      1 izquierda, estanterías 2 a 4?
+    opciones:
+    - 'Tema: Derecho laboral. Nombre: "Contratos y acuerdos laborales".'
+    - 'Tema: Geografía cartografía. Nombre: "Mapas de Europa".'
+    - 'Tema: Geografía física. Nombre: "Cordilleras asiáticas".'
+    - 'Tema: Derecho económico. Nombre: "Teoría y práctica del derecho económico".'
+    correcta: 0
+    contexto: t1
+  - n: 55
+    enunciado: Según los datos del cuadro Laboratorios y suponiendo que asisten todos los inscritos, ¿qué
+      día hay mayor asistencia de alumnos?
+    opciones:
+    - Miércoles.
+    - Jueves.
+    - Martes.
+    - Viernes.
+    correcta: 1
+    contexto: t2
+  - n: 56
+    enunciado: Según los datos del cuadro Laboratorios, ¿en cuál de las plantas hay una menor capacidad
+      total?
+    opciones:
+    - Planta 1.
+    - Planta 2.
+    - Planta 3.
+    - Planta 4.
+    correcta: 0
+    contexto: t2
+  - n: 57
+    enunciado: Según los datos del cuadro Laboratorios, ¿cuál de las siguientes aulas, situada por encima
+      de la segunda planta, cuenta con un número mayor de inscritos?
+    opciones:
+    - '4'
+    - '7'
+    - '1'
+    - '3'
+    correcta: 1
+    contexto: t2
+  - n: 58
+    enunciado: Según los datos del cuadro Laboratorios, indique cuál de las siguientes materias cuenta
+      con un laboratorio de más de 45 puestos de capacidad, se imparte después del martes, y está en la
+      planta 3.
+    opciones:
+    - Biología.
+    - Genética.
+    - Bioinformática.
+    - Inmunología.
+    correcta: 3
+    contexto: t2
+  - n: 59
+    enunciado: Según los datos del cuadro Laboratorios, ¿cuál de los siguientes profesores imparte su
+      materia en la planta 2 y termina más tarde, teniendo en cuenta que todas las clases tienen una hora
+      de duración?
+    opciones:
+    - Marta Torres.
+    - Rubén Gómez.
+    - Inés Herrera.
+    - Ignacio Benítez.
+    correcta: 0
+    contexto: t2
+  - n: 60
+    enunciado: Según los datos del cuadro Laboratorios, indique cuál de los siguientes profesores imparte
+      la materia en el aula número 2, con una capacidad superior a 40 puestos y a una hora más temprana.
+    opciones:
+    - Ángel Gutiérrez.
+    - Ignacio Benítez.
+    - Rubén Gómez.
+    - Antonio Durán.
+    correcta: 2
+    contexto: t2
+  reserva:
+  - n: 1
+    enunciado: 'Indique la respuesta correcta en referencia al Plan Anual Normativo previsto en el artículo
+      25 de la Ley 50/1997, de 27 de noviembre, del Gobierno:'
+    opciones:
+    - El Ministro de la Presidencia lo elevará al Consejo de Ministros para su aprobación antes del 30
+      de abril.
+    - El Ministro de la Presidencia lo elevará al Consejo de Ministros para su aprobación antes del 1
+      de junio.
+    - El Ministro de la Presidencia lo elevará al Consejo de Ministros para su aprobación antes del 31
+      de octubre.
+    - El Ministro de la Presidencia lo elevará al Consejo de Ministros para su aprobación antes del 31
+      de diciembre.
+    correcta: 0
+  - n: 2
+    enunciado: 'De conformidad con el Reglamento 2016/679, del Parlamento Europeo y del Consejo, de 27
+      de abril, relativo a la protección de las personas físicas, en lo que respecta al tratamiento de
+      datos personales y a la libre circulación de estos datos, indique a quién responde la siguiente
+      definición: persona física o jurídica, autoridad pública, servicio u otro organismo que, solo o
+      junto con otros, determina los fines y medios del tratamiento de datos.'
+    opciones:
+    - Responsable del tratamiento.
+    - Encargado del tratamiento.
+    - Destinatario del tratamiento.
+    - Interesado.
+    correcta: 0
+  - n: 3
+    enunciado: Indique entre las siguientes palabras cuál es el antónimo de la palabra VENTURA.
+    opciones:
+    - Aireado.
+    - Quimerista.
+    - Peligroso.
+    - Desdicha.
+    correcta: 3
+  - n: 4
+    enunciado: Ana tiene 12 libros de historia, 16 novelas y 8 ensayos. ¿Cuál es el porcentaje de novelas?
+    opciones:
+    - 41,10 %
+    - 58,35 %
+    - 36,50 %
+    - 44,44 %
+    correcta: 3
+  - n: 5
+    enunciado: Halle el valor de 21(4x – 6) = x
+    opciones:
+    - '- 1,93'
+    - 1,52
+    - 0,70
+    - '- 10,28'
+    correcta: 1
+- id: p2
+  nombre: Segunda parte
+  preguntas:
+  - n: 1
+    enunciado: De conformidad con el artículo 4 del Real Decreto 366/2007, de 16 de marzo, en relación
+      con las Oficinas de Atención al Ciudadano, en el caso de disponer de plazas de aparcamiento, ¿cuántas
+      reservarán destinadas en exclusividad a personas con movilidad reducida?
+    opciones:
+    - Un número suficiente de plazas.
+    - Un 2 % del total.
+    - Un 5 % del total.
+    - Un 7 % del total.
+    correcta: 0
+  - n: 2
+    enunciado: 'Conforme a la regulación contenida en el Real Decreto 951/2005, de 29 de julio, por el
+      que se establece el marco general para la mejora de la calidad en la Administración General del
+      Estado, recibida una queja o sugerencia la unidad responsable de su gestión informará al interesado
+      de las actuaciones realizadas en el plazo de:'
+    opciones:
+    - 15 días hábiles.
+    - 20 días hábiles.
+    - 30 días hábiles.
+    - 10 días hábiles.
+    correcta: 1
+  - n: 3
+    enunciado: 'De acuerdo con el artículo 2 del Real Decreto 366/2007, de 16 de marzo, por el que se
+      establecen las condiciones de accesibilidad y no discriminación de las personas con discapacidad
+      en sus relaciones con la Administración General del Estado y con arreglo a lo dispuesto en el segundo
+      párrafo del apartado 1 de la disposición final quinta de la Ley 51/2003, de 2 de diciembre, la actuación
+      de la Administración General del Estado asegurará a los ciudadanos con discapacidad la efectividad
+      de sus derechos en sus relaciones con la Administración mediante:'
+    opciones:
+    - La accesibilidad, en determinados supuestos.
+    - La compensación de las ventajas que estos ciudadanos pudieran presentar en sus relaciones con la
+      Administración.
+    - La discriminación por razón de discapacidad.
+    - La garantía de la igualdad de oportunidades.
+    correcta: 3
+  - n: 4
+    enunciado: 'Según el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de
+      actuación y funcionamiento del sector público por medios electrónicos, la creación y supresión de
+      portales de internet en el ámbito estatal requerirá informe favorable de:'
+    opciones:
+    - Persona titular del Departamento.
+    - Comisión Ministerial de Administración Digital.
+    - Secretaría General Técnica del Departamento.
+    - Comisión Superior Digital.
+    correcta: 1
+  - n: 5
+    enunciado: 'Entre las funciones de atención al ciudadano, la de recepción y acogida a los ciudadanos,
+      al objeto de facilitarles la orientación y ayuda que precisen en el momento inicial de su visita,
+      y, en particular, la relativa a la localización de dependencias y funcionarios, según indica el
+      Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa
+      y atención al ciudadano se corresponde con la atención:'
+    opciones:
+    - General.
+    - Colaborativa.
+    - Descentralizada.
+    - Personalizada.
+    correcta: 3
+  - n: 6
+    enunciado: 'De conformidad con el artículo 9.1 del Real Decreto 208/1996, de 9 de febrero, por el
+      que se regulan los servicios de información administrativa y atención al ciudadano, las oficinas
+      de información y atención al ciudadano dependientes de las Delegaciones del Gobierno en las Comunidades
+      Autónomas, de los Gobiernos Civiles y de las Delegaciones Insulares del Gobierno tendrán el carácter
+      de:'
+    opciones:
+    - Oficinas auxiliares.
+    - Oficinas de apoyo y colaboración.
+    - Oficinas centrales.
+    - Oficinas sectoriales.
+    correcta: 2
+  - n: 7
+    enunciado: De conformidad con el Real Decreto 1708/2011, de 18 de noviembre, ¿qué clase de archivo
+      cumple con la función de coordinar y controlar el funcionamiento de los distintos archivos de gestión?
+    opciones:
+    - Archivo intermedio.
+    - Archivo de oficina.
+    - Archivo Histórico Nacional.
+    - Archivo Central.
+    correcta: 3
+  - n: 8
+    enunciado: 'La definición dada por el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece
+      el Sistema Español de Archivos y se regula el Sistema de Archivos de la Administración General del
+      Estado y de sus Organismos Públicos y su régimen de acceso, al “Conjunto de normas reguladoras,
+      así como de órganos, centros y servicios competentes en la gestión eficaz de los documentos y de
+      los archivos” se corresponde con:'
+    opciones:
+    - Ciclo vital de documentos.
+    - Expediente electrónico.
+    - Documento electrónico.
+    - Sistema archivístico.
+    correcta: 3
+  - n: 9
+    enunciado: 'De acuerdo con la Orden PCM/1382/2021, de 9 de diciembre, por la que se regula el Registro
+      Electrónico General en el ámbito de la Administración General del Estado, concluido el trámite de
+      registro en el REG-AGE, los documentos serán cursados a sus destinatarios y a las unidades administrativas
+      correspondientes desde el registro en que hubieran sido recibidas:'
+    opciones:
+    - Sin dilación.
+    - En el plazo máximo de 1 día.
+    - En el plazo máximo de 2 días.
+    - En el plazo máximo de 3 días.
+    correcta: 0
+  - n: 10
+    enunciado: 'De conformidad con la Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto
+      de Acceso General de la Administración General del Estado y se crea su sede electrónica, la dirección
+      electrónica de referencia de la sede electrónica del Punto de Acceso General será:'
+    opciones:
+    - https://sede.telefono060.es
+    - https://sede.administracion.gob.es
+    - https://administracion.com
+    - https://administracionelectronica.gob.es
+    correcta: 1
+  - n: 11
+    enunciado: ¿Cuál es el documento digital que contiene los datos identificativos de su suscriptor y
+      le vincula con unos datos de verificación de firma y confirma su identidad?
+    opciones:
+    - Certificado electrónico FNMT de Ciudadano.
+    - Certificación HACCP.
+    - ISO 9001.
+    - Número de serie CMD.
+    correcta: 0
+  - n: 12
+    enunciado: Indique cuál de los siguientes dispositivos propuestos se utiliza para la impresión.
+    opciones:
+    - Plóter.
+    - UPS.
+    - Conmutador de red.
+    - Lápiz óptico.
+    correcta: 0
+  - n: 13
+    enunciado: ¿Qué es el "Contenido destacado" de Windows 10?
+    opciones:
+    - Es el contenido anclado en la barra de tareas.
+    - Es una característica de Windows que muestra diferentes imágenes de fondo y, en ocasiones, ofrece
+      sugerencias en la pantalla de bloqueo.
+    - Es el contenido anclado al área Acceso rápido del Explorador de Windows.
+    - Es un tipo de contenido que se puede seleccionar para que se muestre en Microsoft Edge, al abrir
+      una nueva pestaña.
+    correcta: 1
+  - n: 14
+    enunciado: 'Indique cuál de los siguientes tipos de datos se corresponde con el siguiente dato: 6,21'
+    opciones:
+    - Entero.
+    - Booleano.
+    - Lista.
+    - Coma flotante.
+    correcta: 3
+  - n: 15
+    enunciado: De los siguientes elementos propuestos, ¿cuál recoge el calor generado por el procesador
+      y lo transmite al ambiente?
+    opciones:
+    - Tarjeta de red.
+    - Procesador (CPU).
+    - Placa base.
+    - Disipador.
+    correcta: 3
+  - n: 16
+    enunciado: En Windows 10, ¿cuál de las siguientes afirmaciones es verdadera con respecto a la visualización
+      del nombre del dispositivo y de la edición de Windows?
+    opciones:
+    - Ambos datos están disponibles en la sección "Acerca de", de la Configuración.
+    - El nombre del dispositivo es información sensible y por tanto no está disponible en la Configuración.
+    - El nombre del dispositivo únicamente está disponible en el Administrador de dispositivos, y no en
+      la sección "Acerca de", de la Configuración.
+    - La edición de Windows únicamente está disponible en Administración de equipos.
+    correcta: 0
+  - n: 17
+    enunciado: 'Indique cuál de las siguientes opciones describe el término informático “Python”:'
+    opciones:
+    - Sistema operativo.
+    - Aplicación de hoja de cálculo.
+    - Lenguaje de programación.
+    - Protocolo de comunicaciones.
+    correcta: 2
+  - n: 18
+    enunciado: Indique la afirmación correcta con respecto a la configuración de teléfonos en Windows
+      10.
+    opciones:
+    - Es posible vincular teléfonos con un equipo con Windows 10, siempre y cuando también utilicen un
+      sistema operativo Windows.
+    - Es posible descargar la información almacenada en un teléfono móvil en un equipo Windows 10, pero
+      no es posible la vinculación.
+    - Es posible vincular teléfonos Android o iPhone con Windows 10, de modo que podamos enviar mensajes
+      de texto y mirar fotos del teléfono directamente en el equipo.
+    - Es posible vincular teléfonos Android o iPhone con Windows 10, lo que permite utilizar el sistema
+      de audio del equipo en llamadas de teléfono, pero no es posible enviar mensajes de texto y mirar
+      fotos del teléfono directamente en el equipo.
+    correcta: 2
+  - n: 19
+    enunciado: Queremos saber el impacto en el consumo de energía de una aplicación que estamos utilizando
+      en un dispositivo con Windows 10, ¿cuál es la herramienta que nos proporcionará esta información
+      entre las opciones propuestas?
+    opciones:
+    - Servicios.
+    - Administrador de tareas.
+    - Visor de eventos.
+    - Explorador de archivos.
+    correcta: 1
+  - n: 20
+    enunciado: De las siguientes afirmaciones propuestas, ¿cuál es correcta con respecto al Explorador
+      de archivos de Windows 10?
+    opciones:
+    - Es posible seleccionar distintos diseños para mostrar los archivos, pero no es posible agruparlos
+      por diferentes columnas que podemos elegir.
+    - Es posible agrupar los archivos por diferentes columnas que podemos elegir, pero no existen diferentes
+      diseños para mostrar los archivos.
+    - Solo es posible agrupar los archivos por diferentes columnas que podemos elegir en algunos de los
+      diseños para mostrar los archivos.
+    - Es posible seleccionar distintos diseños para mostrar los archivos, así como también es posible
+      agruparlos por diferentes columnas que podemos elegir.
+    correcta: 3
+  - n: 21
+    enunciado: Trabajamos en un dispositivo con Windows 10 y necesitamos compartirlo con un técnico de
+      soporte para que acceda en remoto. ¿Cuál de los siguientes accesorios de Windows nos servirá para
+      tal propósito?
+    opciones:
+    - Visor XPS.
+    - Windows Media Player.
+    - Grabación de acciones de usuario.
+    - Asistencia rápida.
+    correcta: 3
+  - n: 22
+    enunciado: ¿Cuál de las siguientes afirmaciones es correcta con respecto a las búsquedas de Windows
+      10?
+    opciones:
+    - Es posible optar por ocultar la búsqueda o mostrar el cuadro de búsqueda. La opción de mostrar únicamente
+      el icono no está disponible.
+    - Es posible optar por mostrar únicamente el icono de búsqueda, o mostrar el cuadro de búsqueda, pero
+      no es posible ocultar la búsqueda.
+    - Es posible optar por ocultar la búsqueda o por mostrar únicamente el icono de búsqueda, pero la
+      opción de mostrar el cuadro de búsqueda no está disponible.
+    - Es posible optar por ocultar la búsqueda, mostrar únicamente el icono de búsqueda, o mostrar el
+      cuadro de búsqueda.
+    correcta: 3
+  - n: 23
+    enunciado: ¿Qué es lo que se muestra en el Acceso rápido del Explorador de archivos de Windows 10
+      por defecto?
+    opciones:
+    - Bibliotecas y OneDrive.
+    - Carpetas frecuentes y Archivos recientes.
+    - Configuración y Red.
+    - Bibliotecas y Configuración.
+    correcta: 1
+  - n: 24
+    enunciado: 'En una hoja de Excel 365 en idioma español, en una celda a la cual no se le ha aplicado
+      ningún tipo de formato, escribimos el siguiente valor: 20-2 ¿Cuál de las siguientes opciones es
+      la que mostrará tras pulsar la tecla Enter?'
+    opciones:
+    - 20-feb
+    - '18'
+    - 20-2
+    - 45342,00
+    correcta: 0
+  - n: 25
+    enunciado: ¿Cuál de las siguientes funciones de Windows 10 permite hacer copias de seguridad automáticas
+      de los archivos?
+    opciones:
+    - Historial.
+    - Acceso rápido.
+    - Copiar a.
+    - Seguridad avanzada.
+    correcta: 0
+  - n: 26
+    enunciado: De las siguientes propuestas, ¿cuál es la utilidad principal de indexar archivos en la
+      Búsqueda en Windows 10?
+    opciones:
+    - Realizar copias de seguridad de los archivos, mensajes de correo electrónico u otro contenido local,
+      como precaución de borrado en la búsqueda.
+    - Copiar los archivos, mensajes de correo electrónico u otro contenido local en OneDrive y sincronizarlos
+      con la copia local.
+    - Seleccionar los archivos, mensajes de correo electrónico u otro contenido local para marcarlo y
+      que no se utilice en las búsquedas.
+    - Obtener resultados aún más rápido al buscar archivos, mensajes de correo electrónico u otro contenido
+      local.
+    correcta: 3
+  - n: 27
+    enunciado: En un párrafo seleccionado de Word 365 queremos reducir el tamaño de la fuente empleando
+      el teclado para ello. ¿Qué combinación de teclas emplearemos de entre las propuestas?
+    opciones:
+    - Ctrl + símbolo “-“
+    - Alt + símbolo “-“
+    - Ctrl + símbolo “<”
+    - Alt + símbolo “<”
+    correcta: 2
+  - n: 28
+    enunciado: Vamos a escribir e imprimir un sobre con Word 365. ¿Cuál de las siguientes afirmaciones
+      es correcta con respecto al remite?
+    opciones:
+    - Es necesario escribir el remite cada vez que escribimos el sobre.
+    - Es posible guardar el remite en Word, para reutilizarlo, en las opciones avanzadas del archivo.
+    - No hay ninguna funcionalidad específica de remite en un documento.
+    - Solo es posible reutilizar el remite si lo hemos guardado en Access.
+    correcta: 1
+  - n: 29
+    enunciado: En Word 365 queremos aplicar formatos preestablecidos a algunos textos y que esta acción
+      nos sirva también para después crear una tabla de contenido. ¿Qué tipo de herramienta de la cinta
+      de opciones aplicaremos?
+    opciones:
+    - Tamaño de letra.
+    - Espaciado.
+    - Tipo de fuente.
+    - Estilos.
+    correcta: 3
+  - n: 30
+    enunciado: ¿Cuál de las características de Word 365 será la adecuada para enumerar los términos y
+      los temas que se tratan en un documento, así como las páginas en las que aparecen?
+    opciones:
+    - Insertar índice.
+    - Insertar nota al final.
+    - Referencia indexada.
+    - Elementos rápidos.
+    correcta: 0
+  - n: 31
+    enunciado: De las opciones propuestas, ¿cuál de las siguientes descripciones es adecuada para la función
+      Editor de Word 365?
+    opciones:
+    - Cambia la vista del documento para ver únicamente el texto.
+    - Comprueba la ortografía, la gramática y las sugerencias de escritura.
+    - Utiliza la voz para crear contenido en un documento.
+    - Ofrece una lista de antónimos de la palabra seleccionada.
+    correcta: 1
+  - n: 32
+    enunciado: Una celda de Excel 365 aparece con un valor predeterminado de formato General y posteriormente
+      lo modificaremos al formato Porcentaje. Indique cuál de los siguientes valores hay que introducir
+      primero con el formato General, para que una vez convertido muestre el valor 21,00 %.
+    opciones:
+    - '21'
+    - 0,21
+    - 21,00
+    - 0,0021
+    correcta: 1
+  - n: 33
+    enunciado: En un libro de Excel 365 tenemos varias hojas, y en la hoja activa varias tablas de las
+      cuales hemos seleccionado una. ¿Cuál de las siguientes opciones debemos elegir para imprimir solo
+      esta tabla?
+    opciones:
+    - Imprimir todo el libro.
+    - Imprimir hojas activas.
+    - Imprimir selección.
+    - Imprimir todas las hojas.
+    correcta: 2
+  - n: 34
+    enunciado: Indique cuál es la utilidad de la función de segmentación de datos en Excel 365.
+    opciones:
+    - Es una función que permite realizar operaciones de cálculo sobre una columna numérica.
+    - Permite dividir una tabla de origen en varias tablas de destino separadas, según un criterio de
+      segmentación.
+    - Permite realizar cálculos financieros utilizando varias columnas de una tabla.
+    - Es una función que permite filtrar datos de manera interactiva en tablas o tablas dinámicas.
+    correcta: 3
+  - n: 35
+    enunciado: 'En la celda G20 de un libro de Excel 365 tenemos la siguiente fórmula: =SI(E20>1000;"Grande";"Pequeño")
+      ¿Cuál de las siguientes opciones describe correctamente el valor que se mostrará en la celda G20?'
+    opciones:
+    - La celda G20 mostrará la fórmula. En la celda E20 se mostrarán los valores Grande o Pequeño en función
+      de que el valor que reciba sea mayor o menor que 1000.
+    - El valor mostrado en la celda E20 será el texto Grande si el valor de la celda G20 es mayor que
+      1000, y el texto Pequeño, si el valor de la celda G20 es menor de 1000.
+    - El valor mostrado en la celda E20 será el texto Grande si el valor de la celda G20 es menor que
+      1000, y el texto Pequeño, si el valor de la celda G20 es mayor de 1000.
+    - El valor mostrado en la celda G20 será el texto Grande si el valor de la celda E20 es mayor que
+      1000, y el texto Pequeño, si el valor de la celda E20 es menor de 1000.
+    correcta: 3
+  - n: 36
+    enunciado: Necesitamos agregar un campo a una tabla de Access 365, en el cual vamos a almacenar texto
+      con una longitud de hasta 60.000 caracteres. ¿Cuál de los siguientes tipos de campo es el correcto
+      en Access para esta función?
+    opciones:
+    - Byte.
+    - Texto largo.
+    - Texto corto.
+    - Número grande.
+    correcta: 1
+  - n: 37
+    enunciado: Queremos configurar Outlook 365 para que cuando recibamos un mensaje que incluya el texto
+      “Aviso” en el asunto, se modifique la importancia a “alta”. De las siguientes capacidades de Outlook,
+      indique cuál emplearemos.
+    opciones:
+    - Alerta.
+    - Regla.
+    - Seguimiento.
+    - Tarea.
+    correcta: 1
+  - n: 38
+    enunciado: Indique cuál es el tamaño máximo que puede almacenar un campo de tipo “Datos adjuntos”
+      en una tabla de Access 365.
+    opciones:
+    - Únicamente lo limita el espacio disponible en el disco duro.
+    - Hasta 2GB.
+    - 255 caracteres.
+    - 64 bytes.
+    correcta: 1
+  - n: 39
+    enunciado: Añadimos un campo de tipo Calculado en una base de datos de Access 365. De las siguientes
+      opciones, indique cómo debemos obtener el valor de ese campo.
+    opciones:
+    - Escribiendo una expresión válida en la celda en la Vista de Hoja de Datos.
+    - Escribiendo una expresión válida en la Descripción de la Vista de Diseño.
+    - Escribiendo una expresión válida en el Generador de expresiones.
+    - Escribiendo una expresión válida en el campo Formato de la pestaña General dentro de la Vista de
+      Diseño.
+    correcta: 2
+  - n: 40
+    enunciado: Vamos a crear un informe en una base de datos de Access 365. ¿Cuál de las siguientes opciones
+      indica de forma correcta el tipo de objetos sobre los que podemos crear el informe?
+    opciones:
+    - Sólo Consultas.
+    - Consultas y Formularios.
+    - Sólo Formularios.
+    - Tablas y Consultas.
+    correcta: 3
+  - n: 41
+    enunciado: En Outlook 365, ¿cuál de las siguientes afirmaciones es correcta con respecto a los calendarios?
+    opciones:
+    - Es posible crear citas, pero para crear eventos es necesario Microsoft Teams.
+    - Los calendarios de Outlook no se pueden enviar por correo electrónico.
+    - Si hay acceso a un sitio de SharePoint, es posible ver las listas de eventos de ese sitio en el
+      Calendario Outlook.
+    - Es posible tener varios calendarios asociados a la cuenta, pero no se pueden visualizar uno al lado
+      del otro.
+    correcta: 2
+  - n: 42
+    enunciado: Queremos realizar una consulta en una base de datos de Access 365, cuyo objeto es combinar
+      datos de dos o más tablas en una sola consulta. ¿Cuál de los siguientes tipos de consulta deberemos
+      emplear?
+    opciones:
+    - Consulta de Unión.
+    - Consulta de Inserción.
+    - Consulta de Resumen.
+    - Consulta de Eliminación.
+    correcta: 0
+  - n: 43
+    enunciado: ¿Cuál de las siguientes opciones corresponde a un sistema de gestión de contenidos (CMS)
+      en internet?
+    opciones:
+    - Spotify.
+    - Instagram.
+    - Gmail.
+    - WordPress.
+    correcta: 3
+  - n: 44
+    enunciado: Tenemos dos cuentas de usuario agregadas a Outlook 365. ¿Cuál de las siguientes opciones
+      es correcta si realizamos una búsqueda sobre el Buzón en el que nos encontramos?
+    opciones:
+    - La búsqueda se realiza sobre todas las carpetas de todos los buzones de las dos cuentas de usuario
+      agregadas a Outlook.
+    - La búsqueda se realiza sobre la carpeta en la que nos encontramos dentro del buzón y en ambas cuentas
+      de usuario agregadas a Outlook.
+    - La búsqueda se realiza sobre todas las carpetas del buzón de la cuenta de usuario en el que nos
+      encontramos.
+    - La búsqueda se realiza sobre todos los elementos de Outlook de la cuenta de usuario en el que nos
+      encontramos, incluidas citas o tareas.
+    correcta: 2
+  - n: 45
+    enunciado: De los siguientes elementos propuestos, indique cuál permite administrar el tamaño del
+      buzón de correo en Outlook 365.
+    opciones:
+    - Preferencias de descarga.
+    - Pasos rápidos.
+    - Limpieza de buzón.
+    - Crear grupo.
+    correcta: 2
+  - n: 46
+    enunciado: ¿Cuál de los siguientes es un protocolo asociado a la seguridad en los correos electrónicos?
+    opciones:
+    - TLS
+    - XML
+    - ASCII
+    - CSS
+    correcta: 0
+  - n: 47
+    enunciado: El acceso a servicios informáticos bajo demanda por Internet, a recursos como servidores
+      (físicos y virtuales), almacenamiento de datos, herramientas de desarrollo y capacidades de redes,
+      ¿qué nombre recibe?
+    opciones:
+    - Bitdefender.
+    - Computación cuántica.
+    - Computación en la nube.
+    - Factura electrónica.
+    correcta: 2
+  - n: 48
+    enunciado: ¿Qué empresa es la actual propietaria del portal del asistente web basado en Inteligencia
+      Artificial de nombre Copilot?
+    opciones:
+    - Google.
+    - Amazon.
+    - Lenovo.
+    - Microsoft.
+    correcta: 3
+  - n: 49
+    enunciado: Indique cuál de las siguientes opciones corresponde a un software de servidor web.
+    opciones:
+    - Apache.
+    - Kaspersky.
+    - YouTube.
+    - Voz IP.
+    correcta: 0
+  - n: 50
+    enunciado: De los siguientes organismos propuestos, ¿cuál es el responsable de generar estándares
+      y buenas prácticas de accesibilidad web?
+    opciones:
+    - Internet Corporation for Assigned Names and Numbers (ICANN).
+    - Internet Assigned Numbers Authority (IANA).
+    - World Wide Web Consortium (W3C).
+    - Internet Engineering Task Force (IETF).
+    correcta: 2
+  reserva:
+  - n: 1
+    enunciado: En la Unión Europea y España se aplican normas y leyes para garantizar la accesibilidad
+      web (práctica inclusiva de garantizar la accesibilidad a los sitios web). ¿Desde qué año se aplican
+      estas normas y leyes?
+    opciones:
+    - '2002.'
+    - '1985.'
+    - '1996.'
+    - '2014.'
+    correcta: 0
+  - n: 2
+    enunciado: 'En una hoja de Excel 365 tenemos la fecha 02/02/2024 en la celda A2, y la fecha 11/02/2024
+      en la celda A3. En la celda C2 tenemos la siguiente fórmula: =DIAS(A2;A3) ¿ Cuál de las siguientes
+      opciones será el valor que muestre la celda C2 como resultado de la fórmula?'
+    opciones:
+    - '-9'
+    - 12/02/2024
+    - '9'
+    - 01/02/2024
+    correcta: 0
+  - n: 3
+    enunciado: En un dispositivo portátil con Windows 10 instalado, queremos configurar algunas opciones
+      como el uso de energía o los perfiles de sincronización. ¿Cuál de las siguientes capacidades podemos
+      utilizar para realizar esta tarea?
+    opciones:
+    - Administrador de dispositivos.
+    - Administrador de equipos.
+    - Administrador de tareas.
+    - Centro de movilidad.
+    correcta: 3
+  - n: 4
+    enunciado: En Excel 365 hay tres opciones de inmovilización para facilitar la navegación por los datos
+      de una hoja. ¿Cuál de las siguientes opciones de inmovilización es falsa?
+    opciones:
+    - Inmovilizar celdas seleccionadas.
+    - Inmovilizar fila superior.
+    - Inmovilizar paneles.
+    - Inmovilizar primera columna.
+    correcta: 0
+  - n: 5
+    enunciado: 'Conforme a la regulación contenida en la Orden HAP/1949/2014, de 13 de octubre, por la
+      que se regula el Punto de Acceso General de la Administración General del Estado y se crea su sede
+      electrónica, serán canales de acceso a los servicios del Punto de Acceso General:'
+    opciones:
+    - Internet, las oficinas 060 y el teléfono 060.
+    - El teléfono 060, exclusivamente.
+    - La oficina 060, exclusivamente.
+    - Atención con apoderamiento.
+    correcta: 0

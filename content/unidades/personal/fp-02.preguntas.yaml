@@ -1,0 +1,155 @@
+- id: fp-02-q01
+  enunciado: "Según el artículo 71 del TREBEP, ¿quién debe constituir un Registro en el que se inscriban los datos de su personal?"
+  opciones:
+    - "Cada Administración Pública."
+    - "Solo la Administración General del Estado."
+    - "La AGE y las comunidades autónomas, pero no las entidades locales."
+    - "La Conferencia Sectorial de Administración Pública."
+  correcta: 0
+  explicacion: "El art. 71.1 TREBEP dice que cada Administración Pública constituirá un Registro de su personal. A la Conferencia Sectorial le corresponde fijar, por convenio, los contenidos mínimos comunes (art. 71.3), y las entidades locales sin capacidad suficiente reciben cooperación (art. 71.5)."
+  fuente: "TREBEP, art. 71.1"
+  cita: "Cada Administración Pública constituirá un Registro en el que se inscribirán los datos relativos al personal"
+  dificultad: 1
+
+- id: fp-02-q02
+  enunciado: "Según la Ley 30/1984, en la documentación individual del personal de las Administraciones Públicas no figurará ningún dato relativo a:"
+  opciones:
+    - "Sus sanciones disciplinarias."
+    - "Su raza, religión u opinión."
+    - "Su titulación académica."
+    - "Su grado personal consolidado."
+  correcta: 1
+  explicacion: "El art. 13.5 LMRFP prohíbe que figure en la documentación individual ningún dato relativo a la raza, religión u opinión. Las sanciones, las titulaciones y los grados personales sí se anotan en el Registro."
+  fuente: "LMRFP, art. 13.5"
+  cita: "no figurará ningún dato relativo a su raza, religión u opinión."
+  dificultad: 1
+
+- id: fp-02-q03
+  enunciado: "Según el Reglamento del Registro Central de Personal, los actos relativos al personal dan lugar a dos tipos de asientos registrales:"
+  opciones:
+    - "Altas y bajas."
+    - "Inscripciones y cancelaciones."
+    - "Inscripciones y anotaciones."
+    - "Anotaciones ordinarias y extraordinarias."
+  correcta: 2
+  explicacion: "El art. 10.1 del Reglamento distingue inscripciones (nacimiento de la relación laboral o funcionarial) y anotaciones (actos posteriores), que a su vez pueden ser ordinarias, provisionales y marginales."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 10.1"
+  cita: "darán lugar a dos tipos de asientos registrales: inscripciones y anotaciones."
+  dificultad: 1
+
+- id: fp-02-q04
+  enunciado: "El número de identificación personal que asigna el Registro Central de Personal a los ciudadanos españoles está basado en:"
+  opciones:
+    - "El número de afiliación a la Seguridad Social."
+    - "El código del Cuerpo o Escala de pertenencia."
+    - "El número de registro de personal."
+    - "El número del documento nacional de identidad."
+  correcta: 3
+  explicacion: "El art. 9.1 del Reglamento dice que el número de identificación personal estará basado en el número del DNI cuando se inscriban ciudadanos españoles, y será el mismo durante toda la vida administrativa."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 9.1"
+  cita: "estará basado en el número del documento nacional de identidad cuando inscriba ciudadanos españoles"
+  dificultad: 1
+
+- id: fp-02-q05
+  enunciado: "¿Durante cuánto tiempo pueden mantenerse las anotaciones provisionales en el Registro Central de Personal?"
+  opciones:
+    - "Noventa días naturales, prorrogables por otros noventa."
+    - "Sesenta días naturales, prorrogables por otros sesenta."
+    - "Treinta días hábiles, prorrogables por otros treinta."
+    - "Seis meses, sin posibilidad de prórroga."
+  correcta: 0
+  explicacion: "El art. 14.4 del Reglamento fija noventa días naturales; si no llega la comunicación formal, el Registro la requiere y prorroga otros noventa. Pasada la prórroga, la anotación provisional se cancela."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 14.4"
+  cita: "Las anotaciones provisionales sólo podrán mantenerse durante el plazo de noventa días naturales."
+  dificultad: 2
+
+- id: fp-02-q06
+  enunciado: "La inscripción o anotación de un acto en el Registro Central de Personal:"
+  opciones:
+    - "Es requisito para que el acto produzca efectos."
+    - "No presupone ni condiciona su eficacia constitutiva."
+    - "Convalida los defectos formales del acto registrado."
+    - "Hace que el acto sea firme en vía administrativa."
+  correcta: 1
+  explicacion: "El art. 10.2 del Reglamento dice que el asiento no presupone ni condiciona la eficacia constitutiva del acto ni podrá convalidar sus posibles contenidos ilícitos o irregulares."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 10.2"
+  cita: "no presupone ni condiciona su eficacia constitutiva, ni podrá convalidar sus posibles contenidos ilícitos o irregulares"
+  dificultad: 2
+
+- id: fp-02-q07
+  enunciado: "¿Cuántos números de registro de personal pueden corresponder a una misma persona?"
+  opciones:
+    - "Uno solo durante toda su vida administrativa."
+    - "Uno por cada Departamento en que haya servido."
+    - "Tantos como nombramientos o contratos haya tenido."
+    - "Uno por cada puesto de trabajo que haya ocupado."
+  correcta: 2
+  explicacion: "Según el art. 8.3 del Reglamento, a una persona le corresponden tantos números de registro como nombramientos (funcionario de Cuerpos o Escalas o eventual) o contratos laborales haya tenido. El que es único y permanente es el número de identificación personal (art. 9)."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 8.3"
+  cita: "A una misma persona le corresponderán tantos números de registro de personal como nombramientos como funcionario de Cuerpos o Escalas o personal eventual haya tenido, o contratos laborales haya suscrito."
+  dificultad: 2
+
+- id: fp-02-q08
+  enunciado: "¿Cuál de los siguientes actos es objeto de inscripción, y no de anotación, en el Registro Central de Personal?"
+  opciones:
+    - "La toma de posesión en un nuevo puesto de trabajo."
+    - "El reconocimiento de un trienio."
+    - "El cambio de situación administrativa."
+    - "El nombramiento de un funcionario interino."
+  correcta: 3
+  explicacion: "El art. 12.1 del Reglamento somete a inscripción los nombramientos de funcionarios de carrera, en prácticas e interinos, del personal eventual, las integraciones en otros Cuerpos o Escalas y los contratos laborales. Tomas de posesión, trienios y cambios de situación son anotaciones ordinarias (art. 13)."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 12.1"
+  cita: "Serán objeto de inscripción las resoluciones de nombramiento de funcionarios de carrera, en prácticas, interinos"
+  dificultad: 2
+
+- id: fp-02-q09
+  enunciado: "Las anotaciones marginales en el Registro Central de Personal son las que:"
+  opciones:
+    - "Amplían, aclaran, detallan o documentan otros asientos."
+    - "Recogen actos aún no comunicados formalmente al Registro."
+    - "Registran el establecimiento de la relación de servicio."
+    - "Recogen las tomas de posesión y los ceses en los puestos."
+  correcta: 0
+  explicacion: "El art. 15.1 del Reglamento define así las anotaciones marginales. Los actos no comunicados formalmente dan lugar a anotaciones provisionales (art. 14) y el nacimiento de la relación, a una inscripción (art. 10.1.a)."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 15.1"
+  cita: "anotaciones marginales con las que se amplíen, aclaren, detallen o documenten otros asientos"
+  dificultad: 2
+
+- id: fp-02-q10
+  enunciado: "Según el Real Decreto 364/1995, las diligencias de cese y toma de posesión de los funcionarios que acceden a un puesto deben comunicarse al Registro Central de Personal:"
+  opciones:
+    - "Dentro de los diez días hábiles siguientes a su formalización."
+    - "Dentro de los tres días hábiles siguientes a su formalización."
+    - "En los quince días naturales siguientes a la toma de posesión."
+    - "En el mes siguiente a la publicación del nombramiento."
+  correcta: 1
+  explicacion: "El art. 37 del RD 364/1995 fija un plazo de tres días hábiles desde la formalización de las diligencias de cese y toma de posesión."
+  fuente: "RD 364/1995, art. 37"
+  cita: "deberán ser comunicadas al Registro Central de Personal dentro de los tres días hábiles siguientes a su formalización."
+  dificultad: 3
+
+- id: fp-02-q11
+  enunciado: "Una vez efectuadas las inscripciones, ¿quién confecciona los títulos administrativos de los funcionarios de carrera de la AGE?"
+  opciones:
+    - "La Subsecretaría del Departamento de destino."
+    - "El órgano de selección del proceso selectivo."
+    - "El Registro Central de Personal."
+    - "La Comisión Superior de Personal."
+  correcta: 2
+  explicacion: "El art. 12.4 del Reglamento encarga al Registro Central de Personal confeccionar los títulos administrativos de los funcionarios de carrera y las hojas de servicio del personal laboral, interino y eventual."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 12.4"
+  cita: "el Registro Central de Personal confeccionará los títulos administrativos de los funcionarios de carrera"
+  dificultad: 3
+
+- id: fp-02-q12
+  enunciado: "Según el Reglamento del Registro Central de Personal, las inscripciones y anotaciones solo pueden modificarse para:"
+  opciones:
+    - "Adaptarlas a una nueva relación de puestos de trabajo."
+    - "Atender cualquier solicitud motivada del interesado."
+    - "Corregir vicios de nulidad o anulabilidad del acto."
+    - "Subsanar errores materiales, de hecho o aritméticos."
+  correcta: 3
+  explicacion: "El art. 16.5 del Reglamento solo permite modificar los asientos para subsanar errores materiales, de hecho o aritméticos, añadiendo anotaciones marginales. Si el Registro detecta posibles vicios de nulidad o anulabilidad, lo notifica para que se traslade al órgano que dictó el acto (art. 11.6)."
+  fuente: "Reglamento del RCP (RD 2073/1999), art. 16.5"
+  cita: "Únicamente podrán modificarse las inscripciones o anotaciones que figuran en el Registro Central de Personal con el fin de subsanar errores materiales, de hecho o aritméticos."
+  dificultad: 3

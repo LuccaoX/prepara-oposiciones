@@ -1,0 +1,155 @@
+- id: pd-04-q01
+  enunciado: "Según el artículo 33.1 del RGPD, el responsable notificará una violación de la seguridad de los datos personales a la autoridad de control competente sin dilación indebida y, de ser posible, a más tardar:"
+  opciones:
+    - "24 horas después de haber tenido constancia de ella."
+    - "48 horas después de haber tenido constancia de ella."
+    - "72 horas después de haber tenido constancia de ella."
+    - "Diez días después de haber tenido constancia de ella."
+  correcta: 2
+  explicacion: "El plazo es de 72 horas desde que el responsable tiene constancia de la violación, salvo que sea improbable que constituya un riesgo. Si la notificación se hace después, debe ir acompañada de los motivos de la dilación."
+  fuente: "RGPD, art. 33.1"
+  cita: "a más tardar 72 horas después de que haya tenido constancia de ella"
+  dificultad: 1
+
+- id: pd-04-q02
+  enunciado: "Según el artículo 30.5 del RGPD, la obligación de llevar el registro de las actividades de tratamiento no se aplica, salvo excepciones, a las empresas u organizaciones que empleen a menos de:"
+  opciones:
+    - "50 personas."
+    - "100 personas."
+    - "250 personas."
+    - "500 personas."
+  correcta: 2
+  explicacion: "El art. 30.5 exime a las empresas u organizaciones de menos de 250 personas, salvo que el tratamiento pueda entrañar un riesgo para los derechos y libertades, no sea ocasional o incluya categorías especiales de datos o datos penales."
+  fuente: "RGPD, art. 30.5"
+  cita: "no se aplicarán a ninguna empresa ni organización que emplee a menos de 250 personas"
+  dificultad: 1
+
+- id: pd-04-q03
+  enunciado: "Según el artículo 28.2 del RGPD, para que el encargado del tratamiento pueda recurrir a otro encargado necesita:"
+  opciones:
+    - "Autorización previa por escrito, específica o general, del responsable."
+    - "Autorización previa y expresa de la autoridad de control competente."
+    - "Comunicarlo al responsable en el mes siguiente a la contratación."
+    - "El consentimiento expreso de cada uno de los interesados afectados."
+  correcta: 0
+  explicacion: "El encargado no recurrirá a otro encargado sin la autorización previa por escrito, específica o general, del responsable. Si es general, debe informar al responsable de los cambios previstos para que pueda oponerse."
+  fuente: "RGPD, art. 28.2"
+  cita: "El encargado del tratamiento no recurrirá a otro encargado sin la autorización previa por escrito, específica o general, del responsable."
+  dificultad: 1
+
+- id: pd-04-q04
+  enunciado: "Según el artículo 33.2 del RGPD, el encargado del tratamiento notificará las violaciones de la seguridad de los datos personales de las que tenga conocimiento:"
+  opciones:
+    - "A la autoridad de control, en 72 horas."
+    - "Al responsable, sin dilación indebida."
+    - "A los interesados afectados, en todo caso."
+    - "Al Comité Europeo de Protección de Datos."
+  correcta: 1
+  explicacion: "El encargado avisa al responsable sin dilación indebida; es el responsable quien notifica a la autoridad de control (art. 33.1) y, si hay alto riesgo, comunica la violación a los interesados (art. 34)."
+  fuente: "RGPD, art. 33.2"
+  cita: "El encargado del tratamiento notificará sin dilación indebida al responsable del tratamiento las violaciones de la seguridad de los datos personales de las que tenga conocimiento."
+  dificultad: 1
+
+- id: pd-04-q05
+  enunciado: "Según el artículo 35.3 del RGPD, la evaluación de impacto relativa a la protección de datos se requerirá en particular en caso de:"
+  opciones:
+    - "Cualquier tratamiento de una empresa de más de 250 trabajadores."
+    - "Todo tratamiento basado en el consentimiento del interesado."
+    - "Cualquier tratamiento de datos de contacto de profesionales."
+    - "Observación sistemática a gran escala de una zona de acceso público."
+  correcta: 3
+  explicacion: "El art. 35.3 cita tres casos: evaluación sistemática y exhaustiva de aspectos personales basada en tratamiento automatizado con efectos jurídicos o similares; tratamiento a gran escala de categorías especiales o datos penales; y observación sistemática a gran escala de una zona de acceso público. El tamaño de la empresa o la base jurídica no determinan por sí solos la evaluación."
+  fuente: "RGPD, art. 35.3.c)"
+  cita: "observación sistemática a gran escala de una zona de acceso público"
+  dificultad: 2
+
+- id: pd-04-q06
+  enunciado: "Según el artículo 34.3 del RGPD, no será necesario comunicar al interesado una violación de la seguridad que entrañe un alto riesgo si:"
+  opciones:
+    - "Se aplicaron medidas, como el cifrado, que hacen ininteligibles los datos."
+    - "La violación ya se notificó a la autoridad de control dentro de plazo."
+    - "El responsable del tratamiento es una autoridad u organismo público."
+    - "La violación la causó el encargado y no el propio responsable."
+  correcta: 0
+  explicacion: "El art. 34.3 exime de la comunicación cuando se aplicaron medidas que hacen ininteligibles los datos para personas no autorizadas, como el cifrado; cuando medidas posteriores eliminan la probabilidad del alto riesgo; o cuando supone un esfuerzo desproporcionado (en ese caso, comunicación pública). Notificar a la autoridad no sustituye a la comunicación al interesado."
+  fuente: "RGPD, art. 34.3.a)"
+  cita: "en particular aquellas que hagan ininteligibles los datos personales para cualquier persona que no esté autorizada a acceder a ellos, como el cifrado"
+  dificultad: 2
+
+- id: pd-04-q07
+  enunciado: "Según el artículo 33.2 de la LOPDGDD, quien figurando como encargado utilizase los datos para sus propias finalidades:"
+  opciones:
+    - "Será considerado corresponsable junto con el responsable inicial."
+    - "Tendrá la consideración de responsable del tratamiento."
+    - "Mantendrá su condición de encargado, pero responderá de los daños."
+    - "Tendrá la consideración de tercero a todos los efectos."
+  correcta: 1
+  explicacion: "La LOPDGDD le atribuye la consideración de responsable del tratamiento. En el mismo sentido, el art. 28.10 RGPD considera responsable al encargado que determine los fines y medios del tratamiento."
+  fuente: "LOPDGDD, art. 33.2"
+  cita: "Tendrá asimismo la consideración de responsable del tratamiento quien figurando como encargado utilizase los datos para sus propias finalidades."
+  dificultad: 2
+
+- id: pd-04-q08
+  enunciado: "Según el artículo 32.1 de la LOPDGDD, el responsable del tratamiento estará obligado a bloquear los datos cuando:"
+  opciones:
+    - "El interesado ejerza su derecho de acceso."
+    - "Reciba una solicitud de portabilidad."
+    - "Notifique una violación de la seguridad."
+    - "Proceda a su rectificación o supresión."
+  correcta: 3
+  explicacion: "El bloqueo procede al rectificar o suprimir los datos: se identifican y reservan para impedir su tratamiento, salvo su puesta a disposición de jueces y tribunales, Ministerio Fiscal o Administraciones competentes durante el plazo de prescripción de las responsabilidades."
+  fuente: "LOPDGDD, art. 32.1"
+  cita: "El responsable del tratamiento estará obligado a bloquear los datos cuando proceda a su rectificación o supresión."
+  dificultad: 2
+
+- id: pd-04-q09
+  enunciado: "Según el artículo 26.3 del RGPD, independientemente de los términos del acuerdo entre corresponsables del tratamiento, los interesados podrán ejercer sus derechos:"
+  opciones:
+    - "Solo frente al responsable designado como punto de contacto."
+    - "Solo frente al responsable que recogió inicialmente los datos."
+    - "Frente a, y en contra de, cada uno de los responsables."
+    - "Solo ante la autoridad de control, que decide a quién se dirige."
+  correcta: 2
+  explicacion: "El acuerdo entre corresponsables puede designar un punto de contacto, pero el art. 26.3 garantiza que los interesados ejerzan sus derechos frente a, y en contra de, cada uno de los responsables."
+  fuente: "RGPD, art. 26.3"
+  cita: "los interesados podrán ejercer los derechos que les reconoce el presente Reglamento frente a, y en contra de, cada uno de los responsables"
+  dificultad: 2
+
+- id: pd-04-q10
+  enunciado: "Según el artículo 36.2 del RGPD, cuando en una consulta previa la autoridad de control considere que el tratamiento previsto podría infringir el Reglamento, asesorará por escrito al responsable en un plazo de:"
+  opciones:
+    - "Ocho semanas, prorrogable seis semanas."
+    - "Seis semanas, prorrogable ocho semanas."
+    - "Un mes, prorrogable otros dos meses."
+    - "Tres meses, sin posibilidad de prórroga."
+  correcta: 0
+  explicacion: "El plazo es de ocho semanas desde la solicitud de consulta, prorrogable seis semanas según la complejidad del tratamiento. El plazo de un mes prorrogable dos meses es el de respuesta a los derechos del interesado (art. 12.3)."
+  fuente: "RGPD, art. 36.2"
+  cita: "en un plazo de ocho semanas desde la solicitud de la consulta, asesorar por escrito al responsable, y en su caso al encargado, y podrá utilizar cualquiera de sus poderes mencionados en el artículo 58. Dicho plazo podrá prorrogarse seis semanas"
+  dificultad: 3
+
+- id: pd-04-q11
+  enunciado: "Según el artículo 31.2 de la LOPDGDD, los sujetos enumerados en su artículo 77.1, entre ellos las Administraciones Públicas, deberán:"
+  opciones:
+    - "Inscribir sus ficheros en el Registro General de Protección de Datos."
+    - "Publicar su registro de actividades en el Boletín Oficial del Estado."
+    - "Remitir cada año su registro de actividades al Defensor del Pueblo."
+    - "Hacer público por medios electrónicos un inventario de sus actividades."
+  correcta: 3
+  explicacion: "Harán público un inventario de sus actividades de tratamiento accesible por medios electrónicos, con la información del art. 30 RGPD y su base legal."
+  fuente: "LOPDGDD, art. 31.2"
+  cita: "harán público un inventario de sus actividades de tratamiento accesible por medios electrónicos"
+  dificultad: 3
+
+- id: pd-04-q12
+  enunciado: "Una empresa con 40 trabajadores trata de forma habitual, no ocasional, los datos de sus clientes. Según el artículo 30.5 del RGPD:"
+  opciones:
+    - "Está exenta del registro, porque emplea a menos de 250 personas."
+    - "Debe llevar el registro, porque el tratamiento no es ocasional."
+    - "Solo debe llevar el registro si trata categorías especiales de datos."
+    - "Solo debe llevar el registro si se lo pide la autoridad de control."
+  correcta: 1
+  explicacion: "La exención de las organizaciones de menos de 250 personas no se aplica si el tratamiento puede entrañar un riesgo, no es ocasional o incluye categorías especiales o datos penales. Basta con que concurra uno de esos supuestos, y un tratamiento habitual de datos de clientes no es ocasional."
+  fuente: "RGPD, art. 30.5"
+  cita: "a menos que el tratamiento que realice pueda entrañar un riesgo para los derechos y libertades de los interesados, no sea ocasional"
+  dificultad: 3

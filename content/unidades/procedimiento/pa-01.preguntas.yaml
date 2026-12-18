@@ -1,0 +1,155 @@
+- id: pa-01-q01
+  enunciado: "Según el artículo 1.1 del Código Civil, las fuentes del ordenamiento jurídico español son:"
+  opciones:
+    - "La ley, la costumbre y los principios generales del derecho."
+    - "La ley, la costumbre y la jurisprudencia del Tribunal Supremo."
+    - "La Constitución, la ley y los reglamentos de la Administración."
+    - "La ley, los principios generales del derecho y la doctrina."
+  correcta: 0
+  explicacion: "El art. 1.1 CC enumera tres fuentes: la ley, la costumbre y los principios generales del derecho. La jurisprudencia no es fuente en sentido estricto: complementa el ordenamiento (art. 1.6)."
+  fuente: "CC, art. 1.1"
+  cita: "Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho."
+  dificultad: 1
+
+- id: pa-01-q02
+  enunciado: "Según el artículo 1.3 del Código Civil, la costumbre:"
+  opciones:
+    - "Prevalece sobre la ley cuando es anterior a ella y ha sido reconocida por los tribunales."
+    - "Se aplica en defecto de ley y de principios generales del derecho, aunque no resulte probada."
+    - "Rige en defecto de ley aplicable, si no es contraria a la moral o al orden público y se prueba."
+    - "Rige en todo caso, aunque no se pruebe, siempre que no sea contraria a la moral ni al orden público."
+  correcta: 2
+  explicacion: "La costumbre solo rige en defecto de ley aplicable, siempre que no sea contraria a la moral o al orden público y que resulte probada. Los principios generales se aplican después, en defecto de ley o costumbre."
+  fuente: "CC, art. 1.3"
+  cita: "La costumbre sólo regirá en defecto de ley aplicable, siempre que no sea contraria a la moral o al orden público, y que resulte probada."
+  dificultad: 1
+
+- id: pa-01-q03
+  enunciado: "Según el artículo 1.6 del Código Civil, complementa el ordenamiento jurídico la doctrina que, de modo reiterado, establezca:"
+  opciones:
+    - "El Tribunal Constitucional."
+    - "El Tribunal Supremo."
+    - "El Consejo de Estado."
+    - "Los Tribunales Superiores de Justicia."
+  correcta: 1
+  explicacion: "La jurisprudencia que complementa el ordenamiento es la doctrina reiterada del Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del derecho."
+  fuente: "CC, art. 1.6"
+  cita: "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo"
+  dificultad: 1
+
+- id: pa-01-q04
+  enunciado: "¿Cuál de los siguientes principios garantiza expresamente el artículo 9.3 de la Constitución?"
+  opciones:
+    - "La primacía del derecho autonómico."
+    - "La retroactividad de las normas favorables."
+    - "La reserva de ley orgánica."
+    - "La jerarquía normativa."
+  correcta: 3
+  explicacion: "El art. 9.3 garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
+  fuente: "CE, art. 9.3"
+  cita: "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas"
+  dificultad: 1
+
+- id: pa-01-q05
+  enunciado: "Según el artículo 1.4 del Código Civil, los principios generales del derecho:"
+  opciones:
+    - "Se aplican con preferencia a la costumbre, por su carácter informador de todo el ordenamiento."
+    - "Se aplican en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento."
+    - "Solo se aplican cuando una ley lo autoriza expresamente para un supuesto determinado."
+    - "Se aplican en defecto de ley, de costumbre y de jurisprudencia del Tribunal Supremo, sin carácter informador."
+  correcta: 1
+  explicacion: "Los principios generales se aplican en defecto de ley o costumbre, pero además informan todo el ordenamiento jurídico. La jurisprudencia no forma parte de esa prelación."
+  fuente: "CC, art. 1.4"
+  cita: "Los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico."
+  dificultad: 2
+
+- id: pa-01-q06
+  enunciado: "Según el artículo 1.5 del Código Civil, las normas contenidas en los tratados internacionales serán de aplicación directa en España cuando:"
+  opciones:
+    - "Hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE."
+    - "Hayan sido firmados por el Gobierno y comunicados al Congreso y al Senado, aunque no se publiquen."
+    - "Hayan sido autorizados por las Cortes Generales mediante ley orgánica, aunque no se hayan publicado."
+    - "Hayan sido ratificados por el Rey y comunicados a las Cortes Generales."
+  correcta: 0
+  explicacion: "Las normas de los tratados no son de aplicación directa mientras no se integren en el ordenamiento interno mediante su publicación íntegra en el Boletín Oficial del Estado. Lo mismo resulta del art. 96.1 CE, que exige su publicación oficial."
+  fuente: "CC, art. 1.5"
+  cita: "no serán de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra"
+  dificultad: 2
+
+- id: pa-01-q07
+  enunciado: "Según el artículo 96.1 de la Constitución, las disposiciones de un tratado internacional válidamente celebrado y publicado en España:"
+  opciones:
+    - "Pueden ser derogadas por una ley orgánica posterior aprobada por mayoría absoluta del Congreso."
+    - "Pueden ser modificadas por una ley ordinaria posterior si así lo acuerdan las Cortes Generales."
+    - "Pueden ser suspendidas temporalmente por real decreto-ley en caso de extraordinaria y urgente necesidad."
+    - "Solo pueden alterarse según lo previsto en el propio tratado o en el Derecho internacional general."
+  correcta: 3
+  explicacion: "El art. 96.1 dispone que sus disposiciones solo podrán ser derogadas, modificadas o suspendidas en la forma prevista en los propios tratados o de acuerdo con las normas generales del Derecho internacional. Una ley interna no puede hacerlo."
+  fuente: "CE, art. 96.1"
+  cita: "Sus disposiciones sólo podrán ser derogadas, modificadas o suspendidas en la forma prevista en los propios tratados o de acuerdo con las normas generales del Derecho internacional."
+  dificultad: 2
+
+- id: pa-01-q08
+  enunciado: "Según el artículo 24.2 de la Ley del Gobierno, en la jerarquía de los reglamentos estatales, las disposiciones aprobadas por Orden Ministerial:"
+  opciones:
+    - "Tienen el mismo rango que las aprobadas por Real Decreto acordado en Consejo de Ministros."
+    - "Prevalecen sobre las aprobadas por Real Decreto si son posteriores y regulan la misma materia."
+    - "Se sitúan por debajo de las aprobadas por Real Decreto del Presidente o del Consejo de Ministros."
+    - "Tienen rango superior al de los Reales Decretos cuando las dicta el Ministro de la Presidencia."
+  correcta: 2
+  explicacion: "El art. 24.2 LG ordena los reglamentos así: 1.º disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros; 2.º disposiciones aprobadas por Orden Ministerial."
+  fuente: "LG, art. 24.2"
+  cita: "1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros. 2.º Disposiciones aprobadas por Orden Ministerial."
+  dificultad: 2
+
+- id: pa-01-q09
+  enunciado: "Según el artículo 6.2 de la Ley 40/2015, el incumplimiento de las instrucciones y órdenes de servicio:"
+  opciones:
+    - "No afecta por sí solo a la validez de los actos, sin perjuicio de la responsabilidad disciplinaria."
+    - "Determina la nulidad de pleno derecho de los actos dictados por el órgano que las incumple."
+    - "Determina en todo caso la anulabilidad de los actos, aunque no exista responsabilidad disciplinaria."
+    - "Solo produce efectos invalidantes si las instrucciones se habían publicado en el boletín oficial."
+  correcta: 0
+  explicacion: "El art. 6.2 LRJSP dice que el incumplimiento de las instrucciones u órdenes de servicio no afecta por sí solo a la validez de los actos, sin perjuicio de la responsabilidad disciplinaria en que se pueda incurrir."
+  fuente: "LRJSP, art. 6.2"
+  cita: "El incumplimiento de las instrucciones u órdenes de servicio no afecta por sí solo a la validez de los actos dictados por los órganos administrativos, sin perjuicio de la responsabilidad disciplinaria en que se pueda incurrir."
+  dificultad: 2
+
+- id: pa-01-q10
+  enunciado: "Según el artículo 149.3 de la Constitución, el derecho estatal, respecto del derecho de las Comunidades Autónomas, es:"
+  opciones:
+    - "Superior jerárquicamente en todas las materias."
+    - "Aplicable solo en las materias de competencia exclusiva del Estado."
+    - "Supletorio solo cuando el Estatuto de Autonomía lo prevea."
+    - "Supletorio en todo caso."
+  correcta: 3
+  explicacion: "El art. 149.3 dispone que el derecho estatal será, en todo caso, supletorio del derecho de las Comunidades Autónomas. Además, las normas del Estado prevalecen en caso de conflicto en todo lo que no esté atribuido a la exclusiva competencia autonómica."
+  fuente: "CE, art. 149.3"
+  cita: "El derecho estatal será, en todo caso, supletorio del derecho de las Comunidades Autónomas."
+  dificultad: 3
+
+- id: pa-01-q11
+  enunciado: "Según el artículo 95.1 de la Constitución, la celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución:"
+  opciones:
+    - "Es posible si la autoriza una ley orgánica."
+    - "Exige la previa revisión constitucional."
+    - "Exige la autorización de las Cortes por mayoría de tres quintos."
+    - "Es nula de pleno derecho y no puede llegar a celebrarse."
+  correcta: 1
+  explicacion: "El art. 95.1 CE exige la previa revisión constitucional. El Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe o no esa contradicción (art. 95.2)."
+  fuente: "CE, art. 95.1"
+  cita: "La celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución exigirá la previa revisión constitucional."
+  dificultad: 3
+
+- id: pa-01-q12
+  enunciado: "Según la Ley 39/2015, los actos administrativos que se separen del criterio seguido en actuaciones precedentes:"
+  opciones:
+    - "Son nulos de pleno derecho por vulnerar el principio de seguridad jurídica."
+    - "Son anulables solo si causan indefensión a los interesados en el procedimiento."
+    - "Deben ser motivados, con sucinta referencia de hechos y fundamentos de derecho."
+    - "Requieren el dictamen previo del Consejo de Estado u órgano autonómico equivalente."
+  correcta: 2
+  explicacion: "El precedente administrativo no vincula por sí mismo, pero el art. 35.1.c) LPAC exige motivar los actos que se separen del criterio seguido en actuaciones precedentes o del dictamen de órganos consultivos."
+  fuente: "LPAC, art. 35.1.c)"
+  cita: "Los actos que se separen del criterio seguido en actuaciones precedentes o del dictamen de órganos consultivos."
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: rv-05-q01
+  enunciado: "El plazo para interponer recurso contencioso-administrativo contra un acto expreso que pone fin a la vía administrativa es de:"
+  opciones:
+    - "Un mes desde el día siguiente a su notificación."
+    - "Seis meses desde el día siguiente a su notificación."
+    - "Dos meses desde el día siguiente a su notificación."
+    - "Tres meses desde el día siguiente a su notificación."
+  correcta: 2
+  explicacion: "El art. 46.1 fija dos meses contados desde el día siguiente al de la publicación de la disposición o al de la notificación o publicación del acto que ponga fin a la vía administrativa, si fuera expreso. Seis meses es el plazo para los actos presuntos."
+  fuente: "LJCA, art. 46.1"
+  cita: "El plazo para interponer el recurso contencioso-administrativo será de dos meses contados desde el día siguiente al de la publicación de la disposición impugnada"
+  dificultad: 1
+
+- id: rv-05-q02
+  enunciado: "Según el artículo 46.1 de la Ley 29/1998, si el acto que se impugna no es expreso, el plazo para interponer recurso contencioso-administrativo es de:"
+  opciones:
+    - "Dos meses desde el día siguiente a aquel en que se produzca el acto presunto."
+    - "Seis meses desde el día siguiente a aquel en que se produzca el acto presunto."
+    - "Un año desde el día siguiente a aquel en que se produzca el acto presunto."
+    - "Un mes desde el día siguiente a aquel en que se produzca el acto presunto."
+  correcta: 1
+  explicacion: "El art. 46.1 establece que, si el acto no fuera expreso, el plazo será de seis meses, contados para el solicitante y otros posibles interesados desde el día siguiente a aquel en que se produzca el acto presunto."
+  fuente: "LJCA, art. 46.1"
+  cita: "Si no lo fuera, el plazo será de seis meses"
+  dificultad: 1
+
+- id: rv-05-q03
+  enunciado: "Además de contra disposiciones generales y actos, el recurso contencioso-administrativo es admisible contra:"
+  opciones:
+    - "La inactividad de la Administración y sus actuaciones constitutivas de vía de hecho."
+    - "Los actos políticos del Gobierno, en todos sus aspectos y sin limitación alguna."
+    - "Las leyes aprobadas por las Cortes Generales y por las Asambleas autonómicas."
+    - "Los actos de trámite no cualificados de cualquier procedimiento administrativo."
+  correcta: 0
+  explicacion: "El art. 25.2 admite el recurso contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho. Las leyes no son objeto de este recurso y los actos de trámite solo lo son si están cualificados."
+  fuente: "LJCA, art. 25.2"
+  cita: "También es admisible el recurso contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho"
+  dificultad: 1
+
+- id: rv-05-q04
+  enunciado: "Los Juzgados de lo Contencioso-administrativo conocen por el procedimiento abreviado, entre otros, de los asuntos de su competencia cuya cuantía no supere:"
+  opciones:
+    - "18.000 euros."
+    - "60.000 euros."
+    - "30.050 euros."
+    - "30.000 euros."
+  correcta: 3
+  explicacion: "El art. 78.1 incluye en el procedimiento abreviado los asuntos de personal, extranjería, inadmisión de asilo, dopaje y todos aquellos cuya cuantía no supere los 30.000 euros. La cifra de 30.050 euros aparece en las reglas de competencia sobre responsabilidad patrimonial (arts. 8 y 9)."
+  fuente: "LJCA, art. 78.1"
+  cita: "así como todas aquellas cuya cuantía no supere los 30.000 euros."
+  dificultad: 1
+
+- id: rv-05-q05
+  enunciado: "Según el artículo 28 de la Ley 29/1998, no es admisible el recurso contencioso-administrativo respecto de:"
+  opciones:
+    - "Los actos de trámite que producen indefensión."
+    - "Los actos presuntos derivados del silencio administrativo."
+    - "Los actos dictados en aplicación de una disposición general no impugnada."
+    - "Los actos que reproducen otros anteriores definitivos y firmes."
+  correcta: 3
+  explicacion: "El art. 28 declara inadmisible el recurso contra los actos que sean reproducción de otros anteriores definitivos y firmes y contra los confirmatorios de actos consentidos. Los demás supuestos sí son recurribles (arts. 25 y 26)."
+  fuente: "LJCA, art. 28"
+  cita: "No es admisible el recurso contencioso-administrativo respecto de los actos que sean reproducción de otros anteriores definitivos y firmes"
+  dificultad: 2
+
+- id: rv-05-q06
+  enunciado: "Cuando la Administración está obligada a realizar una prestación concreta a favor de personas determinadas, estas pueden recurrir contra su inactividad si, desde la fecha de la reclamación, no ha cumplido ni llegado a un acuerdo en el plazo de:"
+  opciones:
+    - "Tres meses."
+    - "Un mes."
+    - "Seis meses."
+    - "Dos meses."
+  correcta: 0
+  explicacion: "El art. 29.1 exige reclamar antes y esperar tres meses desde la reclamación. El plazo de un mes es el del art. 29.2, para pedir la ejecución de actos firmes."
+  fuente: "LJCA, art. 29.1"
+  cita: "Si en el plazo de tres meses desde la fecha de la reclamación, la Administración no hubiera dado cumplimiento a lo solicitado"
+  dificultad: 2
+
+- id: rv-05-q07
+  enunciado: "Si no se formuló requerimiento previo a la Administración, el plazo para recurrir una actuación en vía de hecho es de:"
+  opciones:
+    - "Diez días desde el día en que se inició la actuación."
+    - "Dos meses desde el día en que se inició la actuación."
+    - "Veinte días desde el día en que se inició la actuación."
+    - "Un mes desde el día en que terminó la actuación."
+  correcta: 2
+  explicacion: "Según el art. 46.3, si hubo requerimiento el plazo es de diez días desde el fin del plazo del art. 30; si no lo hubo, de veinte días desde el día en que se inició la actuación administrativa en vía de hecho."
+  fuente: "LJCA, art. 46.3"
+  cita: "Si no hubiere requerimiento, el plazo será de veinte días desde el día en que se inició la actuación administrativa en vía de hecho."
+  dificultad: 2
+
+- id: rv-05-q08
+  enunciado: "Un reglamento no fue impugnado directamente en plazo. Según el artículo 26.2 de la Ley 29/1998, sus actos de aplicación:"
+  opciones:
+    - "Ya no pueden impugnarse alegando la ilegalidad del reglamento."
+    - "Pueden impugnarse alegando que el reglamento no es conforme a Derecho."
+    - "Solo pueden impugnarse ante el Tribunal Constitucional."
+    - "Solo pueden impugnarse por el Ministerio Fiscal."
+  correcta: 1
+  explicacion: "El art. 26.2 dispone que la falta de impugnación directa de una disposición general, o la desestimación del recurso contra ella, no impide impugnar los actos de aplicación con fundamento en que la disposición no es conforme a Derecho."
+  fuente: "LJCA, art. 26.2"
+  cita: "La falta de impugnación directa de una disposición general o la desestimación del recurso que frente a ella se hubiera interpuesto no impiden la impugnación de los actos de aplicación"
+  dificultad: 2
+
+- id: rv-05-q09
+  enunciado: "El plazo para interponer el recurso contencioso-administrativo especial para la protección de los derechos fundamentales de la persona es de:"
+  opciones:
+    - "Diez días."
+    - "Veinte días."
+    - "Un mes."
+    - "Dos meses."
+  correcta: 0
+  explicacion: "El art. 115.1 fija un plazo de diez días, que se computa según los casos desde la notificación del acto, la publicación de la disposición, el requerimiento para el cese de la vía de hecho o el transcurso del plazo para resolver."
+  fuente: "LJCA, art. 115.1"
+  cita: "El plazo para interponer este recurso será de diez días"
+  dificultad: 2
+
+- id: rv-05-q10
+  enunciado: "Cuando el Tribunal Supremo conoce, en cualquier grado, de un recurso contra un acto fundado en la ilegalidad de una disposición general:"
+  opciones:
+    - "Debe plantear cuestión de ilegalidad ante la Audiencia Nacional."
+    - "Debe plantear cuestión de inconstitucionalidad ante el Tribunal Constitucional."
+    - "Solo puede anular el acto, nunca la disposición general."
+    - "Anula la disposición sin necesidad de plantear cuestión de ilegalidad."
+  correcta: 3
+  explicacion: "El art. 27.3 dispone que, sin necesidad de plantear cuestión de ilegalidad, el Tribunal Supremo anulará cualquier disposición general cuando, en cualquier grado, conozca de un recurso contra un acto fundado en la ilegalidad de aquella norma."
+  fuente: "LJCA, art. 27.3"
+  cita: "Sin necesidad de plantear cuestión de ilegalidad, el Tribunal Supremo anulará cualquier disposición general"
+  dificultad: 3
+
+- id: rv-05-q11
+  enunciado: "La Administración no ejecuta un acto firme. Los afectados solicitan su ejecución y no se produce en un mes. El recurso contencioso-administrativo que interpongan:"
+  opciones:
+    - "Se tramitará por el procedimiento ordinario, con carácter preferente."
+    - "Se tramitará por el procedimiento abreviado."
+    - "Se tramitará por el procedimiento de protección de derechos fundamentales."
+    - "Requiere antes un recurso de alzada contra la inactividad."
+  correcta: 1
+  explicacion: "El art. 29.2 permite recurrir si la ejecución no se produce en el plazo de un mes desde la petición, y dispone que el recurso se tramitará por el procedimiento abreviado del art. 78."
+  fuente: "LJCA, art. 29.2"
+  cita: "que se tramitará por el procedimiento abreviado regulado en el artículo 78."
+  dificultad: 3
+
+- id: rv-05-q12
+  enunciado: "Según el artículo 130.1 de la Ley 29/1998, la medida cautelar podrá acordarse únicamente cuando:"
+  opciones:
+    - "El recurrente preste caución suficiente, cualquiera que sea el acto impugnado."
+    - "El recurso se funde en una causa de nulidad de pleno derecho."
+    - "La ejecución del acto pudiera hacer perder su finalidad legítima al recurso."
+    - "Lo solicite el recurrente en el escrito de interposición."
+  correcta: 2
+  explicacion: "El art. 130.1 permite acordar la medida, previa valoración circunstanciada de todos los intereses en conflicto, únicamente cuando la ejecución del acto o la aplicación de la disposición pudieran hacer perder su finalidad legítima al recurso. La nulidad de pleno derecho es un criterio de la suspensión en vía administrativa (art. 117 LPAC)."
+  fuente: "LJCA, art. 130.1"
+  cita: "la medida cautelar podrá acordarse únicamente cuando la ejecución del acto o la aplicación de la disposición pudieran hacer perder su finalidad legítima al recurso."
+  dificultad: 3

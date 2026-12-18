@@ -1,0 +1,155 @@
+- id: sl-02-q01
+  enunciado: "Según el artículo 1.1 de la Ley de Clases Pasivas del Estado, a través de este régimen el Estado garantiza la protección frente a los riesgos de:"
+  opciones:
+    - "Enfermedad, maternidad y desempleo."
+    - "Vejez, incapacidad y muerte y supervivencia."
+    - "Incapacidad temporal y cargas familiares."
+    - "Desempleo, vejez y necesidad de asistencia social."
+  correcta: 1
+  explicacion: "El art. 1.1 LCP garantiza la protección frente a los riesgos de vejez, incapacidad y muerte y supervivencia. La asistencia sanitaria, la incapacidad temporal o las cargas familiares de los funcionarios civiles del Estado las cubre el mutualismo administrativo."
+  fuente: "LCP, art. 1.1"
+  cita: "la protección frente a los riesgos de vejez, incapacidad y muerte y supervivencia"
+  dificultad: 1
+
+- id: sl-02-q02
+  enunciado: "Para causar derecho a la pensión ordinaria de jubilación de Clases Pasivas, el funcionario debe haber completado:"
+  opciones:
+    - "Cinco años de servicios efectivos al Estado."
+    - "Diez años de servicios efectivos al Estado."
+    - "Treinta años de servicios efectivos al Estado."
+    - "Quince años de servicios efectivos al Estado."
+  correcta: 3
+  explicacion: "El periodo de carencia del art. 29 LCP es de quince años de servicios efectivos al Estado. Treinta años es, junto con sesenta de edad, el requisito de la jubilación voluntaria."
+  fuente: "LCP, art. 29"
+  cita: "deberá haber completado quince años de servicios efectivos al Estado"
+  dificultad: 1
+
+- id: sl-02-q03
+  enunciado: "El reconocimiento de los derechos pasivos y la concesión de las prestaciones de Clases Pasivas corresponde a:"
+  opciones:
+    - "El Instituto Nacional de la Seguridad Social."
+    - "La Tesorería General de la Seguridad Social."
+    - "La Mutualidad General de Funcionarios Civiles del Estado."
+    - "La Intervención General de la Administración del Estado."
+  correcta: 0
+  explicacion: "Según el art. 11.1 LCP, el reconocimiento corresponde al Instituto Nacional de la Seguridad Social. La Tesorería General de la Seguridad Social se encarga de la ordenación del pago y del pago material (art. 12.3)."
+  fuente: "LCP, art. 11.1"
+  cita: "por el personal a que se refiere el artículo 3.1 de este texto corresponde al Instituto Nacional de la Seguridad Social"
+  dificultad: 1
+
+- id: sl-02-q04
+  enunciado: "La jubilación voluntaria del artículo 28.2.b de la Ley de Clases Pasivas exige que el interesado tenga cumplidos:"
+  opciones:
+    - "Cincuenta y cinco años de edad y veinticinco de servicios."
+    - "Sesenta y cinco años de edad y quince de servicios."
+    - "Sesenta años de edad y treinta de servicios efectivos."
+    - "Sesenta y tres años de edad y treinta y cinco de servicios."
+  correcta: 2
+  explicacion: "El art. 28.2.b exige sesenta años de edad y treinta años de servicios efectivos al Estado reconocidos."
+  fuente: "LCP, art. 28.2.b"
+  cita: "siempre que el interesado tenga cumplidos los sesenta años de edad y reconocidos treinta años de servicios efectivos al Estado"
+  dificultad: 1
+
+- id: sl-02-q05
+  enunciado: "Según el artículo 6 de la Ley de Clases Pasivas, los derechos pasivos son:"
+  opciones:
+    - "Irrenunciables, inalienables e imprescriptibles."
+    - "Renunciables y transmisibles por contrato."
+    - "Prescriptibles a los cinco años de su devengo."
+    - "Cedibles mediante convenio con terceros."
+  correcta: 0
+  explicacion: "El art. 6.1 los declara inembargables, irrenunciables o inalienables, sin que puedan ser objeto de cesiones, convenios o contratos, y el art. 6.2 los declara imprescriptibles."
+  fuente: "LCP, art. 6"
+  cita: "Los derechos pasivos son imprescriptibles"
+  dificultad: 2
+
+- id: sl-02-q06
+  enunciado: "Las dos mensualidades extraordinarias de las pensiones de Clases Pasivas se devengan el primer día de los meses de:"
+  opciones:
+    - "Junio y noviembre."
+    - "Julio y diciembre."
+    - "Junio y diciembre."
+    - "Enero y julio."
+  correcta: 2
+  explicacion: "El art. 22.2.a LCP fija el devengo de las extraordinarias el primer día de junio y de diciembre. En el Régimen General de la Seguridad Social, las pagas extraordinarias de las pensiones contributivas se abonan en junio y noviembre (art. 46 LGSS)."
+  fuente: "LCP, art. 22.2.a"
+  cita: "Se devengarán el primer día de los meses de junio y diciembre"
+  dificultad: 2
+
+- id: sl-02-q07
+  enunciado: "Si en un procedimiento de reconocimiento de derechos pasivos no se dicta y notifica resolución expresa en plazo, la petición se entiende:"
+  opciones:
+    - "Estimada, salvo que afecte al dominio público."
+    - "Desestimada por silencio administrativo."
+    - "Estimada, con efectos desde la solicitud."
+    - "Caducada, con archivo de las actuaciones."
+  correcta: 1
+  explicacion: "El art. 11.1 LCP establece que, transcurrido el plazo máximo sin resolución expresa, se entenderá desestimada la petición por silencio administrativo."
+  fuente: "LCP, art. 11.1"
+  cita: "se entenderá desestimada la petición por silencio administrativo"
+  dificultad: 2
+
+- id: sl-02-q08
+  enunciado: "¿Cuántas pensiones ordinarias de Clases Pasivas causadas por diferentes personas pueden percibirse simultáneamente como máximo?"
+  opciones:
+    - "Una sola pensión."
+    - "Dos pensiones."
+    - "Cuatro pensiones."
+    - "Tres pensiones."
+  correcta: 3
+  explicacion: "El art. 25.1 LCP declara incompatible la percepción simultánea de más de tres pensiones ordinarias causadas por diferente persona; por tanto, el máximo son tres."
+  fuente: "LCP, art. 25.1"
+  cita: "Es incompatible la percepción simultánea de más de tres pensiones ordinarias de Clases Pasivas"
+  dificultad: 2
+
+- id: sl-02-q09
+  enunciado: "La pensión ordinaria de viudedad de Clases Pasivas se obtiene aplicando a la base reguladora (la pensión de jubilación del causante) el porcentaje fijo del:"
+  opciones:
+    - "25 %."
+    - "40 %."
+    - "50 %."
+    - "60 %."
+  correcta: 2
+  explicacion: "El art. 39.3 LCP aplica un porcentaje fijo del 50 %. El 25 % corresponde al caso de que el causante tuviera señalada pensión extraordinaria por inutilidad en acto de servicio, y el 40 % es la parte garantizada al cónyuge superviviente cuando concurren varios beneficiarios."
+  fuente: "LCP, art. 39.3"
+  cita: "se aplicará el porcentaje fijo del 50 por 100 para obtener el importe de la pensión de viudedad"
+  dificultad: 2
+
+- id: sl-02-q10
+  enunciado: "Sobre la cuota de derechos pasivos de los funcionarios civiles del Estado incluidos en Clases Pasivas, es correcto que:"
+  opciones:
+    - "Es el 3,86 % del haber regulador; se divide por catorce y se paga doble en junio y diciembre."
+    - "Es el 1,93 % del haber regulador; se divide en doce mensualidades de igual cuantía."
+    - "Es el 3,86 % del sueldo base; se divide por doce y se paga doble en julio y diciembre."
+    - "La fija cada año la Ley de Presupuestos y la ingresa siempre el propio funcionario."
+  correcta: 0
+  explicacion: "El art. 23 LCP aplica al haber regulador el tipo del 3,86 % (el 1,93 % es para cierto personal militar no de carrera). La cuota mensual se obtiene dividiendo la anual por catorce y se abona doble en junio y diciembre, mediante retención en nómina."
+  fuente: "LCP, art. 23"
+  cita: "se obtendrá dividiendo por catorce la anual obtenida conforme lo dispuesto en el párrafo primero del número anterior y se abonará doblemente en los meses de junio y diciembre"
+  dificultad: 3
+
+- id: sl-02-q11
+  enunciado: "En el cálculo de la pensión de jubilación por incapacidad permanente para el servicio en Clases Pasivas:"
+  opciones:
+    - "Se aplica siempre el 100 % del haber regulador, sean cuantos sean los años servidos."
+    - "Solo cuentan los años efectivamente servidos hasta la fecha de la jubilación."
+    - "Se aplica el 50 % del haber regulador del último Cuerpo en que se sirvió."
+    - "Se suman como servidos los años completos que faltaban para la jubilación forzosa."
+  correcta: 3
+  explicacion: "El art. 31.4 LCP aplica las reglas generales de cálculo, pero cuenta como servicios efectivos en el último Cuerpo los años completos que faltaran al interesado para alcanzar la edad de jubilación forzosa."
+  fuente: "LCP, art. 31.4"
+  cita: "los años completos que faltaran al interesado para alcanzar la correspondiente edad de jubilación o retiro forzoso"
+  dificultad: 3
+
+- id: sl-02-q12
+  enunciado: "Cuando existen varios hijos con derecho a pensión ordinaria de orfandad de Clases Pasivas, a cada uno le corresponde:"
+  opciones:
+    - "El 25 % de la base reguladora, sin límite conjunto alguno."
+    - "El 10 % de la base, más el prorrateo de un único 15 % de la base."
+    - "Una parte igual del 50 % de la base reguladora repartido entre ellos."
+    - "El 20 % de la base, con el límite conjunto del 100 % de la base."
+  correcta: 1
+  explicacion: "El art. 42.2 LCP fija un 25 % si hay un solo hijo y un 10 % para cada uno si hay varios, incrementado con el prorrateo por cabeza de un único 15 % de la base reguladora. El conjunto no puede superar el 50 % o el 100 % de la base, según haya o no cónyuge superviviente."
+  fuente: "LCP, art. 42.2"
+  cita: "las pensiones resultantes se incrementarán en la suma que arroje el prorrateo por cabeza de un único 15 por 100 de la base reguladora"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: pr-05-q01
+  enunciado: "Según el artículo 46 de la Ley General Presupuestaria, los créditos para gastos son:"
+  opciones:
+    - "Estimativos."
+    - "Orientativos."
+    - "Ampliables."
+    - "Limitativos."
+  correcta: 3
+  explicacion: "El art. 46 LGP dice que los créditos para gastos son limitativos: no pueden adquirirse compromisos ni obligaciones por encima de su importe. Los ampliables son una excepción (art. 54)."
+  fuente: "LGP, art. 46"
+  cita: "Los créditos para gastos son limitativos."
+  dificultad: 1
+
+- id: pr-05-q02
+  enunciado: "Según el artículo 47.2 de la Ley General Presupuestaria, el número de ejercicios a que pueden aplicarse los gastos plurianuales no será superior a:"
+  opciones:
+    - "Tres."
+    - "Cuatro."
+    - "Cinco."
+    - "Seis."
+  correcta: 1
+  explicacion: "El art. 47.2 LGP fija un máximo de cuatro ejercicios, con límites del 70 %, 60 % y 50 % sobre el crédito inicial. El Gobierno puede ampliar el número de anualidades en casos especialmente justificados (art. 47.3)."
+  fuente: "LGP, art. 47.2"
+  cita: "El número de ejercicios a que pueden aplicarse los gastos no será superior a cuatro."
+  dificultad: 1
+
+- id: pr-05-q03
+  enunciado: "Según el artículo 43.1 de la Ley General Presupuestaria, en el presupuesto del Estado los créditos se especificarán, como regla general, a nivel de:"
+  opciones:
+    - "Concepto."
+    - "Artículo."
+    - "Capítulo."
+    - "Subconcepto."
+  correcta: 0
+  explicacion: "La regla general en el Estado es el concepto. Los gastos de personal y los gastos corrientes en bienes y servicios se especifican a nivel de artículo, y las inversiones reales a nivel de capítulo."
+  fuente: "LGP, art. 43.1"
+  cita: "En el presupuesto del Estado los créditos se especificarán a nivel de concepto"
+  dificultad: 1
+
+- id: pr-05-q04
+  enunciado: "Según el artículo 35.1 de la Ley General Presupuestaria, son créditos presupuestarios:"
+  opciones:
+    - "El conjunto de gastos orientados a la consecución de objetivos preestablecidos."
+    - "Las previsiones de los derechos que se liquidarán durante el ejercicio."
+    - "Cada una de las asignaciones individualizadas de gasto de los presupuestos."
+    - "El límite máximo de gasto no financiero fijado para el presupuesto del Estado."
+  correcta: 2
+  explicacion: "El art. 35.1 LGP define los créditos como cada una de las asignaciones individualizadas de gasto puestas a disposición de los centros gestores. El conjunto de gastos orientados a objetivos preestablecidos es la definición de programa presupuestario (art. 35.2)."
+  fuente: "LGP, art. 35.1"
+  cita: "Son créditos presupuestarios cada una de las asignaciones individualizadas de gasto"
+  dificultad: 1
+
+- id: pr-05-q05
+  enunciado: "En un compromiso de gasto plurianual, según el artículo 47.2 de la Ley General Presupuestaria, el gasto imputado al segundo ejercicio posterior no podrá exceder, sobre el crédito inicial correspondiente, del:"
+  opciones:
+    - "60 por ciento."
+    - "70 por ciento."
+    - "50 por ciento."
+    - "80 por ciento."
+  correcta: 0
+  explicacion: "Los límites son 70 % en el ejercicio inmediato siguiente, 60 % en el segundo y 50 % en el tercero y el cuarto, siempre sobre el crédito inicial."
+  fuente: "LGP, art. 47.2"
+  cita: "en el segundo ejercicio, el 60 por ciento"
+  dificultad: 2
+
+- id: pr-05-q06
+  enunciado: "Según el artículo 43.1 de la Ley General Presupuestaria, en el presupuesto del Estado los créditos para gastos de personal y gastos corrientes en bienes y servicios se especifican a nivel de:"
+  opciones:
+    - "Concepto."
+    - "Capítulo."
+    - "Programa."
+    - "Artículo."
+  correcta: 3
+  explicacion: "En el Estado, personal y gastos corrientes en bienes y servicios vinculan a nivel de artículo; las inversiones reales, a nivel de capítulo. En los organismos autónomos, en cambio, los tres vinculan a nivel de capítulo (art. 44.1)."
+  fuente: "LGP, art. 43.1"
+  cita: "salvo los créditos destinados a gastos de personal y los gastos corrientes en bienes y servicios, que se especificarán a nivel de artículo"
+  dificultad: 2
+
+- id: pr-05-q07
+  enunciado: "Según el artículo 47.2 de la Ley General Presupuestaria, los límites de anualidades y porcentajes de los gastos plurianuales NO se aplican a los compromisos derivados de:"
+  opciones:
+    - "Los contratos de obra y los contratos de suministro."
+    - "La carga financiera de la Deuda y los arrendamientos de inmuebles."
+    - "Las subvenciones nominativas y los convenios de colaboración."
+    - "Los gastos de personal y las transferencias corrientes."
+  correcta: 1
+  explicacion: "El art. 47.2 LGP excluye de esos límites la carga financiera de la Deuda y los arrendamientos de inmuebles, incluidos los contratos mixtos de arrendamiento y adquisición. Para las subvenciones nominativas ocurre lo contrario: no pueden comprometerse con cargo a ejercicios futuros (art. 47.5)."
+  fuente: "LGP, art. 47.2"
+  cita: "Estas limitaciones no serán de aplicación a los compromisos derivados de la carga financiera de la Deuda y de los arrendamientos de inmuebles"
+  dificultad: 2
+
+- id: pr-05-q08
+  enunciado: "Según el artículo 47.3 de la Ley General Presupuestaria, en casos especialmente justificados, ¿quién puede modificar los porcentajes o incrementar el número de anualidades de los gastos plurianuales?"
+  opciones:
+    - "El Ministro de Hacienda, mediante orden ministerial."
+    - "El titular del ministerio que gestiona el gasto."
+    - "El Gobierno, a propuesta del Ministro de Hacienda."
+    - "La Dirección General de Presupuestos, por resolución."
+  correcta: 2
+  explicacion: "Lo acuerda el Gobierno. El Ministro de Hacienda, a iniciativa del ministerio correspondiente, eleva la propuesta al Consejo de Ministros, previo informe de la Dirección General de Presupuestos."
+  fuente: "LGP, art. 47.3"
+  cita: "El Gobierno, en casos especialmente justificados, podrá acordar la modificación de los porcentajes anteriores, incrementar el número de anualidades"
+  dificultad: 2
+
+- id: pr-05-q09
+  enunciado: "Según el artículo 44.3 de la Ley General Presupuestaria, los créditos del Presupuesto de la Seguridad Social se especificarán, con carácter general, a nivel de:"
+  opciones:
+    - "Grupo de programas."
+    - "Programa."
+    - "Política de gasto."
+    - "Área de gasto."
+  correcta: 0
+  explicacion: "La regla general es el grupo de programas. Solo los créditos para la acción protectora en su modalidad no contributiva y universal se especifican a nivel de programa."
+  fuente: "LGP, art. 44.3"
+  cita: "Los créditos del Presupuesto de la Seguridad Social se especificarán a nivel de grupo de programas"
+  dificultad: 2
+
+- id: pr-05-q10
+  enunciado: "En los contratos de obra de carácter plurianual, salvo los de abono total del precio, el artículo 47.2 de la Ley General Presupuestaria exige, al adjudicar, una retención adicional de crédito del:"
+  opciones:
+    - "5 por ciento del importe de adjudicación."
+    - "20 por ciento del importe de adjudicación."
+    - "10 por ciento del importe de adjudicación."
+    - "10 por ciento del presupuesto de licitación."
+  correcta: 2
+  explicacion: "La retención adicional es del 10 % del importe de adjudicación. Se aplica al ejercicio en que termina el plazo de la obra o al siguiente y computa dentro de los porcentajes del artículo."
+  fuente: "LGP, art. 47.2"
+  cita: "se efectuará una retención adicional de crédito del 10 por ciento del importe de adjudicación"
+  dificultad: 3
+
+- id: pr-05-q11
+  enunciado: "Según el artículo 48.1 de la Ley General Presupuestaria, en la adquisición directa de bienes inmuebles de importe superior a seis millones de euros con pago aplazado, el desembolso inicial a la firma de la escritura no podrá ser inferior al:"
+  opciones:
+    - "50 por ciento del precio."
+    - "30 por ciento del precio."
+    - "20 por ciento del precio."
+    - "25 por ciento del precio."
+  correcta: 3
+  explicacion: "El desembolso inicial no puede ser inferior al 25 % del precio; el resto puede distribuirse en los cuatro ejercicios siguientes, con las limitaciones porcentuales del art. 47."
+  fuente: "LGP, art. 48.1"
+  cita: "el desembolso inicial a la firma de la escritura pueda ser inferior al 25 por ciento del precio"
+  dificultad: 3
+
+- id: pr-05-q12
+  enunciado: "Según el artículo 47 bis de la Ley General Presupuestaria, si en un ejercicio posterior la Ley de Presupuestos no autoriza créditos suficientes para cumplir un compromiso plurianual ya formalizado, el órgano competente debe en primer lugar:"
+  opciones:
+    - "Acordar la resolución del negocio con compensación."
+    - "Comunicar tal circunstancia al tercero afectado."
+    - "Solicitar un crédito extraordinario al Gobierno."
+    - "Suspender los pagos hasta que haya nuevo crédito."
+  correcta: 1
+  explicacion: "El art. 47 bis ordena tres pasos: 1.º comunicarlo al tercero en cuanto se conozca; 2.º si lo permiten los créditos, reprogramar las obligaciones y reajustar anualidades; 3.º si no es posible, resolver el negocio fijando las compensaciones que procedan."
+  fuente: "LGP, art. 47 bis"
+  cita: "El órgano competente para aprobar y comprometer el gasto estará obligado a comunicar tal circunstancia al tercero"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: sl-05-q01
+  enunciado: "Según el artículo 15 de la LGSS, la afiliación a la Seguridad Social es:"
+  opciones:
+    - "Voluntaria y renovable cada vez que se cambia de régimen."
+    - "Obligatoria y única para toda la vida y para todo el sistema."
+    - "Obligatoria, pero distinta en cada régimen del sistema."
+    - "Obligatoria solo para los trabajadores por cuenta ajena."
+  correcta: 1
+  explicacion: "La afiliación es obligatoria para las personas del art. 7.1 y única para toda su vida y para todo el sistema, sin perjuicio de las altas y bajas en los distintos regímenes."
+  fuente: "LGSS, art. 15"
+  cita: "obligatoria para las personas a que se refiere el artículo 7.1 y única para toda su vida y para todo el sistema"
+  dificultad: 1
+
+- id: sl-05-q02
+  enunciado: "En el Régimen General, la cotización por accidentes de trabajo y enfermedades profesionales corre a cargo:"
+  opciones:
+    - "Exclusivamente de los empresarios."
+    - "Exclusivamente de los trabajadores."
+    - "Del empresario y del trabajador por mitad."
+    - "Del Estado, mediante aportaciones finalistas."
+  correcta: 0
+  explicacion: "Aunque la cotización tiene dos aportaciones (empresario y trabajador), por las contingencias de accidentes de trabajo y enfermedades profesionales la cotización completa corre a cargo exclusivamente de los empresarios (art. 141.3)."
+  fuente: "LGSS, art. 141.3"
+  cita: "por las contingencias de accidentes de trabajo y enfermedades profesionales la cotización completa correrá a cargo exclusivamente de los empresarios"
+  dificultad: 1
+
+- id: sl-05-q03
+  enunciado: "El personal civil no funcionario de las administraciones públicas, salvo que una ley especial lo incluya en otro régimen obligatorio, está comprendido en:"
+  opciones:
+    - "El Régimen especial de funcionarios civiles del Estado."
+    - "El Régimen especial de trabajadores autónomos."
+    - "El Régimen de Clases Pasivas del Estado."
+    - "El Régimen General de la Seguridad Social."
+  correcta: 3
+  explicacion: "El art. 136.2.k LGSS declara expresamente comprendido en el Régimen General al personal civil no funcionario de las administraciones públicas y de sus entidades vinculadas o dependientes; es el caso del personal laboral."
+  fuente: "LGSS, art. 136.2.k"
+  cita: "El personal civil no funcionario de las administraciones públicas y de las entidades y organismos vinculados o dependientes de ellas siempre que no estén incluidos en virtud de una ley especial en otro régimen obligatorio de previsión social."
+  dificultad: 1
+
+- id: sl-05-q04
+  enunciado: "En el Régimen General, la obligación de cotizar nace:"
+  opciones:
+    - "Al superarse el período de prueba pactado en el contrato."
+    - "Al mes siguiente de iniciarse la prestación del trabajo."
+    - "Con el inicio del trabajo, incluido el período de prueba."
+    - "Cuando la Tesorería General resuelve sobre el alta."
+  correcta: 2
+  explicacion: "El art. 144.1 dispone que la obligación de cotizar nace con el inicio de la prestación del trabajo, incluido el período de prueba; la mera solicitud de afiliación o alta produce el mismo efecto."
+  fuente: "LGSS, art. 144.1"
+  cita: "La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el período de prueba."
+  dificultad: 1
+
+- id: sl-05-q05
+  enunciado: "¿Cuál de los siguientes NO tiene la consideración de accidente de trabajo según el artículo 156 de la LGSS?"
+  opciones:
+    - "El sufrido por el trabajador al ir o al volver del lugar de trabajo."
+    - "El debido a la imprudencia profesional derivada de la confianza en el trabajo."
+    - "El debido a dolo o a imprudencia temeraria del trabajador accidentado."
+    - "El ocurrido en actos de salvamento que tengan conexión con el trabajo."
+  correcta: 2
+  explicacion: "El art. 156.4.b excluye los accidentes debidos a dolo o imprudencia temeraria del trabajador. El accidente in itinere y el ocurrido en actos de salvamento conectados con el trabajo sí lo son (art. 156.2), y la imprudencia profesional no impide la calificación (art. 156.5.a)."
+  fuente: "LGSS, art. 156.4.b"
+  cita: "b) Los que sean debidos a dolo o a imprudencia temeraria del trabajador accidentado."
+  dificultad: 2
+
+- id: sl-05-q06
+  enunciado: "Las pensiones contributivas derivadas de contingencias comunes se pagan en catorce pagas. Las dos extraordinarias se devengan en los meses de:"
+  opciones:
+    - "Julio y diciembre."
+    - "Junio y diciembre."
+    - "Marzo y septiembre."
+    - "Junio y noviembre."
+  correcta: 3
+  explicacion: "El art. 46.1 LGSS fija las dos pagas extraordinarias en junio y noviembre. No hay que confundirlo con las pensiones de Clases Pasivas, cuyas extraordinarias se devengan en junio y diciembre."
+  fuente: "LGSS, art. 46.1"
+  cita: "dos pagas extraordinarias que se devengarán en los meses de junio y noviembre"
+  dificultad: 2
+
+- id: sl-05-q07
+  enunciado: "Salvo disposición legal en contrario, no se exigen periodos previos de cotización para las prestaciones derivadas de:"
+  opciones:
+    - "Accidente, sea o no de trabajo, o enfermedad profesional."
+    - "Enfermedad común, cualquiera que sea su duración."
+    - "Cualquier contingencia del nivel contributivo."
+    - "Accidente de trabajo ocurrido en el centro, solamente."
+  correcta: 0
+  explicacion: "El art. 165.4 LGSS no exige carencia para las prestaciones derivadas de accidente, sea o no de trabajo, o de enfermedad profesional. La enfermedad común sí exige carencia (por ejemplo, 180 días para la incapacidad temporal)."
+  fuente: "LGSS, art. 165.4"
+  cita: "No se exigirán períodos previos de cotización para el derecho a las prestaciones derivadas de accidente, sea o no de trabajo, o de enfermedad profesional"
+  dificultad: 2
+
+- id: sl-05-q08
+  enunciado: "Las prestaciones de la Seguridad Social no pueden ser objeto de retención, cesión, compensación o descuento, salvo, entre otros casos:"
+  opciones:
+    - "Por deudas tributarias con la Hacienda Pública."
+    - "Por obligaciones alimenticias a favor del cónyuge e hijos."
+    - "Por deudas del beneficiario con entidades bancarias privadas."
+    - "Por las cuotas sindicales que adeude el beneficiario."
+  correcta: 1
+  explicacion: "El art. 44.1 solo admite dos excepciones: el cumplimiento de obligaciones alimenticias a favor del cónyuge e hijos y las obligaciones contraídas por el beneficiario dentro de la Seguridad Social."
+  fuente: "LGSS, art. 44.1"
+  cita: "a) En orden al cumplimiento de las obligaciones alimenticias a favor del cónyuge e hijos."
+  dificultad: 2
+
+- id: sl-05-q09
+  enunciado: "¿Qué entidad gestora tiene atribuida la gestión de las pensiones no contributivas de invalidez y de jubilación?"
+  opciones:
+    - "El Instituto Nacional de la Seguridad Social."
+    - "El Instituto de Mayores y Servicios Sociales."
+    - "El Instituto Nacional de Gestión Sanitaria."
+    - "La Tesorería General de la Seguridad Social."
+  correcta: 1
+  explicacion: "El art. 66.1.c atribuye al IMSERSO la gestión de las pensiones no contributivas de invalidez y jubilación y de los servicios complementarios. El INSS gestiona las demás prestaciones económicas y el INGESA, los servicios sanitarios. La Tesorería es un servicio común, no una entidad gestora."
+  fuente: "LGSS, art. 66.1.c"
+  cita: "El Instituto de Mayores y Servicios Sociales, para la gestión de las pensiones no contributivas de invalidez y de jubilación"
+  dificultad: 2
+
+- id: sl-05-q10
+  enunciado: "Si el empresario no descuenta al trabajador su aportación a la Seguridad Social en el momento de pagarle la retribución:"
+  opciones:
+    - "Ya no podrá descontarla y deberá ingresar la totalidad a su cargo."
+    - "Podrá descontarla en la nómina siguiente con un recargo legal."
+    - "El trabajador deberá ingresarla directamente en la Tesorería."
+    - "Podrá descontarla en cualquier momento dentro del año natural."
+  correcta: 0
+  explicacion: "Según el art. 142.2 LGSS, si el empresario no efectúa el descuento en el momento del pago no puede realizarlo después y queda obligado a ingresar la totalidad de las cuotas a su exclusivo cargo."
+  fuente: "LGSS, art. 142.2"
+  cita: "Si no efectuase el descuento en dicho momento no podrá realizarlo con posterioridad, quedando obligado a ingresar la totalidad de las cuotas a su exclusivo cargo."
+  dificultad: 3
+
+- id: sl-05-q11
+  enunciado: "La acción protectora del Régimen General es la del artículo 42 de la LGSS con excepción de:"
+  opciones:
+    - "La incapacidad temporal y la protección por desempleo."
+    - "La asistencia sanitaria y los servicios sociales públicos."
+    - "El cese de actividad y las prestaciones no contributivas."
+    - "Las prestaciones familiares y la jubilación parcial."
+  correcta: 2
+  explicacion: "El art. 155.1 excluye del Régimen General la protección por cese de actividad (propia de los trabajadores autónomos) y las prestaciones no contributivas."
+  fuente: "LGSS, art. 155.1"
+  cita: "con excepción de la protección por cese de actividad y las prestaciones no contributivas"
+  dificultad: 3
+
+- id: sl-05-q12
+  enunciado: "¿En cuál de estas situaciones se suspende la obligación de cotizar al Régimen General?"
+  opciones:
+    - "Incapacidad temporal por enfermedad común."
+    - "Nacimiento y cuidado de menor."
+    - "Riesgo durante el embarazo."
+    - "Huelga y cierre patronal."
+  correcta: 3
+  explicacion: "El art. 144.5 suspende la obligación de cotizar durante la huelga y el cierre patronal. En cambio, continúa durante la incapacidad temporal, el nacimiento y cuidado de menor y el riesgo durante el embarazo o la lactancia (art. 144.4)."
+  fuente: "LGSS, art. 144.5"
+  cita: "La obligación de cotizar se suspenderá durante las situaciones de huelga y cierre patronal."
+  dificultad: 3

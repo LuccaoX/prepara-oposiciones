@@ -1,0 +1,155 @@
+- id: ct-06-q01
+  enunciado: "Según el artículo 44.7 de la LCSP, la interposición del recurso especial en materia de contratación:"
+  opciones:
+    - "Es preceptiva antes de acudir a la vía contencioso-administrativa y devenga una tasa."
+    - "Es potestativa, pero exige depositar una caución del 1 % del valor estimado."
+    - "Es preceptiva y gratuita para los recurrentes."
+    - "Tiene carácter potestativo y es gratuita para los recurrentes."
+  correcta: 3
+  explicacion: "El art. 44.7 dispone que el recurso especial tendrá carácter potestativo y será gratuito para los recurrentes. La caución solo puede exigirse para la efectividad de ciertas medidas cautelares (art. 49.3)."
+  fuente: "LCSP, art. 44.7"
+  cita: "La interposición del recurso especial en materia de contratación tendrá carácter potestativo y será gratuito para los recurrentes."
+  dificultad: 1
+
+- id: ct-06-q02
+  enunciado: "Según el artículo 50.1 de la LCSP, el recurso especial en materia de contratación debe presentarse en el plazo de:"
+  opciones:
+    - "Diez días hábiles."
+    - "Quince días hábiles."
+    - "Un mes."
+    - "Veinte días naturales."
+  correcta: 1
+  explicacion: "El plazo general es de quince días hábiles, cuyo inicio depende del acto recurrido; contra la adjudicación, desde el día siguiente a su notificación. Hay plazos especiales cuando se alegan ciertas causas de nulidad (art. 50.2)."
+  fuente: "LCSP, art. 50.1"
+  cita: "El procedimiento de recurso se iniciará mediante escrito que deberá presentarse en el plazo de quince días hábiles."
+  dificultad: 1
+
+- id: ct-06-q03
+  enunciado: "Según el artículo 39.2.b) de la LCSP, es causa de nulidad de pleno derecho de los contratos de los poderes adjudicadores:"
+  opciones:
+    - "La carencia o insuficiencia de crédito, salvo los supuestos de emergencia."
+    - "El incumplimiento de los requisitos de modificación de los artículos 204 y 205."
+    - "El otorgamiento de ventajas a empresas que hayan contratado previamente con la Administración."
+    - "La falta de designación del responsable del contrato."
+  correcta: 0
+  explicacion: "La carencia o insuficiencia de crédito es causa de nulidad, salvo en la tramitación de emergencia. Las modificaciones sin los requisitos de los arts. 204 y 205 y las ventajas a empresas que ya contrataron son causas de anulabilidad (art. 40)."
+  fuente: "LCSP, art. 39.2.b)"
+  cita: "La carencia o insuficiencia de crédito"
+  dificultad: 1
+
+- id: ct-06-q04
+  enunciado: "Según el artículo 44.4 de la LCSP, no cabe el recurso especial en materia de contratación en relación con los procedimientos de adjudicación que se sigan por:"
+  opciones:
+    - "El procedimiento negociado sin publicidad."
+    - "El trámite de urgencia."
+    - "El trámite de emergencia."
+    - "El procedimiento abierto simplificado."
+  correcta: 2
+  explicacion: "El art. 44.4 excluye el recurso especial en los procedimientos tramitados por emergencia. En la urgencia y en el negociado sin publicidad sí cabe si el contrato alcanza los importes del art. 44.1."
+  fuente: "LCSP, art. 44.4"
+  cita: "No se dará este recurso en relación con los procedimientos de adjudicación que se sigan por el trámite de emergencia."
+  dificultad: 1
+
+- id: ct-06-q05
+  enunciado: "Según el artículo 44.1.a) de la LCSP, son susceptibles de recurso especial los contratos de suministro y servicios que tengan un valor estimado:"
+  opciones:
+    - "Superior a cien mil euros."
+    - "Igual o superior a cuarenta mil euros."
+    - "Superior a tres millones de euros."
+    - "Igual o superior al umbral de regulación armonizada."
+  correcta: 0
+  explicacion: "El texto vigente del art. 44.1.a) fija un valor estimado superior a cien mil euros para suministros y servicios, y superior a tres millones de euros para obras (y para las concesiones, letra c)."
+  fuente: "LCSP, art. 44.1.a)"
+  cita: "de suministro y servicios, que tenga un valor estimado superior a cien mil euros."
+  dificultad: 2
+
+- id: ct-06-q06
+  enunciado: "Interpuesto el recurso especial, según el artículo 53 de la LCSP, quedará en suspenso la tramitación del procedimiento cuando el acto recurrido sea:"
+  opciones:
+    - "El pliego de cláusulas administrativas particulares, en cualquier caso."
+    - "El anuncio de licitación, una vez publicado en el perfil de contratante."
+    - "Cualquier acto de trámite de la mesa, incluida la exclusión de licitadores."
+    - "La adjudicación, salvo contratos basados en acuerdo marco o sistema dinámico."
+  correcta: 3
+  explicacion: "La suspensión automática solo opera cuando se recurre la adjudicación, con la excepción de los contratos basados en acuerdos marco y los específicos de sistemas dinámicos. En los demás casos, la suspensión puede pedirse como medida cautelar."
+  fuente: "LCSP, art. 53"
+  cita: "Una vez interpuesto el recurso quedará en suspenso la tramitación del procedimiento cuando el acto recurrido sea el de adjudicación"
+  dificultad: 2
+
+- id: ct-06-q07
+  enunciado: "Según el artículo 57.5 de la LCSP, transcurridos dos meses desde el día siguiente a la interposición del recurso especial sin que se haya notificado su resolución, el interesado:"
+  opciones:
+    - "Podrá considerarlo estimado por silencio administrativo positivo."
+    - "Deberá presentar un recurso de alzada ante el titular del departamento."
+    - "Podrá considerarlo desestimado a efectos de interponer recurso contencioso-administrativo."
+    - "Deberá esperar a la resolución expresa, sin que el silencio produzca efecto alguno."
+  correcta: 2
+  explicacion: "El silencio en el recurso especial es negativo: pasados dos meses sin notificar la resolución, el interesado puede considerarlo desestimado e interponer recurso contencioso-administrativo."
+  fuente: "LCSP, art. 57.5"
+  cita: "el interesado podrá considerarlo desestimado a los efectos de interponer recurso contencioso-administrativo."
+  dificultad: 2
+
+- id: ct-06-q08
+  enunciado: "Según el artículo 42.1 de la LCSP, la declaración firme de nulidad de los actos preparatorios del contrato o de la adjudicación lleva consigo la del mismo contrato, que:"
+  opciones:
+    - "Se convalidará si el contratista acredita su buena fe."
+    - "Entrará en fase de liquidación, con restitución recíproca de lo recibido."
+    - "Se resolverá con incautación de la garantía definitiva del contratista."
+    - "Seguirá ejecutándose hasta su término, sin derecho a indemnización."
+  correcta: 1
+  explicacion: "El contrato entra en fase de liquidación y las partes se restituyen lo recibido (o su valor, si no es posible); la parte culpable indemniza a la otra. Solo si hay grave trastorno al servicio público puede acordarse la continuación provisional de sus efectos (art. 42.3)."
+  fuente: "LCSP, art. 42.1"
+  cita: "llevará en todo caso consigo la del mismo contrato, que entrará en fase de liquidación"
+  dificultad: 2
+
+- id: ct-06-q09
+  enunciado: "Según el artículo 40.a) de la LCSP, el incumplimiento de las circunstancias y requisitos exigidos para la modificación de los contratos en los artículos 204 y 205 es causa de:"
+  opciones:
+    - "Anulabilidad de derecho administrativo."
+    - "Nulidad de pleno derecho."
+    - "Resolución automática del contrato."
+    - "Invalidez de derecho civil."
+  correcta: 0
+  explicacion: "El art. 40 incluye expresamente entre las causas de anulabilidad el incumplimiento de los requisitos de modificación de los arts. 204 y 205, junto con las ventajas a empresas que hayan contratado antes y los encargos irregulares a medios propios."
+  fuente: "LCSP, art. 40.a)"
+  cita: "El incumplimiento de las circunstancias y requisitos exigidos para la modificación de los contratos en los artículos 204 y 205."
+  dificultad: 2
+
+- id: ct-06-q10
+  enunciado: "Según el artículo 41.4 de la LCSP, la competencia para declarar la nulidad o lesividad se entiende delegada conjuntamente con la competencia para contratar, pero no es susceptible de delegación:"
+  opciones:
+    - "La facultad de suspender la ejecución de los actos del órgano de contratación."
+    - "La facultad de acordar una indemnización por perjuicios en caso de nulidad."
+    - "La declaración de nulidad de los contratos de valor estimado superior a 6.000.000 de euros."
+    - "La declaración de lesividad de los actos de adjudicación de contratos subvencionados."
+  correcta: 1
+  explicacion: "La facultad de acordar una indemnización por perjuicios en caso de nulidad no puede delegarse: resuelve en todo caso el órgano delegante."
+  fuente: "LCSP, art. 41.4"
+  cita: "la facultad de acordar una indemnización por perjuicios en caso de nulidad no será susceptible de delegación"
+  dificultad: 3
+
+- id: ct-06-q11
+  enunciado: "Según el artículo 11.1.f) de la Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa, conoce en única instancia de los recursos contra las resoluciones del Tribunal Administrativo Central de Recursos Contractuales, con la excepción del artículo 10.1.k):"
+  opciones:
+    - "La Sala Tercera del Tribunal Supremo."
+    - "La Sala de lo Contencioso-administrativo del TSJ de Madrid."
+    - "Los Juzgados Centrales de lo Contencioso-administrativo."
+    - "La Sala de lo Contencioso de la Audiencia Nacional."
+  correcta: 3
+  explicacion: "Las resoluciones del TACRC se recurren ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional. Las de los Tribunales Administrativos Territoriales de Recursos Contractuales, ante los Tribunales Superiores de Justicia (art. 10.1.l LJCA)."
+  fuente: "LJCA, art. 11.1.f)"
+  cita: "f) Las resoluciones dictadas por el Tribunal Administrativo Central de Recursos Contractuales, con excepción de lo dispuesto en el artículo 10.1.k)."
+  dificultad: 3
+
+- id: ct-06-q12
+  enunciado: "Según el artículo 58.2 de la LCSP, si el órgano competente aprecia temeridad o mala fe en la interposición del recurso especial, podrá imponer al recurrente una multa:"
+  opciones:
+    - "De hasta el 3 por ciento del presupuesto base de licitación."
+    - "Entre 600 y 6.000 euros."
+    - "Entre 1.000 y 30.000 euros."
+    - "Entre 3.000 y 60.000 euros."
+  correcta: 2
+  explicacion: "La multa por temeridad o mala fe oscila entre 1.000 y 30.000 euros, en función de la mala fe apreciada, el perjuicio ocasionado al órgano de contratación y a los demás licitadores, y el cálculo de los beneficios obtenidos."
+  fuente: "LCSP, art. 58.2"
+  cita: "entre 1.000 y 30.000 euros"
+  dificultad: 3

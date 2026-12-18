@@ -1,0 +1,1227 @@
+id: inap-c2-oep2122
+oposicion: age-c2-auxiliar
+titulo: OEP 2021-2022
+convocatoria: Resolución de 20 de enero de 2023 (BOE-A-2023-2175)
+fecha: 2023-09-17
+minutos: 90
+modelo: único
+cuestionario: https://sede.inap.gob.es/documents/59312/2194765/Cuestionario+AUX-L_vfinal.pdf/4b9d3734-4285-e12a-88e4-047e952e4840
+plantilla: https://sede.inap.gob.es/documents/59312/2194765/Plantilla+respuestas+definitiva+AUX-L.pdf/a7d40273-8c3f-6ac0-dd43-a7a6a076daf1
+aviso: 'Preguntas y plantilla de septiembre de 2023: siguen la normativa vigente entonces y alguna respuesta
+  puede haber cambiado con reformas posteriores.'
+contextos:
+- id: t1
+  titulo: TABLA PONENCIAS (preguntas 49 a 54)
+  tabla:
+    columnas: [TURNO, SALA, TEMA, TIPO, MATERIAL, ALUMNOS, PONENTES]
+    filas:
+    - [Mañana 1º, '1', Comercial, Charla, Pdf, '41', '4']
+    - [Mañana 1º, '2', Contabilidad, Mesa redonda, Word, '52', '17']
+    - [Mañana 2º, '1', Recursos Humanos, Charla, Cd, '48', '6']
+    - [Mañana 2º, '3', Administración, Laboratorio, Cd, '41', '2']
+    - [Mañana 3º, '3', Comercial, Laboratorio, Pdf, '42', '11']
+    - [Tarde 1º, '1', Administración, Charla, Pdf, '56', '13']
+    - [Tarde 1º, '2', Contabilidad, Laboratorio, Cd, '39', '9']
+    - [Tarde 2º, '1', Comercial, Laboratorio, Pdf, '48', '2']
+    - [Tarde 2º, '3', Recursos Humanos, Laboratorio, Cd, '51', '5']
+    - [Tarde 3º, '3', Administración, Charla, Pdf, '43', '5']
+    - [Tarde 3º, '2', Contabilidad, Mesa redonda, Word, '54', '15']
+    - [Tarde 3º, '1', Comercial, Charla, Pdf, '37', '3']
+  texto: El material para cada ponencia es entregado a cada ponente y alumno. Los asistentes a cada ponencia
+    son los ponentes y alumnos.
+- id: t2
+  titulo: TABLAS FLORES (preguntas 55 a 60)
+  tabla:
+    columnas: [Flor, Colores, Tipos de ramos (unidades), Pétalos, Peso en gramos, Estambres, Precio unidad,
+      Fragancia potente, Entrega domicilio, Pequeña, En promoción, Duradera]
+    filas:
+    - [Margarita, blanco y amarillo, '3', '2', '2', '2', '3', 'NO', SI, 'NO', SI, SI]
+    - [Rosa, 'blanco, amarillo y rosa', '6', '4', '5', '4', '2', 'NO', 'NO', SI, SI, SI]
+    - [Clavel, amarillo y rosa, 3 y 6, '3', '1', '6', '5', SI, 'NO', 'NO', 'NO', 'NO']
+    - [Salvia, rosa, '3, 6 y 12', '1', '6', '3', '2', SI, SI, SI, SI, 'NO']
+    - [Crisantemo, blanco y rosa, '3, 6 y 12', '4', '4', '8', '5', 'NO', 'NO', SI, SI, 'NO']
+    - [Tulipán, amarillo, '3, 6 y 12', '5', '5', '5', '4', SI, SI, 'NO', 'NO', SI]
+    - [Cardo, blanco, '3', '4', '1', '4', '5', 'NO', 'NO', SI, SI, 'NO']
+    - [Lirio, blanco y amarillo, '6', '3', '5', '6', '4', SI, 'NO', 'NO', 'NO', SI]
+    - [Orquídea, blanco y rosa, '3, 6 y 12', '4', '6', '8', '3', 'NO', SI, SI, SI, 'NO']
+    - [Gerbera, amarillo y rosa, 3 y 6, '5', '1', '7', '5', SI, 'NO', SI, SI, 'NO']
+partes:
+- id: p1
+  nombre: Primera parte
+  preguntas:
+  - n: 1
+    enunciado: 'Según el artículo 62 de la Constitución Española de 1978, corresponde al Rey:'
+    opciones:
+    - Refrendar los actos del Presidente del Gobierno.
+    - Controlar la acción del Gobierno.
+    - Nombrar y separar a los miembros del Gobierno.
+    - Proponer al Presidente del Gobierno la disolución de las Cortes Generales.
+    correcta: 2
+  - n: 2
+    enunciado: 'Según el artículo 161 de la Constitución Española de 1978, el Tribunal Constitucional:'
+    opciones:
+    - Dicta sentencias que pueden ser objeto de recurso por los órganos colegiados ejecutivos de las Comunidades
+      Autónomas.
+    - Es competente para conocer de los conflictos de competencia entre el Estado y las Comunidades Autónomas
+      o de los de éstas entre sí.
+    - Es el órgano jurisdiccional superior en todos los órdenes.
+    - Tiene jurisdicción en aquellas Comunidades Autónomas que explícitamente lo reconozcan en sus Estatutos
+      de Autonomía, sin perjuicio de la jurisdicción que corresponde al Tribunal Supremo.
+    correcta: 1
+  - n: 3
+    enunciado: 'Conforme al artículo 55 de la Constitución Española de 1978, el derecho de los españoles
+      a circular por el territorio nacional:'
+    opciones:
+    - Es un derecho fundamental que no puede ser suspendido.
+    - Podrá ser suspendido para personas determinadas, en relación con las investigaciones correspondientes
+      a la actuación de bandas armadas o elementos terroristas.
+    - Podrá ser limitado por motivos políticos.
+    - Podrá ser suspendido cuando se acuerde la declaración del estado de excepción o de sitio.
+    correcta: 3
+  - n: 4
+    enunciado: 'Según la Constitución Española de 1978, es un derecho fundamental:'
+    opciones:
+    - El derecho a la negociación colectiva laboral.
+    - El derecho a comunicar o recibir libremente información veraz por cualquier medio de difusión.
+    - El derecho a contraer matrimonio con plena igualdad jurídica.
+    - El derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona.
+    correcta: 1
+  - n: 5
+    enunciado: 'Según la Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo, podrá dirigirse
+      al Defensor del Pueblo:'
+    opciones:
+    - Toda persona natural o jurídica que invoque un interés legítimo, sin restricción alguna.
+    - Toda persona natural o jurídica que invoque un interés legítimo, siempre que sean nacionales españoles
+      o residentes en España.
+    - Toda persona natural que invoque un interés legítimo, pero no las personas jurídicas.
+    - Toda persona natural que invoque un interés legítimo, excepto las personas menores de edad.
+    correcta: 0
+  - n: 6
+    enunciado: 'Según el artículo 117 de la Constitución Española de 1978, la base de la organización
+      y funcionamiento de los Tribunales es:'
+    opciones:
+    - El principio de unidad jurisdiccional.
+    - El principio de dependencia jerárquica de Jueces y Magistrados.
+    - El principio de movilidad de Jueces y Magistrados.
+    - El principio de privacidad de las sentencias.
+    correcta: 0
+  - n: 7
+    enunciado: 'Según el Título III de la Constitución Española de 1978, las Cortes Generales:'
+    opciones:
+    - Ejercen el poder ejecutivo del Estado y aprueban sus Presupuestos.
+    - Controlan la acción del Gobierno.
+    - Son elegidas por sufragio universal, libre, indirecto y secreto.
+    - Se rigen por sus Reglamentos aprobados por el Consejo de Ministros.
+    correcta: 1
+  - n: 8
+    enunciado: 'Según el artículo 102 de la Constitución Española de 1978, si el Presidente del Gobierno
+      fuere acusado de un delito contra la seguridad del estado en el ejercicio de sus funciones, la iniciativa
+      sólo podrá ser planteada por:'
+    opciones:
+    - La quinta parte de los miembros del Congreso y aprobada con mayoría simple.
+    - La cuarta parte de los miembros del Congreso y aprobada con mayoría simple.
+    - La cuarta parte de los miembros del Congreso y aprobada con mayoría absoluta.
+    - La quinta parte de los miembros del Congreso y aprobada con mayoría absoluta.
+    correcta: 2
+  - n: 9
+    enunciado: ¿Cuál es la opción correcta según el artículo 99 de la Constitución Española de 1978?
+    opciones:
+    - Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato
+      hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones
+      con el refrendo del Presidente del Congreso.
+    - Si transcurrido el plazo de tres meses, a partir de la primera votación de investidura, ningún candidato
+      hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones
+      con el refrendo del Presidente del Congreso.
+    - Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato
+      hubiere obtenido la confianza del Senado, el Rey disolverá ambas Cámaras y convocará nuevas elecciones
+      con el refrendo del Presidente del Congreso.
+    - Si transcurrido el plazo de tres meses, a partir de la primera votación de investidura, ningún candidato
+      hubiere obtenido la confianza del Senado, el Rey disolverá ambas Cámaras y convocará nuevas elecciones
+      con el refrendo del Presidente del Congreso.
+    correcta: 0
+  - n: 10
+    enunciado: Según el artículo 13 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la
+      información pública y buen gobierno, ¿qué se entiende por los contenidos o documentos, cualquiera
+      que sea su formato o soporte, que obren en poder de alguno de los sujetos incluidos en el ámbito
+      de aplicación de este título y que hayan sido elaborados o adquiridos en el ejercicio de sus funciones?
+    opciones:
+    - Publicidad activa.
+    - Información pública.
+    - Transparencia activa.
+    - Informacion institucional.
+    correcta: 1
+  - n: 11
+    enunciado: 'Según lo dispuesto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la
+      información pública y buen gobierno, las solicitudes que se refieran a información de publicación
+      general:'
+    opciones:
+    - Se remitirán al lugar o lugares de dicha publicación.
+    - Se inadmitirán a trámite.
+    - Se desestimarán.
+    - Se archivarán.
+    correcta: 1
+  - n: 12
+    enunciado: 'El tercer eje del vigente Plan de Gobierno Abierto está dedicado a la:'
+    opciones:
+    - Transparencia.
+    - Rendición de cuentas.
+    - Integridad.
+    - Participación.
+    correcta: 2
+  - n: 13
+    enunciado: 'Conforme a la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, señale
+      cuál de los siguientes órganos NO tiene la condición de alto cargo:'
+    opciones:
+    - Secretario General.
+    - Subdelegado del Gobierno.
+    - Secretario General Técnico.
+    - Director General.
+    correcta: 1
+  - n: 14
+    enunciado: 'Señale la respuesta correcta en relación con los órganos territoriales, conforme a la
+      Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:'
+    opciones:
+    - La estructura de las Delegaciones y Subdelgaciones del Gobierno se fijará por Orden Ministerial.
+    - Los Delegados del Gobierno representan a la Comunidad Autónoma.
+    - En caso de ausencia, vacante o enfermedad del titular de la Delegación del Gobierno, será suplido
+      por el Delegado del Gobierno que determine el Consejo de Ministros.
+    - En cada una de las provincias pluriprovinciales existirá un Subdelegado del Gobierno, que estará
+      bajo la inmediata dependencia del Delegado del Gobierno.
+    correcta: 3
+  - n: 15
+    enunciado: 'Respecto a la reforma de los Estatutos de Autonomía recogida en el artículo 147 de la
+      Constitución Española de 1978, indique cuál de las siguientes afirmaciones es correcta:'
+    opciones:
+    - Se ajustará al procedimiento establecido en los mismos y requerirá, en todo caso, la aprobación
+      por la Asamblea Legislativa correspondiente.
+    - Se ajustará al procedimiento establecido en los mismos y requerirá, en todo caso, la aprobación
+      por las Cortes Generales, mediante ley ordinaria.
+    - Se ajustará al procedimiento establecido en los mismos y no será necesaria la aprobación por las
+      Cortes Generales.
+    - Se ajustará al procedimiento establecido en los mismos y requerirá, en todo caso, la aprobación
+      por las Cortes Generales, mediante ley orgánica.
+    correcta: 3
+  - n: 16
+    enunciado: 'De acuerdo con la Constitución Española de 1978, señale cuál de las siguientes competencias
+      puede ser asumida por las Comunidades Autónomas:'
+    opciones:
+    - Fomento y coordinación general de la investigación científica y técnica.
+    - Ordenación del territorio, urbanismo y vivienda.
+    - Iluminación de costas y señales marítimas.
+    - Bases y coordinación general de la sanidad.
+    correcta: 1
+  - n: 17
+    enunciado: Conforme a lo dispuesto en el artículo 16.6 del Tratado de la Unión Europea, el Consejo
+      de la Unión Europea se reunirá en diferentes formaciones. ¿Cuáles son las dos formaciones de existencia
+      obligatoria?
+    opciones:
+    - El Consejo de Justicia y Asuntos de Interior y el Consejo de Igualdad.
+    - En Consejo de Asuntos Generales y el Consejo de Asuntos Económicos y Financieros (ECOFIN).
+    - El Consejo de Asuntos Generales y el Consejo de Asuntos Exteriores.
+    - El Consejo de Asuntos Económicos y Financieros (ECOFIN) y el Consejo de Igualdad.
+    correcta: 2
+  - n: 18
+    enunciado: Segun el Tratado de la Unión Europea, ¿qué institución dará a la Unión los impulsos necesarios
+      para su desarrollo y definirá sus orientaciones y prioridades políticas generales?
+    opciones:
+    - La Comisión Europea.
+    - El Parlamento Europeo.
+    - El Consejo Europeo.
+    - El Consejo de la Unión Europea.
+    correcta: 2
+  - n: 19
+    enunciado: 'En relación con la posibilidad de ampliación de los plazos del procedimiento administrativo,
+      señale cuál es la opción correcta conforme a la Ley 39/2015, de 1 de octubre, del Procedimiento
+      Administrativo Común de las Administraciones Públicas:'
+    opciones:
+    - Podrá acordarse la ampliación por una duración que no exceda del doble del plazo inicial.
+    - Sólo procederá cuando la ampliación sea solicitada previamente por el interesado.
+    - La Administración podrá acordar la ampliación general de los plazos cuando haya sufrido un ciberincidente.
+    - Podrá ser objeto de ampliación un plazo ya vencido.
+    correcta: 2
+  - n: 20
+    enunciado: 'En lo que respecta a los datos sobre las personas físicas fallecidas a que se refiere
+      el artículo 3 de la Ley Orgánica 3/2018, de Protección de Datos de Carácter Personal, señale la
+      opción correcta:'
+    opciones:
+    - Los familiares no podrán acceder a los datos personales cuando lo prohíba una norma reglamentaria.
+    - Los herederos podrán acceder a los datos de carácter patrimonial del causante en todo caso.
+    - Sólo podrán acceder a los datos personales los familiares hasta el segundo grado de cosanguinidad
+      o afinidad.
+    - Los herederos sólo podrán ejercitar el derecho de cancelación.
+    correcta: 1
+  - n: 21
+    enunciado: 'De conformidad con el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento
+      Administrativo Común de las Administraciones Públicas, en el procedimiento administrativo los interesados:'
+    opciones:
+    - Sólo podrán actuar por medio de representante cuando una norma con rango de ley expresamente lo
+      autorice.
+    - Podrán acreditar su representación a través de cualquier medio válido en derecho.
+    - Sólo podrán actuar por medio de representante para formular solicitudes, presentar declaraciones
+      responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos.
+    - No podrán actuar por medio de representante, salvo que se trate de procedimientos iniciados de oficio.
+    correcta: 1
+  - n: 22
+    enunciado: 'De conformidad con el artículo 4 de la Ley Orgánica 3/2018, de Protección de Datos de
+      Carácter Personal, señale en cuál de los siguientes supuestos será imputable la inexactitud de los
+      datos al responsable del tratamiento:'
+    opciones:
+    - Cuando hayan sido obtenidos de un Registro Público.
+    - Cuando se hayan recibido de otro responsable habiendo ejercido derecho a la portabilidad.
+    - Cuando hayan sido obtenidos de una materia clasificada.
+    - Cuando hayan sido obtenidos directamente del afectado.
+    correcta: 2
+  - n: 23
+    enunciado: 'Conforme al artículo 10 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+      que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, son funcionarios
+      interinos los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados
+      como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera,
+      cuando se dé alguna de las siguientes circunstancias:'
+    opciones:
+    - La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera,
+      por un máximo de un año, en los términos previstos en el apartado 4 del mismo artículo.
+    - La sustitución transitoria de los titulares, durante el tiempo estrictamente necesario.
+    - La ejecución de programas de carácter temporal, que no podrán tener una duración superior a tres
+      años, ampliable hasta dieciocho meses más por las leyes de Función Pública que se dicten en desarrollo
+      de este Estatuto.
+    - El exceso o acumulación de tareas por plazo máximo de doce meses, dentro de un periodo de dieciocho
+      meses.
+    correcta: 1
+  - n: 24
+    enunciado: 'Las funcionarias víctimas de violencia de género, para hacer efectiva su protección o
+      su derecho a la asistencia social integral, tendrán derecho a solicitar la situación de excedencia,
+      prevista en el artículo 89.5 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se
+      aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:'
+    opciones:
+    - Sin tener que haber prestado un tiempo mínimo de servicios previos y teniendo que permanecer un
+      mínimo de un año en dicha situación.
+    - Sin tener que haber prestado un tiempo mínimo de servicios previos y sin que sea exigible plazo
+      de permanencia en la misma.
+    - Cuando hayan prestado un tiempo mínimo de dos años de servicios previos y teniendo que permanecer
+      un mínimo de un año en dicha situación.
+    - Cuando hayan prestado un tiempo mínimo de dos años de servicios previos y sin que sea exigible plazo
+      de permanencia en la misma.
+    correcta: 1
+  - n: 25
+    enunciado: Según el artículo 5 del Real Decreto 462/2002, de 24 de Mayo, de Indemnizaciones por razón
+      de Servicio, con carácter general, ¿cual es la duración máxima de una comisión de servicio?
+    opciones:
+    - No durará más de dos meses en territorio nacional y de tres en el extranjero.
+    - No durará más de un mes en territorio nacional y de dos en el extranjero.
+    - No durará más de un mes en territorio nacional y de tres en el extranjero.
+    - No durará más de un tres en territorio nacional y de seis en el extranjero.
+    correcta: 2
+  - n: 26
+    enunciado: Conforme al artículo 23 de la ley 30/1984, de de 2 de agosto, de medidas para la reforma
+      de la Función Pública, vigente en los términos previstos en la Disposición final cuarta del texto
+      refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué complemento retribuye las condiciones
+      particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación,
+      responsabilidad, incompatibilidad, peligrosidad o penosidad de un puesto de trabajo?
+    opciones:
+    - Complemento específico.
+    - Complemento de productividad.
+    - Complemento de destino.
+    - Complemento de responsabilidad.
+    correcta: 0
+  - n: 27
+    enunciado: 'Conforme determina el artículo 26 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria,
+      la programación presupuestaria se regirá, entre otros, por el principio de:'
+    opciones:
+    - Estabilidad presupuestaria.
+    - Anualidad.
+    - Coherencia.
+    - Eficacia en la asignación y utilización de los recursos públicos.
+    correcta: 0
+  - n: 28
+    enunciado: El artículo 73 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, determina
+      las fases del procedimiento de la gestión del Presupuesto de gastos del Estado, ¿qué opción NO se
+      encuentra entre dichas fases?
+    opciones:
+    - Aprobación del gasto.
+    - Ordenación del gasto.
+    - Reconocimiento de la obligación.
+    - Pago material.
+    correcta: 1
+  - n: 29
+    enunciado: 'Conforme a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres
+      y hombres, la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada,
+      en atención a su sexo, de manera menos favorable que otra en situación comparable, se considera:'
+    opciones:
+    - Acoso sexual.
+    - Acoso por razón de sexo.
+    - Discriminación directa por razón de sexo.
+    - Discriminación indirecta por razón de sexo.
+    correcta: 2
+  - n: 30
+    enunciado: Conforme a la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y
+      Atención a las personas en situación de dependencia, ¿qué grado corresponde a la situación de dependencia
+      cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria, al
+      menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal?
+    opciones:
+    - 'Grado I: Dependencia moderada.'
+    - 'Grado II: Dependencia leve.'
+    - 'Grado II: Dependencia severa.'
+    - 'Grado III: Gran dependencia.'
+    correcta: 0
+  - n: 31
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 2(23x+9) = -6x'
+    opciones:
+    - -0,23
+    - 0,45
+    - -0,35
+    - 3,05
+    correcta: 2
+  - n: 32
+    enunciado: En un mineral de 980 gramos con una pureza de un 20% de oro, ¿cuánto vale el mineral si
+      el kilo de oro vale 1.600 €?
+    opciones:
+    - 211,5 €
+    - 313,6 €
+    - 520,7 €
+    - 415,3 €
+    correcta: 1
+  - n: 33
+    enunciado: El presidente de una empresa decide dar reparto de beneficios entre sus tres consejeros.
+      Al primero decide darle la mitad de los beneficios, al segundo la tercera parte y al tercero una
+      novena parte, ¿qué porcentaje quedó por repartir?
+    opciones:
+    - '0'
+    - 5,56
+    - '7'
+    - '8'
+    correcta: 1
+  - n: 34
+    enunciado: ¿Qué número continua la secuencia 189, 63, 21, _?
+    opciones:
+    - '3'
+    - '9'
+    - '12'
+    - '7'
+    correcta: 3
+  - n: 35
+    enunciado: '¿Qué operadores se necesitan para que la operación sea correcta: 43 __ 33 __ 12 __ 54
+      = 34?'
+    opciones:
+    - '- | + | +'
+    - + | - | +
+    - + | + | +
+    - + | + | -
+    correcta: 3
+  - n: 36
+    enunciado: En una biblioteca los tipos de libros son divididos entre cuatro grupos de los cuales les
+      corresponde un porcentaje a cada tipo de libro, los cuales son 10, 20, 30 y 40 respectivamente.
+      Si hay 15.990 libros, ¿cuántos libros hay con el segundo máximo porcentaje?
+    opciones:
+    - '4.599'
+    - '4.797'
+    - '4.480'
+    - '4.960'
+    correcta: 1
+  - n: 37
+    enunciado: ¿Qué número continua la secuencia 2, 3, 6, 3, 18, 3, _?
+    opciones:
+    - '54'
+    - '46'
+    - '68'
+    - '96'
+    correcta: 0
+  - n: 38
+    enunciado: Una empresa cuenta con tres salas. Cada sala tiene seis sillas de cuatro patas y dos mesas
+      de seis. ¿Cuántas patas hay en total, sumando las de sillas y mesas?
+    opciones:
+    - '108'
+    - '64'
+    - '104'
+    - '72'
+    correcta: 0
+  - n: 39
+    enunciado: '¿Qué operadores necesitas para que la operación sea correcta: 17 __ 13 __ 11 __ 8 = 52?'
+    opciones:
+    - + | + | *
+    - '- | * | +'
+    - '* | - | +'
+    - '* | - | -'
+    correcta: 1
+  - n: 40
+    enunciado: 'Señale cuál es el sinónimo correspondiente de la palabra VERÍDICO:'
+    opciones:
+    - Juicioso.
+    - Válido.
+    - Romo.
+    - Verdadero.
+    correcta: 3
+  - n: 41
+    enunciado: 'Señale cuál es el sinónimo correspondiente de la palabra ACICATE:'
+    opciones:
+    - Aguacate.
+    - Acicalado.
+    - Variante.
+    - Estímulo.
+    correcta: 3
+  - n: 42
+    enunciado: 'Indique entre las siguientes palabras cuál es el antónimo de la palabra ALTRUISMO:'
+    opciones:
+    - Egoísmo.
+    - Marginación.
+    - Cicatería.
+    - Egolatría.
+    correcta: 0
+  - n: 43
+    enunciado: 'Señale la palabra que NO pertenece al grupo:'
+    opciones:
+    - Deshacer.
+    - Desacoplar.
+    - Deslizar.
+    - Desenroscar.
+    correcta: 2
+  - n: 44
+    enunciado: 'Señale qué palabra se corresponde con la definición "Persona alocada, de poco juicio":'
+    opciones:
+    - Místico.
+    - Tarambana.
+    - Variado.
+    - Enjuciable.
+    correcta: 1
+  - n: 45
+    enunciado: 'Señale qué definición es la que se corresponde con la palabra VENADA:'
+    opciones:
+    - Diadema o cinta para sujetar el pelo.
+    - Ataque de locura.
+    - Espada usada antiguamente, de un solo filo y de lomo algo encorvado cerca de la punta.
+    - Conjunto de las dos viguetas largas o gualderas del bastidor de un carruaje o cureña de artillería,
+      que descansan por intermedio de cojinetes sobre los extremos de los ejes de rotación de las ruedas.
+    correcta: 1
+  - n: 46
+    enunciado: 'Señale cuál de las siguientes palabras NO está escrita correctamente:'
+    opciones:
+    - Adberso.
+    - Obvio.
+    - Advenedizo.
+    - Subversión.
+    correcta: 0
+  - n: 47
+    enunciado: 'Qué serie indica el orden alfabético correcto de las siguientes palabras:'
+    opciones:
+    - deal, deanato, deambulatoria, deanazgo.
+    - deal, deambulatoria, deanato, deanazgo.
+    - deambulatoria, deanato, deal, deanazgo.
+    - deal, deambulatoria, deanazgo, deanato.
+    correcta: 1
+  - n: 48
+    enunciado: En una biblioteca se colocan los autores por orden alfabético en pasillos. El pasillo D1
+      comienza por "Rota, Marina"; el pasillo D2 por "Rota, Peter", el pasillo D3 por "Rota, Marta", el
+      pasillo D4 por "Ru, Lucía", el pasillo D5 por "Ru, Zeus", el D6 por “Sabino, Rufián”, el D7 por
+      “Sabio, Idelfonso”, el D8 por “Savino, Pedro”, ¿en qué pasillo se coloca a “Savino, Andreu”?
+    opciones:
+    - D8
+    - D5
+    - D6
+    - D7
+    correcta: 3
+  - n: 49
+    enunciado: Según los datos anteriores de la tabla Ponencias, ¿cuántos alumnos hay para cada ponente
+      en la ponencia comercial del segundo turno de tarde?
+    opciones:
+    - '13'
+    - '24'
+    - '21'
+    - '14'
+    correcta: 1
+    contexto: t1
+  - n: 50
+    enunciado: Según los datos anteriores de la Tabla Ponencias, ¿cuántos ponentes del segundo turno en
+      mañana y tarde donde el tema fue "Recursos humanos" tienen de material un Cd?
+    opciones:
+    - '11'
+    - '5'
+    - '6'
+    - '15'
+    correcta: 0
+    contexto: t1
+  - n: 51
+    enunciado: Según los datos anteriores de la Tabla Ponencias, ¿cuántos asistentes hay que requieren
+      con material Pdf los turnos de tarde en la sala 1?
+    opciones:
+    - '54'
+    - '93'
+    - '37'
+    - '159'
+    correcta: 3
+    contexto: t1
+  - n: 52
+    enunciado: Según los datos anteriores de la Tabla Ponencias, ¿cuál es el mínimo de asistentes por
+      la tarde en ponencias de tipo charla?
+    opciones:
+    - '48'
+    - '40'
+    - '43'
+    - '37'
+    correcta: 1
+    contexto: t1
+  - n: 53
+    enunciado: Según los datos anteriores de la Tabla Ponencias, ¿cuál es el total de asistentes en el
+      segundo turno de mañana o tarde en una ponencia de tipo Laboratorio donde el tema no fue Recursos
+      Humanos?
+    opciones:
+    - '43'
+    - '50'
+    - '93'
+    - '89'
+    correcta: 2
+    contexto: t1
+  - n: 54
+    enunciado: Según los datos anteriores de la Tabla Ponencias, ¿cuántos asistentes acuden en la tarde
+      en la sala 1?
+    opciones:
+    - '141'
+    - '159'
+    - '93'
+    - '119'
+    correcta: 1
+    contexto: t1
+  - n: 55
+    enunciado: Según las tablas Flores, ¿cuántas flores de color rosa están disponibles con entrega a
+      domicilio en ramos de media docena?
+    opciones:
+    - '0'
+    - '3'
+    - '1'
+    - '2'
+    correcta: 3
+    contexto: t2
+  - n: 56
+    enunciado: Según las tablas Flores, ¿cuál de estas flores con fragancia potente se ofrece en ramos
+      de una docena y es pequeña?
+    opciones:
+    - Salvia.
+    - Margarita.
+    - Crisantemo.
+    - Tulipán.
+    correcta: 0
+    contexto: t2
+  - n: 57
+    enunciado: Según las tablas Flores, ¿cuántas flores con más de dos pétalos están en promoción y no
+      son duraderas?
+    opciones:
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    correcta: 2
+    contexto: t2
+  - n: 58
+    enunciado: Según las tablas Flores, ¿qué cantidad total de estambres poseen las flores que se ofrecen
+      en color blanco y no poseen entrega en domicilio?
+    opciones:
+    - '22'
+    - '20'
+    - '19'
+    - '21'
+    correcta: 0
+    contexto: t2
+  - n: 59
+    enunciado: Según las tablas Flores, ¿qué flor pequeña que no posee fragancia potente es más barata?
+    opciones:
+    - Crisantemo.
+    - Rosa.
+    - Cardo.
+    - Orquídea.
+    correcta: 1
+    contexto: t2
+  - n: 60
+    enunciado: Según las tablas Flores, ¿qué pequeña flor de color rosa no es duradera, tiene más de tres
+      pétalos y vale menos de 5?
+    opciones:
+    - Rosa.
+    - Gerbera.
+    - Crisantemo.
+    - Orquídea.
+    correcta: 3
+    contexto: t2
+  reserva:
+  - n: 1
+    enunciado: 'La supresión de las Comisiones Delegadas del Gobierno, al hilo de lo dispuesto en la Ley
+      50/1997, de 27 de noviembre, del Gobierno:'
+    opciones:
+    - Será acordada por el Presidente del Gobierno mediante Real Decreto, a propuesta del Consejo de Ministros.
+    - Será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Ministro o Ministros
+      competentes en la materia.
+    - Será acordada por el Presidente del Gobierno mediante Real Decreto, a propuesta del Ministro o Ministros
+      competentes en la materia.
+    - Será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del
+      Gobierno.
+    correcta: 3
+  - n: 2
+    enunciado: 'En relación con el objeto del recurso contencioso-administrativo, conforme a la Ley 29/1998,
+      de 13 de julio, reguladora de la jurisdicción contenciosa-administrativa:'
+    opciones:
+    - Es admisible frente a actos de trámite que no impidan continuar el procedimiento.
+    - Es admisible frente a actos que no hayan sido recurridos en tiempo y forma.
+    - Es admisible frente a los actos dictados en aplicación de una disposición general que no haya sido
+      impugnada.
+    - Es admisible respecto a actos que sean reproducción de otros anteriores firmes.
+    correcta: 2
+  - n: 3
+    enunciado: 'Señale cuál es el sinónimo correspondiente de la palabra ACÉRRIMO:'
+    opciones:
+    - Infatigable.
+    - Fanático.
+    - Conciso.
+    - Honorable.
+    correcta: 1
+  - n: 4
+    enunciado: 'Conforme al artículo 40 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria,
+      según la clasificación económica de los estados de gastos, se distingue como créditos para operaciones
+      de capital:'
+    opciones:
+    - Gastos de personal.
+    - Fondo de contingencia.
+    - Transferencias corrientes.
+    - Inversiones reales.
+    correcta: 3
+  - n: 5
+    enunciado: Una empresa tiene 2.100 puestos de trabajo, cada dos días la empresa contrata a 85 trabajadores.
+      Si actualmente hay 995 trabajadores, ¿qué día, a partir de hoy, la empresa tendrá todos los puestos
+      de trabajo ocupados con trabajadores?
+    opciones:
+    - El día 13.
+    - El día 15.
+    - El día 14.
+    - El día 10.
+    correcta: 0
+- id: p2
+  nombre: Segunda parte
+  preguntas:
+  - n: 1
+    enunciado: Según el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de
+      información administrativa y atención al ciudadano, ¿a quién le corresponde sostener un sistema
+      de información administrativa al ciudadano sobre los servicios públicos y trámites de toda la Administración
+      General del Estado?
+    opciones:
+    - A la Comisión Interministerial de Información Administrativa.
+    - A las Oficinas de información y atención al ciudadano de los órganos territoriales de la Administración
+      General del Estado.
+    - Al Centro de Información Administrativa.
+    - A las Oficinas de información y atención al ciudadano en los servicios centrales.
+    correcta: 2
+  - n: 2
+    enunciado: 'De acuerdo con el Real Decreto 366/2007, de 16 de marzo, por el que se establecen las
+      condiciones de accesibilidad y no discriminación de las personas con discapacidad en sus relaciones
+      con la Administración General del Estado, señale la respuesta correcta en relación con la ubicación
+      de las oficinas de atención al ciudadano:'
+    opciones:
+    - En todo caso, las oficinas se ubicarán en planta a nivel de vía pública.
+    - Las oficinas deben estar correctamente señalizadas visualmente desde el exterior, de tal forma que
+      sean fácilmente identificables.
+    - Todos los itinerarios que unan los accesos de las oficinas con la vía pública, con los servicios
+      o edificaciones anexas y con los aparcamientos, deberán ser accesibles de acuerdo con las condiciones
+      establecidas para un itinerario urbano accesible.
+    - Las oficinas de atención al ciudadano, en caso de disponer de plazas de aparcamiento, reservarán
+      un número suficiente de plazas, convenientemente señalizadas, destinadas en exclusividad a personas
+      con discapacidad.
+    correcta: 1
+  - n: 3
+    enunciado: 'Señale la afirmación correcta en relación con la información general, de acuerdo con el
+      Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa
+      y atención al ciudadano:'
+    opciones:
+    - Es la concerniente al estado o contenido de los procedimientos en tramitación, y a la identificación
+      de las autoridades y personal al servicio de la Administración General del Estado y de las entidades
+      de derecho público vinculadas o dependientes de la misma.
+    - Se facilitará obligatoriamente a los ciudadanos sin exigir para ello la acreditación de legitimación
+      alguna.
+    - Será aportada por las unidades de gestión de la Administración General del Estado.
+    - Podrá referirse a los datos de carácter personal que afecten de alguna forma a la intimidad o privacidad
+      de las personas físicas.
+    correcta: 1
+  - n: 4
+    enunciado: 'Conforme a la regulación contenida en el Real Decreto 951/2005, de 29 de julio, por el
+      que se establece el marco general para la mejora de la calidad en la Administración General del
+      Estado, señale la afirmación correcta en relación con las quejas que pueden presentarse ante la
+      Administración General del Estado:'
+    opciones:
+    - Las quejas formuladas no tendrán, en ningún caso, la calificación de recurso administrativo.
+    - Los usuarios únicamente podrán formular sus quejas o sugerencias presencialmente o por medios telemáticos.
+    - Una vez interpuesta una queja, el plazo para responder es de quince días hábiles.
+    - Si transcurrido el plazo establecido, no se obtiene ninguna respuesta de la Administración, el ciudadano
+      podrá dirigirse a la Unidad de Quejas y Sugerencias del departamento correspondiente para conocer
+      los motivos de la falta de contestación.
+    correcta: 0
+  - n: 5
+    enunciado: 'De acuerdo con el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece
+      el Sistema Español de Archivos y se regula el Sistema de Archivo de la Administración General del
+      Estado y de sus Organismos Públicos y su régimen de acceso, a la información de cualquier naturaleza
+      en forma electrónica, archivada en soporte electrónico, según un formato determinado y susceptible
+      de identificación y tratamiento diferenciado, se le denomina:'
+    opciones:
+    - Documento de archivo.
+    - Documento electrónico.
+    - Expediente electrónico.
+    - Sistema archivístico.
+    correcta: 1
+  - n: 6
+    enunciado: 'Señale cuál es una de las funciones del Consejo de Cooperación Archivística, conforme
+      a la regulación contenida en el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece
+      el Sistema Español de Archivos y se regula el Sistema de Archivo de la Administración General del
+      Estado y de sus Organismos Públicos y su régimen de acceso:'
+    opciones:
+    - El impulso del funcionamiento de los Patronatos de los Archivos Históricos de carácter nacional
+      y los órganos colegiados en materia archivística con presencia de la Administración General del
+      Estado.
+    - La presencia española en organismos y organizaciones internacionales y la participación en proyectos
+      supranacionales.
+    - La suscripción de convenios y otros instrumentos de cooperación entre las administraciones públicas
+      y con los archivos de titularidad pública.
+    - La elaboración de criterios uniformes para el desarrollo de los servicios archivísticos.
+    correcta: 3
+  - n: 7
+    enunciado: 'Según el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema
+      Español de Archivos y se regula el Sistema de Archivo de la Administración General del Estado y
+      de sus Organismos Públicos y su régimen de acceso, señale cuál de las siguientes funciones es del
+      Archivo General de la Administración:'
+    opciones:
+    - Llevar a cabo las transferencias preceptivas y periódicas de documentos al archivo histórico, acompañadas
+      de los correspondientes instrumentos de descripción elaborados.
+    - Transferir los documentos al archivo central en la forma y tiempo establecidos en el correspondiente
+      calendario de conservación elaborado de manera conjunta con el archivo central, una vez agotado
+      su plazo de permanencia en la unidad productora.
+    - Aplicar programas de reproducción de documentos en soportes alternativos para garantizar la conservación
+      de documentos originales y fomentar su difusión.
+    - Realizar las transferencias preceptivas y periódicas de documentos al archivo intermedio, acompañadas
+      de su correspondiente relación de entrega.
+    correcta: 0
+  - n: 8
+    enunciado: 'Conforme al artículo 11 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+      Común de las Administraciones Públicas, las Administraciones Públicas sólo requerirán a los interesados
+      el uso obligatorio de firma para:'
+    opciones:
+    - Allanarse en el procedimiento.
+    - Interponer querellas.
+    - Presentar declaraciones responsables o comunicaciones.
+    - Participar en actos administrativos.
+    correcta: 2
+  - n: 9
+    enunciado: De conformidad con lo previsto en el Real Decreto 203/2023, de 30 de marzo, por el que
+      se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos,
+      ¿cuál será el área personalizada para las personas interesadas en su relación con sector público
+      estatal?
+    opciones:
+    - El Punto de Acceso General electrónico (PAGe).
+    - La Carpeta ciudadana.
+    - Las plataformas de verificación de certificados electrónicos y de otros sistemas de identificación.
+    - El Registro electrónico.
+    correcta: 1
+  - n: 10
+    enunciado: 'Conforme a lo previsto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector
+      Público, se define la sede electrónica como:'
+    opciones:
+    - Un punto de acceso electrónico con código seguro de verificación vinculado a la Administración General
+      del Estado.
+    - Aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones,
+      cuya titularidad corresponde a una Administración Pública, o bien a una o varios organismos públicos
+      o entidades de Derecho Público en el ejercicio de sus competencias.
+    - El punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo
+      público o entidad de Derecho Público que permite el acceso a través de internet a la información
+      publicada.
+    - La actuación administrativa automatizada de cualquier acto o actuación realizada íntegramente a
+      través de medios electrónicos por una Administración Pública.
+    correcta: 1
+  - n: 11
+    enunciado: En Word 2019, ¿cuál de las siguientes opciones se utiliza para garantizar que se puede
+      ver correctamente la tabla completa en la vista de diseño web?
+    opciones:
+    - Autoajustar a la ventana.
+    - Autoajustar al contenido.
+    - Ancho de columna fijo.
+    - Alinear al centro.
+    correcta: 0
+  - n: 12
+    enunciado: ¿Cuál de los siguientes es un periférico de entrada?
+    opciones:
+    - Impresora.
+    - Altavoces.
+    - Cámara web.
+    - Pantalla.
+    correcta: 2
+  - n: 13
+    enunciado: 'De las opciones propuestas, indique cuál es la última versión del Sistema Operativo para
+      móviles Android:'
+    opciones:
+    - Android 10
+    - Android 17
+    - Android 16
+    - Android 14
+    correcta: 3
+    nota: Android 14 era la última versión en 2023; después han salido Android 15 (2024) y Android 16
+      (2025).
+  - n: 14
+    enunciado: ¿Cómo se llama la causa potencial de un incidente que puede causar daños a un sistema de
+      información o a una organización?
+    opciones:
+    - Riesgo.
+    - Vulnerabilidad.
+    - Amenaza.
+    - Impacto.
+    correcta: 2
+  - n: 15
+    enunciado: ¿Cuál de los siguientes fue el primer fabricante de microprocesadores?
+    opciones:
+    - Intel.
+    - ADM.
+    - IBM.
+    - Speadtrum.
+    correcta: 0
+  - n: 16
+    enunciado: 'En Windows 10, para acceder a una red inalámbrica hay que seguir los siguientes pasos:'
+    opciones:
+    - Barra de tareas > Red > Conectar.
+    - Barra de tareas > Seguridad de Windows > Conexión de Red.
+    - Inicio > Configuración > Accesibilidad.
+    - Inicio > Configuración > Sistema.
+    correcta: 0
+  - n: 17
+    enunciado: ¿Cuál es el navegador que sustituyó en Windows 10 a Internet Explorer?
+    opciones:
+    - Chrome.
+    - Firefox.
+    - Opera.
+    - Microsoft Edge.
+    correcta: 3
+  - n: 18
+    enunciado: 'Si hacemos clic con el botón derecho del ratón en una carpeta en el explorador de archivos
+      de Windows 10 nos permite:'
+    opciones:
+    - Duplicarla.
+    - Imprimir cualquier documento.
+    - Restaurar versiones anteriores.
+    - Mover a OneDrive.
+    correcta: 2
+  - n: 19
+    enunciado: 'Abrimos una consola de Windows PowerShell con un usuario administrador y escribimos: certmgr.msc
+      ¿Qué sucederá?'
+    opciones:
+    - Nos dice que no se reconoce como un comando interno y externo.
+    - Se abre la herramienta de administración de certificados.
+    - No recibimos respuesta alguna.
+    - Se abre la herramienta para certificar archivos de Windows.
+    correcta: 1
+  - n: 20
+    enunciado: En un sistema Windows se ha configurado la obtención automática de direcciones IP para
+      acceder a una LAN. ¿Cómo se llama este servicio?
+    opciones:
+    - DHCP
+    - TTL
+    - HTTPS
+    - AUTOIP
+    correcta: 0
+  - n: 21
+    enunciado: Para abrir el explorador de archivos en Windows 10 mediante el teclado, ¿qué teclas de
+      las propuestas es necesario pulsar simultáneamente?
+    opciones:
+    - Tecla Windows + E
+    - Tecla Ctrl + O
+    - Tecla Windows + O
+    - Tecla Ctrl + E
+    correcta: 0
+  - n: 22
+    enunciado: 'Si queremos crear un acceso directo de la herramienta “Este equipo” en nuestro escritorio,
+      realizaremos una de las siguientes acciones:'
+    opciones:
+    - Clic con botón derecho de ratón en “Este equipo” y elegir la opción “Crear vínculo”.
+    - Clic con botón derecho de ratón en “Este equipo” y elegir opción “Anclar a Inicio”.
+    - Seleccionar “Este equipo” con botón izquierdo de ratón y arrastrar a Dispositivos y Unidades.
+    - Seleccionar “Este equipo” con botón izquierdo de ratón y arrastrar al Escritorio.
+    correcta: 3
+  - n: 23
+    enunciado: ¿Cuál de los siguientes atajos de teclado nos permite ver la carpeta anterior en el Explorador
+      de archivos de Windows 10?
+    opciones:
+    - Alt + flecha izquierda
+    - Alt + símbolo "*"
+    - Alt + Supr
+    - Alt + símbolo "+"
+    correcta: 0
+  - n: 24
+    enunciado: ¿Con qué herramienta accedemos a la base de datos jerárquica que contiene datos críticos
+      para el funcionamiento de Windows y las aplicaciones y servicios que se ejecutan en Windows?
+    opciones:
+    - Editor de Registro.
+    - Monitor de recursos.
+    - Visor de eventos.
+    - Programador de tareas.
+    correcta: 0
+  - n: 25
+    enunciado: ¿Qué herramienta de Windows debemos utilizar para limpiar el disco de archivos innecesarios
+      que se pueden eliminar de forma segura?
+    opciones:
+    - Desfragmentador de disco.
+    - Copia de seguridad.
+    - Liberador de espacio en disco.
+    - Restaurar sistema.
+    correcta: 2
+  - n: 26
+    enunciado: 'Una dirección IP está compuesta por:'
+    opciones:
+    - 4 grupos de números separados por puntos.
+    - 4 grupos alfanuméricos separados por guiones.
+    - 3 grupos de números separados por puntos.
+    - 3 grupos alfanuméricos separados por guiones.
+    correcta: 0
+  - n: 27
+    enunciado: ¿Cuál de las siguientes opciones permite proteger la información personal e identidad en
+      línea y permite acceder a los recursos de una red local?
+    opciones:
+    - Los controladores de filtro.
+    - Una red VPN.
+    - Una red PAN.
+    - Los controladores de función.
+    correcta: 1
+  - n: 28
+    enunciado: 'De los siguientes Protocolos de Red, indique cuál se utiliza para poder recibir o transferir
+      correos para servidores remotos de archivos:'
+    opciones:
+    - IMAP
+    - DNS
+    - HTTP GET
+    - ARP
+    correcta: 0
+  - n: 29
+    enunciado: ¿Qué es un FTP?
+    opciones:
+    - Un protocolo para conectar ordenadores a Internet mediante wifi.
+    - Un protocolo de transferencia de ficheros.
+    - Un protocolo de capa de acceso al medio.
+    - Un tipo de servidor web.
+    correcta: 1
+  - n: 30
+    enunciado: ¿Cuál de los siguientes lenguajes de programación pueden interpretar los navegadores web
+      de forma nativa para mejorar las funcionalidades y dinamismo de las páginas web?
+    opciones:
+    - Basic
+    - C#
+    - Pascal
+    - JavaScript
+    correcta: 3
+  - n: 31
+    enunciado: En Word 2019 la opción "Revisar > Control de cambios", ¿qué funcionalidad aporta?
+    opciones:
+    - Permite estar al tanto de los cambios realizados en el documento.
+    - Evita que otras personas activen el antivirus.
+    - Muestra todos los cambios del documento en una lista.
+    - Permite elegir qué tipo de revisión se muestra en el documento.
+    correcta: 0
+  - n: 32
+    enunciado: En Word 2019 la opción “Contar palabras”, ¿qué estadísticas muestra?
+    opciones:
+    - Páginas, palabras, párrafos, objetos y líneas.
+    - Páginas, palabras, caracteres con y sin espacios, párrafos y líneas.
+    - Páginas, palabras, caracteres con y sin espacios y líneas únicamente del encabezado.
+    - Páginas, palabras, caracteres con y sin espacios, caracteres especiales, fórmulas, párrafos y líneas.
+    correcta: 1
+  - n: 33
+    enunciado: En Word 2019 si se desea cambiar el estilo de una lista de numeración, ¿cómo se debe proceder?
+    opciones:
+    - Pestaña Inicio, en grupo párrafo elegimos lista multinivel y definir nuevo estilo de lista.
+    - Pestaña Insertar, numeración, profundidad.
+    - Pestaña Diseño, numeración, profundidad.
+    - Pestaña Inicio, en grupo párrafo elegimos lista multinivel y definir nueva lista multinivel.
+    correcta: 0
+  - n: 34
+    enunciado: ¿Cómo se puede conseguir un subrayado no predeterminado en Word 2019?
+    opciones:
+    - Desde la Pestaña Diseño, grupo fuente, más subrayados.
+    - Desde la Pestaña Vista, grupo fuente, más subrayados.
+    - Desde la Pestaña Inicio, grupo fuente, más subrayados.
+    - Desde la Pestaña Insertar, grupo fuente, más subrayados.
+    correcta: 2
+  - n: 35
+    enunciado: En Word 2019, ¿qué combinación de teclas se debe pulsar para insertar una nota al pie?
+    opciones:
+    - Alt + Ctrl + A
+    - Alt + Ctrl + O
+    - Alt + Ctrl + C
+    - Alt + Ctrl + W
+    correcta: 1
+  - n: 36
+    enunciado: Excel 2019 clasifica las funciones por categorías. ¿Cuál de las siguientes pertenecen a
+      la categoría “Matemáticas y Trigonométricas”?
+    opciones:
+    - RAIZ, ENTERO, INT.ACUM
+    - RAIZ , ENTERO, POTENCIA
+    - RAIZ , POTENCIA, INT.ACUM
+    - POTENCIA, ENTERO, INT.ACUM
+    correcta: 1
+  - n: 37
+    enunciado: 'En Excel 2019, si en la celda A1 de la Hoja1 queremos copiar el valor de la celda A2 de
+      la Hoja2 deberemos:'
+    opciones:
+    - Introducir la fórmula =Hoja1!A1 en la celda A1 de la Hoja 1.
+    - Introducir la fórmula =Hoja1!A1 en la celda A1 de la Hoja 2.
+    - Introducir la fórmula =Hoja2!A1 en la celda A1 de la Hoja 1.
+    - Introducir la fórmula =Hoja2!A2 en la celda A1 de la Hoja 1.
+    correcta: 3
+  - n: 38
+    enunciado: A partir de una fecha en la celda A1 queremos obtener el día de la semana (un número de
+      1 a 7 empezando por el lunes como día 1 y terminando con el domingo como día 7), ¿cuál de las siguientes
+      funciones de Excel 2019 utilizaremos?
+    opciones:
+    - =DIASEM(A1)
+    - =DIA. LABINTL(A1)
+    - =DIA.LAB(A1)
+    - =DIASEM(A1;2)
+    correcta: 3
+  - n: 39
+    enunciado: 'El menú de formato de celdas, pestaña "Número" en Excel 2019 nos muestra, entre otras,
+      las siguientes categorías:'
+    opciones:
+    - Personalizada, Número, Fecha, Texto, Vínculo.
+    - General, Número, Fecha, Texto, Personalizada.
+    - Número, Fecha, Texto, Externa, Personalizada.
+    - Vínculo, Número, Fecha, Texto, Personalizada.
+    correcta: 1
+  - n: 40
+    enunciado: ¿Qué tipo de gráfico combina valores en puntos de datos únicos y los muestra en intervalos
+      irregulares en Excel 2019?
+    opciones:
+    - Un gráfico de columnas.
+    - Un gráfico de líneas.
+    - Un gráfico de dispersión.
+    - Un gráfico de área.
+    correcta: 2
+  - n: 41
+    enunciado: ¿Qué respuesta corresponde a la definición “Lenguaje de computación para trabajar con conjuntos
+      de datos y las relaciones entre ellos, como Microsoft Office Access”?
+    opciones:
+    - MDB
+    - SQL
+    - ACDB
+    - ODB
+    correcta: 1
+  - n: 42
+    enunciado: ¿Cuál es el tipo de dato correcto en Access 2019 para una columna que permita introducir
+      valores existentes desde una lista desplegable?
+    opciones:
+    - Cadena.
+    - Hipervínculo.
+    - Campo de búsqueda.
+    - Objeto OLE.
+    anulada: true
+  - n: 43
+    enunciado: ¿Qué operador se debe usar en Access 2019 para concatenar dos campos o cadenas en una consulta?
+    opciones:
+    - '&'
+    - '-'
+    - +
+    - '#'
+    anulada: true
+  - n: 44
+    enunciado: 'El número máximo de caracteres del nombre de un objeto en Access 2019 es:'
+    opciones:
+    - '58'
+    - '100'
+    - '73'
+    - '64'
+    correcta: 3
+  - n: 45
+    enunciado: 'Señale la afirmación correcta. En Access 2019 existen formularios:'
+    opciones:
+    - De columnas, tabulares y de gráficos.
+    - De barras, tabulares y subformularios.
+    - De columnas, tabulares y subformularios.
+    - De columnas, combinados y subformularios.
+    correcta: 2
+  - n: 46
+    enunciado: En Outlook 2019, ¿qué combinación de teclas nos permite acceder a la carpeta de contactos?
+    opciones:
+    - CTRL+ 3
+    - CTRL+ 4
+    - CTRL+ 5
+    - CTRL+ 2
+    correcta: 0
+  - n: 47
+    enunciado: 'En Outlook 2019 SMTP es:'
+    opciones:
+    - Un protocolo de mensajería que identifica unívocamente al receptor y al emisor.
+    - Un protocolo de autentificación de correo entre el servidor y el cliente.
+    - Un protocolo de cifrado de mensajes entre servidor y cliente.
+    - Un protocolo de transferencia simple de correo empleado para el intercambio de mensajes entre dispositivos.
+    correcta: 3
+  - n: 48
+    enunciado: En Outlook 2019, ¿cuál es el límite de caracteres para una dirección de correo electrónico?
+    opciones:
+    - '64'
+    - '320'
+    - '100'
+    - '255'
+    correcta: 1
+  - n: 49
+    enunciado: 'En la cinta de opciones de Outlook 2019 encontramos las pestañas:'
+    opciones:
+    - Bandeja de entrada, Elementos eliminados, Bandeja de salida.
+    - Archivo, Mensaje, Insertar y Opciones.
+    - Cuenta de office, Comentarios, Opciones y Salir.
+    - Archivo, Inicio, Enviar y Recibir, Carpeta y Vista.
+    correcta: 3
+  - n: 50
+    enunciado: 'En Outlook 2019, la opción “Marcar todos como leídos” se encuentra en la pestaña:'
+    opciones:
+    - Enviar y recibir.
+    - Archivo.
+    - Carpeta.
+    - Vista.
+    correcta: 2
+  reserva:
+  - n: 1
+    enunciado: 'Señale cuál es la afirmación correcta en relación con el procedimiento de acceso a documentos
+      y archivos, según el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema
+      Español de Archivos y se regula el Sistema de Archivo de la Administración General del Estado y
+      de sus Organismos Públicos:'
+    opciones:
+    - No será necesario motivar la solicitud de acceso a los documentos.
+    - Serán accesibles los documentos con datos personales que puedan afectar a la seguridad o intimidad
+      de las personas cuando hayan transcurridos quince años desde el fallecimiento de los afectados.
+    - Se concederá el acceso a documentos de carácter personal, con el consentimiento de sus titulares,
+      cuando se proceda a la oportuna disociación de los datos de modo que se impida la identificación
+      de las personas afectadas.
+    - La resolución de la solicitud de acceso o de consulta deberá adoptarse y notificarse lo antes posible
+      y, en todo caso, en el plazo máximo de quince días desde la recepción por el órgano competente para
+      tramitarla.
+    correcta: 0
+  - n: 2
+    enunciado: 'De los sistemas de archivos propuestos, indique cuál es el sistema estándar en Windows
+      10:'
+    opciones:
+    - APFS
+    - JFS
+    - F2FS
+    - NTFS
+    correcta: 3
+  - n: 3
+    enunciado: ¿Qué tipo de paquetes usa la herramienta de línea de comandos ping?
+    opciones:
+    - ICPM
+    - FDDI
+    - ETHERNET
+    - DHCP
+    anulada: true
+  - n: 4
+    enunciado: ¿Qué es una dirección IPv4?
+    opciones:
+    - Es un número binario de 64 bits que identifica a un interfaz en red de un dispositivo que utiliza
+      el protocolo IPv4.
+    - Es un identificador de 24 bits expresado en código hexadecimal, para identificar de forma única
+      la tarjeta de red.
+    - Es un identificador de 48 bits expresado en código hexadecimal, para identificar de forma única
+      la tarjeta de red.
+    - Es un número binario de 4 octetos que identifica a un interfaz en red de un dispositivo que utiliza
+      el protocolo IPv4.
+    correcta: 3
+  - n: 5
+    enunciado: 'En Excel 2019, si aplicamos la función "MODA" sobre los números 7,5,8,1,7,4,3,2,2,7 el
+      resultado es:'
+    opciones:
+    - '2'
+    - '5'
+    - '6'
+    - '7'
+    correcta: 3

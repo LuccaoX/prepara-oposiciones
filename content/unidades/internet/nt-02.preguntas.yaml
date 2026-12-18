@@ -1,0 +1,143 @@
+- id: nt-02-q01
+  enunciado: "En Microsoft Edge y en Google Chrome, ¿qué hace la combinación Ctrl+Mayús+T?"
+  opciones:
+    - "Abre una nueva pestaña en blanco."
+    - "Vuelve a abrir la última pestaña cerrada."
+    - "Cierra todas las pestañas menos la actual."
+    - "Abre una ventana de navegación privada."
+  correcta: 1
+  explicacion: "Ctrl+Mayús+T vuelve a abrir la última pestaña cerrada (y, repetida, las anteriores en el orden en que se cerraron). Ctrl+T abre una pestaña nueva y Ctrl+Mayús+N, una ventana privada."
+  fuente: "Edge y Chrome: métodos abreviados de teclado"
+  dificultad: 1
+
+- id: nt-02-q02
+  enunciado: "En Microsoft Edge, ¿qué combinación de teclas guarda la página actual como favorito?"
+  opciones:
+    - "Ctrl+H"
+    - "Ctrl+J"
+    - "Ctrl+S"
+    - "Ctrl+D"
+  correcta: 3
+  explicacion: "Ctrl+D guarda la página actual como favorito en Edge (como marcador en Chrome). Ctrl+H abre el historial y Ctrl+J, las descargas."
+  fuente: "Soporte de Microsoft: Métodos abreviados de teclado en Microsoft Edge"
+  dificultad: 1
+
+- id: nt-02-q03
+  enunciado: "¿Cómo se llama la navegación privada en Microsoft Edge?"
+  opciones:
+    - "Modo Incógnito."
+    - "Modo de lectura inmersiva."
+    - "Ventana InPrivate."
+    - "Modo Internet Explorer."
+  correcta: 2
+  explicacion: "En Edge la navegación privada se hace en una ventana InPrivate (Ctrl+Mayús+N). Modo Incógnito es el nombre que usa Chrome; el modo Internet Explorer sirve para abrir sitios antiguos."
+  fuente: "Soporte de Microsoft: Navegar de forma privada en Microsoft Edge"
+  dificultad: 1
+
+- id: nt-02-q04
+  enunciado: "¿Qué se conserva en el equipo después de cerrar todas las ventanas InPrivate de Edge?"
+  opciones:
+    - "Los archivos descargados y los favoritos añadidos."
+    - "El historial de las páginas visitadas en la sesión."
+    - "Las cookies creadas por los sitios visitados."
+    - "Los datos escritos en los formularios de las páginas."
+  correcta: 0
+  explicacion: "InPrivate no guarda en el dispositivo el historial, las cookies, los datos de sitios ni las entradas de formularios, pero sí permite guardar las descargas y los favoritos."
+  fuente: "Soporte de Microsoft: Navegar de forma privada en Microsoft Edge"
+  dificultad: 1
+
+- id: nt-02-q05
+  enunciado: "Un empleado navega en modo Incógnito de Chrome desde el ordenador de su oficina. Según la ayuda de Chrome, ¿quién puede seguir viendo su actividad?"
+  opciones:
+    - "Nadie, porque el modo Incógnito oculta la actividad en la red."
+    - "Solo Google, porque gestiona el navegador."
+    - "Solo los demás usuarios de ese ordenador."
+    - "Los sitios visitados y quien gestiona la red, como la empresa."
+  correcta: 3
+  explicacion: "El modo Incógnito limita lo que se guarda en el dispositivo, pero no hace invisible: los sitios web visitados y las organizaciones que gestionan la red (centro educativo, empresa, proveedor de Internet) pueden ver la actividad."
+  fuente: "Ayuda de Google Chrome: Navegar de forma privada"
+  dificultad: 2
+
+- id: nt-02-q06
+  enunciado: "¿Qué son las cookies de terceros?"
+  opciones:
+    - "Las que crea el sitio que aparece en la barra de direcciones."
+    - "Las que crean otros sitios cuyo contenido está insertado en la página."
+    - "Las que guarda el navegador al descargar un archivo."
+    - "Las que crea el administrador de la red de la organización."
+  correcta: 1
+  explicacion: "Las cookies propias las crea el sitio que se muestra en la barra de direcciones. Las de terceros las crean otros sitios cuyo contenido (imágenes, anuncios) está insertado en la página, y pueden usarse para personalizar anuncios y saber qué se hace en otros sitios."
+  fuente: "Ayuda de Google Chrome: Cookies"
+  dificultad: 2
+
+- id: nt-02-q07
+  enunciado: "Se borra el historial de descargas del navegador. ¿Qué ocurre con los archivos descargados?"
+  opciones:
+    - "Se envían a la Papelera de reciclaje de Windows."
+    - "Se borran de forma definitiva del equipo y de la nube."
+    - "Siguen en el equipo; solo se borra la lista de descargas."
+    - "Se trasladan a la carpeta de archivos temporales."
+  correcta: 2
+  explicacion: "Borrar el historial de descargas elimina solo la lista de descargas; los archivos descargados permanecen en el equipo."
+  fuente: "Edge y Chrome: borrar datos de navegación"
+  dificultad: 2
+
+- id: nt-02-q08
+  enunciado: "¿Qué combinación de teclas abre directamente el cuadro para borrar los datos de navegación en Edge y en Chrome?"
+  opciones:
+    - "Ctrl+Mayús+Supr"
+    - "Ctrl+Mayús+N"
+    - "Mayús+F5"
+    - "Ctrl+Mayús+B"
+  correcta: 0
+  explicacion: "Ctrl+Mayús+Supr abre las opciones para borrar datos de navegación. Ctrl+Mayús+N abre una ventana privada, Mayús+F5 recarga sin caché y Ctrl+Mayús+B muestra u oculta la barra de favoritos o marcadores."
+  fuente: "Edge y Chrome: métodos abreviados de teclado"
+  dificultad: 2
+
+- id: nt-02-q09
+  enunciado: "Junto a la dirección de una página, Chrome muestra «No es seguro». ¿Qué significa?"
+  opciones:
+    - "Que el sitio contiene virus confirmados."
+    - "Que la conexión con el sitio no es privada."
+    - "Que el sitio no está en la lista de marcadores."
+    - "Que la página usa cookies de terceros."
+  correcta: 1
+  explicacion: "«No es seguro» indica que la conexión con el sitio no es privada: otra persona podría ver la información que se envía o recibe. Chrome aconseja no introducir información personal. La pantalla roja «Peligroso» es la que avisa de sitios marcados por la Navegación segura."
+  fuente: "Ayuda de Google Chrome: Comprobar si una conexión es segura"
+  dificultad: 2
+
+- id: nt-02-q10
+  enunciado: "¿Qué hace Microsoft Defender SmartScreen en Microsoft Edge?"
+  opciones:
+    - "Bloquea las ventanas emergentes de publicidad de los sitios."
+    - "Cifra las conexiones con los sitios web que no usan HTTPS."
+    - "Borra las cookies y el historial al cerrar el navegador."
+    - "Avisa de sitios de phishing o malware y revisa las descargas."
+  correcta: 3
+  explicacion: "SmartScreen comprueba los sitios con una lista de sitios de suplantación de identidad (phishing) y de software malintencionado notificados, y revisa los archivos descargados. No es el bloqueador de elementos emergentes; el cifrado lo da HTTPS."
+  fuente: "Soporte de Microsoft: ¿Qué es SmartScreen?"
+  dificultad: 3
+
+- id: nt-02-q11
+  enunciado: "Una página aparece mal y se quiere recargar sin usar los archivos guardados en la caché. ¿Qué combinación sirve en Edge y en Chrome?"
+  opciones:
+    - "F11"
+    - "Ctrl+0"
+    - "Ctrl+Mayús+R"
+    - "Ctrl+Mayús+O"
+  correcta: 2
+  explicacion: "Mayús+F5 o Ctrl+Mayús+R vuelven a cargar la página sin usar el contenido en caché. F5 recarga normalmente, F11 activa la pantalla completa, Ctrl+0 restablece el zoom y Ctrl+Mayús+O abre los favoritos o marcadores."
+  fuente: "Edge y Chrome: métodos abreviados de teclado"
+  dificultad: 3
+
+- id: nt-02-q12
+  enunciado: "Antes de añadir una extensión a Microsoft Edge, ¿qué aconseja revisar Microsoft?"
+  opciones:
+    - "Los permisos que requiere la extensión."
+    - "Que la extensión sea de pago."
+    - "Que la extensión venga de la Chrome Web Store."
+    - "Que la extensión tenga más de un año."
+  correcta: 0
+  explicacion: "Al añadir una extensión, Edge muestra los permisos que requiere y Microsoft aconseja revisarlos cuidadosamente antes de seleccionar Agregar extensión. Edge admite extensiones de su tienda y de la Chrome Web Store."
+  fuente: "Soporte de Microsoft: Agregar, desactivar o quitar extensiones en Microsoft Edge"
+  dificultad: 3

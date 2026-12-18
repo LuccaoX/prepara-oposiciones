@@ -1,0 +1,155 @@
+- id: fp-03-q01
+  enunciado: "Según el artículo 70 del TREBEP, la ejecución de la Oferta de empleo público deberá desarrollarse dentro del plazo:"
+  opciones:
+    - "De dos años, prorrogable por uno más."
+    - "Del año natural de su aprobación."
+    - "Improrrogable de tres años."
+    - "Improrrogable de cuatro años."
+  correcta: 2
+  explicacion: "El art. 70.1 TREBEP dice que la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de tres años."
+  fuente: "TREBEP, art. 70.1"
+  cita: "la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de tres años."
+  dificultad: 1
+
+- id: fp-03-q02
+  enunciado: "Según el artículo 69.1 del TREBEP, la planificación de los recursos humanos tiene como objetivo contribuir a:"
+  opciones:
+    - "La eficacia en la prestación de los servicios y la eficiencia en el uso de los recursos."
+    - "La reducción del número de efectivos y la contención del gasto total de personal público."
+    - "La estabilidad en el empleo público y la consolidación del personal temporal existente."
+    - "La igualdad retributiva entre el personal de todas las Administraciones Públicas españolas."
+  correcta: 0
+  explicacion: "El art. 69.1 TREBEP fija como objetivo contribuir a la eficacia en la prestación de los servicios y a la eficiencia en la utilización de los recursos económicos disponibles, mediante la dimensión adecuada de los efectivos, su distribución, formación, promoción y movilidad."
+  fuente: "TREBEP, art. 69.1"
+  cita: "tendrá como objetivo contribuir a la consecución de la eficacia en la prestación de los servicios y de la eficiencia en la utilización de los recursos económicos disponibles"
+  dificultad: 1
+
+- id: fp-03-q03
+  enunciado: "Según la Ley 30/1984, ¿a quién corresponde aprobar la oferta de empleo de la Administración del Estado?"
+  opciones:
+    - "A las Cortes Generales."
+    - "A la Comisión Superior de Personal."
+    - "Al Ministro de Economía y Hacienda."
+    - "Al Gobierno."
+  correcta: 3
+  explicacion: "El art. 3.2.g) LMRFP atribuye al Gobierno la aprobación de la oferta de empleo de la Administración del Estado."
+  fuente: "LMRFP, art. 3.2.g)"
+  cita: "Aprobar la oferta de empleo de la Administración del Estado."
+  dificultad: 1
+
+- id: fp-03-q04
+  enunciado: "Según el artículo 76 del TREBEP, para el acceso a los cuerpos o escalas del Subgrupo C2 se exige el título de:"
+  opciones:
+    - "Bachiller o Técnico."
+    - "Graduado en ESO."
+    - "Técnico Superior."
+    - "Certificado de Estudios Primarios."
+  correcta: 1
+  explicacion: "El art. 76 TREBEP exige para el Subgrupo C2 el título de Graduado en Educación Secundaria Obligatoria. Bachiller o Técnico es la titulación del C1 y Técnico Superior la del Grupo B."
+  fuente: "TREBEP, art. 76"
+  cita: "C2: Título de Graduado en Educación Secundaria Obligatoria."
+  dificultad: 1
+
+- id: fp-03-q05
+  enunciado: "Según el TREBEP, los cuerpos y escalas de funcionarios se crean, modifican y suprimen:"
+  opciones:
+    - "Por real decreto del Consejo de Ministros o de los Consejos de Gobierno autonómicos."
+    - "Por ley de las Cortes Generales o de las asambleas legislativas autonómicas."
+    - "Por orden del ministro o consejero competente en materia de función pública."
+    - "Por acuerdo de la Conferencia Sectorial de Administración Pública."
+  correcta: 1
+  explicacion: "El art. 75.2 TREBEP reserva a la ley (de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas) la creación, modificación y supresión de cuerpos y escalas."
+  fuente: "TREBEP, art. 75.2"
+  cita: "Los cuerpos y escalas de funcionarios se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas."
+  dificultad: 2
+
+- id: fp-03-q06
+  enunciado: "Según el artículo 70.1 del TREBEP, la Oferta de empleo público comporta la obligación de convocar los procesos selectivos para las plazas comprometidas y hasta:"
+  opciones:
+    - "Un cinco por cien adicional."
+    - "Un veinte por cien adicional."
+    - "Un treinta por cien adicional."
+    - "Un diez por cien adicional."
+  correcta: 3
+  explicacion: "El art. 70.1 TREBEP obliga a convocar las plazas comprometidas y hasta un diez por cien adicional. No debe confundirse con la reserva del 10 % para personas con discapacidad ni con el 30 % para promoción interna del RDL 6/2023."
+  fuente: "TREBEP, art. 70.1"
+  cita: "la obligación de convocar los correspondientes procesos selectivos para las plazas comprometidas y hasta un diez por cien adicional"
+  dificultad: 2
+
+- id: fp-03-q07
+  enunciado: "Según el Real Decreto-ley 6/2023, las convocatorias de la Administración del Estado deberán publicarse:"
+  opciones:
+    - "En el mismo año natural en que se publique la oferta en el BOE."
+    - "En el año natural siguiente al de publicación de la oferta."
+    - "En los seis meses siguientes a la aprobación de la oferta."
+    - "En el plazo improrrogable de tres años desde la oferta."
+  correcta: 0
+  explicacion: "El art. 108.2 RDL 6/2023 exige que las convocatorias se publiquen en el mismo año natural de la publicación en el BOE de la oferta de empleo público que incluye esas plazas. Los tres años son el plazo de ejecución de la oferta del art. 70.1 TREBEP."
+  fuente: "Real Decreto-ley 6/2023, art. 108.2"
+  cita: "Las convocatorias deberán publicarse en el mismo año natural de la publicación en el «Boletín Oficial del Estado» de la oferta de empleo público"
+  dificultad: 2
+
+- id: fp-03-q08
+  enunciado: "¿Cuál de estos datos NO figura entre los contenidos mínimos de las relaciones de puestos de trabajo según el artículo 74 del TREBEP?"
+  opciones:
+    - "Los sistemas de provisión."
+    - "Las retribuciones complementarias."
+    - "El nombre de la persona que ocupa el puesto."
+    - "Los grupos de clasificación profesional."
+  correcta: 2
+  explicacion: "El art. 74 TREBEP exige, al menos, la denominación de los puestos, los grupos de clasificación profesional, los cuerpos o escalas a que estén adscritos, los sistemas de provisión y las retribuciones complementarias. Las RPT ordenan puestos, no personas."
+  fuente: "TREBEP, art. 74"
+  cita: "comprenderán, al menos, la denominación de los puestos, los grupos de clasificación profesional, los cuerpos o escalas, en su caso, a que estén adscritos, los sistemas de provisión y las retribuciones complementarias."
+  dificultad: 2
+
+- id: fp-03-q09
+  enunciado: "Según el Real Decreto-ley 6/2023, la oferta de empleo público de la Administración del Estado incluirá para promoción interna un porcentaje no inferior al:"
+  opciones:
+    - "Diez por ciento del total de plazas de la oferta."
+    - "Cincuenta por ciento de las plazas de acceso libre."
+    - "Veinticinco por ciento del total de plazas de la oferta."
+    - "Treinta por ciento de las plazas de acceso libre."
+  correcta: 3
+  explicacion: "El art. 108.3 RDL 6/2023 dice que la oferta incluirá un porcentaje no inferior al treinta por ciento de las plazas de acceso libre para promoción interna."
+  fuente: "Real Decreto-ley 6/2023, art. 108.3"
+  cita: "un porcentaje no inferior al treinta por ciento de las plazas de acceso libre para promoción interna."
+  dificultad: 2
+
+- id: fp-03-q10
+  enunciado: "Según el Real Decreto-ley 6/2023, salvo causa justificada, las convocatorias deberán ejecutarse en un plazo máximo de:"
+  opciones:
+    - "Dos años desde su publicación, y sus fases de oposición en un año."
+    - "Tres años desde su publicación, y sus fases de oposición en dos años."
+    - "Un año desde su publicación, y sus fases de oposición en seis meses."
+    - "Dos años desde su publicación, y sus fases de oposición en dieciocho meses."
+  correcta: 0
+  explicacion: "El art. 108.2 RDL 6/2023 fija dos años para ejecutar cada convocatoria y un año para su fase de oposición, salvo causa justificada."
+  fuente: "Real Decreto-ley 6/2023, art. 108.2"
+  cita: "Las convocatorias deberán ejecutarse en el plazo máximo de dos años desde su publicación, y las respectivas fases de oposición en un año, salvo causa justificada."
+  dificultad: 3
+
+- id: fp-03-q11
+  enunciado: "Según la Ley 30/1984, para proveer un puesto de personal funcionario o formalizar un nuevo contrato de personal laboral fijo en la Administración del Estado se requiere que:"
+  opciones:
+    - "El puesto se haya incluido en la última oferta de empleo público."
+    - "El puesto figure detallado en la relación de puestos de trabajo."
+    - "La Comisión Superior de Personal informe favorablemente."
+    - "El puesto esté adscrito a un único Cuerpo o Escala."
+  correcta: 1
+  explicacion: "El art. 15.1.f) LMRFP exige que los puestos figuren detallados en las respectivas relaciones de puestos de trabajo, salvo para tareas no permanentes mediante contratos de duración determinada en los casos que indica."
+  fuente: "LMRFP, art. 15.1.f)"
+  cita: "requerirán que los correspondientes puestos figuren detallados en las respectivas relaciones."
+  dificultad: 3
+
+- id: fp-03-q12
+  enunciado: "Según el Real Decreto-ley 6/2023, las plazas que no se cubran en la ejecución de una convocatoria podrán convocarse nuevamente siempre que:"
+  opciones:
+    - "No hayan pasado más de dos años desde la convocatoria inicial."
+    - "Se convoquen dentro del mismo año natural de la oferta."
+    - "No hayan pasado más de tres años desde la publicación de la oferta."
+    - "No hayan pasado más de cinco años desde la publicación de la oferta."
+  correcta: 2
+  explicacion: "El art. 108.2 RDL 6/2023 permite convocar de nuevo las plazas no cubiertas si no han transcurrido más de tres años desde la publicación de la oferta, previo informe del departamento competente en función pública."
+  fuente: "Real Decreto-ley 6/2023, art. 108.2"
+  cita: "podrán convocarse nuevamente siempre que no hayan transcurrido más de tres años desde la publicación de la oferta"
+  dificultad: 3

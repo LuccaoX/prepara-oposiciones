@@ -1,0 +1,155 @@
+- id: ct-07-q01
+  enunciado: "Según el artículo 107.1 de la LCSP, el licitador que presente la mejor oferta en un contrato de una Administración Pública debe constituir una garantía definitiva de:"
+  opciones:
+    - "Un 3 por 100 del presupuesto base de licitación, IVA excluido."
+    - "Un 5 por 100 del presupuesto base de licitación, IVA incluido."
+    - "Un 5 por 100 del precio final ofertado, excluido el IVA."
+    - "Un 10 por 100 del precio final ofertado, IVA incluido."
+  correcta: 2
+  explicacion: "La garantía definitiva es del 5 % del precio final ofertado, IVA excluido. El 3 % del presupuesto base de licitación es el máximo de la garantía provisional (art. 106.2), y el 10 % es el tope conjunto con la garantía complementaria (art. 107.2)."
+  fuente: "LCSP, art. 107.1"
+  cita: "una garantía de un 5 por 100 del precio final ofertado por aquellos, excluido el Impuesto sobre el Valor Añadido."
+  dificultad: 1
+
+- id: ct-07-q02
+  enunciado: "Según el artículo 47.2 de la Ley General Presupuestaria, el número de ejercicios a que pueden aplicarse los gastos plurianuales no será superior a:"
+  opciones:
+    - "Cuatro."
+    - "Tres."
+    - "Cinco."
+    - "Seis."
+  correcta: 0
+  explicacion: "El máximo son cuatro ejercicios, con límites del 70 %, 60 % y 50 % del crédito inicial. El Gobierno puede ampliar el número de anualidades en casos especialmente justificados (art. 47.3)."
+  fuente: "LGP, art. 47.2"
+  cita: "El número de ejercicios a que pueden aplicarse los gastos no será superior a cuatro."
+  dificultad: 1
+
+- id: ct-07-q03
+  enunciado: "Según el artículo 151 de la Ley General Presupuestaria, ¿cuál de los siguientes gastos NO está sometido a fiscalización previa?"
+  opciones:
+    - "Un contrato de servicios adjudicado por procedimiento abierto simplificado."
+    - "El primer período de un contrato de suministro de tracto sucesivo."
+    - "Una subvención concedida en régimen de concurrencia competitiva."
+    - "Un contrato menor."
+  correcta: 3
+  explicacion: "El art. 151.a) excluye de la fiscalización previa los contratos menores. Los gastos periódicos solo quedan excluidos una vez fiscalizado el período inicial, y en las subvenciones solo se excluyen las nominativas."
+  fuente: "LGP, art. 151.a)"
+  cita: "los contratos menores así como los asimilados a ellos en virtud de la legislación contractual"
+  dificultad: 1
+
+- id: ct-07-q04
+  enunciado: "Según el artículo 198.4 de la LCSP, la Administración tiene la obligación de abonar el precio dentro de:"
+  opciones:
+    - "Los sesenta días siguientes a la presentación de la factura en el registro."
+    - "Los treinta días siguientes a la aprobación de las certificaciones o de la conformidad."
+    - "Los treinta días siguientes a la formalización del contrato o de su prórroga."
+    - "Los quince días siguientes a la entrega efectiva de los bienes o la prestación del servicio."
+  correcta: 1
+  explicacion: "El plazo de pago es de treinta días desde la aprobación de las certificaciones de obra o de los documentos de conformidad. Si se demora, la Administración debe intereses de demora y la indemnización por costes de cobro."
+  fuente: "LCSP, art. 198.4"
+  cita: "La Administración tendrá la obligación de abonar el precio dentro de los treinta días siguientes a la fecha de aprobación de las certificaciones de obra"
+  dificultad: 1
+
+- id: ct-07-q05
+  enunciado: "Según el artículo 198.5 de la LCSP, si la demora de la Administración en el pago fuese superior a cuatro meses, el contratista podrá:"
+  opciones:
+    - "Resolver el contrato y exigir el resarcimiento de los perjuicios."
+    - "Exigir la ejecución de la garantía definitiva a su favor."
+    - "Suspender el cumplimiento, avisando con un mes de antelación."
+    - "Ceder el contrato sin necesidad de autorización previa."
+  correcta: 2
+  explicacion: "Con más de cuatro meses de demora el contratista puede suspender el cumplimiento, avisando con un mes de antelación. La resolución con resarcimiento procede cuando la demora supera los seis meses (art. 198.6)."
+  fuente: "LCSP, art. 198.5"
+  cita: "Si la demora en el pago fuese superior a cuatro meses, el contratista podrá proceder, en su caso, a la suspensión del cumplimiento del contrato"
+  dificultad: 2
+
+- id: ct-07-q06
+  enunciado: "Según el artículo 47.2 de la Ley General Presupuestaria, en los contratos de obra de carácter plurianual, salvo los de abono total del precio, se efectuará en el momento de la adjudicación una retención adicional de crédito del:"
+  opciones:
+    - "5 por ciento del presupuesto base de licitación."
+    - "20 por ciento del valor estimado del contrato."
+    - "3 por ciento del importe de adjudicación."
+    - "10 por ciento del importe de adjudicación."
+  correcta: 3
+  explicacion: "La retención adicional es del 10 % del importe de adjudicación y se aplica al ejercicio en que termina el plazo de la obra o al siguiente, según cuándo se prevea pagar la certificación final."
+  fuente: "LGP, art. 47.2"
+  cita: "se efectuará una retención adicional de crédito del 10 por ciento del importe de adjudicación"
+  dificultad: 2
+
+- id: ct-07-q07
+  enunciado: "Según el artículo 200.2 de la LCSP, para que la cesión del derecho de cobro del contratista sea efectiva frente a la Administración, es requisito imprescindible:"
+  opciones:
+    - "La notificación fehaciente a la Administración del acuerdo de cesión."
+    - "La autorización previa y expresa del órgano de contratación."
+    - "Su formalización en escritura pública inscrita en el Registro Mercantil."
+    - "Que el contratista haya ejecutado al menos el 20 por ciento del contrato."
+  correcta: 0
+  explicacion: "Basta la notificación fehaciente del acuerdo de cesión; no se exige autorización. Antes de que la Administración conozca la cesión, los pagos al contratista surten efectos liberatorios (art. 200.4). La autorización y el 20 % son requisitos de la cesión del contrato (art. 214)."
+  fuente: "LCSP, art. 200.2"
+  cita: "será requisito imprescindible la notificación fehaciente a la misma del acuerdo de cesión."
+  dificultad: 2
+
+- id: ct-07-q08
+  enunciado: "Según la regla 77.6 de la Instrucción de operatoria contable del gasto del Estado, en los expedientes de cesión de contratos, una vez otorgada la escritura pública, el Servicio gestor expedirá:"
+  opciones:
+    - "Un documento AD negativo a nombre del cesionario y un RC positivo a nombre del cedente."
+    - "Documentos D negativos a nombre del cedente y D positivos a nombre del cesionario."
+    - "Un documento OK a nombre del cesionario por el importe total del contrato."
+    - "Documentos A y D positivos a nombre del cesionario, sin anular los del cedente."
+  correcta: 1
+  explicacion: "Se expiden simultáneamente documentos D negativos (interesado: el cedente) y D positivos (interesado: el cesionario), por el importe del contrato pendiente de ejecutar al formalizarse la cesión."
+  fuente: "Instrucción de operatoria contable, regla 77.6"
+  cita: "el Servicio gestor expedirá documentos D negativos de ejercicio corriente"
+  dificultad: 2
+
+- id: ct-07-q09
+  enunciado: "Según el artículo 106.2 de la LCSP, cuando excepcionalmente se exija garantía provisional, su importe no podrá ser superior a:"
+  opciones:
+    - "Un 5 por 100 del precio final ofertado, excluido el IVA."
+    - "Un 2 por 100 del valor estimado del contrato, IVA incluido."
+    - "Un 3 por 100 del valor estimado del contrato, IVA incluido."
+    - "Un 3 por 100 del presupuesto base de licitación, sin IVA."
+  correcta: 3
+  explicacion: "La garantía provisional no puede superar el 3 % del presupuesto base de licitación, IVA excluido. Se devuelve tras la perfección del contrato y solo se exige por motivos de interés público justificados (art. 106.1)."
+  fuente: "LCSP, art. 106.2"
+  cita: "que no podrá ser superior a un 3 por 100 del presupuesto base de licitación del contrato, excluido el Impuesto sobre el Valor Añadido"
+  dificultad: 2
+
+- id: ct-07-q10
+  enunciado: "Según la regla 78.2 de la Instrucción de operatoria contable del gasto del Estado, cuando se aprueban certificaciones de obra que exceden el importe de la anualidad en curso, la toma de razón se realiza con el documento:"
+  opciones:
+    - "OK de ejercicios posteriores."
+    - "ADOK de tramitación anticipada."
+    - "CA de «Certificaciones anticipadas»."
+    - "RC de ejercicios posteriores."
+  correcta: 2
+  explicacion: "La expedición del OK se demora hasta que se inicie el ejercicio que financia la certificación anticipada; mientras tanto, se toma razón con el documento CA de «Certificaciones anticipadas»."
+  fuente: "Instrucción de operatoria contable, regla 78.2"
+  cita: "la toma de razón de ésta se realizará con base en el documento CA de «Certificaciones anticipadas»."
+  dificultad: 3
+
+- id: ct-07-q11
+  enunciado: "Según el artículo 335.1 de la LCSP, debe remitirse al Tribunal de Cuentas copia certificada del contrato de suministro y un extracto del expediente cuando su precio de adjudicación exceda de:"
+  opciones:
+    - "600.000 euros."
+    - "450.000 euros."
+    - "150.000 euros."
+    - "300.000 euros."
+  correcta: 1
+  explicacion: "Los importes son 600.000 euros en obras, concesiones y acuerdos marco; 450.000 euros en suministros; y 150.000 euros en servicios y administrativos especiales. La remisión se hace dentro de los tres meses siguientes a la formalización."
+  fuente: "LCSP, art. 335.1"
+  cita: "de 450.000 euros, tratándose de suministros"
+  dificultad: 3
+
+- id: ct-07-q12
+  enunciado: "Según la regla 42.2.a) de la Instrucción de operatoria contable, en un expediente de contratación de tramitación anticipada, el pliego de cláusulas administrativas particulares hará constar que la adjudicación y formalización del contrato:"
+  opciones:
+    - "Queda sometida a la condición suspensiva de que exista crédito adecuado y suficiente."
+    - "Queda sometida a la autorización previa del Consejo de Ministros, por afectar a ejercicios futuros."
+    - "Solo podrá producirse una vez aprobada la Ley de Presupuestos del ejercicio siguiente."
+    - "Exige la constitución por el adjudicatario de una garantía complementaria del 5 %."
+  correcta: 0
+  explicacion: "En la tramitación anticipada la adjudicación y la formalización quedan sometidas a la condición suspensiva de que exista crédito adecuado y suficiente en el ejercicio en que deba ejecutarse el contrato. Además, se incorpora el certificado de cumplimiento de los límites del art. 47 LGP."
+  fuente: "Instrucción de operatoria contable, regla 42.2.a)"
+  cita: "queda sometida a la condición suspensiva de existencia de crédito adecuado y suficiente para financiar las obligaciones derivadas del contrato en el ejercicio correspondiente."
+  dificultad: 3

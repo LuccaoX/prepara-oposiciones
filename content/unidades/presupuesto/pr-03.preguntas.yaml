@@ -1,0 +1,153 @@
+- id: pr-03-q01
+  enunciado: "Frente al presupuesto tradicional o de medios, ¿qué pregunta incorpora de forma característica el presupuesto por programas?"
+  opciones:
+    - "Para qué se gasta: objetivos y resultados."
+    - "Quién gasta: el órgano gestor del crédito."
+    - "En qué se gasta: la naturaleza económica."
+    - "Cuándo se paga: el calendario de tesorería."
+  correcta: 0
+  explicacion: "El presupuesto de medios responde a quién gasta (clasificación orgánica) y en qué (clasificación económica). El presupuesto por programas añade para qué se gasta: vincula los créditos a objetivos y mide los resultados."
+  fuente: "Doctrina; LGP, art. 35"
+  dificultad: 1
+
+- id: pr-03-q02
+  enunciado: "Según el artículo 35.2 de la Ley General Presupuestaria, los programas presupuestarios de carácter plurianual están bajo la responsabilidad de:"
+  opciones:
+    - "El Ministro de Hacienda."
+    - "La Intervención Delegada del ministerio."
+    - "El titular del centro gestor del gasto."
+    - "La Dirección General de Presupuestos."
+  correcta: 2
+  explicacion: "El art. 35.2 LGP sitúa los programas presupuestarios bajo la responsabilidad del titular del centro gestor del gasto, que es quien debe alcanzar sus objetivos."
+  fuente: "LGP, art. 35.2"
+  cita: "Los programas presupuestarios de carácter plurianual y bajo la responsabilidad del titular del centro gestor del gasto"
+  dificultad: 1
+
+- id: pr-03-q03
+  enunciado: "Según el artículo 28.1 de la Ley General Presupuestaria, los escenarios presupuestarios plurianuales determinarán los límites referidos a:"
+  opciones:
+    - "Los dos ejercicios siguientes."
+    - "Los tres ejercicios siguientes."
+    - "Los cuatro ejercicios siguientes."
+    - "Los cinco ejercicios siguientes."
+  correcta: 1
+  explicacion: "Los escenarios fijan límites para los tres ejercicios siguientes, y los programas plurianuales se refieren también a tres ejercicios (art. 29.1). No confundir con el máximo de cuatro ejercicios de los compromisos de gasto plurianuales (art. 47.2)."
+  fuente: "LGP, art. 28.1"
+  cita: "Los escenarios presupuestarios plurianuales determinarán los límites, referidos a los tres ejercicios siguientes"
+  dificultad: 1
+
+- id: pr-03-q04
+  enunciado: "Según la doctrina sobre el presupuesto por programas (sistema PPBS), ¿cuál es el orden de sus tres primeras fases?"
+  opciones:
+    - "Programación, planificación y presupuestación."
+    - "Presupuestación, programación y planificación."
+    - "Planificación, presupuestación y programación."
+    - "Planificación, programación y presupuestación."
+  correcta: 3
+  explicacion: "Primero se planifica (objetivos a medio plazo), después se programa (programas, actividades y medios) y por último se presupuesta (créditos anuales). Las siglas PPBS siguen ese orden: Planning, Programming, Budgeting System."
+  fuente: "Doctrina (sistema PPBS)"
+  dificultad: 1
+
+- id: pr-03-q05
+  enunciado: "Según el artículo 35.3 de la Ley General Presupuestaria, las actividades propias de servicios horizontales y las instrumentales podrán configurarse como:"
+  opciones:
+    - "Programas finalistas."
+    - "Programas de apoyo."
+    - "Créditos ampliables."
+    - "Programas de inversión."
+  correcta: 1
+  explicacion: "El art. 35.3 LGP permite configurar estas actividades como programas de apoyo, para una mejor ordenación y gestión de sus créditos."
+  fuente: "LGP, art. 35.3"
+  cita: "Las actividades propias de servicios horizontales y las instrumentales podrán configurarse como programas de apoyo"
+  dificultad: 2
+
+- id: pr-03-q06
+  enunciado: "Según el artículo 35.4 de la Ley General Presupuestaria, cuando los resultados de un programa no sean mensurables, su efectividad se comprobará:"
+  opciones:
+    - "Mediante informe anual de la Intervención General."
+    - "Mediante auditoría del Tribunal de Cuentas."
+    - "Mediante la memoria de objetivos del ejercicio siguiente."
+    - "Mediante indicadores que permitan su medición indirecta."
+  correcta: 3
+  explicacion: "El art. 35.4 LGP establece que, si los resultados no son mensurables, la efectividad del programa se comprobará mediante indicadores que permitan su medición indirecta."
+  fuente: "LGP, art. 35.4"
+  cita: "Cuando los resultados no sean mensurables la efectividad del programa se hará mediante indicadores que permitan su medición indirecta."
+  dificultad: 2
+
+- id: pr-03-q07
+  enunciado: "Según el artículo 29.6 de la Ley General Presupuestaria, los indicadores de ejecución de los programas plurianuales deben permitir evaluar el resultado en términos de:"
+  opciones:
+    - "Eficacia, eficiencia, economía y calidad."
+    - "Legalidad, eficacia, eficiencia y transparencia."
+    - "Estabilidad, sostenibilidad, eficiencia y calidad."
+    - "Eficacia, economía, igualdad y calidad."
+  correcta: 0
+  explicacion: "El art. 29.6.e) LGP exige indicadores asociados a cada objetivo que permitan la medición, seguimiento y evaluación del resultado en términos de eficacia, eficiencia, economía y calidad."
+  fuente: "LGP, art. 29.6.e)"
+  cita: "evaluación del resultado en términos de eficacia, eficiencia, economía y calidad"
+  dificultad: 2
+
+- id: pr-03-q08
+  enunciado: "Según el artículo 29.3 de la Ley General Presupuestaria, el programa plurianual de cada ministerio, que contiene los programas de todos sus centros gestores, se aprobará por:"
+  opciones:
+    - "El Consejo de Ministros."
+    - "El Ministro de Hacienda."
+    - "El Ministro del departamento."
+    - "La Comisión de Políticas de Gasto."
+  correcta: 2
+  explicacion: "El art. 29.3 LGP dice que el programa plurianual de cada ministerio se aprobará por el Ministro. Después se remite al Ministerio de Hacienda para elaborar los escenarios (art. 29.2)."
+  fuente: "LGP, art. 29.3"
+  cita: "El programa plurianual de cada ministerio contendrá los programas de todos los centros gestores que de él dependan y se aprobará por el Ministro."
+  dificultad: 2
+
+- id: pr-03-q09
+  enunciado: "Según el artículo 31.2 de la Ley General Presupuestaria, las asignaciones presupuestarias a los centros gestores de gasto se efectuarán tomando en cuenta, entre otras circunstancias:"
+  opciones:
+    - "El volumen de crédito efectivamente gastado en el ejercicio anterior."
+    - "El número de efectivos de personal adscritos al centro gestor."
+    - "Los remanentes de crédito no incorporados del ejercicio anterior."
+    - "El nivel de cumplimiento de los objetivos en ejercicios anteriores."
+  correcta: 3
+  explicacion: "Es la lógica del presupuesto por programas: la asignación tiene en cuenta el nivel de cumplimiento de los objetivos en ejercicios anteriores, no solo lo gastado."
+  fuente: "LGP, art. 31.2"
+  cita: "tomando en cuenta, entre otras circunstancias, el nivel de cumplimiento de los objetivos en ejercicios anteriores"
+  dificultad: 2
+
+- id: pr-03-q10
+  enunciado: "Según el artículo 71 de la Ley General Presupuestaria, ¿quién formula el balance de resultados y el informe de gestión sobre el cumplimiento de los objetivos de los programas presupuestarios?"
+  opciones:
+    - "Los titulares de los centros gestores del gasto responsables de los programas."
+    - "La Intervención General de la Administración del Estado, al cierre del ejercicio."
+    - "El Tribunal de Cuentas, al examinar la Cuenta General del Estado."
+    - "El Ministerio de Hacienda, al evaluar las políticas de gasto."
+  correcta: 0
+  explicacion: "El art. 71 LGP encarga a los titulares de los centros gestores del gasto responsables de los programas el balance de resultados y el informe de gestión, que se incorporan a la memoria de las cuentas anuales. El Ministerio de Hacienda impulsa la evaluación de políticas de gasto (art. 72), que es otra cosa."
+  fuente: "LGP, art. 71"
+  cita: "Los titulares de los centros gestores del gasto responsables de los distintos programas presupuestarios formularán un balance de resultados y un informe de gestión"
+  dificultad: 3
+
+- id: pr-03-q11
+  enunciado: "Según el artículo 35.4 de la Ley General Presupuestaria, los programas de gasto del presupuesto anual constituyen:"
+  opciones:
+    - "La suma de los créditos de una misma sección presupuestaria."
+    - "El desglose por artículos y conceptos de cada capítulo de gasto."
+    - "La concreción anual de los programas presupuestarios plurianuales."
+    - "La agrupación de los créditos de una misma política de gasto."
+  correcta: 2
+  explicacion: "El art. 35.4 LGP define el programa de gasto del presupuesto anual como el conjunto de créditos puestos a disposición del gestor para lograr los objetivos anuales, y añade que constituyen la concreción anual de los programas presupuestarios de carácter plurianual."
+  fuente: "LGP, art. 35.4"
+  cita: "Los mismos constituyen la concreción anual de los programas presupuestarios de carácter plurianual."
+  dificultad: 3
+
+- id: pr-03-q12
+  enunciado: "Según el artículo 31.2 de la Ley General Presupuestaria, los objetivos de carácter instrumental habrán de ponerse en relación con:"
+  opciones:
+    - "Los indicadores de los programas de apoyo del ministerio."
+    - "Los objetivos finales en cuya consecución participan."
+    - "Los límites del escenario de ingresos del ejercicio."
+    - "Las directrices fijadas por el Ministro de Hacienda."
+  correcta: 1
+  explicacion: "El art. 31.2 LGP exige relacionar los objetivos instrumentales con los objetivos finales en cuya consecución participan: lo instrumental solo tiene sentido por su aportación a un resultado final."
+  fuente: "LGP, art. 31.2"
+  cita: "Los objetivos de carácter instrumental habrán de ponerse en relación con los objetivos finales en cuya consecución participan."
+  dificultad: 3

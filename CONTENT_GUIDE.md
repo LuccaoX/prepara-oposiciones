@@ -56,7 +56,22 @@ Content without an official text (ofimática, Agenda 2030...) has no source file
 its unit `fuentes` names the product or document, and its questions have no `cita`.
 
 Unit id prefixes (one prefix per subject; never reuse one). `ps` is reserved for
-generated psicotécnicos.
+psicotécnicos.
+
+## Verbal psicotécnicos
+
+Numeric and administrative psicotécnicos are generated from a seed
+(`app/js/core/psico-numeric.js`, `psico-admin.js`, `psico-tables.js`), in the formats
+of the INAP C2 exams. Retired formats stay in `psico-legacy.js` because saved tests
+regenerate them; never change that file. Verbal ones (sinónimos, antónimos,
+definiciones, analogías, ortografía, palabra intrusa) come from the hand-written bank
+`app/js/core/verbal-bank.js`; its header gives the format (`palabra`, `definicion` or
+`enunciado` items). The
+bank is append only: saved tests refer to items by id, so never delete an item or
+reuse an id. A wrong item is corrected in place, keeping its id; saved results then
+show the corrected version.
+Check every word against a Spanish dictionary, and make sure no distractor is also a
+valid answer. `node --test tests/js/*.test.js` checks the format.
 
 | Prefix | Folder | Subject |
 |---|---|---|
@@ -108,6 +123,9 @@ lists and tables. Quote the law literally when the exact wording matters
 > **Ojo:** typical exam traps (confusing articles, numbers, wording).
 ```
 
+Leave a blank line before every list, also inside the boxes (`> **Clave:**`,
+`>`, `> - …`); the build rejects list items that would render as plain text.
+
 Rules:
 
 - 600-1,200 words per unit: something a person reads in 10-15 minutes on a phone.
@@ -154,3 +172,70 @@ A YAML list. Each item:
 See `content/oposiciones/age-c2-auxiliar.yaml`. Topic titles are copied literally
 from the official call (convocatoria). `unidades` lists the unit ids that cover
 each tema; an empty list means "content coming soon".
+
+## Past exams (simulacro)
+
+Real exams of earlier calls live in `content/examenes/<id>.yaml`, one file per sitting
+(ordinary and extraordinary sittings are separate files). Questions, options and the
+answer key are copied literally from the official booklet and the **definitive** key
+(plantilla definitiva); never "fix" an official question. `tools/import_exam.py`
+drafts a file from the text of both PDFs; every `REVISAR` value and every `revisar`
+field it leaves must be resolved before the build accepts the file. Check its output
+against the PDFs: it can merge two questions when a number has no space or dot after
+it ("39.¿Cuál…", "5 En Excel…"), and it glues tables and page headers onto options.
+If the booklet prints two identical options, keep them literal and explain it in a
+`nota`.
+
+```yaml
+id: inap-c2-conv2025          # = file name: inap-<c1|c2>-<oepYYYY|convYYYY>[-extra]
+oposicion: age-c2-auxiliar
+titulo: Convocatoria 2025     # short label for the list
+convocatoria: "Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)"
+fecha: 2026-05-23             # day of the exam
+minutos: 90                   # time of that exam, from its cover or its normas
+modelo: A                     # booklet model transcribed
+cuestionario: https://...     # official booklet PDF
+plantilla: https://...        # official definitive key PDF
+aviso: "..."                  # optional, shown before starting
+contextos:                    # optional: material shared by several questions
+  - id: t1
+    titulo: Tabla para las preguntas 31 a 36
+    tabla:                    # a table, cell by cell, as printed
+      columnas: [Título, Editorial, Año]
+      filas:
+        - ["El faro", "Brisa", "1998"]
+  - id: s1
+    titulo: Supuesto I
+    texto: |                  # or a Markdown text (supuesto statements)
+      Doña ... presenta ...
+partes:
+  - id: p1                    # the part ids of the oposición's examen (p1, p2)
+    nombre: Primera parte
+    preguntas:
+      - n: 1                  # number in the booklet, 1, 2, 3... in order
+        enunciado: "..."
+        opciones: ["...", "...", "...", "..."]
+        correcta: 0           # 0-3 from the definitive key
+        contexto: t1          # optional
+        nota: "..."           # optional: why today's law would answer differently
+      - n: 2
+        enunciado: "..."
+        opciones: [...]
+        anulada: true         # annulled in the definitive key: no `correcta`
+    reserva: [...]            # the reserve questions, same shape, n 1, 2, 3...
+  - id: p2
+    nombre: Segunda parte (supuesto práctico)
+    supuestos:                # C1: two cases, the candidate answers one
+      - nombre: Supuesto I
+        contexto: s1
+        preguntas: [...]
+        reserva: [...]
+      - nombre: Supuesto II
+        contexto: s2
+        preguntas: [...]
+        reserva: [...]
+```
+
+In the simulacro, annulled questions are left out and the first reserve questions
+take their places, as the tribunal does. Scores use the oposición's `examen` (parts,
+maximum, minimum, penalty) and the exam's own `minutos`.

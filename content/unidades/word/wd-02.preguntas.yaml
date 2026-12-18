@@ -1,0 +1,143 @@
+- id: wd-02-q01
+  enunciado: "En Word para Microsoft 365 en español, ¿qué combinación de teclas aplica el formato de negrita al texto seleccionado?"
+  opciones:
+    - "Ctrl+B"
+    - "Ctrl+N"
+    - "Ctrl+G"
+    - "Ctrl+K"
+  correcta: 1
+  explicacion: "En Word en español la negrita se aplica con Ctrl+N. Las combinaciones con letras dependen del idioma del programa: Ctrl+B es la negrita de la versión inglesa (Bold), pero no en la española."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (Aplicar el formato de negrita)"
+  dificultad: 1
+
+- id: wd-02-q02
+  enunciado: "¿Qué alineación de párrafo ajusta el texto a los márgenes izquierdo y derecho añadiendo espacio entre las palabras?"
+  opciones:
+    - "Centrada."
+    - "Izquierda."
+    - "Derecha."
+    - "Justificada."
+  correcta: 3
+  explicacion: "La alineación justificada alinea el texto a la derecha y a la izquierda a la vez y, para conseguirlo, añade espacio entre las palabras. La alineación izquierda deja el borde derecho irregular."
+  fuente: "Soporte de Microsoft: ajustar la sangría y el espaciado"
+  dificultad: 1
+
+- id: wd-02-q03
+  enunciado: "¿Qué se inserta al pulsar Mayús+Entrar en un documento de Word?"
+  opciones:
+    - "Un salto de línea dentro del mismo párrafo."
+    - "Un salto de página que lleva el texto a la página siguiente."
+    - "Un salto de columna que lleva el texto a la columna siguiente."
+    - "Un salto de sección continuo en la misma página."
+  correcta: 0
+  explicacion: "Mayús+Entrar inserta un salto de línea: el texto sigue en la línea siguiente, pero dentro del mismo párrafo. Ctrl+Entrar inserta un salto de página y Ctrl+Mayús+Entrar, un salto de columna."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (Insertar caracteres especiales)"
+  dificultad: 1
+
+- id: wd-02-q04
+  enunciado: "¿Qué estilo tiene el texto que se escribe en un documento en blanco nuevo de Word?"
+  opciones:
+    - "Título 1."
+    - "Sin espaciado."
+    - "Normal."
+    - "Párrafo de lista."
+  correcta: 2
+  explicacion: "El texto de un documento nuevo tiene el estilo Normal, definido en la plantilla Normal.dotm, en la que se basan todos los documentos en blanco. Título 1 se usa para los títulos de primer nivel."
+  fuente: "Soporte de Microsoft: cambiar la plantilla Normal (Normal.dotm)"
+  dificultad: 1
+
+- id: wd-02-q05
+  enunciado: "¿Qué es una sangría francesa?"
+  opciones:
+    - "La que desplaza todas las líneas del párrafo menos la primera."
+    - "La que desplaza solo la primera línea del párrafo."
+    - "La que desplaza el párrafo entero desde el margen derecho."
+    - "La que centra el párrafo entre los dos márgenes."
+  correcta: 0
+  explicacion: "En el cuadro Párrafo, en Especial, la sangría francesa sangra todas las líneas del párrafo excepto la primera. La sangría de primera línea hace lo contrario: solo sangra la primera."
+  fuente: "Soporte de Microsoft: ajustar la sangría y el espaciado"
+  dificultad: 2
+
+- id: wd-02-q06
+  enunciado: "En una lista de importes con decimales, ¿qué tipo de tabulación alinea las cantidades por la coma decimal?"
+  opciones:
+    - "Tabulación derecha."
+    - "Tabulación centrada."
+    - "Tabulación de barra."
+    - "Tabulación decimal."
+  correcta: 3
+  explicacion: "La tabulación decimal alinea los números alrededor de la coma decimal, que queda siempre en la misma posición. La tabulación derecha alinea el final del texto y la de barra solo dibuja una línea vertical."
+  fuente: "Soporte de Microsoft: establecer, borrar o quitar tabulaciones en Word"
+  dificultad: 2
+
+- id: wd-02-q07
+  enunciado: "¿Qué ocurre al hacer doble clic, en lugar de un solo clic, en el botón Copiar formato?"
+  opciones:
+    - "Se copia el formato de todo el documento, no solo el de la selección."
+    - "El formato se puede aplicar a varios textos seguidos, hasta pulsar Esc."
+    - "Se copia el texto seleccionado junto con su formato."
+    - "Se borra el formato del texto seleccionado."
+  correcta: 1
+  explicacion: "Con un clic, Copiar formato se aplica una sola vez. Con doble clic queda activo y se puede aplicar a varios textos seguidos; se desactiva pulsando Esc o volviendo a hacer clic en el botón."
+  fuente: "Soporte de Microsoft: copiar formato en Word"
+  dificultad: 2
+
+- id: wd-02-q08
+  enunciado: "Se cambia el formato de un título con estilo Título 1 y, con clic derecho sobre el estilo, se elige Actualizar Título 1 para que coincida con la selección. ¿Qué ocurre?"
+  opciones:
+    - "Solo cambia el título seleccionado; los demás conservan el formato anterior."
+    - "Se crea un estilo nuevo llamado Título 1 (2)."
+    - "Cambia todo el texto del documento que tiene el estilo Título 1."
+    - "Cambia el estilo Título 1 en todos los documentos de Word ya guardados."
+  correcta: 2
+  explicacion: "Al actualizar un estilo para que coincida con la selección, todo el texto del documento que tiene ese estilo cambia automáticamente al nuevo formato. Los documentos ya guardados no cambian."
+  fuente: "Soporte de Microsoft: personalizar o crear estilos en Word"
+  dificultad: 2
+
+- id: wd-02-q09
+  enunciado: "¿Qué hace la combinación Mayús+F3 sobre un texto seleccionado?"
+  opciones:
+    - "Aplica el formato de versalitas al texto seleccionado."
+    - "Abre el cuadro de diálogo Fuente para cambiar la letra."
+    - "Busca la siguiente aparición del texto seleccionado."
+    - "Cambia entre mayúsculas, minúsculas y tipo título."
+  correcta: 3
+  explicacion: "Mayús+F3 alterna el texto seleccionado entre mayúsculas, minúsculas y tipo título. El cuadro Fuente se abre desde el iniciador del grupo Fuente."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (F3)"
+  dificultad: 2
+
+- id: wd-02-q10
+  enunciado: "¿Qué opción de interlineado fija una altura de línea en puntos que Word no aumenta aunque la línea contenga letras o imágenes más grandes?"
+  opciones:
+    - "Exacto."
+    - "Mínimo."
+    - "Múltiple."
+    - "Doble."
+  correcta: 0
+  explicacion: "Exacto establece un interlineado fijo expresado en puntos. Mínimo fija la cantidad mínima, que Word amplía si hace falta para la letra o el objeto mayor de la línea; Múltiple multiplica el interlineado sencillo (3 = triple)."
+  fuente: "Soporte de Microsoft: ajustar la sangría y el espaciado"
+  dificultad: 3
+
+- id: wd-02-q11
+  enunciado: "¿Qué efecto tiene una tabulación de barra?"
+  opciones:
+    - "Alinea el texto por su final en esa posición."
+    - "Rellena con puntos el espacio hasta la siguiente tabulación."
+    - "Dibuja una línea vertical en esa posición, sin colocar texto."
+    - "Centra el texto que se escribe en esa posición."
+  correcta: 2
+  explicacion: "La tabulación de barra inserta una barra vertical en la posición de la tabulación; no sirve para alinear texto. Rellenar con puntos es una opción de relleno, que se combina con cualquier tipo de tabulación."
+  fuente: "Soporte de Microsoft: establecer, borrar o quitar tabulaciones en Word"
+  dificultad: 3
+
+- id: wd-02-q12
+  enunciado: "Se modifica el estilo Normal con clic derecho > Modificar y se quiere que el cambio se aplique también a los documentos que se creen en el futuro. ¿Qué hay que marcar en el cuadro Modificar estilo?"
+  opciones:
+    - "La casilla Actualizar automáticamente."
+    - "La opción Nuevos documentos basados en esta plantilla."
+    - "La casilla Agregar a la galería de estilos."
+    - "La opción Solo en este documento, en la parte inferior."
+  correcta: 1
+  explicacion: "La opción Nuevos documentos basados en esta plantilla guarda el cambio en la plantilla, de modo que los documentos que se creen después la usarán. Con Solo en este documento el cambio afecta únicamente al documento abierto."
+  fuente: "Soporte de Microsoft: personalizar o crear estilos en Word"
+  dificultad: 3

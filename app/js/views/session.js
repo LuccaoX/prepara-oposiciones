@@ -1,7 +1,7 @@
-import { loadItems } from "../core/content.js";
+import { getExam, loadItems } from "../core/content.js";
 import { recordAnswer } from "../core/leitner.js";
 import { makeRng, newSeed } from "../core/rng.js";
-import { buildExam, nextFreeItem, resolveItem } from "../core/select.js";
+import { buildExam, buildSimulacro, nextFreeItem, pickSupuesto, resolveItem } from "../core/select.js";
 import { scoreExam } from "../core/scoring.js";
 import { addSession, flush, getState, randomId, update } from "../core/store.js";
 import { confirmDialog, empty, explanation, fmtClock, h, link, questionView,
@@ -11,6 +11,8 @@ export const MINI_PASS = 0.7;
 const WARN_MS = 5 * 60 * 1000;
 
 export function recordStat(s, q, correct, now) {
+  // Past-exam questions belong to no unit: they feed neither the review nor the stats.
+  if (q.kind === "exam") return;
   if (q.kind === "psico") {
     const prev = s.psico[q.tipo] || { right: 0, wrong: 0 };
     s.psico[q.tipo] = {
@@ -66,8 +68,17 @@ export function examTotals(oposicion) {
 }
 
 
+async function randomSupuesto(app, rng) {
+  const choice = pickSupuesto(app.index, rng);
+  if (!choice) return null;
+  const exam = await getExam(app.index, choice.examId).catch(() => null);
+  const part = exam ? exam.partes.findIndex((p) => p.supuestos) : -1;
+  return part < 0 ? null : { exam, part, sup: choice.sup };
+}
+
 export async function startExam(app) {
-  const built = buildExam(app.index, getState(), makeRng(newSeed()));
+  const rng = makeRng(newSeed());
+  const built = buildExam(app.index, getState(), rng, await randomSupuesto(app, rng));
   if (!built.items.length) {
     toast("Aún no hay preguntas suficientes para un ensayo.");
     return;
@@ -81,6 +92,27 @@ export async function startExam(app) {
     s.activeTest = { id: randomId(), kind: "exam", mode: "ensayo", title: "Ensayo de examen",
       items: built.items, parts: built.parts, notes: built.notes, answers: {}, doubts: {},
       current: 0, startedAt: now, deadline: now + minutes * 60000, minutes };
+  });
+  await flush();
+  app.go("test");
+}
+
+/** Starts a past exam with its own time; `supuesto` picks the case of a C1 exam. */
+export async function startSimulacro(app, examId, supuesto = 0) {
+  if (!(await replaceActive())) return;
+  let exam;
+  try {
+    exam = await withBusy("Preparando el examen…", () => getExam(app.index, examId));
+  } catch (err) {
+    toast(err.message, { error: true });
+    return;
+  }
+  const built = buildSimulacro(app.index, exam, supuesto);
+  const now = Date.now();
+  update((s) => {
+    s.activeTest = { id: randomId(), kind: "exam", mode: "simulacro", title: `Simulacro: ${exam.titulo}`,
+      examId, items: built.items, parts: built.parts, notes: built.notes, answers: {}, doubts: {},
+      current: 0, startedAt: now, deadline: now + exam.minutos * 60000, minutes: exam.minutos };
   });
   await flush();
   app.go("test");
@@ -360,7 +392,8 @@ function examView(app, t) {
     });
     const sum = (key) => result.parts.reduce((n, p) => n + p[key], 0);
     addSession({
-      id: t.id, date: now, mode: "ensayo", title: t.title, oposicionId: app.index.oposicion.id,
+      id: t.id, date: now, mode: t.mode || "ensayo", title: t.title, oposicionId: app.index.oposicion.id,
+      examId: t.examId || null,
       n: t.items.length, right: sum("right"), wrong: sum("wrong"), blank: sum("blank"),
       durationSec: Math.round((Math.min(now, t.deadline) - t.startedAt) / 1000),
       minutes: t.minutes, result, notes: t.notes, items: t.items, answers, auto,

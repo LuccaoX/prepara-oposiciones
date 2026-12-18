@@ -1,4 +1,4 @@
-import { PSICO_TYPES } from "../core/psico.js";
+import { PSICO_NAMES } from "../core/psico.js";
 import { streak, summarize } from "../core/progress.js";
 import { getState } from "../core/store.js";
 import { bar, fmtDate, fmtDateTime, fmtNum, h, pct, s } from "../ui.js";
@@ -24,7 +24,7 @@ function examChart(sessions, refs) {
   ]);
   const points = sessions.map((ses, i) => `${x(i)},${y(ses.result.total)}`).join(" ");
   return s("svg", { viewBox: `0 0 ${W} ${H}`, class: "chart", role: "img",
-    "aria-label": `Notas de ${sessions.length} ensayos` },
+    "aria-label": `Notas de ${sessions.length} ensayos y simulacros` },
   grid, refLines,
   sessions.length > 1 ? s("polyline", { points, class: "line" }) : null,
   sessions.map((ses, i) => s("circle", { cx: x(i), cy: y(ses.result.total), r: 4, class: "dot" },
@@ -58,16 +58,16 @@ export function progressView(app) {
         h("span", { class: "muted small" }, `${t.done}/${t.total} unidades`),
         bar(t.fraction, `Tema ${t.key}`)))),
     h("section", { class: "card" },
-      h("h2", {}, "Ensayos de examen"),
+      h("h2", {}, "Ensayos y simulacros"),
       exams.length
         ? [examChart(exams.slice(-20), refs),
           refs.length ? h("ul", { class: "legend" }, refs.map((r) => h("li", {},
             h("span", { class: "ref-swatch" }), ` ${r.etiqueta}: ${fmtNum(r.nota)}`))) : null]
-        : h("p", { class: "muted" }, "Aún no has hecho ningún ensayo completo. Aquí verás tu evolución frente a la nota de corte.")),
+        : h("p", { class: "muted" }, "Aún no has hecho ningún ensayo ni simulacro. Aquí verás tu evolución frente a la nota de corte.")),
     psico.length ? h("section", { class: "card" },
       h("h2", {}, "Psicotécnicos"),
       h("ul", { class: "plain" }, psico.map(([tipo, p]) => h("li", {},
-        `${PSICO_TYPES[tipo] || tipo}: ${pct(p.right / Math.max(1, p.right + p.wrong))} de aciertos (${p.right + p.wrong})`)))) : null,
+        `${PSICO_NAMES[tipo] || tipo}: ${pct(p.right / Math.max(1, p.right + p.wrong))} de aciertos (${p.right + p.wrong})`)))) : null,
     h("section", { class: "card" },
       h("h2", {}, "Historial"),
       mine.length

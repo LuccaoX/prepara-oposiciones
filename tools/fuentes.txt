@@ -49,3 +49,31 @@ RDADIS     BOE-A-2007-6239     condiciones básicas de accesibilidad
 LEMP       BOE-A-2013-10074    apoyo a los emprendedores
 LASEE      BOE-A-2014-3248     Acción y del Servicio Exterior
 RDFGA      BOE-A-2026-9880     Foro de Gobierno Abierto
+RSAC       BOE-A-2024-15208    Sistema Arbitral de Consumo
+CC         BOE-A-1889-4763     Código Civil
+RCP        BOE-A-1986-18101    Registro Central de Personal
+RCP99      BOE-A-2000-1007     Registro Central de Personal
+RDEPD      BOE-A-2004-21221    personas con discapacidad
+RDCOMP     BOE-A-1984-26864    competencias en materia de personal
+RDL623     BOE-A-2023-25758    Real Decreto-ley 6/2023
+LOTCU      BOE-A-1982-11584    del Tribunal de Cuentas
+LFTCU      BOE-A-1988-8678     Funcionamiento del Tribunal de Cuentas
+RDCIGAE    BOE-A-1996-1578     control interno
+RDPAJ      BOE-A-1987-12158    a justificar
+ONOMINA    BOE-A-1992-19493    confección de nóminas
+ODCONT     BOE-A-1996-2749     documentos contables
+OOPCONT    BOE-A-1996-2627     operatoria contable
+RCLECO     BOE-A-2014-879      clasificación económica
+LPGE88     BOE-A-1987-28404    Presupuestos Generales del Estado para 1988
+DPHAB      BOE-A-1974-473      pago de haberes
+OPAGOS     BOE-A-2002-12506    pago de obligaciones de la Administración General del Estado
+RIA        DOUE-L-2024-81079   inteligencia artificial
+RIAOMN     DOUE-L-2026-81147   Ómnibus digital sobre IA
+TUE        DOUE-Z-2016-70015   Tratado de la Unión Europea
+TFUE       DOUE-Z-2016-70015   Tratado de Funcionamiento de la Unión Europea
+LCMUE      BOE-A-1994-11418    Comisión Mixta para la Unión Europea
+LCARUE     BOE-A-1997-5630     Conferencia para Asuntos Relacionados
+ACARUE     BOE-A-2005-4388     Conferencia para Asuntos Relacionados
+LORLIS     BOE-A-2008-13033    Tratado de Lisboa
+RLGS       BOE-A-2006-13371    Reglamento de la Ley 38/2003
+RDDES      BOE-A-2017-1150     desindexación

@@ -1,6 +1,6 @@
 import { isDue } from "./leitner.js";
-import { generatePsico } from "./psico.js";
-import { newSeed, shuffle } from "./rng.js";
+import { PSICO_FAMILIES, TABLE_QUESTIONS, examPsicoTypes, generatePsico } from "./psico.js";
+import { makeRng, newSeed, pick, shuffle } from "./rng.js";
 
 export function temaKey(bloque, n) {
   return `${bloque}.${n}`;
@@ -35,7 +35,8 @@ export function buildIndex(oposicion) {
       }
     }
   }
-  return { oposicion, units, temas, questions, unitOrder, content: new Map() };
+  return { oposicion, units, temas, questions, unitOrder, content: new Map(),
+    exams: oposicion.examenes || [], examContent: new Map() };
 }
 
 /** Unit ids whose questions are needed to show these test items. */
@@ -90,14 +91,64 @@ export function questionItem(qid, rng) {
   return { kind: "q", qid, perm: shuffle(rng, [0, 1, 2, 3]) };
 }
 
-export function psicoItem(seed = newSeed(), tipo = null) {
-  return tipo ? { kind: "psico", seed, tipo } : { kind: "psico", seed };
+/** A psychotechnical item, saved with its resolved type and verbal bank item or table question. */
+export function psicoItem(seed = newSeed(), tipo = null, ref = null) {
+  const p = generatePsico(seed, tipo, ref);
+  const item = { kind: "psico", seed, tipo: p.tipo };
+  if (p.ref !== undefined && p.ref !== null) item.ref = p.ref;
+  return item;
+}
+
+const isTable = (item) => item.kind === "psico" && item.tipo === "tablas";
+
+/**
+ * Items for these types (or families). Table questions come in blocks of six on the
+ * same table, each block kept together; verbal bank questions are not repeated
+ * while possible.
+ */
+export function psicoItems(tipos, rng = makeRng(newSeed())) {
+  const concrete = tipos.map((t) => (PSICO_FAMILIES[t] ? pick(rng, PSICO_FAMILIES[t].tipos) : t));
+  const used = new Set();
+  const singles = concrete.filter((t) => t !== "tablas").map((tipo) => {
+    let item = psicoItem(newSeed(), tipo);
+    for (let tries = 0; typeof item.ref === "string" && used.has(item.ref) && tries < 20; tries += 1) {
+      item = psicoItem(newSeed(), tipo);
+    }
+    if (typeof item.ref === "string") used.add(item.ref);
+    return [item];
+  });
+  const blocks = [];
+  for (let left = concrete.length - singles.length; left > 0; left -= TABLE_QUESTIONS) {
+    const seed = newSeed();
+    blocks.push(Array.from({ length: Math.min(TABLE_QUESTIONS, left) },
+      (_, ref) => ({ kind: "psico", seed, tipo: "tablas", ref })));
+  }
+  return shuffle(rng, [...singles, ...blocks]).flat();
+}
+
+/** Shuffles items keeping each table block in one piece and in order. */
+export function mixItems(rng, items) {
+  const units = [];
+  for (const item of items) {
+    const last = units[units.length - 1];
+    if (isTable(item) && last && isTable(last[0]) && last[0].seed === item.seed) last.push(item);
+    else units.push([item]);
+  }
+  return shuffle(rng, units).flat();
+}
+
+export { examPsicoTypes };
+
+/** Questions from any of these temas, spread evenly across them. */
+export function selectForTemas(index, keys, n, state, rng) {
+  const wanted = new Set(keys);
+  const qids = [...index.questions.entries()]
+    .filter(([, e]) => e.temas.some((k) => wanted.has(k))).map(([id]) => id);
+  return stratified(index, qids, n, state, rng).map((id) => questionItem(id, rng));
 }
 
 export function selectForTema(index, key, n, state, rng) {
-  const qids = [...index.questions.entries()]
-    .filter(([, e]) => e.temas.includes(key)).map(([id]) => id);
-  return stratified(index, qids, n, state, rng).map((id) => questionItem(id, rng));
+  return selectForTemas(index, [key], n, state, rng);
 }
 
 export function selectStudied(index, n, state, rng) {
@@ -132,7 +183,11 @@ export function nextFreeItem(index, state, rng, askedIds, lastTema) {
   return questionItem(prioritized(pool, state, rng)[0], rng);
 }
 
-export function buildExam(index, state, rng) {
+/**
+ * Builds an ensayo in the official format. `supuesto` ({ exam, part, sup }), when given,
+ * fills the supuesto práctico with a case of a past exam (see pickSupuesto).
+ */
+export function buildExam(index, state, rng, supuesto = null) {
   const exam = index.oposicion.examen;
   const items = [];
   const parts = [];
@@ -144,7 +199,7 @@ export function buildExam(index, state, rng) {
     for (const section of part.secciones) {
       official += section.preguntas;
       if (section.tipo === "psicotecnico") {
-        for (let i = 0; i < section.preguntas; i += 1) items.push(psicoItem(newSeed()));
+        items.push(...psicoItems(examPsicoTypes(section.preguntas, rng), rng));
       } else if (section.tipo === "temario") {
         const qids = [...index.questions.entries()]
           .filter(([id, e]) => !used.has(id) && e.bloques.some((b) => section.bloques.includes(b)))
@@ -155,6 +210,13 @@ export function buildExam(index, state, rng) {
         if (chosen.length < section.preguntas) {
           notes.push(`${part.nombre}: ${chosen.length} de ${section.preguntas} preguntas del bloque ${section.bloques.join(", ")} (aún no hay más contenido).`);
         }
+      } else if (supuesto) {
+        const { exam, part: pi, sup } = supuesto;
+        const group = examGroup(exam, pi, sup).items;
+        items.push(...group.slice(0, section.preguntas));
+        notes.push(`${part.nombre}: ${exam.partes[pi].supuestos[sup].nombre} del examen oficial ${exam.titulo}, elegido al azar.`);
+      } else if (index.exams.some((e) => (e.supuestos || []).length)) {
+        notes.push(`${part.nombre}: un supuesto práctico real de un examen anterior, elegido al azar al empezar.`);
       } else {
         notes.push(`${part.nombre}: el supuesto práctico aún no está disponible.`);
       }
@@ -167,10 +229,78 @@ export function buildExam(index, state, rng) {
   return { items, parts, notes };
 }
 
+/**
+ * Items of a past exam in the oposición's exam format. Annulled questions are left out
+ * and the first valid reserve questions take their places, after the part's last
+ * question, as the tribunal does. `supuesto` picks the case of a part with several.
+ */
+function examGroup(exam, pi, sup) {
+  const part = exam.partes[pi];
+  const group = sup === null ? part : part.supuestos[sup];
+  const item = (q, res) => ({ kind: "exam", exam: exam.id, part: pi, sup, res, n: q.n });
+  const annulled = group.preguntas.filter((q) => q.anulada).length;
+  const spare = group.reserva.filter((q) => !q.anulada).slice(0, annulled);
+  return { annulled, spare: spare.length,
+    items: [...group.preguntas.filter((q) => !q.anulada).map((q) => item(q, false)),
+      ...spare.map((q) => item(q, true))] };
+}
+
+/** A random supuesto práctico among the past exams that have them, for an ensayo. */
+export function pickSupuesto(index, rng) {
+  const cases = index.exams.flatMap((e) => (e.supuestos || []).map((_, sup) => ({ examId: e.id, sup })));
+  return cases.length ? pick(rng, cases) : null;
+}
+
+export function buildSimulacro(index, exam, supuesto = 0) {
+  const official = index.oposicion.examen.partes;
+  const items = [];
+  const parts = [];
+  const notes = exam.aviso ? [exam.aviso] : [];
+  exam.partes.forEach((part, pi) => {
+    const sup = part.supuestos ? Math.min(supuesto, part.supuestos.length - 1) : null;
+    const from = items.length;
+    const { annulled, spare, items: groupItems } = examGroup(exam, pi, sup);
+    items.push(...groupItems);
+    const nombre = sup === null ? part.nombre : `${part.nombre} · ${part.supuestos[sup].nombre}`;
+    if (annulled) {
+      const replaced = spare < annulled ? `solo hay ${spare} de reserva para sustituirlas`
+        : annulled === 1 ? "la sustituye una de reserva, al final de la parte"
+          : "las sustituyen las de reserva, al final de la parte";
+      notes.push(`${nombre}: ${annulled === 1 ? "1 pregunta anulada" : `${annulled} preguntas anuladas`}`
+        + ` en la plantilla definitiva; ${replaced}.`);
+    }
+    const off = official.find((p) => p.id === part.id) || { max: 50, minimo: 25 };
+    parts.push({ id: part.id, nombre, max: off.max, minimo: off.minimo, from, to: items.length,
+      official: items.length - from });
+  });
+  return { items, parts, notes };
+}
+
+function resolveExamItem(item, index) {
+  const exam = index.examContent.get(item.exam);
+  const part = exam && exam.partes[item.part];
+  const group = part && (item.sup === null || item.sup === undefined ? part : part.supuestos[item.sup]);
+  const q = group && (item.res ? group.reserva : group.preguntas).find((x) => x.n === item.n);
+  if (!q) return null;
+  const contexts = [...new Set([group.contexto, q.contexto].filter(Boolean))]
+    .map((id) => ({ id: `${exam.id}/${id}`, ...exam.contextos[id] }));
+  const where = [part.nombre, group === part ? null : group.nombre,
+    `${item.res ? "pregunta de reserva" : "pregunta"} ${q.n}`].filter(Boolean).join(", ");
+  return { id: `${exam.id}/${part.id}/${item.sup ?? ""}${item.res ? "r" : ""}${q.n}`, kind: "exam",
+    enunciado: q.enunciado, detalle: null,
+    tabla: (contexts.find((c) => c.tabla) || {}).tabla || null,
+    contextos: contexts.filter((c) => c.html),
+    opciones: q.opciones, correct: q.correcta,
+    explicacion: q.nota || "Respuesta de la plantilla definitiva del INAP.",
+    fuente: `${exam.titulo}, ${where}`, unitId: null, temas: [] };
+}
+
 export function resolveItem(item, index) {
+  if (item.kind === "exam") return resolveExamItem(item, index);
   if (item.kind === "psico") {
-    const p = generatePsico(item.seed, item.tipo);
+    const p = generatePsico(item.seed, item.tipo, item.ref);
     return { id: p.id, kind: "psico", tipo: p.tipo, enunciado: p.enunciado, detalle: p.detalle || null,
+      tabla: p.tabla || null,
       opciones: p.opciones, correct: p.correcta, explicacion: p.explicacion, fuente: p.fuente,
       unitId: null, temas: [] };
   }

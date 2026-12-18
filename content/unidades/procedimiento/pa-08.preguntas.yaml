@@ -1,0 +1,155 @@
+- id: pa-08-q01
+  enunciado: "Según el artículo 3 de la Ley 39/2015, tienen capacidad de obrar ante las Administraciones Públicas:"
+  opciones:
+    - "Las personas físicas o jurídicas con capacidad de obrar según las normas civiles."
+    - "Solo las personas físicas mayores de edad y las personas jurídicas inscritas en un registro."
+    - "Las personas físicas mayores de dieciséis años, en todo caso y sin excepción."
+    - "Los grupos de afectados y las entidades sin personalidad, en todo caso."
+  correcta: 0
+  explicacion: "Tienen capacidad de obrar las personas físicas o jurídicas que la tengan con arreglo a las normas civiles, los menores para los derechos que el ordenamiento les permita ejercer sin asistencia y, solo cuando la Ley lo declare expresamente, los grupos de afectados y entidades sin personalidad."
+  fuente: "LPAC, art. 3.a)"
+  cita: "Las personas físicas o jurídicas que ostenten capacidad de obrar con arreglo a las normas civiles."
+  dificultad: 1
+
+- id: pa-08-q02
+  enunciado: "Según el artículo 5.3 de la Ley 39/2015, para los actos y gestiones de mero trámite, la representación:"
+  opciones:
+    - "Debe acreditarse mediante poder notarial."
+    - "Debe acreditarse por comparecencia personal."
+    - "No se admite: el interesado debe actuar por sí mismo."
+    - "Se presume, sin necesidad de acreditarla."
+  correcta: 3
+  explicacion: "La representación debe acreditarse para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos; para los actos y gestiones de mero trámite se presume."
+  fuente: "LPAC, art. 5.3"
+  cita: "Para los actos y gestiones de mero trámite se presumirá aquella representación."
+  dificultad: 1
+
+- id: pa-08-q03
+  enunciado: "Según el artículo 5.6 de la Ley 39/2015, la falta o insuficiente acreditación de la representación no impedirá que se tenga por realizado el acto si se subsana en el plazo que debe conceder el órgano, que es de:"
+  opciones:
+    - "Cinco días."
+    - "Diez días."
+    - "Quince días."
+    - "Un mes."
+  correcta: 1
+  explicacion: "El órgano debe conceder un plazo de diez días para aportar la acreditación o subsanar el defecto, o un plazo superior cuando las circunstancias del caso así lo requieran."
+  fuente: "LPAC, art. 5.6"
+  cita: "dentro del plazo de diez días que deberá conceder al efecto el órgano administrativo"
+  dificultad: 1
+
+- id: pa-08-q04
+  enunciado: "Según el artículo 7 de la Ley 39/2015, cuando en una solicitud figuren varios interesados y no hayan señalado expresamente con quién deben efectuarse las actuaciones, estas se efectuarán:"
+  opciones:
+    - "Con todos ellos, por separado."
+    - "Con el de mayor edad."
+    - "Con el que figure en primer término."
+    - "Con el que resida más cerca del órgano."
+  correcta: 2
+  explicacion: "Las actuaciones se efectúan con el representante o el interesado que hayan señalado expresamente y, en su defecto, con el que figure en primer término."
+  fuente: "LPAC, art. 7"
+  cita: "se efectuarán con el representante o el interesado que expresamente hayan señalado, y, en su defecto, con el que figure en primer término."
+  dificultad: 1
+
+- id: pa-08-q05
+  enunciado: "Según el artículo 4.1 de la Ley 39/2015, quienes tengan intereses legítimos que puedan resultar afectados por la resolución son interesados:"
+  opciones:
+    - "En todo caso, desde la iniciación del procedimiento."
+    - "Solo si son asociaciones representativas de intereses colectivos."
+    - "Si se personan antes de que recaiga resolución definitiva."
+    - "Solo si la Administración les comunica la tramitación del procedimiento."
+  correcta: 2
+  explicacion: "Los titulares de intereses legítimos afectados son interesados si se personan antes de que recaiga resolución definitiva (art. 4.1.c). Los titulares de derechos afectados lo son aunque no hayan iniciado el procedimiento (art. 4.1.b)."
+  fuente: "LPAC, art. 4.1.c)"
+  cita: "puedan resultar afectados por la resolución y se personen en el procedimiento en tanto no haya recaído resolución definitiva."
+  dificultad: 2
+
+- id: pa-08-q06
+  enunciado: "Según el artículo 62.5 de la Ley 39/2015, la presentación de una denuncia:"
+  opciones:
+    - "No confiere, por sí sola, la condición de interesado en el procedimiento."
+    - "Confiere siempre al denunciante la condición de interesado."
+    - "Confiere la condición de interesado si el denunciante sufre un perjuicio."
+    - "Obliga a la Administración a iniciar el procedimiento sancionador."
+  correcta: 0
+  explicacion: "El art. 62.5 dice que la denuncia no confiere, por sí sola, la condición de interesado. La denuncia es una de las formas de iniciación de oficio, pero no obliga a iniciar el procedimiento."
+  fuente: "LPAC, art. 62.5"
+  cita: "La presentación de una denuncia no confiere, por sí sola, la condición de interesado en el procedimiento."
+  dificultad: 2
+
+- id: pa-08-q07
+  enunciado: "Según el artículo 6.6 de la Ley 39/2015, los poderes inscritos en el registro electrónico de apoderamientos tienen una validez determinada máxima de:"
+  opciones:
+    - "Un año desde la fecha de inscripción, prorrogable."
+    - "Tres años desde la fecha de otorgamiento."
+    - "Diez años desde la fecha de inscripción."
+    - "Cinco años desde la fecha de inscripción."
+  correcta: 3
+  explicacion: "Los poderes inscritos tienen una validez máxima de cinco años desde la inscripción. Antes de que finalice, el poderdante puede revocarlos o prorrogarlos; las prórrogas tienen también una validez máxima de cinco años."
+  fuente: "LPAC, art. 6.6"
+  cita: "Los poderes inscritos en el registro tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción."
+  dificultad: 2
+
+- id: pa-08-q08
+  enunciado: "Según el artículo 3.c) de la Ley 39/2015, los grupos de afectados, las uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos tienen capacidad de obrar:"
+  opciones:
+    - "En todo caso, como las personas jurídicas."
+    - "Cuando la Ley así lo declare expresamente."
+    - "Cuando lo autorice el órgano que tramita el procedimiento."
+    - "Nunca, porque carecen de personalidad jurídica."
+  correcta: 1
+  explicacion: "Su capacidad de obrar ante las Administraciones solo existe cuando la Ley así lo declare expresamente."
+  fuente: "LPAC, art. 3.c)"
+  cita: "Cuando la Ley así lo declare expresamente, los grupos de afectados, las uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos."
+  dificultad: 2
+
+- id: pa-08-q09
+  enunciado: "Según el artículo 53.1.e) de la Ley 39/2015, los interesados tienen derecho a formular alegaciones y a aportar documentos:"
+  opciones:
+    - "Solo en el trámite de audiencia, una vez instruido el procedimiento."
+    - "En cualquier fase anterior al trámite de audiencia."
+    - "Solo en los diez días siguientes a la iniciación."
+    - "En cualquier momento, incluso después de la resolución."
+  correcta: 1
+  explicacion: "Pueden hacerlo en cualquier fase del procedimiento anterior al trámite de audiencia, y el órgano competente debe tenerlos en cuenta al redactar la propuesta de resolución."
+  fuente: "LPAC, art. 53.1.e)"
+  cita: "A formular alegaciones, utilizar los medios de defensa admitidos por el Ordenamiento Jurídico, y a aportar documentos en cualquier fase del procedimiento anterior al trámite de audiencia"
+  dificultad: 2
+
+- id: pa-08-q10
+  enunciado: "Según el artículo 4.3 de la Ley 39/2015, cuando la condición de interesado derive de una relación jurídica transmisible, el derecho-habiente sucederá en tal condición:"
+  opciones:
+    - "Solo si el procedimiento aún no ha entrado en la fase de instrucción."
+    - "Solo si lo autoriza expresamente el órgano competente para resolver."
+    - "Solo si la transmisión se produjo antes de iniciarse el procedimiento."
+    - "Cualquiera que sea el estado del procedimiento."
+  correcta: 3
+  explicacion: "El art. 4.3 dispone que el derecho-habiente sucederá en la condición de interesado cualquiera que sea el estado del procedimiento."
+  fuente: "LPAC, art. 4.3"
+  cita: "el derecho-habiente sucederá en tal condición cualquiera que sea el estado del procedimiento."
+  dificultad: 3
+
+- id: pa-08-q11
+  enunciado: "Según el artículo 5.2 de la Ley 39/2015, las personas jurídicas podrán actuar en representación de otras ante las Administraciones Públicas:"
+  opciones:
+    - "Siempre que ello esté previsto en sus Estatutos."
+    - "Solo si están inscritas en el registro de apoderamientos."
+    - "En ningún caso: solo pueden representar las personas físicas."
+    - "Solo si son entidades de derecho público."
+  correcta: 0
+  explicacion: "Pueden representar a otros las personas físicas con capacidad de obrar y las personas jurídicas, siempre que ello esté previsto en sus Estatutos."
+  fuente: "LPAC, art. 5.2"
+  cita: "Las personas físicas con capacidad de obrar y las personas jurídicas, siempre que ello esté previsto en sus Estatutos, podrán actuar en representación de otras ante las Administraciones Públicas."
+  dificultad: 3
+
+- id: pa-08-q12
+  enunciado: "Según el artículo 53.2 de la Ley 39/2015, en los procedimientos de naturaleza sancionadora los presuntos responsables tienen derecho, además, a:"
+  opciones:
+    - "Que el procedimiento lo instruya y lo resuelva siempre el mismo órgano administrativo."
+    - "No ser sancionados en ningún caso si reconocen voluntariamente su responsabilidad."
+    - "Que se presuma que no son responsables mientras no se demuestre lo contrario."
+    - "Que la resolución se dicte en el plazo máximo de un mes desde la iniciación."
+  correcta: 2
+  explicacion: "El art. 53.2 reconoce el derecho a ser notificado de los hechos imputados, las infracciones y sanciones, el instructor y la autoridad competente, y a la presunción de no existencia de responsabilidad. Además, la fase instructora y la sancionadora deben encomendarse a órganos distintos (art. 63.1)."
+  fuente: "LPAC, art. 53.2.b)"
+  cita: "A la presunción de no existencia de responsabilidad administrativa mientras no se demuestre lo contrario."
+  dificultad: 3

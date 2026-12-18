@@ -1,0 +1,1242 @@
+id: inap-c2-oep2019-extra
+oposicion: age-c2-auxiliar
+titulo: OEP 2019-2020 · extraordinario
+convocatoria: Resolución de 26 de mayo de 2021 (BOE-A-2021-8892)
+fecha: 2022-03-25
+minutos: 90
+modelo: único
+cuestionario: https://sede.inap.gob.es/documents/59312/1925500/ExamenAUX-LExtraordinario2019_3H13OYL7K6_154AB89SD658.pdf/9a813952-d927-8066-37be-02e1bfba6113
+plantilla: https://sede.inap.gob.es/documents/59312/1925500/Plantilla_definitivaAUX-LExtraordinario2019_U8XAEX9C6N_154AB89SD658.pdf/85f2f36b-db23-83e6-695d-b5f359162942
+aviso: 'Preguntas y plantilla de marzo de 2022: siguen la normativa vigente entonces y alguna respuesta
+  puede haber cambiado con reformas posteriores.'
+contextos:
+- id: t1
+  titulo: '46 a 51. En la tabla siguiente se exponen los datos obrantes en una empresa sobre los trabajos
+    de digitalización que debe realizar, describiendo sus características principales que deberán ser
+    tenidas en cuenta. En relación con ella deberá responder una serie de cuestiones: Tabla Digitalización'
+  tabla:
+    columnas: [Título, Autor, Año primera publicación, Forma, Materia, Imágenes (Sí o No constan), Calidad
+        del original, Revisión, Estado de la Digitalización]
+    filas:
+    - [Diccionario biográfico americano, 'Cortés, José Domingo', '1876', Facsímil, Diccionario, Sí, Media,
+      Terminada, Terminada]
+    - [Breve diccionario valenciano-castellano, 'Ros, Carlos', '1739', Libro, Diccionario, Sí, Baja, En
+        proceso, En proceso]
+    - [Carácter convencional del ritmo, 'Mariner Bigorra, Sebastián', '2006', Documento, Retórica y Poética,
+      'No', Alta, Terminada, Aprobada]
+    - [Diccionario Castellano-Valenciano, 'Lamarca, Luis', '1839', Libro, Diccionario, 'No', Media, En
+        proceso, Aprobada]
+    - [Diccionario histórico abreviado, 'Ladvocat, Jean-Baptiste', '1753', Manuscrito, Diccionario, Sí,
+      Alta, Terminada, En espera]
+    - [Dictionarium ex hispaniensi in latinum sermonem, 'Nebrija, Antonio de', '1581', Facsímil, Diccionario,
+      'No', Media, Terminada, En proceso]
+    - [El Lenguaje poético como lenguaje absoluto, 'Lázaro Carreter, Fernando', '2011', Documento, Retórica
+        y Poética, 'No', Alta, En proceso, Aprobada]
+    - [Manual de retórica y poética, 'Milà i Fontanals, Manuel', '1848', Manuscrito, Retórica y Poética,
+      Sí, Baja, Terminada, Terminada]
+    - [Oratoria sacra seu Modus concionandi, Diego de Estella (O.F.M.), '1772', Facsímil, Retórica y Poética,
+      Sí, Alta, Terminada, Terminada]
+    - [Rhetorica, 'Mayans y Siscar, Gregorio', '1752', Facsímil, Retórica y Poética, Sí, Baja, En proceso,
+      En espera]
+- id: t2
+  titulo: '55 a 60. En la siguiente tabla se ofrecen los datos económicos de una empresa en cuanto al
+    número de turistas y al número de distintos tipos de excursiones realizadas en diversos meses del
+    año de actividad. Suponiendo que, para los siguientes meses, cada turista ha realizado los tres tipos
+    de excursiones (temáticas, autobús y barco), responda a las preguntas realizadas en base a estos datos:
+    Tabla Excursiones'
+  tabla:
+    columnas: [Mes, Turistas, Excursiones temáticas, Excursiones autobús, Excursiones barco]
+    filas:
+    - [Marzo, '5.785', '482', '231', '317']
+    - [Abril, '5.935', '421', '111', '209']
+    - [Mayo, '5.739', '368', '164', '217']
+    - [Junio, '7.465', '409', '227', '129']
+    - [Julio, '7.630', '585', '275', '341']
+    - [Agosto, '6.102', '567', '183', '326']
+    - [Septiembre, '5.817', '346', '184', '125']
+    - [Octubre, '6.028', '305', '132', '138']
+    - [Noviembre, '5.699', '298', '169', '224']
+    - [Diciembre, '6.420', '256', '158', '253']
+partes:
+- id: p1
+  nombre: Primera parte
+  preguntas:
+  - n: 1
+    enunciado: 'El artículo 108 de la Constitución Española (en adelante CE) dispone que el Gobierno responde
+      en su gestión política:'
+    opciones:
+    - Solidariamente ante el Congreso de los Diputados.
+    - Solidariamente ante el Congreso de los Diputados y ante el Senado.
+    - Solidariamente ante el Rey.
+    - Solidariamente ante el Presidente del Gobierno.
+    correcta: 0
+  - n: 2
+    enunciado: 'De conformidad con la CE, España se constituye en un Estado social y democrático de Derecho,
+      que propugna como valores superiores de su ordenamiento jurídico:'
+    opciones:
+    - La libertad, la igualdad y la fraternidad.
+    - La libertad de expresión, libertad de cátedra y libertad sindical.
+    - La libertad, la justicia, la igualdad y el pluralismo político.
+    - La dignidad humana, la libertad, la democracia, la igualdad, Estado de Derecho y respeto a los derechos
+      humanos.
+    correcta: 2
+  - n: 3
+    enunciado: 'Según el artículo 168.1 de la CE, cuando se propusiere la revisión total de la Constitución,
+      se procederá:'
+    opciones:
+    - A la aprobación del principio por mayoría absoluta de cada Cámara, y a la disolución inmediata de
+      las Cortes.
+    - A la aprobación del principio por mayoría simple de cada Cámara, y a la disolución inmediata de
+      las Cortes.
+    - A la aprobación del principio por mayoría de dos tercios de cada Cámara, y a la disolución inmediata
+      de las Cortes.
+    - A la aprobación del principio por mayoría de tres quintos de cada Cámara, y a la disolución inmediata
+      de las Cortes.
+    correcta: 2
+  - n: 4
+    enunciado: 'Según el artículo 78 de la CE, la composición de la Diputación Permanente de cada una
+      de las cámaras estará integrada por un mínimo de:'
+    opciones:
+    - Quince miembros.
+    - Dieciocho miembros.
+    - Veintiún miembros.
+    - Veinticinco miembros.
+    correcta: 2
+  - n: 5
+    enunciado: 'Señale cuál de los siguientes órganos forma parte del Poder Judicial:'
+    opciones:
+    - El Tribunal Constitucional.
+    - El Tribunal de Cuentas.
+    - El Consejo de Estado.
+    - La Audiencia Nacional.
+    correcta: 3
+  - n: 6
+    enunciado: 'Según el artículo 2 de la Ley 50/1997, de 27 de noviembre, del Gobierno, es función del
+      Presidente del Gobierno:'
+    opciones:
+    - Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas
+      en la legislación reguladora de la defensa nacional y de la organización militar.
+    - Aprobar el proyecto de Ley de Presupuestos Generales del Estado.
+    - Disponer la emisión de Deuda Pública cuando haya sido autorizado por una ley.
+    - El archivo y custodia de las convocatorias, órdenes del día y actas de las reuniones del Consejo
+      de Ministros.
+    correcta: 0
+  - n: 7
+    enunciado: 'De conformidad con la Ley 50/1997, la creación, modificación o supresión de los órganos
+      directivos de los departamentos ministeriales corresponde a:'
+    opciones:
+    - El Consejo de Ministros.
+    - El Presidente del Gobierno.
+    - El titular del departamento ministerial.
+    - El Secretario de Estado correspondiente.
+    correcta: 0
+  - n: 8
+    enunciado: 'Conforme al artículo 55 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector
+      Público son órganos superiores:'
+    opciones:
+    - Los Ministros, los Secretarios de Estado y los Subsecretarios.
+    - Los Ministros, los Secretarios de Estado y los Directores Generales.
+    - Los Ministros y los Secretarios de Estado.
+    - Los Ministros, los Secretarios de Estado y los Secretarios Generales.
+    correcta: 2
+  - n: 9
+    enunciado: 'Señale la respuesta INCORRECTA en relación con el Consejo de Transparencia y Buen Gobierno:'
+    opciones:
+    - Tiene personalidad jurídica propia y plena capacidad de obrar.
+    - Entre sus funciones se encuentra la de evaluar el grado de aplicación de la Ley 19/2013, de 9 de
+      diciembre, de transparencia, acceso a la información pública y buen gobierno.
+    - Con carácter general, los puestos de trabajo del Consejo de Transparencia y Buen Gobierno serán
+      desempeñados por funcionarios públicos.
+    - Actúa con autonomía y plena independencia en el cumplimiento de sus fines y está adscrito al Ministerio
+      de la Presidencia, Relaciones con las Cortes y Memoria Democrática.
+    correcta: 3
+  - n: 10
+    enunciado: Según el Tratado de Funcionamiento de la Unión Europea, ¿qué institución europea velará
+      por que se apliquen los Tratados y las medidas adoptadas por las instituciones en virtud de éstos
+      y supervisará la aplicación del Derecho de la Unión bajo el control del Tribunal de Justicia de
+      la Unión Europea?
+    opciones:
+    - El Parlamento Europeo
+    - El Consejo de la Unión Europea.
+    - La Comisión Europea.
+    - El Consejo Europeo
+    correcta: 2
+  - n: 11
+    enunciado: 'El mandato de la Comisión Europea será de:'
+    opciones:
+    - 3 años.
+    - 4 años.
+    - 5 años.
+    - 6 años.
+    correcta: 2
+  - n: 12
+    enunciado: 'El Tribunal de Justicia de la Unión Europea (TJUE) tiene su sede en:'
+    opciones:
+    - Bruselas.
+    - La Haya.
+    - Luxemburgo.
+    - Estrasburgo.
+    correcta: 2
+  - n: 13
+    enunciado: Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
+      Públicas, ¿qué supone la inderogabilidad singular del acto administrativo?
+    opciones:
+    - Que los actos de las Administraciones Públicas serán ejecutivos con arreglo a lo dispuesto en esta
+      Ley.
+    - Que los actos de las Administraciones Públicas se presumirán válidos y producirán efectos desde
+      la fecha en que se dicten, salvo que en ellos se disponga otra cosa.
+    - Que las Administraciones Públicas podrán adoptar las medidas que consideren necesarias para la protección
+      de los datos personales que consten en las resoluciones y actos administrativos, cuando éstos tengan
+      por destinatarios a más de un interesado.
+    - Que las resoluciones administrativas de carácter particular no podrán vulnerar lo establecido en
+      una disposición de carácter general, aunque aquéllas procedan de un órgano de igual o superior jerarquía
+      al que dictó la disposición general.
+    correcta: 3
+  - n: 14
+    enunciado: 'Según el artículo 42 de la Ley 39/2015, cuando la notificación se practique en el domicilio
+      del interesado y éste no se encuentre presente, podrá hacerse cargo de la misma cualquier persona
+      que se encuentre en el domicilio, siempre que haga constar su identidad y sea mayor de:'
+    opciones:
+    - 12 años.
+    - 14 años.
+    - 16 años.
+    - 18 años.
+    correcta: 1
+  - n: 15
+    enunciado: Conforme a la Ley 39/2015, ¿qué órgano es competente para resolver un recurso potestativo
+      de reposición?
+    opciones:
+    - El órgano que dictó el acto administrativo recurrido.
+    - El superior jerárquico del órgano que dictó el acto administrativo recurrido.
+    - El órgano del orden jurisdiccional contencioso-administrativo que fuera competente para conocer
+      del asunto conforme con la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
+    - El órgano que dictó el acto administrativo o el superior jerárquico del órgano que dictó el acto
+      recurrido, en función de la materia recurrida.
+    correcta: 0
+  - n: 16
+    enunciado: 'De conformidad con el artículo 75 de la Ley 40/2015, a los Subdelegados del Gobierno les
+      corresponde:'
+    opciones:
+    - Mantener las necesarias relaciones de cooperación y coordinación de la Administración General del
+      Estado y sus Organismos públicos con la de la Comunidad Autónoma y con las correspondientes Entidades
+      locales en el ámbito de la provincia.
+    - Velar por el cumplimiento de las competencias atribuidas constitucionalmente al Estado y por la
+      correcta aplicación de su normativa, promoviendo o interponiendo, según corresponda, conflictos
+      de jurisdicción, conflictos de atribuciones, recursos y demás acciones legalmente procedentes.
+    - Participar en las Comisiones mixtas de transferencias y en las Comisiones bilaterales de cooperación,
+      así como en otros órganos de cooperación de naturaleza similar cuando se determine.
+    - Informar las medidas de optimización de recursos humanos y materiales en su ámbito territorial,
+      especialmente las que afecten a más de un Departamento.
+    correcta: 0
+  - n: 17
+    enunciado: 'En el caso de reclamaciones en materia de responsabilidad patrimonial del Estado por el
+      funcionamiento anormal de la Administración de Justicia, será preceptivo el informe del Consejo
+      General del Poder Judicial, que será evacuado en el plazo máximo de:'
+    opciones:
+    - Seis meses, quedando suspendido el plazo para dictar resolución por el tiempo que medie entre la
+      solicitud del informe y su recepción y no pudiendo exceder dicho plazo de los citados seis meses.
+    - Tres meses, quedando suspendido el plazo para dictar resolución por el tiempo que medie entre la
+      solicitud del informe y su recepción y no pudiendo exceder dicho plazo de los citados tres meses.
+    - Un mes, quedando suspendido el plazo para dictar resolución por el tiempo que medie entre la solicitud
+      del informe y su recepción y no pudiendo exceder dicho plazo del citado mes.
+    - Dos meses, quedando suspendido el plazo para dictar resolución por el tiempo que medie entre la
+      solicitud del informe y su recepción y no pudiendo exceder dicho plazo de los citados dos meses.
+    correcta: 3
+  - n: 18
+    enunciado: 'Según el Real Decreto 1720/2007, de 21 de diciembre, por el que se aprueba el Reglamento
+      de desarrollo de la Ley Orgánica 15/1999, de 13 de diciembre, de protección de datos de carácter
+      personal, la persona física o jurídica, de naturaleza pública o privada, u órgano administrativo,
+      que decide sobre la finalidad, contenido y uso del tratamiento de datos es:'
+    opciones:
+    - El responsable del fichero.
+    - El encargado del tratamiento.
+    - El propietario del fichero.
+    - El consultor del tratamiento.
+    correcta: 0
+  - n: 19
+    enunciado: 'De acuerdo con el Capítulo I del Real Decreto Legislativo 5/2015, de 30 de octubre, por
+      el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público (en adelante TREBEP),
+      el funcionario de carrera es:'
+    opciones:
+    - Quien, en virtud de contrato de trabajo formalizado por escrito presta servicios retribuidos para
+      las Administraciones Públicas.
+    - Quien, en virtud de nombramiento legal, está vinculado a una Administración Pública por una relación
+      laboral para el desempeño de servicios profesionales retribuidos de carácter permanente.
+    - Quien, en virtud de nombramiento legal, está vinculado a una Administración Pública por una relación
+      estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales
+      retribuidos de carácter permanente.
+    - Quien desarrolla funciones directivas profesionales en las Administraciones Públicas, definidas
+      como tales en las normas específicas de cada Administración.
+    correcta: 2
+  - n: 20
+    enunciado: 'Forman parte de las retribuciones de los funcionarios públicos:'
+    opciones:
+    - Las dietas.
+    - Las gratificaciones extraordinarias.
+    - Las asistencias por colaboración en actividades de formación y perfeccionamiento.
+    - Las indemnizaciones por traslado de residencia.
+    correcta: 1
+  - n: 21
+    enunciado: 'Según el artículo 75 del TREBEP, los cuerpos y escalas de funcionarios se crean, modifican
+      y suprimen por:'
+    opciones:
+    - Ley de las Cortes Generales o de las asambleas legislativas de las Comunidades Autónomas.
+    - Orden ministerial del Ministerio al que esté adscrito el Cuerpo.
+    - Instrucción del Subsecretario del Ministerio de Hacienda y Función Pública.
+    - Por Real Decreto del Consejo de Ministros.
+    correcta: 0
+  - n: 22
+    enunciado: 'El régimen de mutualismo administrativo previsto en el Real Decreto Legislativo 4/2000,
+      de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los
+      Funcionarios Civiles del Estado, se gestionará y prestará a través de:'
+    opciones:
+    - Tesorería General de la Seguridad Social.
+    - Mutualidad General de Funcionarios Civiles del Estado.
+    - Instituto Nacional de la Seguridad Social.
+    - Ministerio de Hacienda y Función Pública.
+    correcta: 1
+  - n: 23
+    enunciado: 'Una vez alcanzada la edad de jubilación forzosa, los funcionarios de la Administración
+      General del Estado podrán solicitar la prolongación de la permanencia en el servicio activo como
+      máximo hasta que cumplan la edad de:'
+    opciones:
+    - Setenta y cinco años.
+    - Setenta años.
+    - Sesenta y siete años y medio.
+    - Sesenta y cinco años.
+    correcta: 1
+  - n: 24
+    enunciado: 'De acuerdo con el artículo 29 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria
+      (en adelante LGP), los escenarios presupuestarios plurianuales contendrán la distribución orgánica
+      de los recursos disponibles y se desarrollarán en programas plurianuales, referidos a:'
+    opciones:
+    - Los dos ejercicios siguientes.
+    - Los tres ejercicios siguientes.
+    - Los cuatro ejercicios siguientes.
+    - los cinco ejercicios siguientes.
+    correcta: 1
+  - n: 25
+    enunciado: 'Conforme con el artículo 135 de la CE, el Estado y las Comunidades Autónomas para emitir
+      deuda pública deberán estar autorizados por:'
+    opciones:
+    - Ley.
+    - Real Decreto.
+    - Orden de la Comisión Delegada de Asuntos Económicos.
+    - Orden del Ministerio de Hacienda y Función Pública.
+    correcta: 0
+  - n: 26
+    enunciado: 'De acuerdo con la LGP, las transferencias de créditos:'
+    opciones:
+    - Establecen un plazo semestral para reconocer las obligaciones, pasado el cual se anulan los créditos
+      correspondientes.
+    - Son incrementos de créditos derivados de ingresos imprevistos.
+    - Son traspasos de dotaciones entre créditos.
+    - Son minoraciones de créditos para hacer frente al pago de la Deuda Pública.
+    correcta: 2
+  - n: 27
+    enunciado: De acuerdo con la LGP, en relación con la prórroga de los Presupuestos Generales del Estado,
+      ¿cuál de las siguientes afirmaciones es correcta?
+    opciones:
+    - Si la Ley de Presupuestos Generales del Gobierno no se aprueba antes del mes de febrero del ejercicio
+      económico correspondiente, se considerarán automáticamente prorrogados los presupuestos iniciales
+      del ejercicio anterior hasta la aprobación y publicación de unos nuevos en el Boletín Oficial del
+      Estado.
+    - La prórroga afectará a todos los créditos para gastos, salvo los referidos a la Deuda Pública.
+    - En el caso de reorganizaciones administrativas, la estructura presupuestaria del presupuesto prorrogado
+      permanecerá sin alteración.
+    - La prórroga no afectará a los créditos para gastos correspondientes a programas o actuaciones que
+      terminen en el ejercicio cuyos presupuestos se prorrogan o para obligaciones que se extingan en
+      el mismo.
+    correcta: 3
+  - n: 28
+    enunciado: 'De acuerdo con la LGP, podrán tramitarse propuestas de pagos presupuestarios y librarse
+      fondos con el carácter de a justificar:'
+    opciones:
+    - Para la provisión de fondos de carácter extrapresupuestario y permanente que se realicen a pagadurías,
+      cajas y habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes.
+    - Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones
+      en el momento del reconocimiento de la obligación.
+    - Previa autorización del Ministerio de Hacienda y Función Pública, en aquellos expedientes de contratación
+      cuyas bases prevean pagos en el exterior.
+    - Cuando, una vez autorizada la correspondiente retención de crédito, se acordase el pago de una subvención
+      nominativa.
+    correcta: 1
+  - n: 29
+    enunciado: 'Según el artículo 107 de la CE, el supremo órgano consultivo del Gobierno es:'
+    opciones:
+    - El Consejo Económico y Social.
+    - El Consejo de Estado.
+    - El Tribunal Constitucional.
+    - El Consejo General del Poder Judicial.
+    correcta: 1
+  - n: 30
+    enunciado: De acuerdo con el artículo 6 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad
+      efectiva de mujeres y hombres, ¿qué se considera discriminación directa por razón de sexo?
+    opciones:
+    - La situación en que una disposición aparentemente neutra pone a personas de un sexo en desventaja
+      particular con respecto a personas del otro.
+    - La situación en que un criterio aparentemente neutro pone a personas de un sexo en desventaja particular
+      con respecto a personas del otro.
+    - La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención
+      a su sexo, de manera menos favorable que otra en situación comparable.
+    - La situación en que una práctica aparentemente neutra pone a personas de un sexo en desventaja particular
+      con respecto a personas del otro.
+    correcta: 2
+  - n: 31
+    enunciado: 'Dadas las siguientes equivalencias: A = 1; R = 3; T = 6; S = 8, indique cuál es la palabra
+      siguiente: 31863E13.'
+    opciones:
+    - RASTREAR.
+    - RETRASAR.
+    - RASTRERA.
+    - ARRASTRE.
+    correcta: 0
+  - n: 32
+    enunciado: 'En el archivador de una escuela se guardan las fichas del personal docente en el armario
+      D; las fichas del personal no docente en el ND; y las de los alumnos en el A. En cada armario se
+      guardan las fichas ordenadas alfabéticamente por apellidos en 8 cajones: el cajón 1 empieza por
+      la letra A; el 2 por la D; el 3 por la G; el 4 por la J; el 5 por la N; el 6 por la P; el 7 por
+      la T; y el 8 por la W. ¿En qué ubicación estará “López, Agustín”, que es personal no docente?'
+    opciones:
+    - ND3.
+    - ND4.
+    - N5.
+    - ND5.
+    correcta: 1
+  - n: 33
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 5 (4x + 22) = - x'
+    opciones:
+    - 4,82
+    - 0,18
+    - '- 6,83'
+    - '- 5,24'
+    correcta: 3
+  - n: 34
+    enunciado: Un grupo de cuatro deportistas reparten los gastos de alquiler de las instalaciones que
+      utilizan, según el tiempo de uso de cada uno. Estos tiempos son el 12, 16, 29 y 43 % respectivamente.
+      El gasto del que más uso ha hecho de las instalaciones asciende a 300 €. ¿Cuánto le corresponde
+      al que menos uso ha hecho de las instalaciones?
+    opciones:
+    - 102,65 €.
+    - 83,72 €.
+    - 75,20 €.
+    - 93,14 €.
+    correcta: 1
+  - n: 35
+    enunciado: En unas instalaciones hay 122 metros cuadrados de césped, 89 metros cuadrados de arboleda
+      y 137 metros cuadrados de plantas. El presupuesto de jardinería es de 6 € el metro cuadrado de césped,
+      3 € el de arboleda y 5 € el de plantas. ¿Cuál será el presupuesto total de jardinería?
+    opciones:
+    - 1.822 €.
+    - 977 €.
+    - 1.435 €.
+    - 1.684 €.
+    correcta: 3
+  - n: 36
+    enunciado: ¿Cuál de las siguientes palabras tiene un significado más parecido a la palabra CONVENIO?
+    opciones:
+    - Desacuerdo.
+    - Tratado.
+    - Disensión.
+    - Discordia.
+    correcta: 1
+  - n: 37
+    enunciado: ¿Qué pareja de SINÓNIMOS es INCORRECTA?
+    opciones:
+    - Astuto – Sagaz.
+    - Prudente – Cauteloso.
+    - Cambiable – Estable.
+    - Indomable – Indómito.
+    correcta: 2
+  - n: 38
+    enunciado: 'Indique, entre las siguientes palabras, cuál es el antónimo de la palabra PROSPERIDAD:'
+    opciones:
+    - Aventura.
+    - Importancia.
+    - Desdicha.
+    - Caracola.
+    correcta: 2
+  - n: 39
+    enunciado: ¿Qué par de palabras NO mantiene la relación que encontramos entre BOTELLA y LIQUIDO?
+    opciones:
+    - Billetera y Dinero.
+    - Calle y Semáforo.
+    - Televisor y Cama.
+    - Bandera y Asta.
+    correcta: 2
+  - n: 40
+    enunciado: 'Señale qué palabra corresponde a la definición “Cuerpo que despide luz”:'
+    opciones:
+    - Asa.
+    - Lámpara.
+    - Corriente.
+    - Luz.
+    correcta: 1
+  - n: 41
+    enunciado: 'Señale qué palabra se corresponde con la definición “Que se deja adivinar o vislumbrar
+      sin declararse o manifestarse”:'
+    opciones:
+    - Transparente.
+    - Ventana.
+    - Foco.
+    - Color.
+    correcta: 0
+  - n: 42
+    enunciado: 'Señale qué definición es la que se corresponde con la palabra SENSIBILIDAD:'
+    opciones:
+    - Inducir con fuerza a alguien a una acción.
+    - Sentimiento de afecto, inclinación y entrega a alguien o algo.
+    - Facultad de sentir, propia de los seres animados.
+    - Falta de vigor o fuerza física.
+    correcta: 2
+  - n: 43
+    enunciado: 'Señale el número de errores ortográficos en la frase siguiente: Se orijinó un gran incendío
+      despues de qué fumadores inconcientes tiraran coliyas en el bosque.'
+    opciones:
+    - '6'
+    - '3'
+    - '4'
+    - '2'
+    correcta: 0
+  - n: 44
+    enunciado: ¿Qué serie indica el orden alfabético correcto de las siguientes palabras?
+    opciones:
+    - Cartel, Carácter, Cartuchera, Cárcel, Cartílago.
+    - Carácter, Cárcel, Cartel, Cartílago, Cartuchera.
+    - Carácter, Cartel, Cárcel, Cartílago, Cartuchera.
+    - Cárcel, Carácter, Cartel, Cartílago, Cartuchera.
+    correcta: 1
+  - n: 45
+    enunciado: Una familia lleva el registro de pagos por orden alfabético. La carpeta 1 comienza por
+      “A&1 Internet Esla, S.L.U.”; el 2 por “Biostampa & Partners, S.L.”; el 3 por “Edredones, S.L.”;
+      el 4 por “Madrileña gas y luz”; el 5 por “Red gasolineras”; el 6 por “Vidrios, S.L." ¿En qué carpeta
+      se coloca a Mercados Unidos, S.A."?
+    opciones:
+    - En la carpeta 1.
+    - En la carpeta 4.
+    - En la carpeta 5.
+    - En la carpeta 2.
+    correcta: 1
+  - n: 46
+    enunciado: ¿Cuántos títulos de materia Diccionario tienen la revisión terminada?
+    opciones:
+    - '3'
+    - '5'
+    - '2'
+    - '1'
+    correcta: 0
+    contexto: t1
+  - n: 47
+    enunciado: ¿Cuántos títulos publicados por primera vez en el siglo XVIII cuentan con imágenes y su
+      forma es facsímil?
+    opciones:
+    - '1'
+    - '4'
+    - '2'
+    - '3'
+    correcta: 2
+    contexto: t1
+  - n: 48
+    enunciado: ¿Cuál es la fecha de la primera publicación de un facsímil con imágenes, la revisión terminada
+      y cuya materia es Retórica y Poética?
+    opciones:
+    - '1876'
+    - '1581'
+    - '1772'
+    - '1752'
+    correcta: 2
+    contexto: t1
+  - n: 49
+    enunciado: ¿Cuál es la fecha de la primera publicación de un diccionario, cuya forma no es Libro,
+      cuya calidad original es media y cuya digitalización está en proceso?
+    opciones:
+    - '1876'
+    - '1839'
+    - '1753'
+    - '1581'
+    correcta: 3
+    contexto: t1
+  - n: 50
+    enunciado: ¿Cuál de los siguientes títulos tiene forma facsímil, su calidad original es media y cuya
+      digitalización está terminada?
+    opciones:
+    - Diccionario biográfico americano.
+    - Dictionarium ex hispaniensi in latinum sermonem.
+    - Rhetorica.
+    - Diccionario histórico abreviado.
+    correcta: 0
+    contexto: t1
+  - n: 51
+    enunciado: ¿Cuál es la forma del título que tiene la primera fecha de publicación en el siglo XIX,
+      que es un diccionario y no tiene imágenes?
+    opciones:
+    - Facsímil.
+    - Libro.
+    - Documento.
+    - Manuscrito.
+    correcta: 1
+    contexto: t1
+  - n: 52
+    enunciado: 'Dadas las siguientes equivalencias: b=1111, c=0111, d=0011, f=0001, g=1000, h=1100, ¿qué
+      serie de letras corresponde a la siguiente serie de números: 1100001111110111?'
+    opciones:
+    - h-f-b-d
+    - c-b-g-h
+    - f-d-g-c
+    - h-d-b-c
+    correcta: 3
+  - n: 53
+    enunciado: Si las consonantes mayúsculas valen 2, las vocales minúsculas valen -1, las consonantes
+      minúsculas valen 1 y las vocales mayúsculas valen 3, ¿cuánto vale la palabra “Atasco”?
+    opciones:
+    - '8'
+    - '6'
+    - '4'
+    - '10'
+    correcta: 2
+  - n: 54
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 15 (3x - 4) = -x'
+    opciones:
+    - 2,24
+    - 1,22
+    - 1,36
+    - 1,83
+    anulada: true
+  - n: 55
+    enunciado: De los siguientes, ¿en qué mes hubo un mayor ratio de turistas por excursión temática?
+    opciones:
+    - Junio.
+    - Octubre.
+    - Noviembre.
+    - Diciembre.
+    correcta: 3
+    contexto: t2
+  - n: 56
+    enunciado: De los siguientes, ¿en qué mes hubo un menor ratio de turistas respecto al total de excursiones
+      realizadas en el mismo mes?
+    opciones:
+    - Octubre.
+    - Junio.
+    - Septiembre.
+    - Abril.
+    correcta: 3
+    contexto: t2
+  - n: 57
+    enunciado: ¿En qué mes de los siguientes hubo un mayor porcentaje de excursiones en barco respecto
+      al total de excursiones del mes?
+    opciones:
+    - Agosto.
+    - Julio.
+    - Marzo.
+    - Diciembre.
+    correcta: 3
+    contexto: t2
+  - n: 58
+    enunciado: ¿En cuál de estos meses hubo más excursiones?
+    opciones:
+    - Agosto.
+    - Julio.
+    - Marzo.
+    - Junio.
+    correcta: 1
+    contexto: t2
+  - n: 59
+    enunciado: ¿En cuál de estos meses hubo un porcentaje de turistas mayor respecto al total?
+    opciones:
+    - Agosto.
+    - Julio.
+    - Marzo.
+    - Junio.
+    correcta: 1
+    contexto: t2
+  - n: 60
+    enunciado: ¿Cuál es la media de turistas en el conjunto de los meses contemplados en la tabla Excursiones?
+    opciones:
+    - '6.436'
+    - '6.262'
+    - '4.206'
+    - '5.635'
+    correcta: 1
+    contexto: t2
+  reserva:
+  - n: 1
+    enunciado: Según el artículo 27 del TREBEP, ¿cuáles son las retribuciones del personal laboral?
+    opciones:
+    - Retribuciones básicas y complementarias.
+    - Las establecidas en la Ley de Presupuestos Generales del Estado de cada año.
+    - Las retribuciones que se determinen por la Comisión Interministerial de Retribuciones.
+    - Las que se determinen de acuerdo con la legislación laboral, el convenio colectivo que sea aplicable
+      y el contrato de trabajo.
+    correcta: 3
+  - n: 2
+    enunciado: 'Según el artículo 58 de la CE, salvo lo dispuesto para la Regencia, la Reina consorte
+      o el consorte de la Reina NO podrán asumir funciones:'
+    opciones:
+    - Constitucionales.
+    - Políticas.
+    - Representativas.
+    - Profesionales.
+    correcta: 0
+  - n: 3
+    enunciado: 'Halla el valor de x en la siguiente ecuación: 9 (3x - 12) = x'
+    opciones:
+    - 4,15
+    - 4,67
+    - -1,12
+    - 5,10
+    correcta: 0
+  - n: 4
+    enunciado: ¿Qué letra completa la serie? X, 2, A, 3, E, 4, _
+    opciones:
+    - F
+    - U
+    - J
+    - K
+    correcta: 2
+  - n: 5
+    enunciado: 'Señale el número de errores ortográficos en la frase siguiente: Los inspetores de sanidad
+      tubieron que presenciar un atercado entre los fundadores de dos compañias.'
+    opciones:
+    - '6'
+    - '4'
+    - '3'
+    - '5'
+    correcta: 1
+- id: p2
+  nombre: Segunda parte
+  preguntas:
+  - n: 1
+    enunciado: 'Señale la afirmación correcta en relación con las condiciones de accesibilidad que deben
+      cumplir los impresos y documentos de acuerdo con el Real Decreto 366/2007, de 16 de marzo, por el
+      que se establecen las condiciones de accesibilidad y no discriminación de las personas con discapacidad
+      en sus relaciones con la Administración General del Estado:'
+    opciones:
+    - A requerimiento de la persona con discapacidad, se ofrecerán en formatos alternativos con tipografías
+      grandes o ampliadas, en braille, o bien se contará con personal de apoyo para facilitar su cumplimentación.
+    - Los documentos e impresos utilizarán siglas o abreviaturas dado que facilitan la comprensión de
+      la información.
+    - Los documentos e impresos disponibles en las correspondientes páginas web se publicarán en formato
+      electrónico accesible a requerimiento de la persona con discapacidad.
+    - Los documentos e impresos se redactarán en el lenguaje técnico y complejo que sea adecuado a la
+      materia sobre la que versen.
+    correcta: 0
+  - n: 2
+    enunciado: ¿Cuál de las siguientes es una de las acepciones del diccionario de la Real Academia Española
+      (RAE) para la palabra "hacker"?
+    opciones:
+    - Administrador de bases de datos.
+    - Pirata informático.
+    - Técnico de comunicaciones.
+    - Conmutador.
+    correcta: 1
+  - n: 3
+    enunciado: ¿Qué es el Asistente de concentración de Windows 10?
+    opciones:
+    - Es un asistente que permite configurar qué notificaciones se muestran.
+    - Es una guía incluida en Windows con una serie de consejos para la concentración.
+    - Es un asistente para graduar el brillo y contraste de la pantalla.
+    - Es una aplicación de Windows de gestión de tareas y calendario.
+    correcta: 0
+  - n: 4
+    enunciado: Con la combinación por defecto de las teclas Windows + E, ¿qué herramienta de Windows se
+      abre?
+    opciones:
+    - Configuración.
+    - Explorador de archivos.
+    - Administrador de tareas.
+    - Centro de movilidad.
+    correcta: 1
+  - n: 5
+    enunciado: Al abrir la Papelera de reciclaje de Windows con el Explorador de archivos, ¿cuál de las
+      siguientes opciones es INCORRECTA?
+    opciones:
+    - Es posible restaurar todos los elementos que están en la Papelera de reciclaje.
+    - Es posible vaciar la Papelera de reciclaje de todos los elementos.
+    - Es posible compartir un elemento que está en la Papelera de reciclaje haciendo clic con el botón
+      secundario del ratón y Compartir.
+    - Es posible restaurar algunos elementos seleccionados que están en la Papelera de reciclaje.
+    correcta: 2
+  - n: 6
+    enunciado: ¿Cuál es la función del "Comprobador de accesibilidad" de Word?
+    opciones:
+    - Permite comprobar qué usuarios tienen acceso a una carpeta que hemos compartido previamente.
+    - Evalúa la corrección gramatical y ortográfica del texto del documento.
+    - Ayuda a detectar problemas y corregir el contenido del documento para facilitar la lectura a las
+      personas con alguna discapacidad.
+    - Cuando se introduce una contraseña para proteger un documento, indica la dificultad de descubrir
+      la contraseña y acceder al documento.
+    correcta: 2
+  - n: 7
+    enunciado: En el menú Inicio de Word, grupo Edición, uno de los elementos es Seleccionar, que despliega
+      cuatro opciones. ¿Cuál de las siguientes opciones NO aparece en este menú?
+    opciones:
+    - Seleccionar todo.
+    - Seleccionar tabla.
+    - Seleccionar todo el texto con formato similar (sin datos).
+    - Seleccionar objetos.
+    correcta: 1
+  - n: 8
+    enunciado: En Word, ¿qué función tiene la opción "Presentar en línea" del menú Archivo > Compartir?
+    opciones:
+    - Guardar el documento en formato de PowerPoint.
+    - Presentar el documento a usuarios que pueden visualizarlo en un explorador web.
+    - Compartir mediante correo electrónico el documento.
+    - Publicar el documento en un servidor FTP para su posterior descarga.
+    correcta: 1
+  - n: 9
+    enunciado: ¿En cuál de las siguientes pestañas de la cinta de opciones de Word encontramos la opción
+      para crear una "Tabla de contenido"?
+    opciones:
+    - Correspondencia.
+    - Disposición.
+    - Referencias.
+    - Vista.
+    correcta: 2
+  - n: 10
+    enunciado: En una hoja de Excel, en la columna A, de la fila 1 a la 5 hay valores numéricos. ¿Cuál
+      de las siguientes fórmulas dará como resultado el valor máximo de entre los cinco valores?
+    opciones:
+    - =MAXIMO(A1,A5)
+    - =MAX(A1:A5)
+    - =MAXIMO(A:1:5)
+    - =MAX(A:1:5)
+    correcta: 1
+  - n: 11
+    enunciado: En una hoja de Excel queremos extraer la fórmula de la celda A1 y mostrarla, en otra celda,
+      como una cadena de texto. ¿Cuál de las siguientes funciones utilizaremos?
+    opciones:
+    - =BUSCARH(A1)
+    - =COLUMNA(A1)
+    - =FIELDVALUE(A1)
+    - =FORMULATEXTO(A1)
+    correcta: 3
+  - n: 12
+    enunciado: 'En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: "01/01/2021".
+      A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: "mmm-aa".
+      ¿Qué se visualizará en la celda?'
+    opciones:
+    - ene-21
+    - 01/01/2021
+    - '44197'
+    - 01-ene-21
+    correcta: 0
+  - n: 13
+    enunciado: En Excel aplicamos a una celda la opción "Barras de datos" del Formato condicional. ¿Dónde
+      visualizaremos las barras de datos?
+    opciones:
+    - Crea un gráfico de barras en la misma hoja que podemos recolocar donde prefiramos.
+    - Crea una barra por celda, que coloca en la celda inmediatamente a la derecha de la celda con el
+      valor.
+    - Crea una barra por celda, que coloca dentro de la misma celda donde está el valor.
+    - Permite elegir dónde se visualizarán las barras de datos, dentro de la celda o fuera.
+    correcta: 2
+  - n: 14
+    enunciado: ¿Cuál de los siguientes es un procedimiento correcto para crear una firma de correo electrónico
+      en Outlook?
+    opciones:
+    - No se puede crear una firma de texto para mensajes salientes sin un certificado de firma digital.
+    - Pestaña Inicio > "Nuevo correo electrónico". En el grupo Nombres de la pestaña Mensaje, elegir "Libreta
+      de direcciones". Buscamos y seleccionamos nuestro usuario. Doble clic sobre el usuario y se insertará
+      la tarjeta de visita en el cuerpo del mensaje.
+    - Pestaña Inicio > "Nuevo correo electrónico". En el grupo Firmar de la pestaña Opciones, elegir "Añadir
+      datos de contacto" > "Firma de remitente".
+    - Pestaña Inicio > "Nuevo correo electrónico". En el grupo Incluir de la pestaña Mensaje, elegir Firma
+      > Firmas, que abre la pantalla "Firmas y plantilla". Clic en el botón Nueva, y utilizamos la sección
+      "Editar firma" para crearla.
+    correcta: 3
+  - n: 15
+    enunciado: Con respecto a la definición de Grupos de envío o recepción en Outlook, ¿cuál de los siguientes
+      enunciados es INCORRECTO?
+    opciones:
+    - Es posible programarlo para que haga un envío o recepción automático cada 30 minutos.
+    - No se puede crear un grupo de envío o recepción con una sola cuenta.
+    - Es posible programarlo para que haga un envío o recepción al salir de la aplicación.
+    - El grupo se crea de forma predeterminada es "Todas las cuentas".
+    correcta: 1
+  - n: 16
+    enunciado: ¿Cuál de las siguientes combinaciones de elementos es correcta con respecto a las "Opciones
+      de navegación" del Panel de navegación de Outlook?
+    opciones:
+    - Correo, Calendario y Bandejas.
+    - Notas, Correo y Favoritos.
+    - Bandejas, Tareas y Notas.
+    - Calendario, Personas y Carpetas.
+    correcta: 3
+  - n: 17
+    enunciado: En las Propiedades de un nuevo mensaje de Outlook que vamos a enviar, podemos configurar
+      las "Opciones de entrega". ¿Cuál de las siguientes sentencias es correcta con respecto a esta configuración?
+    opciones:
+    - Es posible configurar que la respuesta se envíe a una cuenta diferente de la que envía el mensaje.
+    - No es posible configurar que la respuesta se envíe a una cuenta diferente de la que envía el mensaje.
+    - Los mensajes no pueden tener caducidad.
+    - No es posible asignarle una categoría.
+    correcta: 0
+  - n: 18
+    enunciado: Outlook permite organizar los mensajes agrupados por conversaciones. ¿Cuál de las siguientes
+      opciones es correcta con respecto a esta agrupación?
+    opciones:
+    - Los mensajes agrupados requieren tener el Asunto idéntico. Se puede aplicar a carpetas individuales
+      o a todos los buzones.
+    - Los mensajes agrupados no requieren tener un Asunto idéntico, es suficiente con que sean contestaciones
+      sobre un mensaje original. Se aplica a todos los buzones.
+    - Los mensajes agrupados requieren tener el Asunto idéntico. Solo se aplica a todos los buzones.
+    - Los mensajes se agrupan por remitente, no importando el Asunto o si son contestaciones de otro mensaje.
+    correcta: 0
+  - n: 19
+    enunciado: La red precursora de la actual Internet fue puesta en marcha por una agencia del Departamento
+      de Defensa de los Estados Unidos de América. ¿Cuál era el nombre de esta red?
+    opciones:
+    - MegaWAN.
+    - ARPANET.
+    - IoT.
+    - GSM.
+    correcta: 1
+  - n: 20
+    enunciado: Según el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de
+      información administrativa y atención al ciudadano, ¿con qué mecanismo podrá acordarse de que desde
+      las oficinas de información y atención de una Administración pueda ofrecerse a los ciudadanos la
+      información administrativa de las otras Administraciones Públicas?
+    opciones:
+    - Mediante ley.
+    - Mediante convenio de colaboración.
+    - Por Real Decreto.
+    - Por Acuerdo Administración Sindicatos.
+    correcta: 1
+  - n: 21
+    enunciado: 'De acuerdo con el Real Decreto 208/1996, señale la afirmación correcta en relación con
+      la información general:'
+    opciones:
+    - Se facilitará obligatoriamente a los ciudadanos, sin exigir para ello la acreditación de legitimación
+      alguna.
+    - Sólo podrá ser facilitada a las personas que tengan la condición de interesados en cada procedimiento
+      o a sus representantes legales.
+    - Podrá en todo caso referirse a datos de carácter personal que afecten de alguna forma a la intimidad
+      o privacidad de las personas físicas.
+    - Se utilizarán los medios de difusión que en cada circunstancia resulten adecuados, priorizando aquellos
+      que permitan la información presencial.
+    correcta: 0
+  - n: 22
+    enunciado: 'De conformidad con el artículo 15 del Real Decreto 951/2005, de 29 de julio, por el que
+      se establece el marco general para la mejora de la calidad en la Administración General del Estado,
+      para que las quejas y sugerencias presentadas por correo electrónico o a través de Internet sean
+      válidas:'
+    opciones:
+    - Deberán enviarse en los 5 días siguientes a que se produjeron los hechos que alegan.
+    - Los interesados deberán remitir una copia de la misma por correo postal.
+    - Deberán cumplimentarse en el modelo normalizado.
+    - Deberán estar suscritas con la firma electrónica del interesado.
+    correcta: 3
+  - n: 23
+    enunciado: 'El número telefónico de carácter administrativo de la Administración General del Estado
+      a través del cual se informa sobre diferentes trámites y gestiones, estando especializado en información
+      relacionada con empleo público, becas, ayudas y subvenciones o localización de teléfonos y direcciones
+      de todas las administraciones públicas es el:'
+    opciones:
+    - '034'
+    - '060'
+    - '912730000'
+    - No existe un número telefónico único de información en la Administración General del Estado.
+    correcta: 1
+  - n: 24
+    enunciado: 'Según la Ley 39/2015, la copia de un documento público administrativo o privado original
+      cualquiera que sea su soporte, realizada por los órganos competentes de las Administraciones Públicas
+      en las que quede garantizada la identidad del órgano que ha realizado la copia y su contenido se
+      denomina:'
+    opciones:
+    - Copia cotejada.
+    - Copia original.
+    - Copia auténtica.
+    - Copia electrónica única.
+    correcta: 2
+  - n: 25
+    enunciado: ¿Cuál de las siguientes opciones NO forma parte de las funciones básicas de un sistema
+      operativo?
+    opciones:
+    - Edición de vídeo.
+    - Sistema de archivos.
+    - Controlador de dispositivos.
+    - Sistema de comunicaciones.
+    correcta: 0
+  - n: 26
+    enunciado: ¿Cuál de los siguientes es el propósito de la Minería de Datos?
+    opciones:
+    - Almacenar datos de uso de las aplicaciones para dispositivos móviles.
+    - Guardar y recuperar las copias de seguridad de los datos.
+    - Descubrir patrones dentro de grandes volúmenes de conjuntos de datos.
+    - Compartir datos en la nube mediante repositorios compartidos.
+    correcta: 2
+  - n: 27
+    enunciado: ¿Cuál de las siguientes afirmaciones sobre sistemas operativos es FALSA?
+    opciones:
+    - Ubuntu es una distribución de Linux.
+    - Windows es propiedad de Microsoft.
+    - Android es un sistema operativo.
+    - Los ordenadores de Apple no usan sistema operativo.
+    correcta: 3
+  - n: 28
+    enunciado: En Windows 10, si queremos cambiar de usuario para iniciar sesión como un usuario distinto,
+      ¿cuál de las siguientes es la opción correcta?
+    opciones:
+    - Clic en el botón Inicio de la barra de tareas. A continuación, en el lado izquierdo del menú Inicio,
+      seleccionar el icono de nombre de cuenta (o imagen) > Cambiar de usuario.
+    - Es necesario apagar el ordenador y volver a acceder, introduciendo la cuenta del nuevo usuario.
+    - Clic en el botón Inicio de la barra de tareas. A continuación, en el lado izquierdo del menú Inicio,
+      seleccionar Inicio/Apagado > Cambiar de usuario.
+    - No es posible tener más de un usuario en el mismo ordenador con Windows 10.
+    anulada: true
+  - n: 29
+    enunciado: 'Indique la herramienta de Windows a la que corresponde la siguiente descripción "editor
+      de texto incluido en el sistema operativo de funcionalidades muy simples":'
+    opciones:
+    - Herramienta Recortes.
+    - Bloc de notas.
+    - Windows Media Player.
+    - Escritorio remoto.
+    correcta: 1
+  - n: 30
+    enunciado: ¿Qué es un acceso directo en Windows 10?
+    opciones:
+    - Es un perfil de permisos para acceder a Windows 10, similar al del Administrador.
+    - Es un fichero simbólico que podemos crear y que permite acceder a un determinado programa o archivo.
+    - Es una opción de acceso a la cuenta de otro usuario, que nos permite cambiar su contraseña sin ser
+      Administrador.
+    - Es una sección del Explorador de archivos en la que encontramos los últimos archivos eliminados.
+    correcta: 1
+  - n: 31
+    enunciado: 'Entre los accesorios de Windows 10 hay dos editores de texto: Bloc de notas y WordPad.
+      ¿Cuál de las siguientes características sólo está disponible en WordPad?'
+    opciones:
+    - Permite insertar imágenes en un documento.
+    - Permite cambiar el tipo y tamaño de la fuente.
+    - Permite incluir un pie de página.
+    - Permite abrir ficheros de texto con extensión .txt
+    correcta: 0
+  - n: 32
+    enunciado: ¿Cuál de las siguientes opciones es correcta con relación a la pestaña Buscar, en el Explorador
+      de archivos de Windows 10?
+    opciones:
+    - Esta pestaña está siempre visible en el Explorador de archivos.
+    - Esta pestaña no existe. Las búsquedas se muestran bajo la pestaña Archivo.
+    - Esta pestaña sólo aparece una vez comenzada una búsqueda en el Explorador.
+    - Esta pestaña no existe. Las búsquedas se muestran bajo la pestaña Vista.
+    correcta: 2
+  - n: 33
+    enunciado: ¿Cuál de las siguientes funciones de Word NO está basada en el uso de hipervínculos?
+    opciones:
+    - Vínculo.
+    - Referencia cruzada.
+    - Marcador.
+    - Dividir.
+    correcta: 3
+  - n: 34
+    enunciado: ¿Cuál de las siguientes opciones es correcta con respecto a ordenar los datos de una tabla
+      de Word?
+    opciones:
+    - Es posible, haciendo clic con el botón secundario del ratón sobre la tabla, y en el menú desplegable,
+      Propiedades > Ordenar.
+    - No es posible si la tabla está hecha en Word. Si está hecha en Excel, podemos ordenarla antes de
+      incrustarla en el texto.
+    - Es posible, situando el cursor dentro de la tabla, y pulsando el botón Ordenar de la pestaña Inicio
+      de la cinta de opciones de Word.
+    - Es posible, seleccionando la columna y haciendo clic con el botón secundario del ratón, y en el
+      menú desplegable, Ordenar.
+    correcta: 2
+  - n: 35
+    enunciado: De forma predeterminada Word presenta una barra encima de la cinta de opciones, con los
+      iconos para Guardar, Deshacer y Rehacer. ¿Qué nombre tiene esta barra?
+    opciones:
+    - Barra de estado.
+    - Barra de tareas.
+    - Barra de programación.
+    - Barra de herramientas de acceso rápido.
+    correcta: 3
+  - n: 36
+    enunciado: Al hacer clic en el botón "Buscar" de la pestaña "Inicio" de Word, ¿cuál de los siguientes
+      comportamientos es el correcto?
+    opciones:
+    - 'Se abre la ventana "Navegación" con el campo para escribir la búsqueda, y tres pestañas: Títulos,
+      Páginas y Resultados.'
+    - Se abre la ventana emergente "Encontrar" sólo con el campo para escribir la búsqueda.
+    - Se abre la ventana "Búsqueda" sólo con el campo para escribir la búsqueda.
+    - 'Se abre la ventana "Buscar y Reemplazar" con dos pestañas: Buscar y Reemplazar.'
+    correcta: 0
+  - n: 37
+    enunciado: Queremos insertar en un documento Word una ilustración que muestre un gráfico de superficie
+      y poder editar los datos que alimentan el gráfico. ¿Cuál de los siguientes tipos de ilustración
+      de la pestaña Insertar deberemos utilizar?
+    opciones:
+    - Formas.
+    - Gráfico.
+    - SmartArt.
+    - Iconos.
+    correcta: 1
+  - n: 38
+    enunciado: En una consulta de Access, el campo PVP es un campo calculado que multiplica el valor del
+      campo Precio por un número. ¿Cuál es el comportamiento del campo PVP si modifico el valor de un
+      Precio en la Vista Hoja de Datos de la consulta?
+    opciones:
+    - No permite cambiar el valor del campo Precio si se utiliza en un campo calculado.
+    - Permanece con el precio calculado en la creación del registro.
+    - Se recalcula una vez que se cierre la tabla y se vuelva a abrir.
+    - Se recalcula en el mismo momento que salimos del campo Precio.
+    correcta: 3
+  - n: 39
+    enunciado: En Access un campo de una tabla puede estar o no indexado. ¿Cuál de las siguientes opciones
+      es correcta con respecto a la indexación?
+    opciones:
+    - Al indexar un campo se crea un índice que acelera las ordenaciones, pero no las búsquedas. Es posible
+      crearlo sin duplicado, con lo que se prohíbe introducir valores duplicados en el campo.
+    - Al indexar un campo se crea un índice que acelera las búsquedas y las ordenaciones. No hay relación
+      entre la creación de índices y la posibilidad o no de valores duplicados.
+    - Al indexar un campo se crea un índice que acelera las ordenaciones, pero no las búsquedas. No hay
+      relación entre la creación de índices y la posibilidad o no de valores duplicados.
+    - Al indexar un campo se crea un índice que acelera las búsquedas y las ordenaciones. Es posible crearlo
+      sin duplicado, con lo que se prohíbe introducir valores duplicados en el campo.
+    correcta: 3
+  - n: 40
+    enunciado: ¿Cuál de las siguientes opciones es correcta con respecto a la función "Divisor de bases
+      de datos" en Access 2019?
+    opciones:
+    - Es un asistente para mover las tablas desde la base de datos actual a una nueva base de datos back-end.
+    - Es un asistente que permite encontrar errores de programación en los módulos de la base de datos
+      actual.
+    - Es un asistente de compresión de la base de datos que permite seleccionar el rango de compresión.
+      A mayor compresión ocupa menos espacio, pero es más lenta la recuperación de datos.
+    - Es un asistente para dividir las tablas muy grandes en dos, una operativa y otra de archivo. En
+      base a ciertos criterios (fecha, longitud, etc.) las filas de la tabla pasarán a una u otra tabla.
+    correcta: 0
+  - n: 41
+    enunciado: Si queremos cifrar con contraseña una base de datos de Access, ¿qué paso previo debemos
+      realizar?
+    opciones:
+    - Es necesario tener el fichero con la base de datos en una carpeta local.
+    - Es necesario abrir la base de datos en modo exclusivo.
+    - Es necesario revisar la privacidad de la cuenta.
+    - En necesario deshabilitar las actualizaciones de Windows.
+    correcta: 1
+  - n: 42
+    enunciado: Al diseñar una tabla de Access, ¿qué propiedad nos permite limitar los valores que se pueden
+      introducir en un campo?
+    opciones:
+    - Alineación del texto.
+    - Valor predeterminado.
+    - Regla de validación.
+    - Campo calculado.
+    correcta: 2
+  - n: 43
+    enunciado: ¿Cuál de las siguientes opciones NO corresponde a un origen de registros válido para un
+      informe de Access?
+    opciones:
+    - Tabla.
+    - Consulta con nombre.
+    - Módulo.
+    - Consulta incrustada.
+    correcta: 2
+  - n: 44
+    enunciado: '¿Cuál de los siguientes es el significado correcto para el carácter # en la definición
+      de una máscara de entrada en un campo de una tabla Access?'
+    opciones:
+    - El usuario solamente puede introducir una letra.
+    - El usuario solamente puede introducir un dígito (0 a 9).
+    - El usuario solamente puede introducir una letra minúscula o un espacio.
+    - El usuario puede escribir un dígito, espacio, signo más o signo menos. Si se omite, Access escribe
+      un espacio en blanco.
+    correcta: 3
+  - n: 45
+    enunciado: ¿Cuál de los siguientes procedimientos permite cambiar el nivel de protección contra correo
+      electrónico no deseado en Outlook 2019?
+    opciones:
+    - Hacer clic en Inicio > Enviar y recibir > Opciones > Opciones de correo no deseado.
+    - Hacer clic en Inicio > Correo no deseado > Opciones para el correo electrónico no deseado.
+    - Hacer clic en Inicio > Enviar y recibir > Correo no deseado > Opciones de correo no deseado.
+    - Hacer clic en Inicio > Eliminar > Limpiar > Limpiar carpeta y subcarpetas.
+    correcta: 1
+  - n: 46
+    enunciado: ¿Cuál es la utilidad de la opción "Limpiar carpeta" de la pestaña Inicio de la cinta de
+      opciones de Outlook?
+    opciones:
+    - Evalúa la carpeta seleccionada para hallar correo no deseado y obtener los remitentes no deseados.
+    - Elimina todos los mensajes de correo de la carpeta seleccionada con información no legible o corrupta.
+    - Evalúa si un remitente no deseado establecido tiene mensajes en la carpeta actual.
+    - Quita los mensajes redundantes de todas las conversaciones de la carpeta seleccionada.
+    correcta: 3
+  - n: 47
+    enunciado: En un nuevo correo electrónico de Outlook 2019, ¿cuál es la utilidad de la opción Formato
+      de texto > Edición > Buscar?
+    opciones:
+    - Buscar contactos de Outlook para incluirlos como destinatarios del correo.
+    - Buscar otros mensajes relacionados por el destinatario del correo.
+    - Buscar y reemplazar texto, con opciones de búsqueda avanzada.
+    - Buscar en el Asistente para programación tiempo libre del destinatario para una reunión.
+    correcta: 2
+  - n: 48
+    enunciado: ¿Cuál de los siguientes protocolos está diseñado para cargar y descargar archivos de un
+      servidor de Internet?
+    opciones:
+    - SNMP.
+    - FTP.
+    - LDAP.
+    - DNS.
+    correcta: 1
+  - n: 49
+    enunciado: ¿A cuál de los siguientes tipos de comercio electrónico pertenecerá una tienda que venda
+      alimentos online al por menor?
+    opciones:
+    - B2B (Business to Business). Operaciones comerciales entre empresas.
+    - B2C (Business to Consumer). Operaciones comerciales entre empresas y consumidores finales.
+    - B2G (Business to Government). Operaciones comerciales entre empresas y gobierno.
+    - C2C (Consumer to Consumer). Operaciones comerciales entre consumidores finales.
+    correcta: 1
+  - n: 50
+    enunciado: Algunas páginas web utilizan preguntas de tipo CAPTCHA. ¿Cuál es su propósito?
+    opciones:
+    - Son un sistema de autenticación que puede sustituir a un certificado electrónico a la hora de verificar
+      la identidad del usuario.
+    - Sirven para cambiar el código de la página web, cambiando su presentación y formato.
+    - Se utilizan para distinguir cuándo el usuario es un humano o un programa automático (bot).
+    - Son juegos sencillos con imágenes y textos, con una función exclusivamente lúdica.
+    correcta: 2
+  reserva:
+  - n: 1
+    enunciado: ¿Cuál de los siguientes es un sistema gestor de base de datos (SGBD)?
+    opciones:
+    - Android.
+    - PowerShell.
+    - Windows.
+    - Microsoft SQL Server.
+    correcta: 3
+  - n: 2
+    enunciado: ¿Cuál de las siguientes formas de abrir el Explorador de archivos de Windows NO es válida?
+    opciones:
+    - Clic con el botón derecho del ratón en Inicio > Explorador de archivos.
+    - Clic izquierdo de ratón en Inicio y escribir Explorador de archivos.
+    - Combinación de teclas Windows + E.
+    - Ir a Inicio > Configuración de Windows > Sistema > Explorador de archivos.
+    correcta: 3
+  - n: 3
+    enunciado: ¿Qué es una Conversación de Outlook?
+    opciones:
+    - Es un chat de mensajería instantánea abierto con Outlook.
+    - Es el conjunto de mensajes recibidos y enviados en misma cuenta de correo.
+    - Es un hilo de mensajes en el que se incluye el primer mensaje y sus respuestas.
+    - Es el hilo de un mensaje marcado para seguimiento y las alertas recibidas.
+    correcta: 2
+  - n: 4
+    enunciado: En Excel, dentro de la pestaña "Diseño de página" de la cinta de opciones, ¿cuál es la
+      utilidad de la opción Fondo?
+    opciones:
+    - Permite elegir una imagen para el fondo de la hoja.
+    - Configurar las propiedades del fondo de la hoja, como color o visualización de la rejilla.
+    - Establecer el área de impresión de la hoja.
+    - Establecer el tamaño de página.
+    correcta: 0
+  - n: 5
+    enunciado: En una tabla de Access ¿qué contiene un campo con el tipo de datos 'Datos adjuntos'?
+    opciones:
+    - Texto o combinaciones de texto y números que se almacenan como texto y se usan como una dirección
+      de hipervínculo.
+    - Texto o combinaciones de texto y números a las que se puede dar formato mediante controles de color
+      y fuente.
+    - Documentos, presentaciones, imágenes y otros tipos de archivos admitidos.
+    - Bloques extensos de texto.
+    correcta: 2

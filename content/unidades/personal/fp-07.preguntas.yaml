@@ -1,0 +1,155 @@
+- id: fp-07-q01
+  enunciado: "Según el artículo 9.1 del TREBEP, los funcionarios de carrera están vinculados a una Administración Pública por una relación:"
+  opciones:
+    - "Laboral, regulada por el Estatuto de los Trabajadores."
+    - "Contractual, regulada por el Derecho Civil."
+    - "Mixta, administrativa y laboral a la vez."
+    - "Estatutaria, regulada por el Derecho Administrativo."
+  correcta: 3
+  explicacion: "El art. 9.1 TREBEP define a los funcionarios de carrera como vinculados por una relación estatutaria regulada por el Derecho Administrativo, en virtud de nombramiento legal. El contrato de trabajo es propio del personal laboral (art. 11)."
+  fuente: "TREBEP, art. 9.1"
+  cita: "por una relación estatutaria regulada por el Derecho Administrativo"
+  dificultad: 1
+
+- id: fp-07-q02
+  enunciado: "Según el TREBEP, los funcionarios interinos son nombrados con carácter temporal por razones:"
+  opciones:
+    - "De confianza o asesoramiento especial."
+    - "Expresamente justificadas de necesidad y urgencia."
+    - "De oportunidad apreciadas libremente por el órgano competente."
+    - "De ahorro en los gastos de personal."
+  correcta: 1
+  explicacion: "El art. 10.1 TREBEP exige razones expresamente justificadas de necesidad y urgencia. La confianza o el asesoramiento especial caracterizan al personal eventual (art. 12)."
+  fuente: "TREBEP, art. 10.1"
+  cita: "por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal"
+  dificultad: 1
+
+- id: fp-07-q03
+  enunciado: "Según el artículo 10.2 del TREBEP, el nombramiento como funcionario interino:"
+  opciones:
+    - "En ningún caso da lugar al reconocimiento de la condición de funcionario de carrera."
+    - "Da lugar a la condición de funcionario de carrera a los tres años de servicio."
+    - "Permite acceder a funcionario de carrera sin proceso selectivo si la plaza sigue vacante."
+    - "Da derecho a consolidar la plaza tras superar un periodo de prácticas."
+  correcta: 0
+  explicacion: "El art. 10.2 TREBEP dice que el nombramiento derivado de los procedimientos de selección de interinos en ningún caso dará lugar al reconocimiento de la condición de funcionario de carrera."
+  fuente: "TREBEP, art. 10.2"
+  cita: "en ningún caso dará lugar al reconocimiento de la condición de funcionario de carrera."
+  dificultad: 1
+
+- id: fp-07-q04
+  enunciado: "¿Durante cuánto tiempo puede nombrarse un funcionario interino por exceso o acumulación de tareas?"
+  opciones:
+    - "Un máximo de seis meses dentro de un periodo de doce meses."
+    - "Un máximo de doce meses dentro de un periodo de veinticuatro meses."
+    - "Un máximo de nueve meses dentro de un periodo de dieciocho meses."
+    - "Un máximo de tres años, ampliable doce meses más."
+  correcta: 2
+  explicacion: "El art. 10.1.d) TREBEP fija un plazo máximo de nueve meses dentro de un periodo de dieciocho meses. Los tres años ampliables doce meses corresponden a los programas de carácter temporal."
+  fuente: "TREBEP, art. 10.1.d)"
+  cita: "El exceso o acumulación de tareas por plazo máximo de nueve meses, dentro de un periodo de dieciocho meses."
+  dificultad: 1
+
+- id: fp-07-q05
+  enunciado: "Según el TREBEP, los programas de carácter temporal que justifican el nombramiento de funcionarios interinos no podrán durar más de:"
+  opciones:
+    - "Dos años, ampliables hasta seis meses más por ley."
+    - "Tres años, ampliables hasta doce meses más por ley."
+    - "Nueve meses dentro de un periodo de dieciocho meses."
+    - "Cinco años, sin posibilidad de ampliación."
+  correcta: 1
+  explicacion: "El art. 10.1.c) TREBEP limita los programas de carácter temporal a tres años, ampliables hasta doce meses más por las leyes de Función Pública que desarrollen el Estatuto."
+  fuente: "TREBEP, art. 10.1.c)"
+  cita: "que no podrán tener una duración superior a tres años, ampliable hasta doce meses más por las leyes de Función Pública"
+  dificultad: 2
+
+- id: fp-07-q06
+  enunciado: "Según el artículo 10.2 del TREBEP, los procedimientos de selección del personal funcionario interino se rigen por los principios de:"
+  opciones:
+    - "Igualdad, mérito, capacidad, antigüedad y urgencia."
+    - "Mérito, capacidad, confianza, publicidad y agilidad."
+    - "Igualdad, publicidad, transparencia, eficacia y economía."
+    - "Igualdad, mérito, capacidad, publicidad y celeridad."
+  correcta: 3
+  explicacion: "El art. 10.2 TREBEP exige procedimientos públicos regidos por los principios de igualdad, mérito, capacidad, publicidad y celeridad, con la finalidad de la cobertura inmediata del puesto."
+  fuente: "TREBEP, art. 10.2"
+  cita: "rigiéndose en todo caso por los principios de igualdad, mérito, capacidad, publicidad y celeridad"
+  dificultad: 2
+
+- id: fp-07-q07
+  enunciado: "Cuando la interinidad finaliza por la cobertura reglada del puesto por personal funcionario de carrera, el interino:"
+  opciones:
+    - "Cesa sin derecho a compensación alguna."
+    - "Percibe veinte días de retribuciones por año de servicio."
+    - "Percibe doce días de retribuciones por año de servicio."
+    - "Pasa a una bolsa preferente con derecho a indemnización."
+  correcta: 0
+  explicacion: "El art. 10.3 TREBEP dice que la Administración formaliza de oficio el fin de la interinidad, sin derecho a compensación alguna, por cobertura reglada, supresión o amortización del puesto, fin del plazo autorizado o fin de la causa del nombramiento."
+  fuente: "TREBEP, art. 10.3"
+  cita: "además de por las previstas en el artículo 63, sin derecho a compensación alguna"
+  dificultad: 2
+
+- id: fp-07-q08
+  enunciado: "Un funcionario interino fue nombrado por existencia de plaza vacante. Si transcurren tres años desde su nombramiento sin que se haya publicado la convocatoria para cubrirla:"
+  opciones:
+    - "El interino adquiere la condición de funcionario de carrera."
+    - "El nombramiento se prorroga automáticamente un año más."
+    - "Se produce el fin de la relación de interinidad."
+    - "El interino pasa a ser personal laboral indefinido."
+  correcta: 2
+  explicacion: "El art. 10.4 TREBEP dice que transcurridos tres años desde el nombramiento se producirá el fin de la relación de interinidad. Solo puede permanecer si la convocatoria se publicó dentro de esos tres años."
+  fuente: "TREBEP, art. 10.4"
+  cita: "transcurridos tres años desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad"
+  dificultad: 2
+
+- id: fp-07-q09
+  enunciado: "Según el Real Decreto-ley 6/2023, en la Administración del Estado el funcionario interino toma posesión:"
+  opciones:
+    - "En el plazo de quince días naturales desde el nombramiento."
+    - "En el plazo de un mes desde la publicación del nombramiento."
+    - "En el plazo de tres días hábiles desde el nombramiento."
+    - "Al día siguiente al del nombramiento."
+  correcta: 3
+  explicacion: "El art. 114.12 RDL 6/2023 dice que el personal funcionario interino y eventual toma posesión al día siguiente al del nombramiento. Los quince días naturales (o un mes con cambio de residencia) son para el funcionario de carrera."
+  fuente: "Real Decreto-ley 6/2023, art. 114.12"
+  cita: "En el caso del personal funcionario interino y eventual, la toma de posesión se producirá al día siguiente al del nombramiento."
+  dificultad: 2
+
+- id: fp-07-q10
+  enunciado: "Según la disposición adicional decimoséptima del TREBEP, el incumplimiento del plazo máximo de permanencia da lugar para el funcionario interino a una compensación equivalente a:"
+  opciones:
+    - "Treinta y tres días de retribuciones por año, con un máximo de veinticuatro mensualidades."
+    - "Veinte días de retribuciones fijas por año de servicio, con un máximo de doce mensualidades."
+    - "Doce días de retribuciones fijas por año de servicio, sin límite máximo."
+    - "Veinte días de retribuciones fijas por año de servicio, con un máximo de nueve mensualidades."
+  correcta: 1
+  explicacion: "La disposición adicional decimoséptima.4 fija veinte días de retribuciones fijas por año de servicio, prorrateando por meses los periodos inferiores al año, hasta un máximo de doce mensualidades."
+  fuente: "TREBEP, disposición adicional decimoséptima.4"
+  cita: "equivalente a veinte días de sus retribuciones fijas por año de servicio, prorrateándose por meses los períodos de tiempo inferiores a un año, hasta un máximo de doce mensualidades."
+  dificultad: 3
+
+- id: fp-07-q11
+  enunciado: "Excepcionalmente, un funcionario interino nombrado por vacante puede permanecer en la plaza más allá de tres años desde su nombramiento:"
+  opciones:
+    - "Si la convocatoria se publicó dentro de esos tres años, hasta su resolución."
+    - "Si acredita más de cinco años de servicios prestados en la Administración."
+    - "Si lo solicita y lo autoriza expresamente el Subsecretario del Departamento."
+    - "Si obtiene una evaluación del desempeño favorable en el último año."
+  correcta: 0
+  explicacion: "El art. 10.4 TREBEP permite permanecer hasta la resolución de la convocatoria si esta se publicó dentro de los tres años desde el nombramiento, sin que el cese posterior dé lugar a compensación económica."
+  fuente: "TREBEP, art. 10.4"
+  cita: "siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino"
+  dificultad: 3
+
+- id: fp-07-q12
+  enunciado: "La disposición adicional decimoséptima del TREBEP excluye expresamente la compensación por incumplimiento del plazo máximo de permanencia cuando la relación termina por:"
+  opciones:
+    - "Jubilación forzosa o incapacidad permanente total."
+    - "Pérdida sobrevenida de la nacionalidad española."
+    - "Causas disciplinarias o renuncia voluntaria."
+    - "Superación de un proceso selectivo de otro cuerpo."
+  correcta: 2
+  explicacion: "La disposición adicional decimoséptima.4 dice que no habrá derecho a compensación cuando la finalización de la relación de servicio sea por causas disciplinarias o por renuncia voluntaria."
+  fuente: "TREBEP, disposición adicional decimoséptima.4"
+  cita: "No habrá derecho a compensación en caso de que la finalización de la relación de servicio sea por causas disciplinarias ni por renuncia voluntaria."
+  dificultad: 3

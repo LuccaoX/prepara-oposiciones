@@ -36,7 +36,8 @@ function wantedFiles(index) {
   return Object.entries(index.units).flatMap(([id, meta]) => [
     { kind: "unidades", id, hash: meta.hash, key: fileKey("unidades", id, meta.hash) },
     { kind: "preguntas", id, hash: meta.qhash, key: fileKey("preguntas", id, meta.qhash) },
-  ]);
+  ]).concat(index.exams.map((e) => (
+    { kind: "examenes", id: e.id, hash: e.hash, key: fileKey("examenes", e.id, e.hash) })));
 }
 
 async function inBatches(items, worker, onProgress = () => {}) {
@@ -127,9 +128,21 @@ export async function loadQuestions(index, unitIds) {
   await inBatches(absent, async (id) => add(await readFile("preguntas", id, index.units[id].qhash)));
 }
 
+/** A past exam of this oposición, from the device first; kept in `index.examContent`. */
+export async function getExam(index, examId) {
+  if (index.examContent.has(examId)) return index.examContent.get(examId);
+  const meta = index.exams.find((e) => e.id === examId);
+  if (!meta) throw new Error("Este examen ya no está en el temario descargado.");
+  const exam = await readFile("examenes", examId, meta.hash);
+  index.examContent.set(examId, exam);
+  return exam;
+}
+
 /** Makes sure every question of these test items can be shown. */
-export function loadItems(index, items) {
-  return loadQuestions(index, unitsOfItems(index, items));
+export async function loadItems(index, items) {
+  const exams = new Set(items.filter((it) => it.kind === "exam").map((it) => it.exam));
+  await Promise.all([loadQuestions(index, unitsOfItems(index, items)),
+    ...[...exams].map((id) => getExam(index, id))]);
 }
 
 /** How much of the syllabus is on the device. */

@@ -1,0 +1,155 @@
+- id: gp-03-q01
+  enunciado: "Según el artículo 75.1 de la LGP, bajo la superior autoridad del Ministro de Economía, las funciones de Ordenador General de pagos del Estado competen a:"
+  opciones:
+    - "El Director General del Tesoro y Política Financiera."
+    - "El Interventor General de la Administración del Estado."
+    - "El Director General de Presupuestos."
+    - "El Subsecretario de cada departamento ministerial."
+  correcta: 0
+  explicacion: "El art. 75.1 LGP atribuye las funciones de Ordenador General de pagos del Estado al Director General del Tesoro y Política Financiera. Los ministerios reconocen las obligaciones e interesan el pago, pero no ordenan el pago."
+  fuente: "LGP, art. 75.1"
+  cita: "competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado"
+  dificultad: 1
+
+- id: gp-03-q02
+  enunciado: "Según el artículo 75.3 de la LGP, con carácter general, las órdenes de pago se expedirán a favor de:"
+  opciones:
+    - "La Habilitación del órgano gestor del gasto."
+    - "El acreedor que figura en la propuesta de pago."
+    - "La Caja pagadora del departamento ministerial."
+    - "La entidad de crédito en la que cobra el acreedor."
+  correcta: 1
+  explicacion: "La regla general es expedir la orden de pago a favor del acreedor de la propuesta de pago. Solo en los supuestos que se regulen pueden expedirse a favor de Habilitaciones, Cajas pagadoras u otros agentes mediadores."
+  fuente: "LGP, art. 75.3"
+  cita: "Las órdenes de pago se expedirán a favor del acreedor que figura en la correspondiente propuesta de pago"
+  dificultad: 1
+
+- id: gp-03-q03
+  enunciado: "Según la Orden PRE/1576/2002, el pago de las obligaciones a cargo de la Administración General del Estado se efectuará, con carácter general, mediante:"
+  opciones:
+    - "Cheque nominativo."
+    - "Pago en efectivo en la Caja del Tesoro."
+    - "Transferencia bancaria."
+    - "Adeudo domiciliado en la cuenta del Tesoro."
+  correcta: 2
+  explicacion: "El apartado noveno.1 de la Orden establece la transferencia bancaria contra la cuenta del Tesoro como forma de pago. El cheque nominativo no a la orden es excepcional."
+  fuente: "Orden PRE/1576/2002, apartado noveno.1"
+  cita: "El pago de las obligaciones a cargo de la Administración General del Estado se efectuará mediante transferencia bancaria"
+  dificultad: 1
+
+- id: gp-03-q04
+  enunciado: "Según el artículo 25 de la LGP, salvo lo establecido por leyes especiales, el derecho a exigir el pago de las obligaciones ya reconocidas o liquidadas prescribe a los:"
+  opciones:
+    - "Cinco años."
+    - "Tres años."
+    - "Diez años."
+    - "Cuatro años."
+  correcta: 3
+  explicacion: "El art. 25.1 LGP fija cuatro años tanto para el derecho al reconocimiento de la obligación como para el derecho a exigir el pago de las ya reconocidas."
+  fuente: "LGP, art. 25.1"
+  cita: "Salvo lo establecido por leyes especiales, prescribirán a los cuatro años"
+  dificultad: 1
+
+- id: gp-03-q05
+  enunciado: "Según el artículo 107 de la LGP, en la expedición de las órdenes de pago el Ordenador de Pagos aplicará:"
+  opciones:
+    - "Criterios objetivos, como la fecha de recepción o el importe."
+    - "El orden de prioridad que fije cada ministerio gestor del gasto."
+    - "La preferencia de los acreedores con créditos de mayor importe."
+    - "Las instrucciones que dicte la Intervención General en cada caso."
+  correcta: 0
+  explicacion: "El art. 107 exige criterios objetivos, tales como la fecha de recepción, el importe de la operación, la aplicación presupuestaria y la forma de pago, entre otros."
+  fuente: "LGP, art. 107"
+  cita: "El Ordenador de Pagos aplicará criterios objetivos en la expedición de las órdenes de pago, tales como la fecha de recepción, el importe de la operación"
+  dificultad: 2
+
+- id: gp-03-q06
+  enunciado: "Según la Orden PRE/1576/2002, el pago de obligaciones de la AGE mediante cheque nominativo no a la orden:"
+  opciones:
+    - "Es la forma ordinaria de pago a las personas jurídicas."
+    - "Es excepcional y solo cabe para personas físicas."
+    - "Puede elegirlo cualquier acreedor al designar su cuenta."
+    - "Está prohibido en todo caso para la AGE."
+  correcta: 1
+  explicacion: "Excepcionalmente, cuando concurran circunstancias que lo justifiquen y solo para personas físicas, el Director General del Tesoro puede autorizar el pago mediante cheque nominativo no a la orden."
+  fuente: "Orden PRE/1576/2002, apartado noveno.1"
+  cita: "Excepcionalmente, cuando concurran circunstancias que lo justifiquen y sólo para las personas físicas, el Director General del Tesoro y Política Financiera podrá autorizar el pago mediante cheque nominativo no a la orden."
+  dificultad: 2
+
+- id: gp-03-q07
+  enunciado: "Según la Orden PRE/1576/2002, los pagos en formalización a conceptos del presupuesto de ingresos y a conceptos no presupuestarios:"
+  opciones:
+    - "Requieren autorización previa del Consejo de Ministros."
+    - "Solo pueden utilizarse en los pagos a justificar."
+    - "No producen variaciones efectivas de tesorería."
+    - "Se realizan mediante cheque nominativo no a la orden."
+  correcta: 2
+  explicacion: "La Orden permite cancelar obligaciones mediante pagos en formalización, que no producen variaciones efectivas de tesorería porque no hay salida real de fondos."
+  fuente: "Orden PRE/1576/2002, apartado noveno.1"
+  cita: "se podrán cancelar las obligaciones mediante pagos en formalización a conceptos del Presupuesto de ingresos y a conceptos no presupuestarios, que no producirán variaciones efectivas de tesorería"
+  dificultad: 2
+
+- id: gp-03-q08
+  enunciado: "Según el artículo 21.2 de la LGP, si las obligaciones de la Hacienda Pública estatal tienen por causa prestaciones o servicios, el pago no podrá efectuarse si:"
+  opciones:
+    - "No ha transcurrido un mes desde la realización de la prestación."
+    - "El acreedor no ha designado al menos dos cuentas bancarias."
+    - "No lo ha autorizado previamente el Tribunal de Cuentas."
+    - "El acreedor no ha cumplido o garantizado su prestación."
+  correcta: 3
+  explicacion: "El art. 21.2 impide pagar si el acreedor no ha cumplido o garantizado su correlativa obligación. Es la base del principio del servicio hecho."
+  fuente: "LGP, art. 21.2"
+  cita: "el pago no podrá efectuarse si el acreedor no ha cumplido o garantizado su correlativa obligación"
+  dificultad: 2
+
+- id: gp-03-q09
+  enunciado: "Según la Orden PRE/1576/2002, las propuestas de pago se expiden a favor de agentes mediadores en el pago, como Habilitaciones o Cajas pagadoras, entre otros supuestos, en el procedimiento para el pago de:"
+  opciones:
+    - "Las retribuciones del personal al servicio de la AGE."
+    - "Las certificaciones de obra a los contratistas."
+    - "Las subvenciones nominativas a entidades privadas."
+    - "Las devoluciones de ingresos indebidos."
+  correcta: 0
+  explicacion: "Los supuestos de agente mediador son: retribuciones de personal, prestaciones de clases pasivas, anticipos de caja fija, pagos a justificar y otros que autorice expresamente el Tesoro. En los demás casos la propuesta se expide a favor del acreedor directo."
+  fuente: "Orden PRE/1576/2002, apartado séptimo.2"
+  cita: "En el procedimiento para el pago de las retribuciones de personal al servicio de la Administración General del Estado."
+  dificultad: 2
+
+- id: gp-03-q10
+  enunciado: "Según el artículo 24 de la LGP, si la Administración no paga dentro de los tres meses siguientes al día de notificación del reconocimiento de la obligación, el interés de demora se abona:"
+  opciones:
+    - "Desde el día siguiente al reconocimiento de la obligación."
+    - "Desde que el acreedor, pasado ese plazo, lo reclame por escrito."
+    - "Desde la presentación de la factura en el registro."
+    - "Desde que vence el plazo, sin necesidad de reclamación."
+  correcta: 1
+  explicacion: "El art. 24 exige que, transcurridos los tres meses, el acreedor reclame por escrito el cumplimiento; desde entonces se abona el interés del art. 17.2. En materia tributaria, de contratación administrativa y de expropiación forzosa rige su legislación específica."
+  fuente: "LGP, art. 24"
+  cita: "desde que el acreedor, una vez transcurrido dicho plazo, reclame por escrito el cumplimiento de la obligación"
+  dificultad: 3
+
+- id: gp-03-q11
+  enunciado: "Según el artículo 75.2 de la LGP, las funciones de Ordenador general de pagos de las Entidades gestoras y Servicios comunes de la Seguridad Social competen a:"
+  opciones:
+    - "El Director General del Tesoro y Política Financiera."
+    - "El Interventor General de la Seguridad Social."
+    - "El Director General de la Tesorería General de la Seguridad Social."
+    - "El Director General del Instituto Nacional de la Seguridad Social."
+  correcta: 2
+  explicacion: "En la Seguridad Social, el Ordenador general de pagos es el Director General de la Tesorería General de la Seguridad Social; el del Estado es el Director General del Tesoro y Política Financiera."
+  fuente: "LGP, art. 75.2"
+  cita: "competen al Director General de la Tesorería General de la Seguridad Social las funciones de Ordenador general de pagos"
+  dificultad: 3
+
+- id: gp-03-q12
+  enunciado: "Según el artículo 21.1 de la LGP, las obligaciones de la Hacienda Pública estatal solo son exigibles cuando resulten de:"
+  opciones:
+    - "La ejecución de los presupuestos o de cualquier resolución judicial, firme o no."
+    - "Un contrato formalizado por órgano competente, aunque no exista crédito."
+    - "La ejecución de los presupuestos, siempre que el Tesoro tenga liquidez."
+    - "Los presupuestos, sentencia firme u operaciones no presupuestarias autorizadas."
+  correcta: 3
+  explicacion: "Son exigibles cuando resultan de la ejecución de los presupuestos, de sentencia judicial firme o de operaciones no presupuestarias legalmente autorizadas. Una resolución judicial no firme no basta, y sin crédito no puede adquirirse válidamente la obligación (art. 46)."
+  fuente: "LGP, art. 21.1"
+  cita: "sólo son exigibles cuando resulten de la ejecución de los presupuestos, de conformidad con lo dispuesto en esta Ley, de sentencia judicial firme o de operaciones no presupuestarias legalmente autorizadas"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: gp-01-q01
+  enunciado: "Según el artículo 73.1 de la Ley General Presupuestaria, la fase de gestión del gasto que sigue inmediatamente al compromiso de gasto es:"
+  opciones:
+    - "La ordenación del pago."
+    - "El pago material."
+    - "El reconocimiento de la obligación."
+    - "La aprobación del gasto."
+  correcta: 2
+  explicacion: "El orden del art. 73.1 LGP es: aprobación del gasto, compromiso de gasto, reconocimiento de la obligación, ordenación del pago y pago material."
+  fuente: "LGP, art. 73.1"
+  cita: "b) Compromiso de gasto. c) Reconocimiento de la obligación."
+  dificultad: 1
+
+- id: gp-01-q02
+  enunciado: "Según el artículo 73.2 de la LGP, el acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada, reservando a tal fin la totalidad o parte de un crédito presupuestario, es:"
+  opciones:
+    - "La aprobación."
+    - "El compromiso."
+    - "El reconocimiento de la obligación."
+    - "La retención de crédito."
+  correcta: 0
+  explicacion: "Es la definición literal de la aprobación del gasto. La retención de crédito (documento RC) es una operación contable previa que no figura entre las fases del art. 73."
+  fuente: "LGP, art. 73.2"
+  cita: "La aprobación es el acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada"
+  dificultad: 1
+
+- id: gp-01-q03
+  enunciado: "Según la LGP, ¿qué fase del gasto es un acto con relevancia jurídica para con terceros que vincula a la Hacienda Pública estatal a realizar el gasto?"
+  opciones:
+    - "La aprobación del gasto."
+    - "La retención de crédito."
+    - "La ordenación del pago."
+    - "El compromiso de gasto."
+  correcta: 3
+  explicacion: "El art. 73.3 LGP dice que el compromiso es un acto con relevancia jurídica para con terceros. La aprobación, en cambio, no implica relaciones con terceros."
+  fuente: "LGP, art. 73.3"
+  cita: "El compromiso es un acto con relevancia jurídica para con terceros, vinculando a la Hacienda Pública estatal"
+  dificultad: 1
+
+- id: gp-01-q04
+  enunciado: "En la Administración General del Estado, acordado el reconocimiento de la obligación, el servicio gestor expide normalmente el documento contable:"
+  opciones:
+    - "AD."
+    - "OK."
+    - "RC."
+    - "D."
+  correcta: 1
+  explicacion: "Según la regla 23 de la Instrucción de operatoria contable, todo reconocimiento de la obligación lleva implícita la propuesta de pago y se documenta en un OK. AD recoge autorización y compromiso, D solo el compromiso y RC la retención de crédito."
+  fuente: "Instrucción de operatoria contable (Orden de 1 de febrero de 1996), regla 23.3"
+  cita: "Una vez acordado el reconocimiento de la obligación, el Servicio gestor competente expedirá un documento OK"
+  dificultad: 1
+
+- id: gp-01-q05
+  enunciado: "Según el artículo 73.3 de la LGP, el compromiso acuerda la realización de gastos previamente aprobados por un importe:"
+  opciones:
+    - "Cierto o meramente aproximado."
+    - "Máximo y simplemente estimativo."
+    - "Determinado o determinable."
+    - "Exacto y definitivo desde el inicio."
+  correcta: 2
+  explicacion: "El compromiso se acuerda «por un importe determinado o determinable». La fórmula «cuantía cierta o aproximada» corresponde a la aprobación (art. 73.2)."
+  fuente: "LGP, art. 73.3"
+  cita: "la realización de gastos previamente aprobados, por un importe determinado o determinable"
+  dificultad: 2
+
+- id: gp-01-q06
+  enunciado: "Según el artículo 73.4 de la LGP, el reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se producirá:"
+  opciones:
+    - "Previa acreditación documental de la prestación o del derecho del acreedor."
+    - "Previo informe del Tesoro sobre la liquidez disponible para efectuar el pago."
+    - "Previa ordenación del pago por el Ordenador general de pagos del Estado."
+    - "Previa autorización expresa del Consejo de Ministros en todos los casos."
+  correcta: 0
+  explicacion: "El art. 73.4 exige la previa acreditación documental ante el órgano competente de la realización de la prestación o el derecho del acreedor. La ordenación del pago es una fase posterior al reconocimiento."
+  fuente: "LGP, art. 73.4"
+  cita: "previa acreditación documental ante el órgano competente de la realización de la prestación o el derecho del acreedor"
+  dificultad: 2
+
+- id: gp-01-q07
+  enunciado: "Según el artículo 74.1 de la LGP, ¿a quién corresponde fijar los límites por debajo de los cuales las competencias de gestión del gasto corresponden a los Secretarios de Estado y al Subsecretario del departamento?"
+  opciones:
+    - "Al Consejo de Ministros."
+    - "A la Intervención General de la Administración del Estado."
+    - "Al Ministro de Hacienda para todos los departamentos."
+    - "A los Ministros, en su respectivo departamento."
+  correcta: 3
+  explicacion: "El art. 74.1 atribuye a los Ministros fijar esos límites; por debajo de ellos, las competencias corresponden en su ámbito a los Secretarios de Estado y al Subsecretario."
+  fuente: "LGP, art. 74.1"
+  cita: "corresponderá a los Ministros, fijar los límites por debajo de los cuales las citadas competencias corresponderán"
+  dificultad: 2
+
+- id: gp-01-q08
+  enunciado: "Según el artículo 74.2 de la LGP, en los organismos autónomos del Estado la aprobación y compromiso del gasto, así como el reconocimiento y el pago de las obligaciones, compete a:"
+  opciones:
+    - "El Ministro del departamento de adscripción."
+    - "Sus presidentes o directores."
+    - "El Ordenador general de pagos del Estado."
+    - "El Subsecretario del departamento de adscripción."
+  correcta: 1
+  explicacion: "El art. 74.2 atribuye estas competencias, incluido el pago, a los presidentes o directores de los organismos autónomos y de las entidades del sector público estatal con presupuesto limitativo."
+  fuente: "LGP, art. 74.2"
+  cita: "compete a los presidentes o directores de los organismos autónomos del Estado"
+  dificultad: 2
+
+- id: gp-01-q09
+  enunciado: "Según la Instrucción de operatoria contable de la AGE, cuando en un mismo acto se acumulan la autorización del gasto, su compromiso y el reconocimiento de la obligación, se expide el documento mixto:"
+  opciones:
+    - "AD."
+    - "OK."
+    - "ADOK."
+    - "ADO."
+  correcta: 2
+  explicacion: "La regla 24 dispone que, cuando se acumulan autorización, compromiso y reconocimiento de la obligación, se expide documento mixto ADOK (que lleva también la propuesta de pago). El AD acumula solo autorización y compromiso."
+  fuente: "Instrucción de operatoria contable (Orden de 1 de febrero de 1996), regla 24.2"
+  cita: "Cuando en un mismo acto se acumulen la autorización del gasto, su compromiso y el reconocimiento de la obligación, se expedirá documento mixto ADOK."
+  dificultad: 2
+
+- id: gp-01-q10
+  enunciado: "Según el artículo 74.5 de la LGP, los órganos competentes para suscribir convenios o contratos-programa necesitan autorización del Consejo de Ministros cuando el importe del gasto que se derive sea superior a:"
+  opciones:
+    - "Doce millones de euros."
+    - "Seis millones de euros."
+    - "Cinco millones de euros."
+    - "Quince millones de euros."
+  correcta: 0
+  explicacion: "El umbral del art. 74.5 es de doce millones de euros, y la autorización del Consejo de Ministros implica la aprobación del gasto. Los seis millones de euros aparecen en el art. 48 LGP, para la compra directa de inmuebles con pago aplazado."
+  fuente: "LGP, art. 74.5"
+  cita: "necesitarán autorización del Consejo de Ministros cuando el importe del gasto que de aquellos se derive sea superior a doce millones de euros"
+  dificultad: 3
+
+- id: gp-01-q11
+  enunciado: "Según la Instrucción de operatoria contable, las anulaciones de operaciones de ejecución del gasto ya contabilizadas se soportan en:"
+  opciones:
+    - "Una diligencia de la Intervención Delegada en el documento original."
+    - "Un documento MC de modificación de crédito."
+    - "La sustitución del documento original por otro de nueva emisión."
+    - "Documentos análogos a los originales pero de signo negativo."
+  correcta: 3
+  explicacion: "La regla 26 dispone que las anulaciones se soportan en documentos análogos a los originales, de signo negativo, tramitados de la misma forma. El documento MC sirve para las modificaciones de crédito, no para anular fases de gasto."
+  fuente: "Instrucción de operatoria contable (Orden de 1 de febrero de 1996), regla 26"
+  cita: "estarán soportadas en documentos análogos a los reseñados en los mismos pero de signo negativo"
+  dificultad: 3
+
+- id: gp-01-q12
+  enunciado: "Según la Instrucción de operatoria contable, una vez registrado el documento RC expedido al inicio de un expediente de gasto:"
+  opciones:
+    - "El crédito queda comprometido frente al futuro adjudicatario."
+    - "El crédito queda retenido para su uso en el gasto de que se trate."
+    - "El gasto queda aprobado por su cuantía cierta o aproximada."
+    - "La obligación queda reconocida y propuesto su pago."
+  correcta: 1
+  explicacion: "Según la regla 14, por el importe del RC el crédito queda retenido para su posterior utilización en ese gasto y se obtiene un certificado de existencia de crédito. La aprobación (documento A) y el compromiso (documento D) son pasos posteriores."
+  fuente: "Instrucción de operatoria contable (Orden de 1 de febrero de 1996), regla 14.1"
+  cita: "el crédito quedará retenido para su posterior utilización en el gasto de que se trate"
+  dificultad: 3

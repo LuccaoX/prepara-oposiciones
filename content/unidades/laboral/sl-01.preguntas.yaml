@@ -1,0 +1,155 @@
+- id: sl-01-q01
+  enunciado: "Según el artículo 2.1 del texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado, el Régimen especial queda integrado por:"
+  opciones:
+    - "El Régimen General y el mutualismo administrativo."
+    - "La asistencia sanitaria pública y las Clases Pasivas."
+    - "El Régimen de Clases Pasivas y el mutualismo administrativo."
+    - "El mutualismo administrativo y la asistencia social del Estado."
+  correcta: 2
+  explicacion: "El art. 2.1 enumera dos mecanismos de cobertura: el Régimen de Clases Pasivas del Estado, con sus normas específicas, y el Régimen del Mutualismo Administrativo regulado en esa ley y gestionado por MUFACE."
+  fuente: "RDLeg 4/2000, art. 2.1"
+  cita: "a) El Régimen de Clases Pasivas del Estado, de acuerdo con sus normas específicas. b) El Régimen del Mutualismo Administrativo"
+  dificultad: 1
+
+- id: sl-01-q02
+  enunciado: "Los funcionarios de carrera de la Administración Civil del Estado que hayan ingresado a partir del 1 de enero de 2011 quedan integrados en el Régimen General de la Seguridad Social:"
+  opciones:
+    - "A los exclusivos efectos de pensiones."
+    - "A efectos de asistencia sanitaria y pensiones."
+    - "A todos los efectos, sin ninguna excepción."
+    - "A los exclusivos efectos de incapacidad temporal."
+  correcta: 0
+  explicacion: "El art. 2.2 limita la integración en el Régimen General a los exclusivos efectos de pensiones. Para el resto de prestaciones (asistencia sanitaria, incapacidad temporal, etc.) siguen siendo mutualistas de MUFACE."
+  fuente: "RDLeg 4/2000, art. 2.2"
+  cita: "quedarán integrados en el Régimen General de la Seguridad Social a los exclusivos efectos de pensiones"
+  dificultad: 1
+
+- id: sl-01-q03
+  enunciado: "El funcionario de carrera de la Administración Civil del Estado se incorpora obligatoriamente a MUFACE como mutualista:"
+  opciones:
+    - "Al superar el proceso selectivo correspondiente."
+    - "Al publicarse su nombramiento en el Boletín Oficial."
+    - "Al cumplir un mes en la situación de servicio activo."
+    - "En el momento de la toma de posesión de su cargo."
+  correcta: 3
+  explicacion: "Según el art. 7.1, la incorporación obligatoria como mutualista se produce en el momento de la toma de posesión del cargo, cuando se adquiere la condición de funcionario, se es rehabilitado o se reingresa al servicio activo."
+  fuente: "RDLeg 4/2000, art. 7.1"
+  cita: "se incorporará obligatoriamente, como mutualista, a la Mutualidad General de Funcionarios Civiles del Estado, en el momento de la toma de posesión de su cargo"
+  dificultad: 1
+
+- id: sl-01-q04
+  enunciado: "¿Cuál de los siguientes colectivos está excluido del Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado?"
+  opciones:
+    - "Los funcionarios de carrera de la Administración Civil del Estado."
+    - "Los funcionarios de la Administración Local."
+    - "Los funcionarios en prácticas que aspiran a Cuerpos civiles del Estado."
+    - "Los funcionarios civiles del Estado en servicios especiales."
+  correcta: 1
+  explicacion: "El art. 3.2 excluye, entre otros, a los funcionarios de la Administración Local, que se rigen por sus normas específicas. Los funcionarios de carrera y en prácticas de la Administración Civil del Estado están incluidos (art. 3.1) y en servicios especiales se conserva la condición de mutualista (art. 7.1)."
+  fuente: "RDLeg 4/2000, art. 3.2.a"
+  cita: "Quedan excluidos de este Régimen especial y se regirán por sus normas específicas: a) Los funcionarios de la Administración Local."
+  dificultad: 1
+
+- id: sl-01-q05
+  enunciado: "En situación de incapacidad temporal, durante los tres primeros meses el funcionario mutualista percibe:"
+  opciones:
+    - "Un subsidio de MUFACE del 75 % de las retribuciones complementarias."
+    - "La totalidad de sus retribuciones, a cargo de los órganos de personal."
+    - "Solo las retribuciones básicas y la prestación por hijo a cargo."
+    - "El 80 % de las retribuciones básicas del mes anterior a la baja."
+  correcta: 1
+  explicacion: "El art. 21.1 establece que durante los tres primeros meses la persona mutualista percibe la totalidad de las retribuciones, a cargo de los órganos de personal. El subsidio de MUFACE empieza en el cuarto mes."
+  fuente: "RDLeg 4/2000, art. 21.1"
+  cita: "Durante los tres primeros meses la persona mutualista tendrá derecho al percibo de la totalidad de las retribuciones"
+  dificultad: 2
+
+- id: sl-01-q06
+  enunciado: "Causa baja como mutualista obligatorio de MUFACE el funcionario que pasa a la situación de:"
+  opciones:
+    - "Excedencia por el cuidado de familiares."
+    - "Suspensión provisional o firme de funciones."
+    - "Servicios en una Comunidad Autónoma."
+    - "Excedencia voluntaria por interés particular."
+  correcta: 3
+  explicacion: "El art. 8.1.a da de baja a quienes pasen a excedencia voluntaria en cualquiera de sus modalidades (salvo la opción del art. 7.3). En excedencia por cuidado de familiares, suspensión de funciones y servicios en Comunidades Autónomas se conserva la condición de mutualista (art. 7.1)."
+  fuente: "RDLeg 4/2000, art. 8.1.a"
+  cita: "Los funcionarios que pasen a la situación de excedencia voluntaria, en cualquiera de sus modalidades"
+  dificultad: 2
+
+- id: sl-01-q07
+  enunciado: "La cotización a MUFACE es obligatoria para todos los mutualistas, con excepción de:"
+  opciones:
+    - "Los mutualistas que ya están jubilados."
+    - "Los funcionarios en expectativa de destino."
+    - "Los funcionarios en servicios especiales."
+    - "Los funcionarios en excedencia forzosa."
+  correcta: 0
+  explicacion: "El art. 10.1 exceptúa de cotizar a los mutualistas jubilados y a quienes estén en excedencia voluntaria para atender al cuidado de hijos o familiares. Los demás mutualistas, también en expectativa de destino, servicios especiales o excedencia forzosa, cotizan."
+  fuente: "RDLeg 4/2000, art. 10.1"
+  cita: "con excepción de los mutualistas jubilados y de quienes se encuentren en la situación de excedencia voluntaria para atender al cuidado de hijos o familiares"
+  dificultad: 2
+
+- id: sl-01-q08
+  enunciado: "Según el artículo 17.1, la asistencia sanitaria de MUFACE se facilita:"
+  opciones:
+    - "Solo a través de los servicios de salud de las Comunidades Autónomas."
+    - "Siempre mediante conciertos con entidades aseguradoras privadas."
+    - "Directamente o por concierto, preferentemente con la Seguridad Social."
+    - "Directamente por la Mutualidad, sin posibilidad de concierto alguno."
+  correcta: 2
+  explicacion: "MUFACE presta la asistencia sanitaria bien directamente o por concierto con entidades o establecimientos públicos o privados, y esos conciertos se establecen preferentemente con instituciones de la Seguridad Social."
+  fuente: "RDLeg 4/2000, art. 17.1"
+  cita: "Estos conciertos se establecerán preferentemente con instituciones de la Seguridad Social."
+  dificultad: 2
+
+- id: sl-01-q09
+  enunciado: "La gran invalidez del funcionario mutualista origina su jubilación y le da derecho, además, a:"
+  opciones:
+    - "Una indemnización a tanto alzado de doce mensualidades."
+    - "Un complemento del 25 % de las retribuciones complementarias."
+    - "Una pensión adicional igual al 100 % del haber regulador."
+    - "Una cantidad mensual del 50 % de su pensión de jubilación."
+  correcta: 3
+  explicacion: "El art. 26 reconoce una cantidad mensual equivalente al 50 % de la pensión de jubilación de Clases Pasivas, destinada a remunerar a la persona encargada de su asistencia."
+  fuente: "RDLeg 4/2000, art. 26"
+  cita: "cantidad mensual equivalente al 50 por 100 de la pensión de jubilación que le corresponda con arreglo al Régimen de Clases Pasivas"
+  dificultad: 2
+
+- id: sl-01-q10
+  enunciado: "Desde el cuarto mes de incapacidad temporal, el subsidio a cargo de MUFACE es fijo e invariable y su cuantía es la mayor de estas dos cantidades:"
+  opciones:
+    - "El 60 % de la base reguladora o el 75 % de las básicas del mes anterior."
+    - "El 80 % de las retribuciones básicas o el 75 % de las complementarias del tercer mes."
+    - "El 75 % de las retribuciones básicas o el 80 % de las complementarias del tercer mes."
+    - "El 100 % de las complementarias o el 50 % de las básicas del primer mes."
+  correcta: 1
+  explicacion: "El art. 21.1.b fija la mayor de dos cantidades: el 80 % de las retribuciones básicas (sueldo, trienios y grado, más la sexta parte de una paga extraordinaria) o el 75 % de las retribuciones complementarias, ambas referidas al tercer mes de licencia."
+  fuente: "RDLeg 4/2000, art. 21.1.b"
+  cita: "El 80 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso)"
+  dificultad: 3
+
+- id: sl-01-q11
+  enunciado: "Un funcionario de carrera de la Administración Civil del Estado accede por promoción interna a una escala de un organismo autónomo. En materia de Seguridad Social:"
+  opciones:
+    - "Pasa al Régimen General y pierde en todo caso la condición de mutualista."
+    - "Sigue en el Régimen especial sin necesidad de ejercitar opción alguna."
+    - "Pasa al Régimen General, pero puede optar en quince días por seguir en MUFACE."
+    - "Puede elegir en cualquier momento entre MUFACE y el Régimen General."
+  correcta: 2
+  explicacion: "El art. 7.3 lo incluye obligatoriamente en el Régimen General, aunque puede mantener la condición de mutualista si lo opta por una sola vez en el plazo de quince días desde la toma de posesión en el nuevo Cuerpo o Escala."
+  fuente: "RDLeg 4/2000, art. 7.3"
+  cita: "deberán ejercitar esta opción, por una sola vez, en el plazo de quince días desde la toma de posesión en el nuevo Cuerpo o Escala"
+  dificultad: 3
+
+- id: sl-01-q12
+  enunciado: "Una funcionaria incluida en Clases Pasivas a 31 de diciembre de 2010 ingresa después, sin solución de continuidad, en otro Cuerpo que motivaba ese encuadramiento. Según la disposición adicional tercera de la LGSS:"
+  opciones:
+    - "Continúa incluida en el Régimen de Clases Pasivas."
+    - "Pasa al Régimen General a efectos de pensiones."
+    - "Puede optar entre Clases Pasivas y Régimen General."
+    - "Cotiza a la vez a Clases Pasivas y al Régimen General."
+  correcta: 0
+  explicacion: "La DA 3.ª.3 LGSS mantiene en Clases Pasivas a quien ya estaba incluido a 31-12-2010 y, sin solución de continuidad y por cualquier sistema de acceso, ingresa o reingresa en otro Cuerpo que motivaba ese encuadramiento."
+  fuente: "LGSS, DA 3.ª.3"
+  cita: "sin solución de continuidad, ingrese, cualquiera que sea el sistema de acceso, o reingrese, en otro Cuerpo que hubiera motivado en dicha fecha su encuadramiento en el Régimen de Clases Pasivas, continuará incluido en dicho régimen"
+  dificultad: 3

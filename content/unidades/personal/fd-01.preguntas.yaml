@@ -1,0 +1,155 @@
+- id: fd-01-q01
+  enunciado: "Según el artículo 14.a) del TREBEP, los empleados públicos tienen derecho a la inamovilidad:"
+  opciones:
+    - "En la condición de funcionario de carrera."
+    - "En el puesto de trabajo obtenido por concurso."
+    - "En la condición de empleado público, sea cual sea su clase."
+    - "En el puesto de trabajo obtenido por libre designación."
+  correcta: 0
+  explicacion: "El art. 14.a) reconoce el derecho «a la inamovilidad en la condición de funcionario de carrera». Protege la condición de funcionario, no un puesto concreto, y no alcanza a todos los empleados públicos: los derechos del art. 14 se reconocen en correspondencia con la naturaleza de cada relación de servicio."
+  fuente: "TREBEP, art. 14.a)"
+  cita: "A la inamovilidad en la condición de funcionario de carrera."
+  dificultad: 1
+
+- id: fd-01-q02
+  enunciado: "¿Cuál de los siguientes es, según el artículo 15 del TREBEP, un derecho individual que se ejerce de forma colectiva?"
+  opciones:
+    - "La libre asociación profesional."
+    - "La libertad de expresión."
+    - "El derecho de reunión."
+    - "La formación continua."
+  correcta: 2
+  explicacion: "El art. 15.e) incluye el derecho de reunión entre los derechos individuales ejercidos colectivamente, junto con la libertad sindical, la negociación colectiva, la huelga y los conflictos colectivos. La libre asociación profesional (art. 14.p), la libertad de expresión (art. 14.k) y la formación continua (art. 14.g) son derechos individuales."
+  fuente: "TREBEP, art. 15.e)"
+  cita: "Al de reunión, en los términos establecidos en el artículo 46 de este Estatuto."
+  dificultad: 1
+
+- id: fd-01-q03
+  enunciado: "Según el artículo 14.g) del TREBEP, el derecho a la formación continua y a la actualización permanente de conocimientos se ejercerá:"
+  opciones:
+    - "Exclusivamente en horario laboral."
+    - "Preferentemente en horario laboral."
+    - "Preferentemente fuera del horario laboral."
+    - "En el horario que fije cada convocatoria."
+  correcta: 1
+  explicacion: "El art. 14.g) dice «preferentemente en horario laboral». No exige que sea exclusivamente en ese horario."
+  fuente: "TREBEP, art. 14.g)"
+  cita: "A la formación continua y a la actualización permanente de sus conocimientos y capacidades profesionales, preferentemente en horario laboral."
+  dificultad: 1
+
+- id: fd-01-q04
+  enunciado: "Según el artículo 42 del TREBEP, el mandato de los miembros de las Juntas de Personal y de los Delegados de Personal es de:"
+  opciones:
+    - "Tres años, sin posibilidad de reelección."
+    - "Cinco años, pudiendo ser reelegidos."
+    - "Dos años, prorrogables por otros dos."
+    - "Cuatro años, pudiendo ser reelegidos."
+  correcta: 3
+  explicacion: "El art. 42 fija un mandato de cuatro años con posibilidad de reelección. Además, se entiende prorrogado si a su término no se han promovido nuevas elecciones."
+  fuente: "TREBEP, art. 42"
+  cita: "será de cuatro años, pudiendo ser reelegidos"
+  dificultad: 1
+
+- id: fd-01-q05
+  enunciado: "Según el artículo 15.c) del TREBEP, los empleados públicos tienen derecho al ejercicio de la huelga:"
+  opciones:
+    - "Con la garantía del mantenimiento de los servicios esenciales de la comunidad."
+    - "Previa autorización del órgano competente en materia de personal."
+    - "Salvo los funcionarios de carrera, que lo tienen expresamente prohibido."
+    - "Con la garantía de los servicios mínimos que fijen las Juntas de Personal."
+  correcta: 0
+  explicacion: "El art. 15.c) reconoce el derecho de huelga «con la garantía del mantenimiento de los servicios esenciales de la comunidad». No requiere autorización previa y lo tienen también los funcionarios de carrera."
+  fuente: "TREBEP, art. 15.c)"
+  cita: "Al ejercicio de la huelga, con la garantía del mantenimiento de los servicios esenciales de la comunidad."
+  dificultad: 2
+
+- id: fd-01-q06
+  enunciado: "Quienes ejercen el derecho de huelga no perciben las retribuciones del tiempo en que han permanecido en esa situación. Según el artículo 30.2 del TREBEP, esa deducción de haberes:"
+  opciones:
+    - "Tiene carácter de sanción, aunque no afecta a sus prestaciones sociales."
+    - "No tiene carácter de sanción, pero reduce sus prestaciones sociales."
+    - "No tiene carácter de sanción ni afecta al régimen de sus prestaciones sociales."
+    - "Solo puede afectar a las retribuciones complementarias de ese mes."
+  correcta: 2
+  explicacion: "El art. 30.2 establece que la deducción de haberes por huelga no tiene carácter de sanción ni afecta al régimen respectivo de sus prestaciones sociales."
+  fuente: "TREBEP, art. 30.2"
+  cita: "sin que la deducción de haberes que se efectúe tenga carácter de sanción, ni afecte al régimen respectivo de sus prestaciones sociales."
+  dificultad: 2
+
+- id: fd-01-q07
+  enunciado: "En una unidad electoral de 40 funcionarios, según el artículo 39.2 del TREBEP, la representación corresponde a:"
+  opciones:
+    - "Un único Delegado de Personal, elegido por todos los funcionarios."
+    - "Tres Delegados de Personal, que actúan conjunta y mancomunadamente."
+    - "Una Junta de Personal de cinco miembros, con presidente y secretario."
+    - "Dos Delegados de Personal, que actúan de forma separada."
+  correcta: 1
+  explicacion: "Entre 6 y 49 funcionarios la representación corresponde a Delegados de Personal: uno hasta 30 y tres de 31 a 49, que ejercen su representación conjunta y mancomunadamente. La Junta de Personal exige un censo mínimo de 50 funcionarios."
+  fuente: "TREBEP, art. 39.2"
+  cita: "Hasta 30 funcionarios se elegirá un Delegado, y de 31 a 49 se elegirán tres, que ejercerán su representación conjunta y mancomunadamente."
+  dificultad: 2
+
+- id: fd-01-q08
+  enunciado: "Según el artículo 39.3 del TREBEP, las Juntas de Personal se constituyen en unidades electorales que cuenten con un censo mínimo de:"
+  opciones:
+    - "30 funcionarios."
+    - "100 funcionarios."
+    - "6 funcionarios."
+    - "50 funcionarios."
+  correcta: 3
+  explicacion: "Las Juntas de Personal requieren un censo mínimo de 50 funcionarios. Con 6 o más e inferior a 50, la representación corresponde a los Delegados de Personal."
+  fuente: "TREBEP, art. 39.3"
+  cita: "Las Juntas de Personal se constituirán en unidades electorales que cuenten con un censo mínimo de 50 funcionarios."
+  dificultad: 2
+
+- id: fd-01-q09
+  enunciado: "Según el artículo 46.1 del TREBEP, los propios empleados públicos pueden convocar una reunión cuando lo hagan:"
+  opciones:
+    - "En número no inferior al 40 por 100 del colectivo convocado."
+    - "En número no inferior al 25 por 100 del colectivo convocado."
+    - "En número no inferior al 50 por 100 del colectivo convocado."
+    - "En número no inferior al 30 por 100 del colectivo convocado."
+  correcta: 0
+  explicacion: "El art. 46.1.d) legitima a los empleados públicos de las Administraciones respectivas en número no inferior al 40 por 100 del colectivo convocado, además de a las organizaciones sindicales, los Delegados de Personal, las Juntas de Personal y los Comités de Empresa."
+  fuente: "TREBEP, art. 46.1.d)"
+  cita: "Los empleados públicos de las Administraciones respectivas en número no inferior al 40 por 100 del colectivo convocado."
+  dificultad: 2
+
+- id: fd-01-q10
+  enunciado: "Según el artículo 14.f) del TREBEP, el derecho a la defensa jurídica y protección de la Administración se extiende a los procedimientos que se sigan:"
+  opciones:
+    - "Solo ante el orden contencioso-administrativo, por actos dictados en el ejercicio de sus funciones."
+    - "Ante cualquier orden jurisdiccional, sea cual sea el origen del procedimiento."
+    - "Ante cualquier orden jurisdiccional como consecuencia del ejercicio legítimo de sus funciones o cargos."
+    - "Solo ante el orden penal, cuando se le imputen delitos cometidos en el ejercicio de sus funciones."
+  correcta: 2
+  explicacion: "El art. 14.f) abarca los procedimientos ante cualquier orden jurisdiccional, pero solo los que traigan causa del ejercicio legítimo de sus funciones o cargos públicos."
+  fuente: "TREBEP, art. 14.f)"
+  cita: "A la defensa jurídica y protección de la Administración Pública en los procedimientos que se sigan ante cualquier orden jurisdiccional como consecuencia del ejercicio legítimo de sus funciones o cargos públicos."
+  dificultad: 3
+
+- id: fd-01-q11
+  enunciado: "Los miembros de las Juntas de Personal no pueden ser trasladados ni sancionados por causas relacionadas con su mandato durante su vigencia ni en el año siguiente a su extinción, salvo que esta se produzca por:"
+  opciones:
+    - "Expiración del mandato o jubilación."
+    - "Revocación o dimisión."
+    - "Celebración de nuevas elecciones."
+    - "Pase a una situación distinta del servicio activo."
+  correcta: 1
+  explicacion: "El art. 41.1.e) exceptúa de la garantía del año siguiente la extinción del mandato que tenga lugar por revocación o dimisión."
+  fuente: "TREBEP, art. 41.1.e)"
+  cita: "ni en el año siguiente a su extinción, exceptuando la extinción que tenga lugar por revocación o dimisión."
+  dificultad: 3
+
+- id: fd-01-q12
+  enunciado: "Según el artículo 46.2 del TREBEP, las reuniones en el centro de trabajo se autorizarán:"
+  opciones:
+    - "Dentro de las horas de trabajo, con preaviso de cuarenta y ocho horas."
+    - "Dentro de las horas de trabajo cuando las convoque la Junta de Personal."
+    - "Fuera de las horas de trabajo, sin excepción alguna, aunque haya acuerdo."
+    - "Fuera de las horas de trabajo, salvo acuerdo con el órgano competente en personal."
+  correcta: 3
+  explicacion: "El art. 46.2 dispone que se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas."
+  fuente: "TREBEP, art. 46.2"
+  cita: "Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas."
+  dificultad: 3

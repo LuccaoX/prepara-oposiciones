@@ -1,0 +1,155 @@
+- id: ct-02-q01
+  enunciado: "Según el artículo 118.1 de la LCSP, se consideran contratos menores de obras los de valor estimado inferior a:"
+  opciones:
+    - "15.000 euros."
+    - "40.000 euros."
+    - "50.000 euros."
+    - "60.000 euros."
+  correcta: 1
+  explicacion: "El art. 118.1 fija el límite del contrato menor en un valor estimado inferior a 40.000 euros para obras y a 15.000 euros para suministro o servicios."
+  fuente: "LCSP, art. 118.1"
+  cita: "Se consideran contratos menores los contratos de valor estimado inferior a 40.000 euros, cuando se trate de contratos de obras"
+  dificultad: 1
+
+- id: ct-02-q02
+  enunciado: "Según el artículo 118.1 de la LCSP, un contrato de servicios es contrato menor cuando su valor estimado es inferior a:"
+  opciones:
+    - "40.000 euros."
+    - "5.000 euros."
+    - "18.000 euros."
+    - "15.000 euros."
+  correcta: 3
+  explicacion: "Para suministro y servicios el límite es un valor estimado inferior a 15.000 euros; 40.000 euros es el límite de las obras."
+  fuente: "LCSP, art. 118.1"
+  cita: "o a 15.000 euros, cuando se trate de contratos de suministro o de servicios"
+  dificultad: 1
+
+- id: ct-02-q03
+  enunciado: "Según el artículo 100.1 de la LCSP, el presupuesto base de licitación es:"
+  opciones:
+    - "El límite máximo de gasto que en virtud del contrato puede comprometer el órgano de contratación, IVA incluido."
+    - "El importe total pagadero según las estimaciones del órgano de contratación, sin incluir el IVA, con las eventuales prórrogas."
+    - "El precio ofertado por el licitador que haya presentado la mejor oferta, excluido el IVA y las modificaciones."
+    - "El límite mínimo de gasto que en virtud del contrato debe comprometer el órgano de contratación, excluido el IVA."
+  correcta: 0
+  explicacion: "El presupuesto base de licitación es el límite máximo de gasto, IVA incluido salvo disposición en contrario. El importe sin IVA con prórrogas corresponde al valor estimado (art. 101)."
+  fuente: "LCSP, art. 100.1"
+  cita: "por presupuesto base de licitación se entenderá el límite máximo de gasto que en virtud del contrato puede comprometer el órgano de contratación, incluido el Impuesto sobre el Valor Añadido, salvo disposición en contrario."
+  dificultad: 1
+
+- id: ct-02-q04
+  enunciado: "Según el artículo 101.1.a) de la LCSP, en los contratos de obras, suministros y servicios el valor estimado es el importe total pagadero según las estimaciones del órgano de contratación:"
+  opciones:
+    - "Incluido el IVA."
+    - "Incluido el IVA y excluidas las prórrogas."
+    - "Sin incluir el IVA."
+    - "Sin incluir el IVA ni las modificaciones previstas en el pliego."
+  correcta: 2
+  explicacion: "El valor estimado se calcula sin IVA (art. 101.1.a). Además incluye las eventuales prórrogas y, si están previstas en el pliego, el importe máximo de las modificaciones al alza (art. 101.2)."
+  fuente: "LCSP, art. 101.1.a)"
+  cita: "el órgano de contratación tomará el importe total, sin incluir el Impuesto sobre el Valor Añadido, pagadero según sus estimaciones."
+  dificultad: 1
+
+- id: ct-02-q05
+  enunciado: "En la tramitación de emergencia de un contrato celebrado por la Administración General del Estado, según el artículo 120.1.b) de la LCSP, se dará cuenta de los acuerdos al Consejo de Ministros en el plazo máximo de:"
+  opciones:
+    - "Diez días."
+    - "Treinta días."
+    - "Dos meses."
+    - "Un mes desde el inicio de la ejecución."
+  correcta: 1
+  explicacion: "El art. 120.1.b) obliga a dar cuenta al Consejo de Ministros en el plazo máximo de treinta días. Un mes es el plazo máximo para iniciar la ejecución desde el acuerdo (art. 120.1.c)."
+  fuente: "LCSP, art. 120.1.b)"
+  cita: "se dará cuenta de dichos acuerdos al Consejo de Ministros en el plazo máximo de treinta días."
+  dificultad: 2
+
+- id: ct-02-q06
+  enunciado: "En los expedientes de tramitación urgente, según el artículo 119.2.c) de la LCSP, el plazo de inicio de la ejecución del contrato no podrá exceder de:"
+  opciones:
+    - "Quince días, contados desde la adjudicación."
+    - "Un mes, contado desde la adjudicación."
+    - "Dos meses, contados desde la formalización."
+    - "Un mes, contado desde la formalización."
+  correcta: 3
+  explicacion: "En la tramitación urgente la ejecución debe iniciarse en el plazo máximo de un mes desde la formalización. En la emergencia, el mes se cuenta desde la adopción del acuerdo."
+  fuente: "LCSP, art. 119.2.c)"
+  cita: "El plazo de inicio de la ejecución del contrato no podrá exceder de un mes, contado desde la formalización."
+  dificultad: 2
+
+- id: ct-02-q07
+  enunciado: "Una vez aprobados, los pliegos de cláusulas administrativas particulares, según el artículo 122.1 de la LCSP:"
+  opciones:
+    - "Solo podrán modificarse por error material, de hecho o aritmético; si no, procede la retroacción de actuaciones."
+    - "Podrán modificarse libremente por el órgano de contratación hasta la apertura de las proposiciones, publicándolo en el perfil."
+    - "Podrán modificarse por razones de interés público, previo informe del Servicio Jurídico y de la Intervención Delegada."
+    - "Solo podrán modificarse con informe favorable de la Junta Consultiva de Contratación Pública del Estado."
+  correcta: 0
+  explicacion: "El art. 122.1 solo admite corregir el PCAP por error material, de hecho o aritmético. Cualquier otra modificación obliga a retrotraer las actuaciones."
+  fuente: "LCSP, art. 122.1"
+  cita: "solo podrán ser modificados con posterioridad por error material, de hecho o aritmético. En otro caso, la modificación del pliego conllevará la retroacción de actuaciones."
+  dificultad: 2
+
+- id: ct-02-q08
+  enunciado: "Según el artículo 116.3 de la LCSP, además de los pliegos, al expediente de contratación deberá incorporarse:"
+  opciones:
+    - "El dictamen del Consejo de Estado sobre la necesidad e idoneidad del contrato."
+    - "La garantía provisional constituida por los posibles licitadores del contrato."
+    - "El certificado de existencia de crédito y, en su caso, la fiscalización previa."
+    - "El informe preceptivo de la Junta Consultiva de Contratación Pública del Estado."
+  correcta: 2
+  explicacion: "El art. 116.3 exige incorporar el certificado de existencia de crédito (o documento equivalente) y la fiscalización previa de la intervención, en su caso, en los términos de la Ley General Presupuestaria."
+  fuente: "LCSP, art. 116.3"
+  cita: "Asimismo, deberá incorporarse el certificado de existencia de crédito"
+  dificultad: 2
+
+- id: ct-02-q09
+  enunciado: "Según el artículo 117.1 de la LCSP, la resolución que aprueba el expediente de contratación y dispone la apertura del procedimiento de adjudicación implica también, salvo excepciones:"
+  opciones:
+    - "El compromiso del gasto."
+    - "La aprobación del gasto."
+    - "El reconocimiento de la obligación."
+    - "La adjudicación del contrato al licitador mejor clasificado."
+  correcta: 1
+  explicacion: "La resolución de aprobación del expediente implica también la aprobación del gasto, salvo que el presupuesto no hubiera podido establecerse previamente o que las normas de desconcentración o delegación dispongan otra cosa."
+  fuente: "LCSP, art. 117.1"
+  cita: "Dicha resolución implicará también la aprobación del gasto"
+  dificultad: 2
+
+- id: ct-02-q10
+  enunciado: "Según el artículo 118.5 de la LCSP, no se exige el informe que justifica la necesidad del contrato menor cuando el pago se verifique mediante anticipos de caja fija u otro sistema similar y el valor estimado no exceda de:"
+  opciones:
+    - "3.000 euros."
+    - "6.000 euros."
+    - "15.000 euros."
+    - "5.000 euros."
+  correcta: 3
+  explicacion: "El art. 118.5 exime del informe del apartado 2 a los contratos menores pagados por anticipo de caja fija o sistema similar cuyo valor estimado no exceda de 5.000 euros."
+  fuente: "LCSP, art. 118.5"
+  cita: "siempre y cuando el valor estimado del contrato no exceda de 5.000 euros."
+  dificultad: 3
+
+- id: ct-02-q11
+  enunciado: "Según el artículo 77.1.a) de la LCSP, es requisito indispensable que el empresario esté clasificado en los contratos de:"
+  opciones:
+    - "Obras cuyo valor estimado sea igual o superior a 500.000 euros."
+    - "Obras y servicios cuyo valor estimado sea igual o superior a 500.000 euros."
+    - "Obras cuyo valor estimado sea igual o superior a 1.000.000 de euros."
+    - "Servicios cuyo valor estimado sea igual o superior a 350.000 euros."
+  correcta: 0
+  explicacion: "La clasificación solo es requisito indispensable en los contratos de obras de valor estimado igual o superior a 500.000 euros. En los contratos de servicios no es exigible (art. 77.1.b)."
+  fuente: "LCSP, art. 77.1.a)"
+  cita: "Para los contratos de obras cuyo valor estimado sea igual o superior a 500.000 euros será requisito indispensable que el empresario se encuentre debidamente clasificado"
+  dificultad: 3
+
+- id: ct-02-q12
+  enunciado: "En la tramitación de emergencia, según el artículo 120.1.a) de la LCSP, el órgano de contratación puede contratar libremente su objeto:"
+  opciones:
+    - "Siempre que exista crédito adecuado y suficiente en el momento del acuerdo."
+    - "Previa declaración de urgencia y fiscalización previa de la intervención."
+    - "Sin requisitos formales, incluso sin existencia de crédito suficiente."
+    - "Tras publicar un anuncio en el perfil de contratante con una antelación mínima de cinco días."
+  correcta: 2
+  explicacion: "En la emergencia no hay obligación de tramitar expediente y se contrata sin sujetarse a los requisitos formales, incluso sin crédito suficiente; si no lo hay, se dota después conforme a la Ley General Presupuestaria."
+  fuente: "LCSP, art. 120.1.a)"
+  cita: "sin sujetarse a los requisitos formales establecidos en la presente Ley, incluso el de la existencia de crédito suficiente."
+  dificultad: 3

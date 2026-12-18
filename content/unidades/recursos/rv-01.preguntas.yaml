@@ -1,0 +1,155 @@
+- id: rv-01-q01
+  enunciado: "Según el artículo 106.1 de la Ley 39/2015, las Administraciones Públicas pueden declarar de oficio la nulidad de los actos administrativos incursos en el artículo 47.1:"
+  opciones:
+    - "En cualquier momento."
+    - "En el plazo de cuatro años desde que se dictaron."
+    - "Mientras no haya transcurrido el plazo de prescripción."
+    - "En el plazo de un año desde su notificación."
+  correcta: 0
+  explicacion: "El art. 106.1 permite declarar la nulidad «en cualquier momento». El plazo de cuatro años es el de la declaración de lesividad (art. 107.2) y el de prescripción es el límite de la revocación (art. 109.1)."
+  fuente: "LPAC, art. 106.1"
+  cita: "Las Administraciones Públicas, en cualquier momento, por iniciativa propia o a solicitud de interesado"
+  dificultad: 1
+
+- id: rv-01-q02
+  enunciado: "La declaración de lesividad de un acto favorable anulable no podrá adoptarse una vez transcurridos:"
+  opciones:
+    - "Cuatro años desde que se notificó el acto."
+    - "Seis meses desde que se dictó el acto."
+    - "Cuatro años desde que se dictó el acto."
+    - "Dos meses desde que se dictó el acto."
+  correcta: 2
+  explicacion: "El art. 107.2 fija cuatro años desde que se dictó el acto administrativo, no desde su notificación. Seis meses es el plazo de caducidad del procedimiento de lesividad y dos meses el plazo del recurso de lesividad ante el juez."
+  fuente: "LPAC, art. 107.2"
+  cita: "La declaración de lesividad no podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto administrativo"
+  dificultad: 1
+
+- id: rv-01-q03
+  enunciado: "Según el artículo 109.2 de la Ley 39/2015, la rectificación de los errores materiales, de hecho o aritméticos de los actos administrativos puede hacerse:"
+  opciones:
+    - "Solo de oficio y dentro del plazo de cuatro años."
+    - "En cualquier momento, de oficio o a instancia de los interesados."
+    - "Solo a instancia de los interesados, mediante recurso de reposición."
+    - "En cualquier momento, previo dictamen del Consejo de Estado."
+  correcta: 1
+  explicacion: "El art. 109.2 permite rectificar en cualquier momento, de oficio o a instancia de los interesados, los errores materiales, de hecho o aritméticos. No exige dictamen ni recurso."
+  fuente: "LPAC, art. 109.2"
+  cita: "rectificar en cualquier momento, de oficio o a instancia de los interesados, los errores materiales, de hecho o aritméticos existentes en sus actos."
+  dificultad: 1
+
+- id: rv-01-q04
+  enunciado: "Según el artículo 109.1 de la Ley 39/2015, las Administraciones Públicas pueden revocar:"
+  opciones:
+    - "Sus actos favorables, en el plazo de cuatro años."
+    - "Cualquier acto, en cualquier momento, si es contrario al interés público."
+    - "Sus actos nulos, previo dictamen favorable del Consejo de Estado."
+    - "Sus actos de gravamen o desfavorables, mientras no haya prescrito."
+  correcta: 3
+  explicacion: "La revocación del art. 109.1 se refiere a los actos de gravamen o desfavorables y cabe mientras no haya transcurrido el plazo de prescripción. Los actos favorables anulables se combaten por la vía de la lesividad (art. 107)."
+  fuente: "LPAC, art. 109.1"
+  cita: "podrán revocar, mientras no haya transcurrido el plazo de prescripción, sus actos de gravamen o desfavorables"
+  dificultad: 1
+
+- id: rv-01-q05
+  enunciado: "Para declarar de oficio la nulidad de un acto administrativo, el artículo 106.1 de la Ley 39/2015 exige:"
+  opciones:
+    - "Informe preceptivo, pero no vinculante, del servicio jurídico del Departamento."
+    - "Dictamen favorable del Consejo de Estado u órgano consultivo autonómico equivalente."
+    - "Sentencia firme previa del orden jurisdiccional contencioso-administrativo."
+    - "Dictamen del Consejo de Estado, aunque no sea favorable a la nulidad."
+  correcta: 1
+  explicacion: "El art. 106.1 exige «previo dictamen favorable» del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma, si lo hubiere. Si el dictamen no es favorable, no puede declararse la nulidad."
+  fuente: "LPAC, art. 106.1"
+  cita: "previo dictamen favorable del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma, si lo hubiere"
+  dificultad: 2
+
+- id: rv-01-q06
+  enunciado: "Un procedimiento de revisión de oficio de un acto nulo iniciado de oficio no se resuelve en seis meses desde su inicio. ¿Qué efecto se produce?"
+  opciones:
+    - "La caducidad del procedimiento."
+    - "La desestimación por silencio administrativo."
+    - "La estimación por silencio administrativo."
+    - "La prórroga automática del plazo por otros tres meses."
+  correcta: 0
+  explicacion: "Según el art. 106.5, si el procedimiento se inició de oficio, el transcurso de seis meses sin resolución produce la caducidad. La desestimación por silencio es el efecto cuando lo inició el interesado."
+  fuente: "LPAC, art. 106.5"
+  cita: "Cuando el procedimiento se hubiera iniciado de oficio, el transcurso del plazo de seis meses desde su inicio sin dictarse resolución producirá la caducidad del mismo."
+  dificultad: 2
+
+- id: rv-01-q07
+  enunciado: "Si el acto proviene de una entidad de la Administración Local, la declaración de lesividad se adoptará por:"
+  opciones:
+    - "El Alcalde o Presidente, previo informe del Secretario de la Corporación."
+    - "La Junta de Gobierno Local, previa audiencia de los interesados."
+    - "El órgano que dictó el acto, previa autorización del Pleno."
+    - "El Pleno o, en su defecto, el órgano colegiado superior de la entidad."
+  correcta: 3
+  explicacion: "El art. 107.5 atribuye la declaración de lesividad en la Administración Local al Pleno de la Corporación o, en defecto de éste, al órgano colegiado superior de la entidad."
+  fuente: "LPAC, art. 107.5"
+  cita: "la declaración de lesividad se adoptará por el Pleno de la Corporación o, en defecto de éste, por el órgano colegiado superior de la entidad."
+  dificultad: 2
+
+- id: rv-01-q08
+  enunciado: "Según el artículo 107.2 de la Ley 39/2015, la declaración de lesividad:"
+  opciones:
+    - "Es recurrible en alzada ante el órgano superior jerárquico."
+    - "Es recurrible en reposición ante el mismo órgano en el plazo de un mes."
+    - "No es recurrible, aunque puede notificarse a efectos informativos."
+    - "Pone fin a la vía administrativa y los interesados pueden recurrirla."
+  correcta: 2
+  explicacion: "El art. 107.2 dispone que la declaración de lesividad no será susceptible de recurso, si bien podrá notificarse a los interesados a los meros efectos informativos; su examen queda para el proceso judicial como presupuesto de admisibilidad."
+  fuente: "LPAC, art. 107.2"
+  cita: "la declaración de lesividad no será susceptible de recurso, si bien podrá notificarse a los interesados a los meros efectos informativos."
+  dificultad: 2
+
+- id: rv-01-q09
+  enunciado: "Iniciado un procedimiento de revisión de oficio, el órgano competente podrá suspender la ejecución del acto cuando:"
+  opciones:
+    - "Lo solicite cualquier interesado, sin necesidad de justificar perjuicio alguno."
+    - "La ejecución pudiera causar perjuicios de imposible o difícil reparación."
+    - "El acto afecte a una pluralidad indeterminada de personas o de bienes."
+    - "Lo informe favorablemente el Consejo de Estado u órgano consultivo equivalente."
+  correcta: 1
+  explicacion: "El art. 108 permite suspender la ejecución del acto cuando ésta pudiera causar perjuicios de imposible o difícil reparación."
+  fuente: "LPAC, art. 108"
+  cita: "podrá suspender la ejecución del acto, cuando ésta pudiera causar perjuicios de imposible o difícil reparación."
+  dificultad: 2
+
+- id: rv-01-q10
+  enunciado: "El órgano competente puede inadmitir a trámite, sin recabar dictamen del Consejo de Estado, la solicitud de revisión de oficio formulada por un interesado cuando:"
+  opciones:
+    - "Hayan transcurrido más de cuatro años desde que se dictó el acto impugnado."
+    - "El interesado no hubiera interpuesto antes el recurso administrativo procedente."
+    - "El acto hubiera sido dictado por un órgano colegiado de la Administración."
+    - "Se hubieran desestimado en cuanto al fondo otras solicitudes sustancialmente iguales."
+  correcta: 3
+  explicacion: "El art. 106.3 permite la inadmisión motivada sin dictamen cuando la solicitud no se base en alguna causa de nulidad del art. 47.1, carezca manifiestamente de fundamento o se hayan desestimado en cuanto al fondo otras solicitudes sustancialmente iguales. La nulidad puede declararse en cualquier momento, por lo que el tiempo transcurrido no es causa de inadmisión."
+  fuente: "LPAC, art. 106.3"
+  cita: "así como en el supuesto de que se hubieran desestimado en cuanto al fondo otras solicitudes sustancialmente iguales."
+  dificultad: 3
+
+- id: rv-01-q11
+  enunciado: "En el ámbito estatal, ¿qué órgano es competente para la revisión de oficio de los actos nulos dictados por un Secretario de Estado?"
+  opciones:
+    - "El Consejo de Ministros."
+    - "El propio Secretario de Estado."
+    - "El Ministro."
+    - "El Subsecretario del Departamento."
+  correcta: 2
+  explicacion: "Según el art. 111.b).1.º, los Ministros revisan los actos y disposiciones de los Secretarios de Estado. El Consejo de Ministros revisa los suyos y los de los Ministros; los Secretarios de Estado, los de sus órganos directivos dependientes."
+  fuente: "LPAC, art. 111"
+  cita: "Los Ministros, respecto de los actos y disposiciones de los Secretarios de Estado"
+  dificultad: 3
+
+- id: rv-01-q12
+  enunciado: "Según el artículo 110 de la Ley 39/2015, las facultades de revisión no podrán ejercerse cuando su ejercicio resulte contrario:"
+  opciones:
+    - "A la equidad, a la buena fe, al derecho de los particulares o a las leyes."
+    - "A la seguridad jurídica, a la confianza legítima, al interés público o a las leyes."
+    - "A la equidad, a la igualdad, al interés general o a la Constitución."
+    - "A la buena fe, a la proporcionalidad, a los derechos adquiridos o a las leyes."
+  correcta: 0
+  explicacion: "El art. 110 enumera cuatro límites: la equidad, la buena fe, el derecho de los particulares y las leyes, cuando el ejercicio de la revisión resulte contrario a ellos por prescripción de acciones, por el tiempo transcurrido o por otras circunstancias."
+  fuente: "LPAC, art. 110"
+  cita: "su ejercicio resulte contrario a la equidad, a la buena fe, al derecho de los particulares o a las leyes."
+  dificultad: 3

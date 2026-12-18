@@ -1,0 +1,143 @@
+- id: ol-03-q01
+  enunciado: "Según Microsoft, ¿qué elementos necesita como mínimo cada regla de Outlook?"
+  opciones:
+    - "Un nombre, una condición y una acción."
+    - "Una condición, una excepción y una carpeta."
+    - "Un remitente, un asunto y una carpeta."
+    - "Un nombre, una acción y una fecha de caducidad."
+  correcta: 0
+  explicacion: "Cada regla necesita al menos tres elementos: un nombre, una condición y una acción. Las excepciones son opcionales, y la condición no tiene por qué basarse en el remitente o el asunto."
+  fuente: "Soporte de Microsoft: Administrar mensajes de correo mediante reglas"
+  dificultad: 1
+
+- id: ol-03-q02
+  enunciado: "¿Para qué sirven las reglas de mensaje en Outlook?"
+  opciones:
+    - "Para cifrar los mensajes enviados a otras organizaciones."
+    - "Para responder a cada mensaje con un texto predefinido."
+    - "Para realizar automáticamente acciones sobre el correo que llega."
+    - "Para limitar el tamaño de los mensajes que se pueden enviar."
+  correcta: 2
+  explicacion: "Las reglas realizan automáticamente acciones específicas sobre el correo que llega a la bandeja de entrada: cambiar su importancia, moverlo a otra carpeta, eliminarlo, etc., en función de condiciones."
+  fuente: "Soporte de Microsoft: Administrar mensajes de correo mediante reglas"
+  dificultad: 1
+
+- id: ol-03-q03
+  enunciado: "Se quiere dejar de aplicar una regla durante un mes, sin perderla, para volver a activarla después. ¿Qué conviene hacer?"
+  opciones:
+    - "Eliminarla y crearla de nuevo al mes siguiente."
+    - "Deshabilitarla con su casilla o botón de alternancia."
+    - "Moverla al final de la lista de reglas."
+    - "Marcar en ella Detener el procesamiento de más reglas."
+  correcta: 1
+  explicacion: "Una regla se puede deshabilitar temporalmente (desactivando su casilla en el Outlook clásico o su botón de alternancia en el nuevo) y conservarla para activarla más tarde. Cambiarla de orden no impide que se aplique."
+  fuente: "Soporte de Microsoft: Administrar mensajes de correo mediante reglas"
+  dificultad: 1
+
+- id: ol-03-q04
+  enunciado: "Una regla tiene activada la opción «Detener el procesamiento de más reglas». ¿Qué ocurre cuando se aplica a un mensaje?"
+  opciones:
+    - "La regla deja de funcionar hasta que se vuelve a activar."
+    - "Se detienen todas las reglas del buzón hasta reiniciar Outlook."
+    - "El mensaje queda retenido sin entregarse en la bandeja de entrada."
+    - "Se omiten las reglas siguientes, aunque se cumplan sus condiciones."
+  correcta: 3
+  explicacion: "Las reglas se aplican en el orden de la lista. Si una regla con «Detener el procesamiento de más reglas» se aplica a un mensaje, las reglas siguientes se omiten para ese mensaje, incluso si también le serían aplicables."
+  fuente: "Soporte de Microsoft: Dejar de procesar más reglas en Outlook"
+  dificultad: 2
+
+- id: ol-03-q05
+  enunciado: "Se crea una regla nueva que mueve a una carpeta los mensajes de un proveedor. ¿A qué mensajes se aplica de forma predeterminada?"
+  opciones:
+    - "A los que lleguen después de crearla."
+    - "A todos los mensajes de ese proveedor, incluidos los antiguos."
+    - "Solo a los mensajes que estén sin leer."
+    - "Solo a los mensajes enviados a ese proveedor."
+  correcta: 0
+  explicacion: "De forma predeterminada, una regla se ejecuta sobre los mensajes entrantes después de crearla. Para aplicarla a los mensajes que ya hay en una carpeta hay que ejecutarla expresamente (por ejemplo, «Ejecutar reglas ahora» en el Outlook clásico)."
+  fuente: "Soporte de Microsoft: Administrar mensajes de correo mediante reglas"
+  dificultad: 2
+
+- id: ol-03-q06
+  enunciado: "¿Qué versiones de Outlook admiten reglas del lado del cliente?"
+  opciones:
+    - "Solo Outlook en la Web y Outlook.com."
+    - "Solo el nuevo Outlook para Windows."
+    - "Solo el Outlook clásico."
+    - "Todas las versiones por igual."
+  correcta: 2
+  explicacion: "Solo el Outlook clásico admite reglas del lado del cliente y del lado del servidor. El nuevo Outlook, Outlook en la Web y Outlook.com solo admiten reglas del lado del servidor; por eso algunas reglas creadas en el clásico hay que volver a crearlas."
+  fuente: "Soporte de Microsoft: Reglas del lado del servidor y del lado del cliente"
+  dificultad: 3
+
+- id: ol-03-q07
+  enunciado: "En el cuadro de búsqueda de Outlook, ¿cómo se busca una frase exacta?"
+  opciones:
+    - "Escribiéndola toda en mayúsculas."
+    - "Escribiéndola entre comillas."
+    - "Separando sus palabras con comas."
+    - "Escribiendo un asterisco antes de la frase."
+  correcta: 1
+  explicacion: "Para buscar una cadena concreta hay que escribirla entre comillas. Escribir en mayúsculas no cambia nada, porque la búsqueda no distingue mayúsculas de minúsculas, y los signos de puntuación se ignoran."
+  fuente: "Soporte de Microsoft: Cómo buscar en Outlook"
+  dificultad: 2
+
+- id: ol-03-q08
+  enunciado: "Con una cuenta profesional, ¿quién configura y administra la lista global de direcciones (LGD) de la organización?"
+  opciones:
+    - "Cada usuario, desde su vista de Personas."
+    - "El propietario de cada lista de contactos."
+    - "Outlook, a partir de los mensajes recibidos."
+    - "El administrador de TI de la organización."
+  correcta: 3
+  explicacion: "La lista global de direcciones la configura y administra el administrador de TI. El usuario puede cambiar el formato de nombre de sus propios contactos, pero no el de las personas de la lista global."
+  fuente: "Soporte de Microsoft: Administrar contactos en Outlook"
+  dificultad: 2
+
+- id: ol-03-q09
+  enunciado: "Se elimina en Outlook una lista de contactos (grupo de contactos) que incluía a diez compañeros. ¿Qué ocurre con esos contactos?"
+  opciones:
+    - "Se mueven a la carpeta Elementos eliminados."
+    - "Se borran junto con la lista."
+    - "No se eliminan: solo se borra la lista."
+    - "Pasan a la lista global de direcciones."
+  correcta: 2
+  explicacion: "Al eliminar una lista de contactos solo se elimina la lista; los contactos no se eliminan. La lista es solo una colección de direcciones para escribir a varias personas a la vez."
+  fuente: "Soporte de Microsoft: Crear, editar o eliminar una lista de contactos (o grupo de contactos)"
+  dificultad: 1
+
+- id: ol-03-q10
+  enunciado: "Una persona invitada a una reunión de Outlook abre la convocatoria. ¿Qué respuestas puede dar con un solo botón?"
+  opciones:
+    - "Aceptar, aceptar provisionalmente o rechazar."
+    - "Aceptar, delegar o archivar."
+    - "Confirmar, aplazar o cancelar la reunión."
+    - "Aceptar o rechazar, sin otras opciones."
+  correcta: 0
+  explicacion: "Al abrir la convocatoria, los invitados pueden aceptar, aceptar provisionalmente o rechazar la reunión con un solo botón. Cancelar la reunión corresponde al organizador."
+  fuente: "Soporte de Microsoft: Introducción al calendario de Outlook"
+  dificultad: 2
+
+- id: ol-03-q11
+  enunciado: "¿Qué ofrece un grupo de Microsoft 365 que no ofrece una simple lista de contactos?"
+  opciones:
+    - "La posibilidad de enviar un mismo mensaje a varias personas a la vez."
+    - "Una bandeja de entrada, una biblioteca de archivos y un calendario compartidos."
+    - "Que sus miembros no puedan ver las direcciones de correo de los demás."
+    - "Que los mensajes enviados al grupo no ocupen espacio en el buzón."
+  correcta: 1
+  explicacion: "Además de servir para escribir a todos sus miembros, un grupo de Microsoft 365 les da una bandeja de entrada compartida, una biblioteca de archivos de SharePoint, un calendario compartido y un bloc de notas de OneNote. Enviar a varias personas a la vez también lo hace una lista de contactos."
+  fuente: "Soporte de Microsoft: Diferencia entre un grupo de Microsoft 365 y una lista de contactos"
+  dificultad: 3
+
+- id: ol-03-q12
+  enunciado: "En el calendario de Outlook, ¿qué diferencia una cita de una reunión?"
+  opciones:
+    - "La cita dura todo el día y la reunión solo unas horas."
+    - "La cita se guarda en el correo y la reunión en el calendario."
+    - "La cita requiere Teams y la reunión se celebra en persona."
+    - "La cita es para uno mismo y la reunión se envía a otras personas."
+  correcta: 3
+  explicacion: "Una cita es un evento para uno mismo, como una cita médica; una reunión es un evento que se envía a otras personas, que reciben la convocatoria. Por eso la cita se guarda y la reunión se envía."
+  fuente: "Soporte de Microsoft: Crear, modificar o eliminar una reunión o cita"
+  dificultad: 3

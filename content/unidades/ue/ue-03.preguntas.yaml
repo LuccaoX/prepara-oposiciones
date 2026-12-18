@@ -1,0 +1,155 @@
+- id: ue-03-q01
+  enunciado: "Según el artículo 14.3 del TUE, los diputados al Parlamento Europeo son elegidos para un mandato de:"
+  opciones:
+    - "Cuatro años."
+    - "Seis años."
+    - "Dos años y medio."
+    - "Cinco años."
+  correcta: 3
+  explicacion: "Los diputados al Parlamento Europeo se eligen por sufragio universal directo, libre y secreto, para un mandato de cinco años. Dos años y medio es el mandato del Presidente del Consejo Europeo."
+  fuente: "TUE, art. 14.3"
+  cita: "Los diputados al Parlamento Europeo serán elegidos por sufragio universal directo, libre y secreto, para un mandato de cinco años."
+  dificultad: 1
+
+- id: ue-03-q02
+  enunciado: "Según el artículo 14.2 del TUE, el número de diputados al Parlamento Europeo no excederá de:"
+  opciones:
+    - "Setecientos cincuenta, más el Presidente."
+    - "Setecientos veinte, incluido el Presidente."
+    - "Setecientos cincuenta, incluido el Presidente."
+    - "Setecientos treinta y dos, más el Presidente."
+  correcta: 0
+  explicacion: "El Tratado fija un máximo de setecientos cincuenta diputados, más el Presidente. La cifra de 720 eurodiputados es la composición actual, que fija el Consejo Europeo dentro de ese límite; no es el tope del Tratado."
+  fuente: "TUE, art. 14.2"
+  cita: "Su número no excederá de setecientos cincuenta, más el Presidente."
+  dificultad: 1
+
+- id: ue-03-q03
+  enunciado: "Según el artículo 14.1 del TUE, el Parlamento Europeo ejerce la función legislativa y la función presupuestaria:"
+  opciones:
+    - "En exclusiva, como único órgano legislativo."
+    - "Conjuntamente con la Comisión."
+    - "Conjuntamente con el Consejo."
+    - "Conjuntamente con el Consejo Europeo."
+  correcta: 2
+  explicacion: "El Parlamento ejerce ambas funciones conjuntamente con el Consejo. El Consejo Europeo no ejerce función legislativa alguna y la Comisión tiene, como regla, la iniciativa (propone), pero no legisla."
+  fuente: "TUE, art. 14.1"
+  cita: "El Parlamento Europeo ejercerá conjuntamente con el Consejo la función legislativa y la función presupuestaria."
+  dificultad: 1
+
+- id: ue-03-q04
+  enunciado: "Según el Protocolo sobre la fijación de las sedes de las instituciones, el Parlamento Europeo tiene su sede en:"
+  opciones:
+    - "Bruselas."
+    - "Estrasburgo."
+    - "Luxemburgo."
+    - "Fráncfort."
+  correcta: 1
+  explicacion: "El Parlamento tiene su sede en Estrasburgo, donde celebra los 12 períodos parciales de sesiones plenarias mensuales. Las sesiones adicionales y las comisiones se reúnen en Bruselas, y la Secretaría General está en Luxemburgo."
+  fuente: "Protocolo n.º 6 anejo a los Tratados, artículo único, letra a)"
+  cita: "El Parlamento Europeo tendrá su sede en Estrasburgo"
+  dificultad: 1
+
+- id: ue-03-q05
+  enunciado: "Según el artículo 14.2 del TUE, la representación de los ciudadanos en el Parlamento Europeo es decrecientemente proporcional, con:"
+  opciones:
+    - "Un mínimo de cuatro y un máximo de noventa y nueve diputados por Estado."
+    - "Un mínimo de cinco y un máximo de noventa y seis diputados por Estado."
+    - "Un mínimo de seis y un máximo de noventa y seis diputados por Estado."
+    - "Un mínimo de seis y un máximo de cien diputados por Estado."
+  correcta: 2
+  explicacion: "El art. 14.2 fija un mínimo de seis diputados por Estado miembro y dispone que no se asignarán a ningún Estado más de noventa y seis escaños."
+  fuente: "TUE, art. 14.2"
+  cita: "con un mínimo de seis diputados por Estado miembro. No se asignará a ningún Estado miembro más de noventa y seis escaños."
+  dificultad: 2
+
+- id: ue-03-q06
+  enunciado: "Según el artículo 234 del TFUE, la moción de censura del Parlamento Europeo contra la Comisión queda aprobada por:"
+  opciones:
+    - "Mayoría de dos tercios de los votos emitidos que representen la mayoría de los diputados."
+    - "Mayoría absoluta de los diputados que componen el Parlamento Europeo."
+    - "Mayoría de tres quintos de los votos emitidos que representen la mayoría de los diputados."
+    - "Mayoría simple de los votos emitidos, en votación secreta y por llamamiento."
+  correcta: 0
+  explicacion: "La moción exige dos tercios de los votos emitidos que representen, a su vez, la mayoría de los diputados. Se vota en votación pública y transcurridos al menos tres días desde su presentación; si se aprueba, los miembros de la Comisión dimiten colectivamente."
+  fuente: "TFUE, art. 234"
+  cita: "Si la moción de censura es aprobada por mayoría de dos tercios de los votos emitidos que representen, a su vez, la mayoría de los diputados que componen el Parlamento Europeo"
+  dificultad: 2
+
+- id: ue-03-q07
+  enunciado: "Según el artículo 226 del TFUE, el Parlamento Europeo puede constituir una comisión temporal de investigación a petición de:"
+  opciones:
+    - "La mayoría de los miembros que lo componen."
+    - "Un tercio de los miembros que lo componen."
+    - "La Comisión o el Consejo, indistintamente."
+    - "La cuarta parte de los miembros que lo componen."
+  correcta: 3
+  explicacion: "Basta la petición de la cuarta parte de sus miembros. La comisión examina alegaciones de infracción o de mala administración en la aplicación del Derecho de la Unión, salvo que de los hechos esté conociendo un órgano jurisdiccional, y termina con la presentación de su informe."
+  fuente: "TFUE, art. 226"
+  cita: "a petición de la cuarta parte de los miembros que lo componen, el Parlamento Europeo podrá constituir una comisión temporal de investigación"
+  dificultad: 2
+
+- id: ue-03-q08
+  enunciado: "Según el artículo 228 del TFUE, el Defensor del Pueblo Europeo:"
+  opciones:
+    - "Es nombrado por el Consejo, previa consulta al Parlamento, para cinco años."
+    - "Es elegido por el Parlamento después de cada elección, para toda la legislatura."
+    - "Es elegido por el Parlamento por un mandato de seis años no renovable."
+    - "Es nombrado por la Comisión, con la aprobación del Parlamento Europeo."
+  correcta: 1
+  explicacion: "Lo elige el Parlamento Europeo después de cada elección y para toda la legislatura; su mandato es renovable. A petición del Parlamento, el Tribunal de Justicia puede destituirlo."
+  fuente: "TFUE, art. 228.2"
+  cita: "El Defensor del Pueblo será elegido después de cada elección del Parlamento Europeo para toda la legislatura."
+  dificultad: 2
+
+- id: ue-03-q09
+  enunciado: "Según el artículo 288 del TFUE, el acto que obliga al Estado miembro destinatario en cuanto al resultado que deba conseguirse, dejando a las autoridades nacionales la elección de la forma y de los medios, es:"
+  opciones:
+    - "La directiva."
+    - "El reglamento."
+    - "La decisión."
+    - "La recomendación."
+  correcta: 0
+  explicacion: "Así define el art. 288 la directiva. El reglamento tiene alcance general, es obligatorio en todos sus elementos y directamente aplicable; la decisión es obligatoria en todos sus elementos; las recomendaciones y los dictámenes no son vinculantes."
+  fuente: "TFUE, art. 288"
+  cita: "La directiva obligará al Estado miembro destinatario en cuanto al resultado que deba conseguirse, dejando, sin embargo, a las autoridades nacionales la elección de la forma y de los medios."
+  dificultad: 2
+
+- id: ue-03-q10
+  enunciado: "En el procedimiento legislativo ordinario, si en segunda lectura el Parlamento Europeo no toma decisión alguna sobre la posición del Consejo en el plazo de tres meses (art. 294.7 TFUE):"
+  opciones:
+    - "Se considera no adoptado el acto propuesto."
+    - "Se convoca el Comité de Conciliación."
+    - "Se considera adoptado según la posición del Consejo."
+    - "La Comisión debe presentar una nueva propuesta."
+  correcta: 2
+  explicacion: "Si el Parlamento aprueba la posición del Consejo o no toma decisión alguna, el acto se considera adoptado en la formulación correspondiente a esa posición. Solo el rechazo por mayoría de los miembros del Parlamento hace que el acto se considere no adoptado."
+  fuente: "TFUE, art. 294.7"
+  cita: "aprueba la posición del Consejo en primera lectura o no toma decisión alguna, el acto de que se trate se considerará adoptado en la formulación correspondiente a la posición del Consejo"
+  dificultad: 3
+
+- id: ue-03-q11
+  enunciado: "Según el artículo 229 del TFUE, el Parlamento Europeo se reúne sin necesidad de previa convocatoria:"
+  opciones:
+    - "El primer lunes de enero."
+    - "El segundo martes de septiembre."
+    - "El primer martes de marzo."
+    - "El segundo martes de marzo."
+  correcta: 3
+  explicacion: "El Parlamento celebra cada año un período de sesiones y se reúne sin previa convocatoria el segundo martes de marzo. Puede reunirse en período extraordinario a petición de la mayoría de sus miembros, del Consejo o de la Comisión."
+  fuente: "TFUE, art. 229"
+  cita: "Se reunirá sin necesidad de previa convocatoria el segundo martes de marzo."
+  dificultad: 3
+
+- id: ue-03-q12
+  enunciado: "Según el artículo 231 del TFUE, salvo disposición en contrario de los Tratados, el Parlamento Europeo decide por:"
+  opciones:
+    - "Mayoría de los miembros que lo componen."
+    - "Mayoría de los votos emitidos."
+    - "Mayoría de dos tercios de los presentes."
+    - "Consenso de los grupos políticos."
+  correcta: 1
+  explicacion: "La regla general del Parlamento es la mayoría de los votos emitidos. La mayoría de los miembros que lo componen se exige en casos concretos, como la elección del Presidente de la Comisión o el rechazo y las enmiendas en segunda lectura."
+  fuente: "TFUE, art. 231"
+  cita: "Salvo disposición en contrario de los Tratados, el Parlamento Europeo decidirá por mayoría de los votos emitidos."
+  dificultad: 3

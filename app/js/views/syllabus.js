@@ -34,7 +34,9 @@ export function syllabusView(app) {
     h("section", { class: "card" },
       h("p", {}, `Has estudiado el ${pct(sum.studied)} del contenido disponible.`),
       bar(sum.studied, "Contenido estudiado"),
-      h("p", { class: "muted small" }, `Hay contenido para ${sum.temasWithContent} de ${sum.totalTemas} temas. El resto aparecerá aquí cuando se publique.`)),
+      sum.temasWithContent < sum.totalTemas
+        ? h("p", { class: "muted small" }, `Hay contenido para ${sum.temasWithContent} de ${sum.totalTemas} temas. El resto aparecerá aquí cuando se publique.`)
+        : null),
     index.oposicion.bloques.map((b) => h("section", { class: "block" },
       h("h2", {}, `Bloque ${b.id}. ${b.titulo}`),
       h("ol", { class: "tema-list" }, b.temas.map((tema) => {
@@ -70,7 +72,8 @@ export function temaView(app, [key]) {
           h("span", { class: "muted small" }, `${index.units[id].minutos} min · ${st.text}`)));
       })),
       h("div", { class: "actions" },
-        h("button", { class: "btn primary", type: "button", onclick: startTest }, "Test de este tema"))]
+        h("button", { class: "btn primary", type: "button", onclick: startTest }, "Test de este tema"),
+        link(`#/imprimir/${tema.key}`, "Imprimir o PDF", "btn ghost"))]
       : empty("Este tema aún no tiene contenido. Se añadirá en próximas actualizaciones."));
 }
 

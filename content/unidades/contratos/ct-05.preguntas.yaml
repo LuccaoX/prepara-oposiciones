@@ -1,0 +1,155 @@
+- id: ct-05-q01
+  enunciado: "Según el artículo 103.1 de la LCSP, los precios de los contratos del sector público solo podrán ser objeto de revisión:"
+  opciones:
+    - "Anual, conforme al índice de precios de consumo."
+    - "Periódica y predeterminada."
+    - "Extraordinaria, cuando varíen los costes más de un 5 %."
+    - "A instancia del contratista, cuando se rompa el equilibrio económico."
+  correcta: 1
+  explicacion: "El art. 103.1 solo admite la revisión periódica y predeterminada en los términos del capítulo. La Ley 2/2015 de desindexación excluye vincular los precios al IPC general."
+  fuente: "LCSP, art. 103.1"
+  cita: "Los precios de los contratos del sector público solo podrán ser objeto de revisión periódica y predeterminada en los términos establecidos en este Capítulo."
+  dificultad: 1
+
+- id: ct-05-q02
+  enunciado: "Según el artículo 215.4 de la LCSP, en la subcontratación los subcontratistas:"
+  opciones:
+    - "Pueden reclamar directamente a la Administración el pago de los trabajos realizados."
+    - "Responden solidariamente con el contratista principal frente a la Administración."
+    - "Se obligan solo ante el contratista principal, sin acción directa frente a la Administración."
+    - "Se subrogan en la posición del contratista principal respecto de la parte subcontratada."
+  correcta: 2
+  explicacion: "El contratista principal asume la total responsabilidad de la ejecución frente a la Administración. Los subcontratistas se obligan solo ante él y no tienen acción directa frente a la Administración por las obligaciones del contratista principal."
+  fuente: "LCSP, art. 215.4 y 215.8"
+  cita: "los subcontratistas no tendrán acción directa frente a la Administración"
+  dificultad: 1
+
+- id: ct-05-q03
+  enunciado: "Según el artículo 214.2.d) de la LCSP, la cesión del contrato debe formalizarse entre el adjudicatario y el cesionario en:"
+  opciones:
+    - "Escritura pública."
+    - "Documento administrativo suscrito ante el órgano de contratación."
+    - "Documento privado comunicado a la Administración."
+    - "Acta firmada por el responsable del contrato."
+  correcta: 0
+  explicacion: "La cesión exige formalizarse en escritura pública. Además, requiere autorización previa y expresa del órgano de contratación, que el cedente haya ejecutado al menos el 20 % y que el cesionario sea apto para contratar."
+  fuente: "LCSP, art. 214.2.d)"
+  cita: "Que la cesión se formalice, entre el adjudicatario y el cesionario, en escritura pública."
+  dificultad: 1
+
+- id: ct-05-q04
+  enunciado: "Según el artículo 204.1 de la LCSP, los contratos podrán modificarse durante su vigencia, cuando así se haya previsto en el pliego de cláusulas administrativas particulares, hasta un máximo del:"
+  opciones:
+    - "10 por ciento del precio inicial."
+    - "15 por ciento del precio inicial."
+    - "50 por ciento del precio inicial."
+    - "20 por ciento del precio inicial."
+  correcta: 3
+  explicacion: "Las modificaciones previstas en el pliego no pueden superar el 20 % del precio inicial. El 50 % es el límite de las modificaciones no previstas por prestaciones adicionales o circunstancias imprevisibles (art. 205)."
+  fuente: "LCSP, art. 204.1"
+  cita: "hasta un máximo del veinte por ciento del precio inicial"
+  dificultad: 1
+
+- id: ct-05-q05
+  enunciado: "Según el artículo 103.5 de la LCSP, salvo en los contratos de suministro de energía, la revisión periódica y predeterminada de precios tendrá lugar cuando el contrato:"
+  opciones:
+    - "Se haya ejecutado, al menos, en el 20 % de su importe y haya transcurrido un año desde su formalización."
+    - "Se haya ejecutado, al menos, en el 20 % de su importe y hayan transcurrido dos años desde su formalización."
+    - "Se haya ejecutado, al menos, en el 50 % de su importe, sin exigencia de plazo alguno."
+    - "Haya transcurrido un año desde la adjudicación, cualquiera que sea el porcentaje ejecutado."
+  correcta: 0
+  explicacion: "Tras la reforma de la Ley 11/2023, la LCSP exige haber ejecutado al menos el 20 % y que haya transcurrido un año desde la formalización. Los «dos años» figuran todavía en los arts. 8 y 9 del RD 55/2017, pero prevalece la ley."
+  fuente: "LCSP, art. 103.5"
+  cita: "cuando el contrato se hubiese ejecutado, al menos, en el 20 por ciento de su importe y hubiese transcurrido un año desde su formalización."
+  dificultad: 2
+
+- id: ct-05-q06
+  enunciado: "Según el artículo 103.2 de la LCSP, ¿cuál de los siguientes costes puede incluirse en una revisión de precios?"
+  opciones:
+    - "Los costes financieros del contratista."
+    - "El coste de la energía empleada."
+    - "Los gastos generales o de estructura."
+    - "El beneficio industrial del contratista."
+  correcta: 1
+  explicacion: "El art. 103.2 excluye en todo caso las amortizaciones, los costes financieros, los gastos generales o de estructura y el beneficio industrial. La energía, las materias primas y los bienes intermedios sí pueden revisarse."
+  fuente: "LCSP, art. 103.2"
+  cita: "No se considerarán revisables en ningún caso los costes asociados a las amortizaciones, los costes financieros, los gastos generales o de estructura ni el beneficio industrial."
+  dificultad: 2
+
+- id: ct-05-q07
+  enunciado: "Según el artículo 206.1 de la LCSP, las modificaciones del artículo 205 acordadas por el órgano de contratación son obligatorias para el contratista cuando la alteración de la cuantía no exceda del:"
+  opciones:
+    - "10 por ciento del precio inicial del contrato, IVA excluido."
+    - "15 por ciento del precio inicial del contrato, IVA incluido."
+    - "50 por ciento del precio inicial del contrato, IVA excluido."
+    - "20 por ciento del precio inicial del contrato, IVA excluido."
+  correcta: 3
+  explicacion: "Hasta el 20 % del precio inicial, IVA excluido, la modificación es obligatoria. Por encima, solo puede acordarse con la conformidad escrita del contratista; si no la da, se resuelve el contrato (art. 211.1.g)."
+  fuente: "LCSP, art. 206.1"
+  cita: "una alteración en su cuantía que no exceda del 20 por ciento del precio inicial del contrato, IVA excluido."
+  dificultad: 2
+
+- id: ct-05-q08
+  enunciado: "Según el artículo 208.2.c) de la LCSP, el derecho del contratista a reclamar los daños y perjuicios derivados de la suspensión del contrato prescribe:"
+  opciones:
+    - "En seis meses desde que se levanta el acta de suspensión del contrato."
+    - "En un año contado desde que reciba la orden de reanudar la ejecución."
+    - "En cuatro años desde que el órgano de contratación acuerda la suspensión."
+    - "En dos años desde la recepción formal de la prestación contratada."
+  correcta: 1
+  explicacion: "El art. 208.2.c) fija un plazo de un año desde que el contratista recibe la orden de reanudar la ejecución. Solo se indemnizan los períodos de suspensión documentados en el acta."
+  fuente: "LCSP, art. 208.2.c)"
+  cita: "El derecho a reclamar prescribe en un año contado desde que el contratista reciba la orden de reanudar la ejecución del contrato."
+  dificultad: 2
+
+- id: ct-05-q09
+  enunciado: "Según el artículo 214.2.b) de la LCSP, para ceder un contrato que no sea de concesión es requisito que el cedente tenga ejecutado, al menos:"
+  opciones:
+    - "Un 10 por 100 del importe del contrato."
+    - "Un 50 por 100 del importe del contrato."
+    - "Un 20 por 100 del importe del contrato."
+    - "Una quinta parte del plazo de duración del contrato."
+  correcta: 2
+  explicacion: "El cedente debe haber ejecutado al menos el 20 % del importe del contrato. La quinta parte del plazo de duración es el requisito equivalente en las concesiones de obras y de servicios (explotación durante ese tiempo)."
+  fuente: "LCSP, art. 214.2.b)"
+  cita: "Que el cedente tenga ejecutado al menos un 20 por 100 del importe del contrato"
+  dificultad: 2
+
+- id: ct-05-q10
+  enunciado: "Según el artículo 205.2.b) de la LCSP, puede modificarse un contrato sin previsión en el pliego por circunstancias sobrevenidas e imprevisibles cuando:"
+  opciones:
+    - "Las circunstancias no se previeron por error en la redacción del proyecto y la alteración no exceda del 20 %."
+    - "Lo solicite el contratista por encarecimiento de los materiales, con independencia de su cuantía."
+    - "Una Administración diligente no hubiera podido preverlas, sin alterar la naturaleza global y hasta el 50 %."
+    - "La modificación se publique previamente en el perfil de contratante y no supere el umbral armonizado."
+  correcta: 2
+  explicacion: "El art. 205.2.b) exige circunstancias que una Administración diligente no hubiera podido prever, que la modificación no altere la naturaleza global del contrato y que no exceda, aislada o conjuntamente, del 50 % del precio inicial, IVA excluido."
+  fuente: "LCSP, art. 205.2.b)"
+  cita: "una Administración diligente no hubiera podido prever"
+  dificultad: 3
+
+- id: ct-05-q11
+  enunciado: "Según el artículo 7.2 del Real Decreto 55/2017, que desarrolla la Ley de desindexación, un coste es significativo, a efectos de incluirlo en la fórmula de revisión periódica y predeterminada, cuando represente:"
+  opciones:
+    - "Al menos el 1 por ciento del valor íntegro de la actividad."
+    - "Al menos el 5 por ciento del presupuesto base de licitación."
+    - "Más del 20 por ciento del precio de adjudicación."
+    - "Al menos el 10 por ciento de los costes directos."
+  correcta: 0
+  explicacion: "Además de indispensables y ajenos al control del operador, los costes incluidos en la fórmula deben ser significativos, esto es, representar al menos el 1 % del valor íntegro de la actividad. El 20 % del presupuesto base es otra regla, la de las materias primas del art. 103.2 LCSP."
+  fuente: "RD 55/2017, art. 7.2"
+  cita: "Se entenderá que un coste es significativo cuando represente al menos el 1 por ciento del valor íntegro de la actividad."
+  dificultad: 3
+
+- id: ct-05-q12
+  enunciado: "Según el artículo 205.2.c) de la LCSP, una modificación de un contrato de servicios se considera sustancial cuando su valor suponga una alteración de la cuantía que exceda, aislada o conjuntamente, del:"
+  opciones:
+    - "15 por ciento del precio inicial, IVA excluido."
+    - "20 por ciento del precio inicial, IVA incluido."
+    - "5 por ciento del precio inicial, IVA excluido."
+    - "10 por ciento del precio inicial, IVA excluido."
+  correcta: 3
+  explicacion: "La modificación es sustancial si supera el 15 % del precio inicial en el contrato de obras o el 10 % en los demás contratos (IVA excluido), o si supera el umbral de regulación armonizada aplicable."
+  fuente: "LCSP, art. 205.2.c).3.º (i)"
+  cita: "o de un 10 por ciento, IVA excluido, cuando se refiera a los demás contratos"
+  dificultad: 3

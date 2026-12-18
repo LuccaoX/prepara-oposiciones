@@ -1,0 +1,155 @@
+- id: fp-08-q01
+  enunciado: "¿Cuál de los siguientes NO es uno de los requisitos del artículo 62.1 del TREBEP para adquirir la condición de funcionario de carrera?"
+  opciones:
+    - "Haber prestado un año de servicios efectivos."
+    - "Superar el proceso selectivo."
+    - "Realizar el acto de acatamiento de la Constitución."
+    - "Tomar posesión dentro del plazo establecido."
+  correcta: 0
+  explicacion: "El art. 62.1 TREBEP exige, sucesivamente, superar el proceso selectivo, el nombramiento publicado en el Diario Oficial, el acto de acatamiento de la Constitución y la toma de posesión. No exige ningún tiempo previo de servicios."
+  fuente: "TREBEP, art. 62.1"
+  cita: "La condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de los siguientes requisitos"
+  dificultad: 1
+
+- id: fp-08-q02
+  enunciado: "¿Cuál de las siguientes es una causa de pérdida de la condición de funcionario de carrera según el artículo 63 del TREBEP?"
+  opciones:
+    - "La declaración de excedencia voluntaria."
+    - "La suspensión provisional de funciones."
+    - "La jubilación total del funcionario."
+    - "El pase a la situación de servicios especiales."
+  correcta: 2
+  explicacion: "El art. 63 TREBEP enumera la renuncia, la pérdida de la nacionalidad, la jubilación total, la separación del servicio firme y la inhabilitación firme. Excedencia, suspensión y servicios especiales son situaciones administrativas: el funcionario conserva su condición."
+  fuente: "TREBEP, art. 63"
+  cita: "La jubilación total del funcionario."
+  dificultad: 1
+
+- id: fp-08-q03
+  enunciado: "Según el TREBEP, la renuncia voluntaria a la condición de funcionario:"
+  opciones:
+    - "Se presenta verbalmente ante el superior jerárquico."
+    - "Se manifiesta por escrito y debe aceptarla expresamente la Administración."
+    - "Se manifiesta por escrito y se entiende aceptada a los quince días."
+    - "Se formaliza mediante comparecencia ante el Registro Central de Personal."
+  correcta: 1
+  explicacion: "El art. 64.1 TREBEP dice que la renuncia habrá de ser manifestada por escrito y será aceptada expresamente por la Administración, salvo en los casos del apartado 2."
+  fuente: "TREBEP, art. 64.1"
+  cita: "La renuncia voluntaria a la condición de funcionario habrá de ser manifestada por escrito y será aceptada expresamente por la Administración"
+  dificultad: 1
+
+- id: fp-08-q04
+  enunciado: "Según el artículo 64.3 del TREBEP, la renuncia a la condición de funcionario:"
+  opciones:
+    - "Impide volver a ingresar en cualquier Administración Pública en el futuro."
+    - "Impide volver a ingresar en la Administración durante un plazo de cinco años."
+    - "Permite reingresar en el mismo cuerpo sin necesidad de nuevo proceso selectivo."
+    - "No inhabilita para ingresar de nuevo mediante el procedimiento de selección."
+  correcta: 3
+  explicacion: "El art. 64.3 TREBEP dice que la renuncia no inhabilita para ingresar de nuevo en la Administración Pública a través del procedimiento de selección establecido. Para volver hay que superar un nuevo proceso."
+  fuente: "TREBEP, art. 64.3"
+  cita: "La renuncia a la condición de funcionario no inhabilita para ingresar de nuevo en la Administración Pública a través del procedimiento de selección establecido."
+  dificultad: 1
+
+- id: fp-08-q05
+  enunciado: "Según el artículo 67.3 del TREBEP, la jubilación forzosa se declarará de oficio al cumplir el funcionario:"
+  opciones:
+    - "Los sesenta años de edad."
+    - "Los sesenta y cinco años de edad."
+    - "Los setenta años de edad."
+    - "Los sesenta y ocho años de edad."
+  correcta: 1
+  explicacion: "El art. 67.3 TREBEP fija los sesenta y cinco años; puede pedirse la prolongación como máximo hasta los setenta. Para los funcionarios del Régimen General de la Seguridad Social, el art. 67.4 remite a la edad de acceso a la pensión contributiva sin coeficiente reductor."
+  fuente: "TREBEP, art. 67.3"
+  cita: "La jubilación forzosa se declarará de oficio al cumplir el funcionario los sesenta y cinco años de edad."
+  dificultad: 2
+
+- id: fp-08-q06
+  enunciado: "Según el TREBEP, no podrá ser aceptada la renuncia a la condición de funcionario cuando este:"
+  opciones:
+    - "Tenga menos de cinco años de servicios."
+    - "Esté en situación de excedencia voluntaria."
+    - "Haya solicitado un puesto por concurso."
+    - "Esté sujeto a expediente disciplinario."
+  correcta: 3
+  explicacion: "El art. 64.2 TREBEP impide aceptar la renuncia si el funcionario está sujeto a expediente disciplinario o se ha dictado contra él auto de procesamiento o de apertura de juicio oral por algún delito."
+  fuente: "TREBEP, art. 64.2"
+  cita: "No podrá ser aceptada la renuncia cuando el funcionario esté sujeto a expediente disciplinario"
+  dificultad: 2
+
+- id: fp-08-q07
+  enunciado: "La pena firme de inhabilitación especial para cargo público produce la pérdida de la condición de funcionario:"
+  opciones:
+    - "Respecto de los empleos o cargos especificados en la sentencia."
+    - "Respecto de todos los empleos o cargos públicos que tuviere."
+    - "Solo durante el tiempo de cumplimiento efectivo de la condena."
+    - "Solo si la pena se impuso como pena principal y no accesoria."
+  correcta: 0
+  explicacion: "Según el art. 66 TREBEP, la inhabilitación especial firme, sea pena principal o accesoria, produce la pérdida respecto de los empleos o cargos especificados en la sentencia. La absoluta afecta a todos los empleos o cargos."
+  fuente: "TREBEP, art. 66"
+  cita: "produce la pérdida de la condición de funcionario respecto de aquellos empleos o cargos especificados en la sentencia."
+  dificultad: 2
+
+- id: fp-08-q08
+  enunciado: "Según el Real Decreto-ley 6/2023, el funcionario de carrera de la Administración del Estado debe tomar posesión dentro del plazo de:"
+  opciones:
+    - "Un mes desde la publicación del nombramiento, o dos meses con cambio de residencia."
+    - "Tres días hábiles desde la publicación del nombramiento, o un mes con cambio de residencia."
+    - "Quince días naturales desde la publicación del nombramiento, o un mes con cambio de residencia."
+    - "Veinte días naturales desde la publicación del nombramiento, haya o no cambio de residencia."
+  correcta: 2
+  explicacion: "El art. 114.12 RDL 6/2023 fija quince días naturales desde la publicación del nombramiento, que serán un mes cuando suponga cambio de localidad de residencia. Los tres días hábiles son el plazo de toma de posesión tras un concurso de provisión sin cambio de residencia (art. 48.1 RD 364/1995)."
+  fuente: "Real Decreto-ley 6/2023, art. 114.12"
+  cita: "dentro del plazo de quince días naturales a partir de la publicación del nombramiento, que será de un mes cuando suponga cambio de localidad de residencia."
+  dificultad: 2
+
+- id: fp-08-q09
+  enunciado: "Según el Real Decreto 364/1995, los aspirantes propuestos deben aportar los documentos que acreditan los requisitos de la convocatoria en el plazo de:"
+  opciones:
+    - "Veinte días naturales desde la publicación de la relación definitiva de aprobados."
+    - "Diez días hábiles desde la publicación de la relación definitiva de aprobados."
+    - "Un mes desde la publicación de la relación definitiva de aprobados."
+    - "Quince días hábiles desde la publicación de la relación definitiva de aprobados."
+  correcta: 0
+  explicacion: "El art. 23.1 del RD 364/1995 fija veinte días naturales desde la publicación en el BOE de las relaciones definitivas de aprobados. Quien no los presente, salvo fuerza mayor, no podrá ser nombrado (art. 23.2)."
+  fuente: "RD 364/1995, art. 23.1"
+  cita: "dentro del plazo de veinte días naturales desde que se publiquen en el «Boletín Oficial del Estado» las relaciones definitivas de aprobados"
+  dificultad: 2
+
+- id: fp-08-q10
+  enunciado: "Un funcionario perdió su condición por jubilación por incapacidad permanente. Si desaparece la causa que la motivó, según el TREBEP:"
+  opciones:
+    - "Solo puede volver si supera un nuevo proceso selectivo."
+    - "Los órganos de gobierno pueden rehabilitarlo con carácter excepcional."
+    - "Puede pedir la rehabilitación si no han pasado más de cinco años."
+    - "Puede solicitar la rehabilitación, que le será concedida."
+  correcta: 3
+  explicacion: "El art. 68.1 TREBEP dice que, desaparecida la causa objetiva (pérdida de nacionalidad o incapacidad permanente), el interesado puede solicitar la rehabilitación, que le será concedida. La rehabilitación excepcional por los órganos de gobierno es para los casos de inhabilitación (art. 68.2)."
+  fuente: "TREBEP, art. 68.1"
+  cita: "podrá solicitar la rehabilitación de su condición de funcionario, que le será concedida."
+  dificultad: 3
+
+- id: fp-08-q11
+  enunciado: "Si se solicita la rehabilitación de quien perdió la condición de funcionario por una pena de inhabilitación y no hay resolución expresa en plazo, la solicitud:"
+  opciones:
+    - "Se entiende estimada."
+    - "Se entiende estimada con carácter provisional."
+    - "Se entiende desestimada."
+    - "Se archiva y debe presentarse de nuevo."
+  correcta: 2
+  explicacion: "El art. 68.2 TREBEP dice que si transcurrido el plazo para resolver no se dicta resolución expresa, se entenderá desestimada la solicitud."
+  fuente: "TREBEP, art. 68.2"
+  cita: "Si transcurrido el plazo para dictar la resolución, no se hubiera producido de forma expresa, se entenderá desestimada la solicitud."
+  dificultad: 3
+
+- id: fp-08-q12
+  enunciado: "Según el artículo 65 del TREBEP, la pérdida de la nacionalidad tenida en cuenta para el nombramiento NO produce la pérdida de la condición de funcionario si el interesado:"
+  opciones:
+    - "Lleva más de diez años de servicios como funcionario de carrera."
+    - "Adquiere simultáneamente la nacionalidad de otro Estado de la UE."
+    - "Solicita la excedencia voluntaria antes de perderla."
+    - "Ocupa un puesto que no implica el ejercicio de potestades públicas."
+  correcta: 1
+  explicacion: "El art. 65 TREBEP exceptúa el caso en que simultáneamente se adquiera la nacionalidad de alguno de los Estados que permiten el acceso (España, Estados de la UE o con libre circulación de trabajadores por tratado)."
+  fuente: "TREBEP, art. 65"
+  cita: "salvo que simultáneamente se adquiera la nacionalidad de alguno de dichos Estados."
+  dificultad: 3

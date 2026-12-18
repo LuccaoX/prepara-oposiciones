@@ -1,0 +1,155 @@
+- id: fp-04-q01
+  enunciado: "Según el artículo 55.1 del TREBEP, todos los ciudadanos tienen derecho al acceso al empleo público de acuerdo con los principios constitucionales de:"
+  opciones:
+    - "Igualdad, publicidad y transparencia."
+    - "Igualdad, mérito y capacidad."
+    - "Mérito, capacidad y antigüedad."
+    - "Objetividad, eficacia y jerarquía."
+  correcta: 1
+  explicacion: "El art. 55.1 TREBEP menciona los principios constitucionales de igualdad (art. 23.2 CE), mérito y capacidad (art. 103.3 CE). Publicidad y transparencia son principios adicionales del art. 55.2."
+  fuente: "TREBEP, art. 55.1"
+  cita: "Todos los ciudadanos tienen derecho al acceso al empleo público de acuerdo con los principios constitucionales de igualdad, mérito y capacidad"
+  dificultad: 1
+
+- id: fp-04-q02
+  enunciado: "Según el TREBEP, ¿qué edad mínima se exige para participar en los procesos selectivos?"
+  opciones:
+    - "Dieciséis años cumplidos."
+    - "Dieciocho años cumplidos."
+    - "Diecisiete años cumplidos."
+    - "Veintiún años cumplidos."
+  correcta: 0
+  explicacion: "El art. 56.1.c) TREBEP exige tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa."
+  fuente: "TREBEP, art. 56.1.c)"
+  cita: "Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa."
+  dificultad: 1
+
+- id: fp-04-q03
+  enunciado: "¿Qué artículo de la Constitución reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes?"
+  opciones:
+    - "El artículo 103.3."
+    - "El artículo 14."
+    - "El artículo 149.1.18.ª"
+    - "El artículo 23.2."
+  correcta: 3
+  explicacion: "Es el art. 23.2 CE, un derecho fundamental. El art. 103.3 recoge los principios de mérito y capacidad, y el art. 14 la igualdad ante la ley en general."
+  fuente: "CE, art. 23.2"
+  cita: "tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes."
+  dificultad: 1
+
+- id: fp-04-q04
+  enunciado: "Según el TREBEP, los extranjeros con residencia legal en España pueden acceder a las Administraciones Públicas:"
+  opciones:
+    - "Como funcionarios de carrera, salvo en empleos con poder público."
+    - "Únicamente como funcionarios interinos."
+    - "Como personal laboral, en igualdad de condiciones que los españoles."
+    - "Solo como personal eventual, en puestos de confianza."
+  correcta: 2
+  explicacion: "El art. 57.4 TREBEP les permite acceder como personal laboral, en igualdad de condiciones que los españoles. El acceso como funcionario está previsto para nacionales de la UE y asimilados (art. 57.1 a 57.3)."
+  fuente: "TREBEP, art. 57.4"
+  cita: "así como los extranjeros con residencia legal en España podrán acceder a las Administraciones Públicas, como personal laboral, en igualdad de condiciones que los españoles."
+  dificultad: 1
+
+- id: fp-04-q05
+  enunciado: "¿Cuál de los siguientes NO figura entre los principios de selección del artículo 55.2 del TREBEP?"
+  opciones:
+    - "Publicidad de las convocatorias y de sus bases."
+    - "Agilidad, sin perjuicio de la objetividad."
+    - "Independencia y discrecionalidad técnica de los órganos de selección."
+    - "Preferencia de quienes ya prestan servicios temporales."
+  correcta: 3
+  explicacion: "El art. 55.2 TREBEP enumera publicidad, transparencia, imparcialidad y profesionalidad, independencia y discrecionalidad técnica, adecuación y agilidad. No contiene ninguna preferencia para quienes ya trabajan en la Administración, que sería contraria a la igualdad."
+  fuente: "TREBEP, art. 55.2"
+  cita: "Independencia y discrecionalidad técnica en la actuación de los órganos de selección."
+  dificultad: 2
+
+- id: fp-04-q06
+  enunciado: "Según el artículo 57 del TREBEP, los descendientes de españoles y de nacionales de la UE pueden acceder como funcionarios en igualdad de condiciones si son:"
+  opciones:
+    - "Menores de veintiún años o mayores de dicha edad dependientes."
+    - "Menores de dieciocho años o mayores de dicha edad dependientes."
+    - "Menores de veinticinco años, sin otra condición."
+    - "Menores de veintiún años que convivan con sus progenitores."
+  correcta: 0
+  explicacion: "El art. 57.2 TREBEP extiende el acceso a los descendientes (y a los del cónyuge no separado de derecho) menores de veintiún años o mayores de dicha edad dependientes."
+  fuente: "TREBEP, art. 57.2"
+  cita: "sean menores de veintiún años o mayores de dicha edad dependientes."
+  dificultad: 2
+
+- id: fp-04-q07
+  enunciado: "Según el TREBEP, ¿cómo puede eximirse del requisito de la nacionalidad para acceder a la condición de personal funcionario?"
+  opciones:
+    - "Por real decreto del Gobierno, previo informe del Consejo de Estado."
+    - "Por la propia convocatoria, si el órgano convocante lo justifica."
+    - "Solo por ley de las Cortes Generales o de las asambleas autonómicas."
+    - "Por acuerdo de la Conferencia Sectorial de Administración Pública."
+  correcta: 2
+  explicacion: "El art. 57.5 TREBEP reserva esta exención a la ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas, por razones de interés general."
+  fuente: "TREBEP, art. 57.5"
+  cita: "Sólo por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas podrá eximirse del requisito de la nacionalidad"
+  dificultad: 2
+
+- id: fp-04-q08
+  enunciado: "Según el artículo 56.3 del TREBEP, los requisitos específicos que pueden exigirse en un proceso selectivo:"
+  opciones:
+    - "Solo pueden establecerse por ley de las Cortes Generales o autonómica."
+    - "Deben guardar relación objetiva y proporcionada con las funciones."
+    - "Pueden fijarse de forma individual para cada uno de los aspirantes."
+    - "Solo pueden referirse a la titulación académica exigida en la convocatoria."
+  correcta: 1
+  explicacion: "El art. 56.3 TREBEP admite requisitos específicos que guarden relación objetiva y proporcionada con las funciones y tareas, y exige que se establezcan de manera abstracta y general, nunca individual."
+  fuente: "TREBEP, art. 56.3"
+  cita: "Podrá exigirse el cumplimiento de otros requisitos específicos que guarden relación objetiva y proporcionada con las funciones asumidas y las tareas a desempeñar."
+  dificultad: 2
+
+- id: fp-04-q09
+  enunciado: "Según el Real Decreto 364/1995, las condiciones que el aspirante declara reunir en su solicitud deben referirse a la fecha:"
+  opciones:
+    - "De expiración del plazo de presentación de solicitudes."
+    - "De publicación de la convocatoria en el Boletín Oficial del Estado."
+    - "De celebración del primer ejercicio de la fase de oposición."
+    - "De nombramiento del aspirante como funcionario de carrera."
+  correcta: 0
+  explicacion: "El art. 18.2 del RD 364/1995 dice que basta con manifestar en la solicitud que se reúnen todas las condiciones exigidas, referidas siempre a la fecha de expiración del plazo de presentación."
+  fuente: "RD 364/1995, art. 18.2"
+  cita: "referidas siempre a la fecha de expiración del plazo de presentación."
+  dificultad: 2
+
+- id: fp-04-q10
+  enunciado: "Según el Real Decreto-ley 6/2023, el modelo de selección de la Administración del Estado deberá ser:"
+  opciones:
+    - "Uniforme, mixto y territorial."
+    - "Abierto, objetivo y descentralizado."
+    - "Adaptable, competencial y meritocrático."
+    - "Adaptable, mixto y social."
+  correcta: 3
+  explicacion: "El art. 112.1 RDL 6/2023 exige un modelo adaptable (según las competencias de cada cuerpo), mixto (conocimientos y también competencias y habilidades) y social (identificado con la diversidad social y territorial)."
+  fuente: "Real Decreto-ley 6/2023, art. 112.1"
+  cita: "El modelo de selección deberá ser adaptable, en función de las competencias, capacidades y conocimientos necesarios para el acceso a los diferentes cuerpos, escalas, o categorías, mixto, basado tanto en la evaluación de conocimientos como de competencias y habilidades, y social"
+  dificultad: 3
+
+- id: fp-04-q11
+  enunciado: "¿Cuál de estas personas NO cumple los requisitos generales del artículo 56 del TREBEP para acceder a un cuerpo de funcionarios de la AGE?"
+  opciones:
+    - "Quien renunció voluntariamente a su condición de funcionario hace un año."
+    - "Quien fue separado del servicio de un ayuntamiento por expediente disciplinario."
+    - "Quien es nacional de otro Estado de la UE y opta a un empleo sin poder público."
+    - "Quien tiene dieciséis años cumplidos y la titulación exigida."
+  correcta: 1
+  explicacion: "El art. 56.1.d) TREBEP excluye a quien haya sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas, incluida la local. La renuncia, en cambio, no inhabilita para ingresar de nuevo (art. 64.3)."
+  fuente: "TREBEP, art. 56.1.d)"
+  cita: "No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas"
+  dificultad: 3
+
+- id: fp-04-q12
+  enunciado: "Según la disposición adicional primera del TREBEP, los principios de acceso del artículo 55 se aplican también:"
+  opciones:
+    - "Solo al personal funcionario de la Administración General del Estado."
+    - "Únicamente a las Universidades Públicas y a sus fundaciones."
+    - "A las entidades del sector público no incluidas en el artículo 2."
+    - "Solo cuando así lo prevea el convenio colectivo de cada entidad."
+  correcta: 2
+  explicacion: "La disposición adicional primera aplica los principios de los arts. 52, 53, 54, 55 y 59 a las entidades del sector público estatal, autonómico y local no incluidas en el art. 2 del Estatuto y definidas así en su normativa específica."
+  fuente: "TREBEP, disposición adicional primera"
+  cita: "serán de aplicación en las entidades del sector público estatal, autonómico y local, que no estén incluidas en el artículo 2 del presente Estatuto"
+  dificultad: 3

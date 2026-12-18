@@ -1,0 +1,1504 @@
+id: inap-c1-conv2025-extra
+oposicion: age-c1-administrativo
+titulo: Convocatoria 2025 · extraordinario
+convocatoria: Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)
+fecha: 2026-07-24
+minutos: 100
+modelo: único
+cuestionario: https://sede.inap.gob.es/sites/sede/files/public/2026-07/cuestionario_ADVO-L_ext_HXVSEPVBLX_154AB89SD658.pdf
+plantilla: https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L-extraordinario.pdf
+contextos:
+- id: s1
+  titulo: Supuesto I
+  texto: |
+    Carmen Cuesta es funcionaria de carrera del Cuerpo General Administrativo de la AGE y actualmente ocupa un puesto de trabajo de Jefe de Sección, con complemento de destino de nivel 22, en el Instituto Nacional de Estadística (INE), organismo autónomo que se adscribe al Ministerio de Economía, Comercio y Empresa. El puesto lo obtuvo por concurso el 11 de diciembre de 2024.
+
+    Tras una inundación ocurrida en la Delegación del INE de Valencia, la funcionaria recibe una instrucción por escrito de su superior jerárquico para que confeccione un Excel con los datos recibidos sobre los gastos necesarios para paliar los desperfectos, pero la funcionaria se niega a confeccionar dicho Excel, desobedeciendo abiertamente la instrucción recibida.
+
+    Asimismo, durante este fenómeno, debido al corte de luz se han perdido datos informáticos de los servidores del organismo autónomo y se hace necesario la adquisición de un desarrollo que permita trabajar de modo más eficiente con los datos que han podido mantenerse. Con ese objeto, se acude a la utilización de un sistema dinámico de adquisición de servicios de desarrollo de sistemas de administración electrónica.
+
+    Una de las actuaciones a realizar tras la inundación será la de pintar la fachada de la Delegación, para lo cual se va a realizar un contrato de obras, por una cuantía de 17.600 euros, sin IVA. Además, es necesario llevar a cabo la compra de varias mesas de oficina, por un importe de 4.500 euros sin IVA, debido a que las anteriores han quedado inservibles y también la compra de ordenadores mediante un acuerdo marco.
+
+    Una semana después de haber procedido al pintado de la sede, afloran grietas en los pilares de la fachada este del edificio, suponiendo una situación de grave peligro para la seguridad del mismo, obligando a tomar medidas por la vía de emergencia. Con posterioridad a esta actuación, el órgano de contratación promueve la contratación de un proyecto de obras destinado a reforzar la estabilidad de la estructura del edificio que ha sufrido daños como consecuencia del paso del tiempo y, especialmente, por las recientes inundaciones. El proyecto cuenta con un presupuesto base de licitación de 80.000 euros.
+
+    Por otro lado, el INE anualmente tiene que atender el pago del arrendamiento de su sede de Castellón. Este año, además, se han detectado nuevas necesidades que suponen un incremento en el gasto del concepto 202, lo que ha supuesto una insuficiencia de crédito en la aplicación presupuestaria 27.101.923C.202 para el año en curso.
+
+    Además, en el INE se plantea la posibilidad de contratar a personal laboral temporal como entrevistadores para la recogida de datos estadísticos.
+
+    Por otro lado, con fecha 9 de febrero de 2026, Carmen Cuesta presenta en el registro electrónico del organismo solicitud de participación en un concurso de traslados del Ministerio para la Transformación Digital y de la Función Pública, para una plaza en el Gabinete del Ministro. Se da la circunstancia de que un primo hermano de la funcionaria es vocal en la Comisión de Valoración del concurso.
+
+    Por último, un ciudadano presenta una reclamación al INE por unos datos personales inexactos que le conciernen y que figuran en una resolución dictada por la Presidenta del organismo, ejerciendo así su derecho de rectificación.
+- id: s2
+  titulo: Supuesto II
+  texto: |
+    Dña. Aurora García pertenece al cuerpo de Gestión de la Administración Civil del Estado y presta sus servicios en la Dirección de Administración de la Agencia Estatal de Meteorología (AEMET), dependiente de la Secretaría de Estado de Medio Ambiente del Ministerio para la Transición Ecológica y el Reto Demográfico.
+
+    En la AEMET se encuentran en un proceso de gestión de una mudanza por cambio de sede que afecta a una de sus delegaciones territoriales, que se desplazará a otra localidad, distando ambas más de 60 Km. Este proceso tiene numerosas implicaciones que deben resolverse desde su unidad administrativa.
+
+    Las decisiones sobre las cuestiones más relevantes del traslado se están debatiendo en el órgano colegiado competente de la AEMET.
+
+    En primer lugar, se debe tener en cuenta cómo afecta el cambio de sede al personal funcionario y laboral implicado.
+
+    Para la nueva sede, que tendrá una mayor capacidad y desde la que se asumirán más funciones, se prevén crear nuevas plazas de personal laboral fijo y atribuirles complementos de puesto de trabajo en función de sus características.
+
+    El cambio de sede está generando conflictos laborales, dándose el caso de funcionarios que no están cumpliendo el horario a modo de protesta. Incluso, se plantea la posibilidad de convocar una huelga al respecto.
+
+    En cuanto a la construcción del nuevo edificio, cabe reseñar que la asistencia técnica de la obra se encargó a un medio propio personificado según el artículo 32.b de la Ley 9/2017, de Contratos del Sector Público.
+
+    Por otro lado, el contrato de obras se publicó a inicios del año 2020 en la plataforma de contratación del sector público con un Presupuesto Base de Licitación de 10.000.000 euros, ascendiendo el crédito inicial ese ejercicio hasta los 5.000.000 euros. Se adquirió el compromiso de gasto en el propio ejercicio 2020, año en el que también se inició la ejecución.
+
+    Las anualidades de obra abarcaron un total de cinco ejercicios, extendiéndose desde el año corriente hasta cuatro anualidades adicionales, y teniendo las siguientes cuantías previstas:
+
+    2020: 500.000 €
+
+    2021: 3.000.000 €
+
+    2022: 2.500.000 €
+
+    2023: 2.000.000 €
+
+    2024: 2.000.000 €
+
+    Durante el proceso de la obra, una persona que caminaba por la calle tuvo daños físicos por un accidente y responsabiliza del mismo a la AEMET. Como consecuencia, a solicitud de interesado se inició un expediente de responsabilidad patrimonial de la administración pública.
+partes:
+- id: p1
+  nombre: Primera parte
+  preguntas:
+  - n: 1
+    enunciado: 'Señala la Constitución Española de 1978, en su artículo 159 que los miembros del Tribunal
+      Constitucional:'
+    opciones:
+    - Serán designados por un periodo de seis años y se renovarán por terceras partes cada tres.
+    - Serán designados por un periodo de nueve años y se renovarán por terceras partes cada tres.
+    - Serán designados por un periodo de cuatro años y se renovarán por mitades cada dos.
+    - Serán designados por un periodo de cinco años.
+    correcta: 1
+  - n: 2
+    enunciado: 'Conforme al artículo 62 de la Constitución Española de 1978 corresponde al Rey:'
+    opciones:
+    - El mando supremo de la Fuerzas Armadas.
+    - Dirigir la Administración civil y militar y la defensa del Estado.
+    - Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana.
+    - Declarar la guerra y hacer la paz, previa autorización del Gobierno.
+    correcta: 0
+  - n: 3
+    enunciado: 'Conforme al artículo 68 de la Constitución Española de 1978, el Congreso de los Diputados
+      se compone de:'
+    opciones:
+    - Un mínimo de 300 y un máximo de 400 diputados.
+    - Un mínimo de 350 y un máximo de 400 diputados.
+    - Un mínimo de 250 y un máximo de 350 diputados.
+    - 300 diputados.
+    correcta: 0
+  - n: 4
+    enunciado: 'Conforme al artículo 122 de la Constitución Española de 1978, los abogados y juristas
+      de reconocido prestigio podrán ser elegidos miembros del Consejo General del Poder Judicial siempre
+      que tengan en el ejercicio de su profesión más de:'
+    opciones:
+    - Diez años.
+    - Quince años.
+    - Cinco años.
+    - Dos años.
+    correcta: 1
+  - n: 5
+    enunciado: 'Señala el artículo 98 de la Constitución Española de 1978 que el Gobierno se compone:'
+    opciones:
+    - Del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los Secretarios de Estado.
+    - Del Presidente, de los Ministros y de los Secretarios de Estado.
+    - Del Presidente, de los Vicepresidentes, en su caso, de los Ministros, de los Secretarios de Estado
+      y de los demás miembros que establezca la ley.
+    - Del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que
+      establezca la ley.
+    correcta: 3
+  - n: 6
+    enunciado: 'La Agenda 2030 está integrada en la Estrategia de Desarrollo Sostenible 2030 para implementar
+      los 17 objetivos de Desarrollo Sostenible de:'
+    opciones:
+    - Las Naciones Unidas (ONU).
+    - La Unión Europea.
+    - La OCDE.
+    - El Banco Mundial.
+    correcta: 0
+  - n: 7
+    enunciado: 'Conforme al artículo 9 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso
+      a la información pública y buen gobierno, el cumplimiento por la Administración General del Estado
+      de las obligaciones de publicidad activa será objeto de control por parte:'
+    opciones:
+    - Del Ministerio de la Presidencia.
+    - Del Consejo de Transparencia y Buen Gobierno.
+    - De la Oficina de Conflictos de Intereses.
+    - Del Ministerio de Hacienda.
+    correcta: 1
+  - n: 8
+    enunciado: 'Según el artículo 47 de la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior
+      del Estado, la creación y supresión de las Oficinas Consulares de Carrera y agencias consulares:'
+    opciones:
+    - Se realizará mediante real decreto del Consejo de Ministros, a iniciativa del Ministerio de Asuntos
+      Exteriores, Unión Europea y Cooperación.
+    - Se realizará a propuesta del Ministerio de Hacienda, previo informe de la Comisión de Asuntos Exteriores
+      del Congreso de los Diputados.
+    - Se realizará por real decreto, a iniciativa conjunta del Ministerio de Asuntos Exteriores, Unión
+      Europea y Cooperación y del departamento competente.
+    - Se realizará por Orden del Ministro de Asuntos Exteriores, Unión Europea y Cooperación, del que
+      dependen orgánica y funcionalmente.
+    correcta: 0
+  - n: 9
+    enunciado: 'Conforme al artículo 138.1 de la Constitución Española de 1978, el Estado garantiza:'
+    opciones:
+    - La realización efectiva del principio de solidaridad consagrado en el artículo 2 de la Constitución,
+      velando por el establecimiento de un equilibrio económico, apropiado y justo entre las diversas
+      partes del territorio español, y atendiendo en particular a las circunstancias de cada autonomía.
+    - La realización efectiva del principio de autonomía consagrado en el artículo 2 de la Constitución,
+      velando por el establecimiento de un equilibrio económico, apropiado y justo entre las diversas
+      partes del territorio español, y atendiendo en particular a las circunstancias del hecho insular.
+    - La realización efectiva del principio de solidaridad consagrado en el artículo 2 de la Constitución,
+      velando por el establecimiento de un equilibrio económico, adecuado y justo entre las diversas partes
+      del territorio español, y atendiendo en particular a las circunstancias del hecho insular.
+    - La realización efectiva del principio de autonomía consagrado en el artículo 2 de la Constitución,
+      velando por el establecimiento de un equilibrio económico, apropiado y justo entre las diversas
+      partes del territorio español, y atendiendo en particular a las circunstancias de cada autonomía.
+    correcta: 2
+  - n: 10
+    enunciado: 'Conforme al artículo 148 de la Constitución Española de 1978, las Comunidades Autónomas
+      podrán asumir competencias en las siguientes materias:'
+    opciones:
+    - Los montes y aprovechamientos forestales.
+    - Legislación sobre propiedad intelectual e industrial.
+    - Marina mercante y abanderamiento de buques.
+    - Régimen de producción, comercio, tenencia y uso de armas y explosivos.
+    correcta: 0
+  - n: 11
+    enunciado: 'Según el artículo 32 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen
+      Local, señale la respuesta correcta en lo referente a la organización provincial:'
+    opciones:
+    - El Pleno de la Diputación está constituido por el Presidente y los Vicepresidentes.
+    - El Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno existen en todas las Diputaciones.
+    - Corresponde, en todo caso, al Presidente de la Diputación la aprobación de las ordenanzas.
+    - Corresponde a la Junta de Gobierno convocar las sesiones del Pleno.
+    correcta: 1
+  - n: 12
+    enunciado: De acuerdo con el artículo 49 del Tratatado de la Unión Europea, ¿quién se pronunciará
+      sobre la solicitud de ingreso como miembro en la Unión Europea?
+    opciones:
+    - Consejo, por unanimidad, después de haber consultado a la Comisión y previa aprobación del Parlamento
+      Europeo.
+    - Consejo, por mayoría cualificada, después de haber consultado a la Comisión y previa aprobación
+      del Parlamento Europeo.
+    - Consejo Europeo, por unanimidad, después de haber consultado a la Comisión y previa aprobación del
+      Parlamento Europeo.
+    - Consejo Europeo, por consenso, después de haber consultado a la Comisión y previa aprobación del
+      Parlamento Europeo.
+    correcta: 0
+  - n: 13
+    enunciado: ¿A quién le corresponde el seguimiento de las quejas y sugerencias relativas a los órganos,
+      unidades y organismos de su ámbito, tanto centrales como periféricos, conforme a lo dispuesto en
+      el artículo 17.1 del Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general
+      para la mejora de la calidad en la Administración General del Estado?
+    opciones:
+    - A la Secretaría General Técnica de cada departamento.
+    - A la Secretaría de Estado de Función Pública.
+    - A la Dirección General de Gobernanza Pública.
+    - A la Inspección General de Servicios de cada departamento.
+    correcta: 3
+  - n: 14
+    enunciado: Según el artículo 9 del Real Decreto 1708/2011, de 18 de noviembre, por el que se establece
+      el Sistema Español de Archivos y se regula el Sistema de Archivos de la Administración General del
+      Estado y de sus Organismos Públicos y su régimen de acceso, ¿cuáles son las funciones de los archivos
+      de oficina o de gestión?
+    opciones:
+    - Transferir, en cualquier momento, los documentos al Archivo central, en la forma y tiempo establecidos
+      en el correspondiente calendario de conservación elaborado de manera conjunta con el Archivo Central.
+    - Eliminar los documentos de apoyo informativo antes de la transferencia al Archivo central.
+    - Eliminar los documentos de apoyo informativo antes de la transferencia al Archivo histórico.
+    - Transferir los documentos al Archivo histórico, en la forma y tiempo establecidos en el correspondiente
+      calendario de conservación elaborado de manera conjunta con el Archivo histórico, una vez agotado
+      su plazo de permanencia en la unidad productora.
+    correcta: 1
+  - n: 15
+    enunciado: Según el artículo 2 del Real Decreto 1708/2011, de 18 de noviembre, por el que se establece
+      el Sistema Español de Archivos y se regula el Sistema de Archivos de la Administración General del
+      Estado y de sus Organismos Públicos y su régimen de acceso, ¿qué se entiende por documento electrónico?
+    opciones:
+    - La información de cualquier naturaleza en forma electrónica, archivada en un soporte electrónico,
+      según un formato determinado y susceptible de identificación y tratamiento diferenciado.
+    - El conjunto de documentos electrónicos correspondientes a un procedimiento administrativo, cualquiera
+      que sea el tipo de información que contengan.
+    - Instrumento de trabajo fruto del proceso de valoración documental, en el que se recoge el plazo
+      de permanencia de los documentos de archivo en cada una de las fases del ciclo vital para su selección,
+      eliminación o conservación permanente y, en su caso, el método y procedimiento de selección, eliminación
+      o conservación en otro soporte.
+    - Cualquier descripción estandarizada de las características de un conjunto de datos.
+    correcta: 0
+  - n: 16
+    enunciado: Según el artículo 7 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el
+      Reglamento de actuación y funcionamiento del sector público por medios electrónicos, ¿dónde está
+      alojada la Dirección Electrónica Habilitada única?
+    opciones:
+    - En la Carpeta Ciudadana.
+    - En la sede electrónica del Punto de Acceso General electrónico.
+    - En las Sedes electrónicas de las Administraciones Públicas.
+    - En la Oficina 060.
+    correcta: 1
+  - n: 17
+    enunciado: ¿En qué plazo serán suprimidos los datos tratados con fines de videovigilancia según lo
+      dispuesto en el artículo 22 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos
+      Personales y garantía de los derechos digitales?
+    opciones:
+    - En el plazo máximo de un mes desde su captación, salvo cuando hubieran de ser conservados para acreditar
+      la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones.
+    - En el plazo máximo de tres meses desde su captación, salvo cuando hubieran de ser conservados para
+      acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones.
+    - En el plazo máximo de un mes desde su captación, salvo cuando hubieran de ser conservados para preservar
+      la seguridad de las personas y bienes, así como de sus instalaciones.
+    - En el plazo máximo de tres meses desde su captación, salvo cuando hubieran de ser conservados para
+      preservar la seguridad de las personas y bienes, así como de sus instalaciones.
+    correcta: 0
+  - n: 18
+    enunciado: ¿Cuál de las siguientes es una infracción considerada grave por el artículo 73 de la Ley
+      Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos
+      digitales?
+    opciones:
+    - La contratación por un encargado del tratamiento de otros encargados sin contar con la autorización
+      previa del responsable, o sin haberle informado sobre los cambios producidos en la subcontratación
+      cuando fueran legalmente exigibles.
+    - La utilización de los datos para una finalidad que no sea compatible con la finalidad para la cual
+      fueron recogidos, sin contar con el consentimiento del afectado o con una base legal para ello.
+    - La resistencia u obstrucción del ejercicio de la función inspectora por la autoridad de protección
+      de datos competente.
+    - El incumplimiento de la obligación de informar al afectado, cuando así lo haya solicitado, de los
+      destinatarios a los que se hayan comunicado los datos personales rectificados, suprimidos o respecto
+      de los que se ha limitado el tratamiento.
+    correcta: 0
+  - n: 19
+    enunciado: 'Conforme al artículo 94.1 de la Constitución Española de 1978, requieren la autorización
+      previa de Cortes Generales los tratados internacionales:'
+    opciones:
+    - Que contengan acuerdos de asociación con terceros países.
+    - Los tratados o convenios que versen sobre materias de competencia exclusiva del Estado.
+    - Los tratados o convenios que supongan modificación o derogación de normas reglamentarias.
+    - Los tratados o convenios que exijan medidas legislativas para su ejecución.
+    correcta: 3
+  - n: 20
+    enunciado: Conforme al artículo 45 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+      Común de las Administraciones Públicas, en todo caso, ¿cuándo procede la publicación de un acto
+      administrativo?
+    opciones:
+    - Cuando el acto tenga por destinatario a una pluralidad determinada de personas.
+    - Cuando se trate de actos integrantes de un procedimiento selectivo.
+    - Cuando existan varios interesados en un procedimiento y no se opongan a ello.
+    - Cuando el interesado lo hubiere indicado expresamente en su solicitud.
+    correcta: 1
+  - n: 21
+    enunciado: 'Según el artículo 106 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público,
+      si en un contrato se procede a la solicitud de la garantía provisional, por razones de interés público:'
+    opciones:
+    - No podrá ser superior a un 3 por 100 del presupuesto base de licitación del contrato.
+    - No podrá ser superior a un 3 por 100 del valor estimado del contrato.
+    - No podrá ser superior a un 2 por 100 del presupuesto base de licitación del contrato.
+    - No podrá ser superior a un 2 por 100 del valor estimado del contrato.
+    correcta: 0
+  - n: 22
+    enunciado: 'Conforme a los artículos 16 y 17 de la Ley 9/2017, de 8 de noviembre, de Contratos del
+      Sector Público, son contratos de servicios los que tengan por objeto:'
+    opciones:
+    - La adquisición de equipos y sistemas de telecomunicaciones.
+    - La adquisición de programas de ordenador desarrollados a medida.
+    - La adquisición de energía primaria.
+    - La adquisición de energía transformada.
+    correcta: 1
+  - n: 23
+    enunciado: De acuerdo con la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público,
+      los órganos de las diferentes Administraciones Públicas podrán delegar el ejecicio de las competencias
+      que tengan atribuídas en otros órganos de la misma Administración, aun cuando no sean jerárquicamente
+      dependientes, o en los Organismos Públicos o en Entidades de Derecho público vinculados o dependientes
+      de aquellas, cuando se trate de órganos no relacionados jerárquicamente. ¿Quién deberá aprobar la
+      delegación?
+    opciones:
+    - Será necesaria la aprobación previa del superior común, si ambos pertenecen al mismo Ministerio,
+      o del órgano superior de quien dependa el órgano delegante, si el delegado y el delegante pertenecen
+      a diferentes Ministerios.
+    - Será necesaria la aprobación previa del superior común, si ambos pertenecen al mismo Ministerio,
+      o del órgano superior de quien dependa el órgano delegado, si el delegante y el delegado pertenecen
+      a diferentes Ministerios.
+    - Será necesaria la aprobación previa del Secretario de Estado, si ambos pertenecenen al mismo Ministerio,
+      o el órgano superior de quien dependa el órgano delegado, si el delegante y el delegado pertenecen
+      a diferentes Ministerios.
+    - Será necesaria la aprobación previa del Secretario de Estado, si ambos pertenecen al mismo Ministerio,
+      o el órgano superior de quien depente el órgano delegante, si el delegado y el delegante pertenecen
+      a diferentes Ministerios.
+    correcta: 1
+  - n: 24
+    enunciado: De acuerdo con el artículo 32 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del
+      Sector Público, en el caso de un particular que deba ser indemnizado cuando el Tribunal Constitucional
+      haya declarado, a instancia de parte interesada, la existencia de un funcionamiento anormal en la
+      tramitación de un recurso de amparo, ¿quién tramitará el procedimiento para fijar el importe de
+      las indemnizaciones?
+    opciones:
+    - Se tramitará por el Ministerio de Justicia (en la actualidad, Ministerio de la Presidencia, Justicia
+      y Relaciones con las Cortes), con audiencia al Consejo de Estado.
+    - Se tramitará por el Ministerio de Justicia (en la actualidad, Ministerio de la Presidencia, Justicia
+      y Relaciones con las Cortes), con audiencia al Tribunal de Cuentas.
+    - Se tramitará por el Ministerio de Hacienda y Administraciones Públicas (en la actualidad, Ministerio
+      de Hacienda), con audiencia al Consejo de Estado.
+    - Se tramitará por el Ministerio de Hacienda y Administraciones Públicas (en la actualidad, Ministerio
+      de Hacienda), con audiencia al Tribunal de Cuentas.
+    correcta: 0
+  - n: 25
+    enunciado: Conforme al artículo 64 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva
+      de mujeres y hombres, ¿cuándo aprobará el Gobierno un Plan para la Igualdad entre mujeres y hombres
+      en la Administración General del Estado?
+    opciones:
+    - Cuando sea necesario.
+    - Al inicio de cada año.
+    - Cada dos años.
+    - Al inicio de cada legislatura.
+    correcta: 3
+  - n: 26
+    enunciado: 'El artículo 10 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba
+      el texto refundido de la Ley del Estatuto Básico del Empleado Público, establece que la interinidad
+      para la ejecución de programas de carácter temporal tendrá una duración:'
+    opciones:
+    - De 2 años ampliables por 12 meses más.
+    - De 3 años ampliables hasta 12 meses más.
+    - De tres años sin que quepa ampliación.
+    - De 3 años ampliable año a año si persiste la ejecución del programa temporal.
+    correcta: 1
+  - n: 27
+    enunciado: 'Conforme al artículo 12 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+      que se aprueba el Texto Refundido de la Ley del Estatuto Básico del Empleado Público, en relación
+      con el personal eventual:'
+    opciones:
+    - La condición de personal eventual podrá constituir mérito para la promoción interna.
+    - Solo cesará cuando cese la autoridad a la que preste funciones de confianza o asesoramiento.
+    - Al personal eventual le será aplicable, en lo que sea adecuado a la naturaleza de su condición,
+      el régimen general de los funcionarios de carrera.
+    - El personal eventual realizara todo tipo de funciones siempre que se las asigne la autoridad a la
+      que presta servicios.
+    correcta: 2
+  - n: 28
+    enunciado: 'Señala el artículo 70 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que
+      se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, la ejecución de
+      la oferta de empleo público:'
+    opciones:
+    - Deberá desarrollarse dentro del plazo improrrogable de un año.
+    - Deberá desarrollarse dentro del plazo improrrogable de dos años.
+    - Deberá desarrollarse dentro del plazo improrrogable de tres años.
+    - Deberá desarrollarse dentro del plazo improrrogable de cuatro años.
+    correcta: 2
+  - n: 29
+    enunciado: 'El ejercicio del derecho de reunión segun el artículo 21 de la Constitución Española de
+      1978:'
+    opciones:
+    - Necesita autorización administrativa previa.
+    - Necesita autorización judicial previa.
+    - No nesesita autorización.
+    - Necesita autorización previa de la alcaldia correspondiente.
+    correcta: 2
+  - n: 30
+    enunciado: 'De acuerdo con el artículo 89 del Real Decreto Legislativo 5/2015, de 30 de octubre, por
+      el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, las funcionarias
+      víctimas de violencia de genero o de violencia sexual tienen derecho a solicitar la situación de
+      excedencia por un periodo máximo de:'
+    opciones:
+    - Cinco años.
+    - No hay plazo máximo de permanencia en esta situación de excedencia.
+    - Tres años.
+    - Diez años.
+    correcta: 1
+  - n: 31
+    enunciado: 'Constituye un principio de conducta de los empleados públicos conforme al artículo 54
+      del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido
+      de la Ley del Estatuto Básico del Empleado Público:'
+    opciones:
+    - Obedecer las instrucciones y órdenes profesionales de los superiores jerárquicos en todo caso.
+    - Mantener actualizada su formación y cualificación.
+    - Observar las normas sobre protección del medio ambiente.
+    - Administrar los recursos y bienes públicos con eficacia.
+    correcta: 1
+  - n: 32
+    enunciado: ¿Cuál de las siguientes es considerada una falta disciplinaria muy grave conforme al artículo
+      95 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido
+      de la Ley del Estatuto Básico del Empleado Público?
+    opciones:
+    - Causar daños graves en los locales, material o documentos de los servicios.
+    - Las acciones u omisiones dirigidas a evadir los sistemas de control de horarios o a impedir que
+      sean detectados los incumplimientos injustificados de la jornada de trabajo.
+    - La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido
+      acceso por razón de su cargo o función.
+    - El abuso de autoridad en el ejercicio del cargo.
+    correcta: 2
+  - n: 33
+    enunciado: 'Conforme al artículo 21 del Real Decreto Legislativo 4/2000, de 23 de junio, por el que
+      se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado,
+      desde el cuarto mes en situación de incapacidad temporal se percibirán las retribuciones básicas
+      y un subsidio por incapacidad temporal a cargo de la MUFACE cuya cuantía, fija e invariable mientras
+      dure la incapacidad, será la mayor de las dos cantidades siguientes:'
+    opciones:
+    - El 90 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso), incrementadas
+      en la sexta parte de una paga extraordinaria, correspondientes al tercer mes de licencia o el 80
+      por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
+    - El 75 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso), incrementadas
+      en la sexta parte de una paga extraordinaria, correspondientes al tercer mes de licencia o el 80
+      por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
+    - El 80 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso), incrementadas
+      en la sexta parte de una paga extraordinaria, correspondientes al tercer mes de licencia o el 75
+      por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
+    - El 90 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso), incrementadas
+      en la sexta parte de una paga extraordinaria, correspondientes al tercer mes de licencia o el 75
+      por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
+    correcta: 2
+  - n: 34
+    enunciado: 'Señale la respuesta correcta en relación a los órganos de selección del personal laboral
+      previstos en el artículo 31 del IV Convenio Único para el personal laboral de la Administración
+      General del Estado:'
+    opciones:
+    - Cada órgano de selección estará compuesto, como mínimo, por tres representantes de la Administración,
+      uno de los cuales ostentará la presidencia y otro la secretaría, y por tres de los trabajadores
+      y trabajadoras.
+    - Los órganos de selección, de acuerdo con el principio de objetividad, podrán recabar la presencia
+      y colaboración de personas especialistas.
+    - Todas las personas que forman parte del órgano de selección deberán pertenecer a un grupo profesional
+      igual o superior al del puesto de trabajo convocado.
+    - Los miembros del tribunal designados a propuesta de los sindicatos actuarán en representación de
+      la organización sindical en el órgano de selección.
+    correcta: 2
+  - n: 35
+    enunciado: De acuerdo con el Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba
+      el texto refundido de la Ley General de la Seguridad Social, ¿qué comprenderá la acción protectora
+      de la Seguridad Social?
+    opciones:
+    - La asistencia sanitaria en los casos de maternidad, de enfermedad común o profesional y de accidente
+      de trabajo.
+    - La asistencia sanitaria en los casos de maternidad, de enfermedad común y de accidente laboral.
+    - La asistencia sanitaria en los casos de maternidad, de enfermedad común o profesional y de accidente,
+      sea o no de trabajo.
+    - La asistencia sanitaria en los casos de maternidad, de enfermedad común o profesional y de incapcidad
+      temporal permanente.
+    correcta: 2
+  - n: 36
+    enunciado: 'Según el artículo 74 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, corresponderá
+      a los Ministros en materia de gestión de gastos:'
+    opciones:
+    - Fijar los límites por debajo de los cuales las citadas competencias corresponderán, en su ámbito
+      respectivo, a los Secretarios de Estado y Subsecretario del departamento.
+    - Aprobar y comprometer los gastos propios de sus presupuestos y de las entidades integrantes del
+      sector público estatal con presupuesto limitativo.
+    - La aprobación y compromiso del gasto, así como el reconocimiento y el pago de las obligaciones.
+    - Aprobar y comprometer los gastos propios de sus presupuestos, así como de los organismos autónomos
+      del Estado y de las entidades integrantes del sector público estatal con presupuesto limitativo.
+    correcta: 0
+  - n: 37
+    enunciado: 'Según establece el artículo 150 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria,
+      el ejercicio de la función interventora comprenderá:'
+    opciones:
+    - La intervención formal del pago.
+    - La intervención del reconocimiento de las obligaciones y de la comprobación de la inversión.
+    - La intervención material de la ordenación del pago.
+    - La intervención formal de los actos que reconozcan derechos de contenido económico, aprueben gastos,
+      adquieran compromisos de gasto, o acuerden movimientos de fondos y valores.
+    correcta: 1
+  - n: 38
+    enunciado: 'Según el artículo 7 del Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por
+      razón del servicio, quienes estén realizando cursos de perfeccionamiento convocados por las Administraciones
+      Públicas y vuelvan a pernoctar en su residencia oficial:'
+    opciones:
+    - Devengarán indemnización y tendrán derecho a percibir el 60 por 100 de los gastos de manutención
+      y la indemnización que por gastos de viaje pudiera corresponderles.
+    - Devengarán indemnización y tendrán derecho a percibir el 100 por 100 de los gastos de manutención
+      y la indemnización que por gastos de viaje pudiera corresponderles.
+    - No devengarán indemnización pero, si por razón del horario de los cursos tuvieran que almorzar en
+      la localidad donde se imparten, tendrán derecho a percibir el 60 por 100 de los gastos de manutención
+      y la indemnización que por gastos de viaje pudiera corresponderles.
+    - No devengarán indemnización pero, si por razón del horario de los cursos tuvieran que almorzar en
+      la localidad donde se imparten, tendrán derecho a percibir el 50 por 100 de los gastos de manutención
+      y la indemnización que por gastos de viaje pudiera corresponderles.
+    correcta: 3
+  - n: 39
+    enunciado: 'De acuerdo con el artículo 2 del Real Decreto 725/1989, de 16 de junio, sobre anticipos
+      de Caja fija, no podrán realizarse con cargo al anticipo de caja fija:'
+    opciones:
+    - Pagos individualizados superiores a 5.000 euros, incluidos los destinados a gastos de teléfono,
+      energía eléctrica, combustibles o indemnizaciones por razón del servicio.
+    - Pagos individualizados inferiores a 5.000 euros, excepto los destinados a gastos de teléfono, energía
+      eléctrica, combustibles o indemnizaciones por razón del servicio.
+    - Pagos individualizados inferiores a 5.000 euros, incluidos los destinados a gastos de teléfono,
+      energía eléctrica, combustibles o indemnizaciones por razón del servicio.
+    - Pagos individualizados superiores a 5.000 euros, excepto los destinados a gastos de teléfono, energía
+      eléctrica, combustibles o indemnizaciones por razón del servicio.
+    correcta: 3
+  - n: 40
+    enunciado: De conformidad con el artículo séptimo de la Orden PRE/1576/2002, de 19 de junio, por la
+      que se regula el procedimiento para el pago de obligaciones de la Administración General del Estado,
+      ¿cuál de las siguientes propuestas de pago se expedirá a favor de acreedores directos sin necesidad
+      de agentes mediadores?
+    opciones:
+    - Pago de las retribuciones de personal al servicio de la Administración General del Estado.
+    - Pago a través del sistema de anticipos de caja fija.
+    - Pagos a justificar.
+    - Pago a personas físicas beneficiarios de las subvenciones.
+    correcta: 3
+  - n: 41
+    enunciado: ¿Cuál de las siguientes opciones es una de las funciones principales que realiza un disipador
+      en un ordenador?
+    opciones:
+    - Se encarga de procesar gráficos y representar imágenes en pantalla.
+    - Se encarga de transformar la corriente eléctrica y la distribuye al resto del equipo.
+    - Se encarga de absorber y transferir el calor al exterior del equipo.
+    - Se encarga de proporcionar una memoria temporal utilizada para almacenar datos mientras se ejecutan
+      programas.
+    correcta: 2
+  - n: 42
+    enunciado: ¿Cuál es una de las principales diferencias entre software libre y software gratuito?
+    opciones:
+    - No existe diferencia entre ambos tipos de software.
+    - El software libre siempre permite modificar el código fuente.
+    - El software gratuito siempre se crea mediante aportaciones de la comunidad de usuarios.
+    - El software libre es siempre de pago.
+    correcta: 1
+  - n: 43
+    enunciado: ¿Cuál de los siguientes dispositivos conecta diferentes redes entre sí?
+    opciones:
+    - Router.
+    - Hub.
+    - Repetidor.
+    - Powerbank.
+    correcta: 0
+  - n: 44
+    enunciado: ¿Cuál es una de las características que diferencia principalmente el menú Inicio de Windows
+      11 respecto a versiones anteriores?
+    opciones:
+    - Está centrado por defecto en la barra de tareas.
+    - Incluye únicamente aplicaciones web.
+    - No permite anclar aplicaciones.
+    - No se puede personalizar.
+    correcta: 0
+  - n: 45
+    enunciado: ¿Qué característica diferencia Copilot de un buscador tradicional?
+    opciones:
+    - Genera respuestas contextualizadas a partir de la información disponible, en lugar de limitarse
+      a listar resultados.
+    - Presenta únicamente un conjunto de enlaces ordenados por relevancia sin integrar directamente la
+      información.
+    - Permite realizar consultas complejas incluso cuando no existe conexión activa a servicios externos.
+    - Procesa consultas mediante coincidencia de palabras clave sin interpretar el significado del lenguaje
+      natural.
+    correcta: 0
+  - n: 46
+    enunciado: En Windows 11, ¿cuál es una de las funciones que tiene el Visor de eventos?
+    opciones:
+    - Ejecutar programas.
+    - Gestionar archivos y carpetas.
+    - Registrar errores del sistema.
+    - Cambiar configuración del calendario.
+    correcta: 2
+  - n: 47
+    enunciado: En Windows 11, ¿qué método abreviado de teclado permite hacer una captura de pantalla completa
+      y guardarla por defecto subcarpeta Capturas de pantalla de la carpeta Imágenes?
+    opciones:
+    - Impr Pant
+    - Tecla Windows + Impr Pant
+    - Tecla Windows + Mayús + S
+    - No hay ninguna combinación que guarde directamente las capturas en archivo.
+    correcta: 1
+  - n: 48
+    enunciado: En Windows 11, ¿qué ocurrirá al arrastrar un archivo de una unidad a otra manteniendo pulsada
+      las teclas Ctrl + MAYÚS?
+    opciones:
+    - Se copiará el archivo en la nueva unidad.
+    - Se moverá el archivo a la nueva unidad.
+    - Se creará un acceso directo del archivo en la nueva unidad.
+    - No se realizará ninguna acción.
+    correcta: 2
+  - n: 49
+    enunciado: ¿Con cuál de las siguientes opciones permitimos a otro usuario acceder a archivos en una
+      red local?
+    opciones:
+    - Copiar.
+    - Enviar a.
+    - Compartir.
+    - Cortar.
+    correcta: 2
+  - n: 50
+    enunciado: En el Explorador de archivos de Windows 11, al eliminar un archivo desde una unidad local,
+      ¿en qué situación no será posible recuperarlo desde la Papelera de reciclaje?
+    opciones:
+    - Cuando el archivo se elimina desde una unidad configurada para no pasar por la papelera o usando
+      la combinación “Mayús+ Supr”.
+    - Cuando el archivo se elimina desde una carpeta con permisos restringidos para el usuario actual.
+    - Cuando el archivo pertenece a un tipo específico que no admite almacenamiento temporal.
+    - Cuando el archivo ha sido modificado recientemente antes de su eliminación.
+    correcta: 0
+  - n: 51
+    enunciado: En Word 365, la palabra “report” aparece con un subrayado ondulado rojo. ¿Cuál de las siguientes
+      opciones describe completa y correctamente el motivo de este subrayado?
+    opciones:
+    - Es un error ortográfico o un error gramatical.
+    - Es un error ortográfico o una palabra que no está en el diccionario.
+    - Es un error gramatical o una palabra que no está en el diccionario.
+    - Es un error de contexto.
+    correcta: 1
+  - n: 52
+    enunciado: 'En Word 365, al seleccionar una imagen insertada en el inicio de un párrafo, aparece el
+      símbolo de un ancla. Indique qué función cumple este delimitador de objeto, el símbolo del ancla,
+      respecto al párrafo:'
+    opciones:
+    - Indica que el párrafo al que está asociado el delimitador de objeto está bloqueado, por lo que no
+      admite cambios e impide cualquier edición o cambio en el texto.
+    - Señala que la imagen está vinculada a un párrafo específico del documento, lo que garantiza que
+      la imagen se desplace junto con dicho párrafo si este cambia de posición.
+    - Informa al usuario de que todo el contenido del documento actual tiene restricciones globales de
+      edición.
+    - Se trata de un símbolo meramente decorativo de la interfaz de Word 365 que no guarda ninguna relación
+      técnica con la posición de la imagen.
+    correcta: 1
+  - n: 53
+    enunciado: ¿Cómo gestiona Word para la Web la colaboración simultánea cuando varios usuarios coautores
+      editan un documento al mismo tiempo?
+    opciones:
+    - Bloquea el documento completo para el resto de los usuarios cuando un autor escribe un carácter.
+    - Fusiona los cambios a nivel de párrafo en tiempo real mediante almacenamiento en la nube (SharePoint/OneDrive),
+      manteniendo un historial de versiones accesible.
+    - Obliga a cada usuario a guardar copias locales .docx diferentes para unificarlas manualmente asistido
+      por el control de cambios después.
+    - Descarta automáticamente los cambios de los usuarios que no son los creadores del documento.
+    correcta: 1
+  - n: 54
+    enunciado: En Word 365, ¿qué función permite conectar un documento con una base de datos para generar
+      múltiples documentos personalizados?
+    opciones:
+    - Combinar correspondencia.
+    - Referencias cruzadas.
+    - Tabla de contenido.
+    - No es posible conectar un documento de Word con una base de datos, solo se puede usar hojas de cálculo
+      de Excel y listas de contactos de Outlook.
+    correcta: 0
+  - n: 55
+    enunciado: ¿Qué extensión específica tienen las plantillas de Word 365 cuando los usuarios desean
+      incluir personalizaciones de la interfaz de usuario?
+    opciones:
+    - .docm
+    - .dotm
+    - .dotx
+    - .pptx
+    correcta: 1
+  - n: 56
+    enunciado: Si en Excel 365 copiamos una fórmula que contiene la referencia relativa A1 desde una celda
+      hacia la celda inmediatamente inferior (hacia abajo), ¿qué sucede con dicha referencia en la nueva
+      ubicación?
+    opciones:
+    - La referencia se ajusta automáticamente y cambia en la celda inferior.
+    - La referencia se convierte automáticamente en absoluta.
+    - La referencia permanece bloqueada como A1 en la nueva celda.
+    - La fórmula genera un error de referencia al cambiar de fila.
+    correcta: 0
+  - n: 57
+    enunciado: 'En Excel 365, ¿cuál es la causa más probable de que aparezca el error #N/A en una celda?'
+    opciones:
+    - División entre cero.
+    - Valor no disponible en una búsqueda.
+    - Cuando se utiliza un operador de rango incorrecto.
+    - Uso incorrecto de paréntesis.
+    correcta: 1
+  - n: 58
+    enunciado: En Excel 365, ¿qué diferencia hay entre las funciones CONTAR y CONTARA?
+    opciones:
+    - CONTAR cuenta celdas con número y CONTARA cuenta las celdas en blanco.
+    - CONTAR suma el contenido númerico de las celdas y CONTARA cuenta las celdas en blanco.
+    - CONTAR cuenta celdas con número y CONTARA cuenta todas las celdas no vacías.
+    - CONTAR suma el contenido númerico de las celdas y CONTARA cuenta todas las celdas no vacías.
+    correcta: 2
+  - n: 59
+    enunciado: En Access 365, ¿qué propiedad de un campo garantiza que no se repitan valores dentro de
+      una tabla?
+    opciones:
+    - Requerido.
+    - Indizado sin duplicados.
+    - Tamaño del campo.
+    - Máscara de entrada.
+    correcta: 1
+  - n: 60
+    enunciado: ¿Qué cláusula SQL se utiliza para filtrar resultados en una consulta de Access 365?
+    opciones:
+    - ORDER BY
+    - WHERE
+    - GROUP BY
+    - SELECT
+    correcta: 1
+  - n: 61
+    enunciado: En Access 365, ¿qué hace una consulta de actualización?
+    opciones:
+    - Elimina registros existentes.
+    - Inserta nuevos registros.
+    - Cambia valores en registros existentes.
+    - Crea tablas.
+    correcta: 2
+  - n: 62
+    enunciado: Al diseñar una base de datos relacional en Access 365, ¿qué implicación técnica tiene establecer
+      una clave primaria compuesta (compuesta por dos o más campos)?
+    opciones:
+    - Desactiva automáticamente la integridad referencial en toda la base de datos para crear los índices
+      necesarios.
+    - Requiere que la combinación de los valores de todos los campos que integran la clave sea única para
+      cada registro.
+    - Permite que uno de los campos que forman la clave contenga valores nulos (Null), si bien el resto
+      de los campos han de tener valores no nulos.
+    - Transforma la tabla automáticamente en una consulta de referencias cruzadas.
+    correcta: 1
+  - n: 63
+    enunciado: En Outlook 365, se configura una regla para mover automáticamente todos los nuevos correos
+      entrantes con archivos adjuntos a una carpeta específica. Si posteriormente se marca manualmente
+      como leído un correo con archivos adjuntos, el cual se encontraba en la bandeja de entrada previo
+      a la activación de la regla, ¿cuál será el resultado esperado?
+    opciones:
+    - Por un conflicto de reglas, el correo se duplicará tanto en la bandeja de entrada como en la carpeta
+      específica.
+    - El correo permanece en la bandeja de entrada.
+    - El correo se moverá a la carpeta específica igualmente si cumple la condición indicada.
+    - La regla solo funciona con correos no leídos.
+    correcta: 1
+  - n: 64
+    enunciado: En el nuevo Outlook, ¿qué requisito es necesario para retrasar o programar correctamente
+      el envío de mensajes de correo electrónico?
+    opciones:
+    - El equipo tiene que estar encendido y Outlook debe estar cerrado.
+    - Esta característica no está disponible para cuentas IMAP o POP.
+    - El equipo debe estar encendido y Outlook abierto en todo momento.
+    - Solo funciona si el mensaje se programa en Outlook web.
+    correcta: 1
+  - n: 65
+    enunciado: ¿Qué protocolo permite cifrar mensajes de correo electrónico y firmarlos digitalmente garantizando
+      la autenticidad e integridad y mejorando la privacidad y la seguridad de los datos?
+    opciones:
+    - TLS
+    - S/MIME
+    - VPN
+    - HTML
+    correcta: 1
+  - n: 66
+    enunciado: ¿Qué resultado devuelve Outlook 365, por defecto, al introducir en la barra de búsquedas
+      la cadena "9876"?
+    opciones:
+    - Devolverá correos que contengan la cadena 9876.
+    - Devolverá correos que contengan la cadena 9876, aunque haya espacios entre los números.
+    - Devolverá correos que contengan la cadena 9876, independientemente de la posición que ocupe cada
+      número.
+    - No devolverá ningún resultado, ya que solo hace búsquedas de texto.
+    correcta: 0
+  - n: 67
+    enunciado: ¿Cuál es la función principal del protocolo DNS en internet?
+    opciones:
+    - Traducir nombres de dominio a direcciones IP.
+    - Transferir archivos entre servidores.
+    - Proteger las comunicaciones web de posibles amenazas.
+    - Enviar correos electrónicos.
+    correcta: 0
+  - n: 68
+    enunciado: ¿Qué implica que una URL sea HTTPS frente a HTTP?
+    opciones:
+    - Implica que la página es más rápida siempre.
+    - Implica que la comunicación está cifrada.
+    - Implica que no se utiliza DNS.
+    - Implica que no usa servidor.
+    correcta: 1
+  - n: 69
+    enunciado: ¿Qué riesgo de seguridad puede derivarse de una gestión inadecuada de las cookies de sesión?
+    opciones:
+    - Aumentar la velocidad de procesamiento del hardware al optimizar el rendimiento del sistema.
+    - Permitir que un atacante suplante la identidad del usuario y acceda a sus cuentas sin conocer su
+      contraseña.
+    - Provocar el cifrado automático de los archivos del disco duro exigiendo un rescate económico.
+    - Bloquear de forma permanente el acceso a internet desde el dispositivo infectado.
+    correcta: 1
+  - n: 70
+    enunciado: ¿Cómo se denomina un sitio web que está diseñado para ofrecer una experiencia de visualización
+      óptima en una amplia variedad de dispositivos, desde ordenadores de sobremesa hasta teléfonos móviles?
+    opciones:
+    - Responsive.
+    - Dinámico.
+    - Blog.
+    - De aterrizaje.
+    correcta: 0
+  reserva:
+  - n: 1
+    enunciado: 'Conforme al artículo 34 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de
+      Datos Personales y garantía de los derechos digitales, los responsables y encargados del tratamiento
+      deberán designar un delegado de protección de datos en los supuestos previstos en el artículo 37.1
+      del Reglamento (UE) 2016/679 y, en todo caso, cuando se trate de las siguientes entidades:'
+    opciones:
+    - Las empresas de servicios de más de 250 trabajadores.
+    - Las entidades aseguradoras y reaseguradoras.
+    - Los profesionales de la salud que ejerzan su actividad a título individual.
+    - Los centros sociales que ofrezcan enseñanzas en cualquiera de los niveles establecidos en la legislación
+      reguladora del derecho a la educación.
+    correcta: 1
+  - n: 2
+    enunciado: ¿Cuál es el gráfico que forma parte de la galería de Gráficos modernos en Access 365?
+    opciones:
+    - Cotizaciones.
+    - Proyección solar.
+    - Nube de palabras.
+    - Histograma.
+    correcta: 2
+  - n: 3
+    enunciado: ¿Cuál de las siguientes es considerada una falta disciplinaria muy grave conforme al artículo
+      95, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del
+      Empleado Público?
+    opciones:
+    - Causar daños graves en los locales, material o documentos de los servicios.
+    - Las acciones u omisiones dirigidas a evadir los sistemas de control de horarios o a impedir que
+      sean detectados los incumplimientos injustificados de la jornada de trabajo.
+    - La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido
+      acceso por razón de su cargo o función.
+    - El abuso de autoridad en el ejercicio del cargo.
+    anulada: true
+  - n: 4
+    enunciado: De acuerdo con el artículo 26 de la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuándo
+      podrá prescindirse del trámite de consulta pública en el procedimiento de elaboración de un reglamento?
+    opciones:
+    - Cuando lo justifiquen causas de necesidad y oportunidad.
+    - Cuando la propuesta normativa tenga un impacto significativo en la actividad económica.
+    - Cuando concurran razones de interés general que lo justifiquen.
+    - Cuando la propuesta regule aspectos parciales de una materia.
+    correcta: 3
+  - n: 5
+    enunciado: ¿Quién refrenda los actos del Rey conforme al artículo 64 de la Constitución Española de
+      1978?
+    opciones:
+    - El Presidente del Gobierno en todo caso.
+    - El Presidente del Gobierno y, en su caso, los Ministros competentes.
+    - El Presidente del Congreso y el Presidente del Senado conjuntamente.
+    - El Presidente del Congreso.
+    correcta: 1
+- id: p2
+  nombre: Segunda parte (supuesto práctico)
+  supuestos:
+  - nombre: Supuesto I
+    contexto: s1
+    preguntas:
+    - n: 1
+      enunciado: Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el
+        texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué consecuencias tendrá
+        para la funcionaria la desobediencia abierta a la orden de confeccionar el Excel con los datos
+        sobre la inundación?
+      opciones:
+      - Habrá cometido una falta muy grave, por la grave desconsideración hacia su superior.
+      - Habrá cometido una falta leve.
+      - Habrá cometido una falta muy grave, salvo que la instrucción dada constituya una infracción manifiesta
+        del ordenamiento jurídico.
+      - Habrá cometido una falta grave, por el incumplimiento de los deberes y obligaciones del funcionario.
+      correcta: 2
+    - n: 2
+      enunciado: ¿Se podrá realizar un contrato menor para llevar a cabo las obras necesarias en la Delegación
+        del INE en Valencia?
+      opciones:
+      - Sí se podrá hacer un contrato menor, además su duración podrá ser superior a un año.
+      - No se podrá hacer un contrato menor, dado que el importe es superior a 15.000 euros.
+      - Sí se podrá hacer un contrato menor, y se requerirá el compromiso de gasto y la incorporación
+        al mismo del documento contable O correspondiente.
+      - Sí se podrá hacer un contrato menor y deberá añadirse el presupuesto de las obras.
+      correcta: 3
+    - n: 3
+      enunciado: En el supuesto de que se pudiera hacer un contrato menor, ¿qué documentos serían necesarios
+        para la tramitación del expediente?
+      opciones:
+      - La suscripción por el órgano de contratación de la correspondiente declaración de ausencia de
+        conflicto de interés, junto con el informe resultante del análisis automatizado del riesgo de
+        conflicto de interés.
+      - El informe del órgano de contratación justificando de manera motivada la necesidad del contrato
+        y que no se está alterando su objeto con el fin de evitar la aplicación de los umbrales de este
+        tipo de contratos.
+      - Se requerirá el compromiso del gasto y la incorporación del proyecto de las obras.
+      - El replanteo del proyecto una vez aprobado el expediente de contratación.
+      correcta: 1
+    - n: 4
+      enunciado: 'Indique la respuesta correcta respecto a la competencia en materia de gestión de gastos
+        en el INE:'
+      opciones:
+      - Corresponderá al Ministro de Economía, Comercio y Empresa fijar los límites por debajo de los
+        cuales la Presidenta del INE podrá aprobar y comprometer los gastos propios de su presupuesto.
+      - Corresponderá al Ministro de Economía, Comercio y Empresa fijar los límites por debajo de los
+        cuales la Presidenta del INE podrá aprobar y comprometer los gastos propios de su presupuesto,
+        así como el reconocimiento y el pago de las obligaciones.
+      - Compete a la Presidenta del INE el reconocimiento y el pago de las obligaciones.
+      - Corresponde a la Presidenta del INE interesar del Ordenador general de pagos del Estado la realización
+        de los correspondientes pagos.
+      correcta: 2
+    - n: 5
+      enunciado: 'En base a lo dispuesto en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector
+        Público, indique la respuesta correcta sobre los sistemas dinámicos de adquisición:'
+      opciones:
+      - El sistema dinámico de adquisición es un procedimiento cerrado tras su constitución, completamente
+        electrónico, con duración máxima de 4 años.
+      - El sistema dinámico de adquisición es un sistema abierto durante toda su vigencia, completamente
+        electrónico, con una duración limitada y determinada en los pliegos.
+      - El sistema dinámico de adquisición es completamente electrónico, puede cerrarse tras su constitución
+        y tiene una duración máxima de 5 años.
+      - El sistema dinámico de adquisición es un sistema cerrado salvo reapertura expresa, que exige tramitación
+        electrónica y el plazo para la resolución de solicitudes es discrecional por el órgano de contratación.
+      correcta: 1
+    - n: 6
+      enunciado: ¿A qué artículo del presupuesto se imputaría el gasto de 4.500 euros que supone la compra
+        de las mesas de oficina?
+      opciones:
+      - Artículo 21 “Reparaciones, mantenimiento y conservación”.
+      - Artículo 62 “Inversión nueva asociada al funcionamiento operativo de los servicios”.
+      - Artículo 63 “Inversión de reposición asociada al funcionamiento operativo de los servicios”.
+      - Artículo 22 “Material, suministros y otros”.
+      correcta: 2
+    - n: 7
+      enunciado: Dicho pago de 4.500 euros, ¿se podría realizar con cargo al sistema de anticipo de Caja
+        Fija?
+      opciones:
+      - No, por ser un pago individualizado inferior a 5.000 euros.
+      - Sí, por ser un gasto de material no inventariable.
+      - Sí, por ser un gasto imputable al capítulo 6 “Inversiones reales”.
+      - No, porque los anticipos de Caja Fija se aplican al capítulo de gastos corrientes en bienes y
+        servicios.
+      correcta: 3
+    - n: 8
+      enunciado: Se requiere igualmente la compra de ordenadores para reponer los que se han estropeado.
+        Considerando que el acuerdo marco correspondiente contase con varias empresas adjudicatarias,
+        ¿cómo se realizará la adjudicación de los contratos en él basados si el acuerdo marco establece
+        todos los términos?
+      opciones:
+      - Bien sin nueva licitación, bien con nueva licitación.
+      - Siempre mediante nueva licitación.
+      - Mediante adjudicación directa considerando criterios de mejor calidad-precio.
+      - Mediante procedimiento abierto simplificado.
+      correcta: 0
+    - n: 9
+      enunciado: 'Indique cuál entre las siguientes respuestas es la manera correcta de proceder tras
+        haber aflorado grietas en los pilares de la fachada este del edificio:'
+      opciones:
+      - Podría tramitarse y celebrarse un contrato de forma verbal para atender la situación descrita,
+        incluso sin la existencia de crédito suficiente.
+      - Solo podrá ordenarse la ejecución de lo necesario para remediar la situación mediante tramitación
+        de emergencia, previa existencia de crédito adecuado y suficiente en el presupuesto del órgano
+        de contratación.
+      - La tramitación de emergencia permitirá actuar de inmediato, debiendo procederse a la formalización
+        escrita de carácter preceptivo y previo del contrato al inicio de la ejecución de las prestaciones.
+      - En la tramitación de emergencia, el empresario al que se encomiende la ejecución de las prestaciones
+        se le exigirá estar debidamente clasificado para la ejecución de las obras.
+      correcta: 0
+    - n: 10
+      enunciado: De conformidad con el artículo 235 de la Ley 9/2017 de Contratos del Sector Público,
+        ¿se considera preceptivo el informe de supervisión del proyecto destinado a reforzar la estructura
+        del edificio?
+      opciones:
+      - No es preceptivo el informe de supervisión porque el presupuesto base de licitación del proyecto
+        no supera los 250.000 euros, IVA incluido.
+      - No es preceptivo el informe de supervisión porque el valor estimado del proyecto no supera los
+        500.000 euros, IVA excluido.
+      - No es preceptivo el informe de supervisión porque el valor estimado del proyecto no supera los
+        600.000 euros, IVA excluido.
+      - Es preceptivo el informe de supervisión del proyecto, al afectar a la estabilidad de la obra.
+      correcta: 3
+    - n: 11
+      enunciado: En cuanto a la insuficiencia de crédito para atender los gastos por alquiler, ¿se podría
+        llevar a cabo una transferencia de crédito desde la aplicación presupuestaria 27.101.923C.483,
+        sabiendo que existe crédito disponible en dicha aplicación?
+      opciones:
+      - No es posible realizarla, ya que se realiza desde créditos para operaciones de capital a créditos
+        para operaciones corrientes.
+      - Sí es posible realizarla, ya que se realiza entre créditos para operaciones corrientes.
+      - No es posible realizarla, ya que, aunque se realiza entre créditos para operaciones corrientes,
+        afecta al concepto 202.
+      - Sí es posible realizarla, ya que se realiza entre créditos para operaciones de capital.
+      correcta: 1
+    - n: 12
+      enunciado: 'Con respecto a las transferencias de crédito, con carácter previo a la tramitación del
+        expediente de modificación presupuestaria:'
+      opciones:
+      - Se deberá retener su importe en las aplicaciones presupuestarias correspondientes.
+      - Se solicitará certificación de los créditos existentes en las aplicaciones presupuestarias correspondientes.
+      - Se deberán expedir dos documentos MC, uno con signo positivo y otro con signo negativo para la
+        aplicación presupuestaria correspondiente, que se remitirán a la oficina de contabilidad.
+      - Se deberán expedir los correspondientes documentos de ‘‘reasignación’’, uno con signo positivo
+        y otro con signo negativo, que remitirán a la oficina de contabilidad.
+      correcta: 0
+    - n: 13
+      enunciado: ¿Quién sería el competente para autorizar la transferencia para atender los gastos de
+        alquiler?
+      opciones:
+      - El Ministro de Hacienda.
+      - La Presidenta del INE.
+      - El Ministro de Economía, Comercio y Empresa.
+      - El Gobierno.
+      correcta: 0
+    - n: 14
+      enunciado: ¿Podrá participar la funcionaria en el concurso de traslados?
+      opciones:
+      - Sí, ya que la funcionaria reúne todos los requisitos en la fecha que termina el plazo de presentación
+        de las solicitudes de participación.
+      - No, puesto que los funcionarios deberán permanecer en cada puesto de trabajo obtenido con carácter
+        definitivo un mínimo de dos años para poder participar en los concursos de provisión, salvo en
+        el caso de puestos de la misma Secretaría de Estado o, en su defecto, del mismo Ministerio u Organismo.
+      - No, puesto que los funcionarios deberán permanecer en cada puesto de trabajo de destino definitivo
+        un mínimo de tres años para poder participar en los concursos de provisión.
+      - Sí, ya que los funcionarios, cualquiera que sea su situación administrativa, pueden participar
+        en los concursos de provisión.
+      correcta: 1
+    - n: 15
+      enunciado: En el supuesto de que pudiera participar en el concurso y hubiese obtenido plaza, ¿se
+        podrá aplazar el cese de Carmen Cuesta?
+      opciones:
+      - Excepcionalmente, por exigencias del normal funcionamiento de los servicios, se podrá aplazar
+        la fecha de cese hasta un máximo de seis meses.
+      - Sí, por necesidades del servicio debidamente motivadas, hasta veinte días hábiles.
+      - No.
+      - Sí, por necesidades del servicio debidamente motivadas, hasta un máximo de 6 meses.
+      correcta: 1
+    - n: 16
+      enunciado: 'Si doña Carmen Cuesta pasase a la situación de servicios especiales, indique la respuesta
+        correcta en relación con la nueva situación administrativa:'
+      opciones:
+      - Se le computará el tiempo que permanezca en esa situación a efectos ascensos, trienios y derechos
+        pasivos, pero no a efectos de consolidación de grado personal.
+      - Se le computará el tiempo que permanezca en esa situación a efectos de consolidación del grado
+        personal.
+      - No se le computará el tiempo que permanezca en esa situación a efectos del cómputo del período
+        mínimo de servicios efectivos para solicitar el pase a la situación de excedencia voluntaria por
+        interés particular.
+      - No se le computará el tiempo que permanezca en esa situación a efectos de ascensos.
+      correcta: 1
+    - n: 17
+      enunciado: ¿Debería abstenerse el primo de Carmen Cuesta de participar en el procedimiento como
+        vocal de la Comisión de Valoración del concurso?
+      opciones:
+      - No, al no tener vínculo matrimonial ni situación de hecho asimilable.
+      - Sí, al tener parentesco de afinidad dentro del cuarto grado con la funcionaria.
+      - Sí, al tener parentesco de consanguinidad dentro del cuarto grado con la funcionaria.
+      - No, al tener parentesco de consanguinidad dentro del tercer grado con la funcionaria.
+      correcta: 2
+    - n: 18
+      enunciado: Una de las compañeras de trabajo de Carmen Cuesta acaba de dar a luz a trillizos. ¿A
+        cuántas semanas de permiso por parto tendrá derecho, teniendo en cuenta que no estamos en un caso
+        de familia monoparental?
+      opciones:
+      - A 19 semanas.
+      - A 16 semanas.
+      - A 21 semanas.
+      - A 20 semanas.
+      correcta: 2
+      nota: Tras el Real Decreto-ley 42/2026, el permiso por nacimiento es de veinte semanas, más una por
+        cada hijo distinto del primero, así que hoy con trillizos serían 22 semanas.
+    - n: 19
+      enunciado: ¿Podrá el INE llevar a cabo las contrataciones de personal laboral temporal para la realización
+        de las encuestas?
+      opciones:
+      - No, puesto que los contratos sólo podrán ser fijos o por tiempo indefinido.
+      - Sí, respetando en todo caso el principio de necesidad y de salvaguardia de los intereses generales
+        del Estado.
+      - Sí, siempre y cuando los contratos de trabajo se formalicen por escrito y respondan a razones
+        de oportunidad y urgencia.
+      - Sí, siempre y cuando respondan a razones expresamente justificadas de necesidad y urgencia.
+      correcta: 3
+    - n: 20
+      enunciado: 'En caso de ser necesaria por parte del personal laboral la realización de horas extraordinarias
+        durante la semana y en horario vespertino, indique la manera correcta de proceder:'
+      opciones:
+      - Las horas extraordinarias se compensarán indistintamente con tiempo de descanso acumulable a razón
+        de dos horas por cada una realizada o en metálico. En el caso de compensación por períodos de
+        descanso, ésta deberá producirse en el plazo de los cuatro meses siguientes a la realización de
+        las horas extraordinarias.
+      - Las horas extraordinarias se compensarán preferentemente con tiempo de descanso acumulable a razón
+        de dos horas por cada una realizada. En el caso de compensación por períodos de descanso, ésta
+        deberá producirse en el plazo de los cuatro meses siguientes a la realización de las horas extraordinarias.
+      - Las horas extraordinarias se compensarán indistintamente con tiempo de descanso acumulable a razón
+        de dos horas por cada una realizada o en metálico. En el caso de compensación por períodos de
+        descanso, ésta deberá producirse en el plazo de los tres meses siguientes a la realización de
+        las horas extraordinarias.
+      - Las horas extraordinarias se compensarán preferentemente con tiempo de descanso acumulable a razón
+        de dos horas por cada una realizada. En el caso de compensación por períodos de descanso, ésta
+        deberá producirse en el plazo de los cuatro meses siguientes a la realización de las horas extraordinarias.
+      correcta: 3
+      nota: En el cuadernillo oficial las opciones b) y d) son idénticas; la plantilla definitiva da por
+        correcta la d).
+    reserva:
+    - n: 1
+      enunciado: Respecto de la reclamación presentada sobre la rectificación de datos inexactos, indique
+        la respuesta correcta relativa al plazo tiene el INE para notificar la resolución expresa.
+      opciones:
+      - El plazo no podrá exceder de seis meses salvo que una norma con rango de Ley establezca uno mayor
+        o así venga previsto en el Derecho de la Unión Europea.
+      - Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de un
+        año.
+      - Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de seis
+        meses.
+      - El plazo no podrá exceder de tres meses salvo que una norma con rango de Ley establezca uno mayor
+        o así venga previsto en el Derecho de la Unión Europea.
+      correcta: 0
+    - n: 2
+      enunciado: 'Indique la respuesta correcta respecto de la notificación de la resolución:'
+      opciones:
+      - Cuando el interesado fuera notificado por distintos cauces, se tomará como fecha de notificación
+        la de aquélla que se hubiera producido por medios electrónicos.
+      - Se practicará por medios no electrónicos siempre que comparezca el interesado en la oficina de
+        asistencia en materia de registro
+      - El INE enviará un aviso al dispositivo electrónico que el interesado ha comunicado, informándole
+        de la puesta a disposición de una notificación en la sede electrónica del organismo. La falta
+        de práctica de este aviso impedirá que la notificación sea considerada plenamente válida.
+      - Se practicará por medios electrónicos si el interesado está obligado a recibirlas por esta vía.
+      correcta: 3
+    - n: 3
+      enunciado: ¿Quién revisará de oficio una resolución dictada por la Presidenta del INE?
+      opciones:
+      - El Consejo de Ministros.
+      - No es posible ya que la revisión de oficio se aplica sólo a los actos administrativos dictados
+        en seno de los departamentos ministeriales.
+      - El máximo órgano rector del INE.
+      - La persona titular de la Secretaría de Estado de Economía y Apoyo a la Empresa, que es el órgano
+        a través del que el INE está adscrito al Ministerio de Economía, Comercio y Empresa.
+      correcta: 3
+    - n: 4
+      enunciado: 'En cuanto a la solicitud de rectificación de datos por parte del ciudadano afectado:'
+      opciones:
+      - Deberá acompañarse, en todo caso, de la documentación justificativa de la inexactitud.
+      - Deberá indicar en ella a qué datos se refiere y la corrección que haya de realizarse.
+      - Podrá solicitar la supresión de los datos personales que le conciernen.
+      - Irá dirigida al responsable, quien facilitará una copia de los datos personales objeto de tratamiento.
+      correcta: 1
+    - n: 5
+      enunciado: 'Indique la respuesta correcta en relación con los registros electrónicos de las Administraciones
+        Públicas:'
+      opciones:
+      - Las Administraciones Públicas podrán hacer pública una relación de las oficinas en las que se
+        prestará asistencia para la presentación electrónica de documentos.
+      - El cómputo de plazos en los registros electrónicos se regirá por la fecha y hora oficial de la
+        sede electrónica de acceso, permitiendo la presentación de documentos únicamente en días hábiles.
+      - Deberán garantizar la transmisión telemática de los asientos registrales.
+      - Las Administraciones deberán establecer la obligación de presentar determinados documentos por
+        medios electrónicos para ciertos procedimientos y colectivos de personas físicas.
+      correcta: 2
+  - nombre: Supuesto II
+    contexto: s2
+    preguntas:
+    - n: 1
+      enunciado: Con respecto a la incorporación de nuevo personal laboral fijo, según el artículo 61.7
+        del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido
+        de la Ley del Estatuto Básico del Empleado Público, ¿cuáles son los sistemas selectivos para la
+        selección del personal laboral fijo al servicio de las Administraciones Públicas?
+      opciones:
+      - Oposición, concurso-oposición o concurso de valoración de méritos.
+      - Oposición, concurso-oposición o promoción interna.
+      - Concurso-oposición, entrevista personal o concurso de valoración de méritos.
+      - Oposición, estabilización o concurso de valoración de méritos.
+      correcta: 0
+    - n: 2
+      enunciado: 'Recientemente ha habido cambios en el puesto de responsable de la Dirección de Administración
+        de la AEMET porque el funcionario que lo ocupaba ha sido designado como personal eventual como
+        asesor en el Gabinete de la Ministra de Juventud e Infancia. Indique en qué situación será declarado
+        el funcionario:'
+      opciones:
+      - Alto cargo de la Administración General del Estado.
+      - Servicios especiales.
+      - Personal Directivo Profesional.
+      - Excedencia voluntaria del servicio activo.
+      correcta: 1
+    - n: 3
+      enunciado: Con respecto al personal laboral fijo, a la hora de atribuir los complementos de puesto
+        de trabajo en función de sus características o de las condiciones de la prestación de los servicios
+        públicos que corresponda a los mismos, ¿qué opción de los siguientes complementos es incompatible
+        con el complemento de prolongación de jornada atendiendo a lo dispuesto en el IV Convenio colectivo
+        único?
+      opciones:
+      - Disponibilidad horaria.
+      - Jornada Partida.
+      - Mando o jefatura de equipo (MJ).
+      - Responsabilidad / Cualificación técnica (RCT).
+      correcta: 0
+    - n: 4
+      enunciado: ¿Cuántas personas como mínimo, deberán estar integradas en un órgano colegiado para que
+        exista, según el artículo 20.1 de la Ley 40/2015 de Régimen Jurídico del Sector Público?
+      opciones:
+      - Por más de tres personas.
+      - Por tres o más personas.
+      - Por más de cinco personas.
+      - Por al menos cinco personas.
+      correcta: 1
+    - n: 5
+      enunciado: De manera urgente surge la necesidad de plantear una convocatoria del Consejo Rector,
+        que es el órgano colegiado competente de la AEMET. ¿Qué porcentaje mínimo de miembros debe asistir
+        para constituir válidamente este órgano colegiado a efectos de la celebración de sesiones, deliberaciones
+        y toma de acuerdos?
+      opciones:
+      - Se requerirá la asistencia, presencial o a distancia, del Presidente y Secretario o en su caso,
+        de quienes les suplan, y la de la mitad, al menos, de sus miembros.
+      - Se requerirá la asistencia, del Presidente y Secretario o en su caso, de quienes les suplan, y
+        la de la mitad, al menos, de sus miembros; asistencia que en todo caso deberá ser presencial.
+      - Se requerirá la asistencia, presencial o a distancia, del Presidente y Secretario o en su caso,
+        de quienes les suplan, y dos tercios, al menos, de sus miembros.
+      - Se requerirá la asistencia presencial, del Presidente y Secretario o en su caso, de quienes les
+        suplan, y dos tercios, al menos, de sus miembros.
+      correcta: 0
+    - n: 6
+      enunciado: 'Indique cuál es la respuesta correcta sobre las actuaciones de los órganos colegiados:'
+      opciones:
+      - Cuando los miembros del órgano voten en contra o se abstengan, se les exigirá la responsabilidad
+        que, en su caso, pueda derivarse de los acuerdos.
+      - Los acuerdos serán adoptados por unanimidad de votos.
+      - Podrán ser objeto de deliberación o acuerdo asuntos que no figuren incluidos en el orden del día
+        cuando asistan todos los miembros del órgano colegiado y sea declarada la urgencia del asunto
+        por el voto favorable de la mayoría.
+      - En ningún caso, los órganos colegiados podrán adoptar acuerdos de forma a distancia.
+      correcta: 2
+    - n: 7
+      enunciado: 'En el devenir de este proceso, se detectan algunas cuestiones del estatuto de la AEMET
+        que se considera que deben de ser actualizadas. A tal efecto, indique la respuesta correcta en
+        base al artículo 93 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:'
+      opciones:
+      - Los estatutos de los organismos públicos se aprobarán por Real Decreto del Consejo de Ministros,
+        a propuesta conjunta del Ministerio de Hacienda y Administraciones Públicas y del Ministerio al
+        que el organismo esté vinculado o sea dependiente.
+      - Los estatutos de los organismos públicos se aprobarán, modificarán y suprimirán mediante Orden
+        Ministerial del departamento al que el organismo esté vinculado o sea dependiente, previo informe
+        preceptivo y vinculante del Ministerio de Hacienda.
+      - Los estatutos de los organismos públicos se aprobarán, modificarán y suprimirán por Orden Ministerial
+        del Ministerio de la Presidencia, previo informe preceptivo y vinculante del Ministerio de Hacienda.
+      - Los estatutos de las Agencias Públicas se aprobarán, modificarán y suprimirán por resolución de
+        su Presidencia, a propuesta del Consejo Rector del organismo público, según lo dispuesto en el
+        artículo 95.6 de la Ley 28/2006 de Agencias estatales para la mejora de los servicios públicos.
+      correcta: 0
+    - n: 8
+      enunciado: Según el artículo 30.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+        que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, respecto
+        a las deducciones de haberes por tiempo de jornada no realizada sin ejercer el derecho a la huelga,
+        ¿cuál de las siguientes afirmaciones es correcta?
+      opciones:
+      - La parte de jornada no realizada da lugar a la deducción proporcional de los complementos, teniendo
+        carácter sancionador.
+      - La parte de jornada no realizada da lugar a la deducción proporcional de haberes, que no tiene
+        carácter sancionador.
+      - La parte de jornada no realizada no dará lugar a la deducción proporcional de haberes.
+      - La deducción por tiempo no trabajado afecta proporcionalmente al derecho de devengo de haberes
+        y tiene carácter sancionador.
+      correcta: 1
+    - n: 9
+      enunciado: Según el artículo 30.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el
+        que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, respecto
+        a las retribuciones y efectos del ejercicio del derecho de huelga por parte de un funcionario,
+        ¿cuál de las siguientes afirmaciones es correcta?
+      opciones:
+      - El funcionario no percibe las retribuciones del tiempo de huelga y la deducción no tiene carácter
+        sancionador, pudiendo afectar a determinadas prestaciones sociales.
+      - El funcionario no percibe las retribuciones del tiempo de huelga, la deducción no tiene carácter
+        sancionador y tampoco altera su régimen de prestaciones sociales.
+      - El funcionario deja de percibir los complementos salariales, no teniendo esta deducción carácter
+        sancionador y afectando parcialmente a las prestaciones sociales.
+      - El funcionario deja de percibir los complementos salariales, teniendo esta deducción carácter
+        sancionador, pudiendo afectar a determinadas prestaciones sociales.
+      correcta: 1
+    - n: 10
+      enunciado: 'Dentro de las compras que se necesitan para adecuar la nueva sede, es necesaria la adquisición
+        de un proyector especial para el salón de actos, para lo que se necesita un presupuesto de 2.000
+        € (sin IVA). Indique la tramitación procedente en este supuesto:'
+      opciones:
+      - La compra podrá pagarse por el Sistema de anticipos de caja fija por ser un gasto imputable al
+        capítulo 2 del presupuesto y ser inferior a 5.000 euros (sin IVA).
+      - La compra podrá pagarse por el Sistema de Pagos a Justificar por ser un gasto imputable al capítulo
+        2 del presupuesto y ser inferior a 15.000 euros (sin IVA).
+      - La compra tiene consideración de un gasto ordinario imputable al capítulo 6 de los presupuestos.
+      - La compra tiene consideración de una transferencia de capital imputable al capítulo 4 de los presupuestos.
+      correcta: 2
+    - n: 11
+      enunciado: Con respecto al procedimiento general de ejecución del gasto público conforme a la Regla
+        20.1 de la Orden 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable,
+        la ejecución de los gastos presupuestarios para la compra del citado proyector se realizará en
+        las siguientes fases
+      opciones:
+      - Aceptación previa del gasto, formalización del gasto y aceptación de la obligación.
+      - Autorización del gasto, compromiso del gasto y reconocimiento de la obligación.
+      - Propuesta de gasto, aprobación del gasto, ordenación del pago y pago material.
+      - Propuesta de gasto, reconocimiento de la obligación y ordenación del pago.
+      correcta: 1
+    - n: 12
+      enunciado: Se han realizado pagos de material fungible para la nueva sede mediante el sistema de
+        anticipo de caja fija y es necesario reponer los fondos de al Cajero Pagador. Según la Regla 36
+        de la Orden 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable,
+        ¿cómo se contabilizará la propuesta de reposición de dichos fondos?
+      opciones:
+      - Mediante documento D.
+      - Mediante documento AD.
+      - Mediante documento OK.
+      - Mediante documento ADOK.
+      correcta: 3
+    - n: 13
+      enunciado: 'Con motivo de la puesta en funcionamiento de la nueva sede de la AEMET, resulta necesario
+        contratar un servicio de coordinación de seguridad y salud, así como de coordinación de actividades
+        empresariales, con una duración estimada de 18 meses. El valor estimado del contrato asciende
+        a 14.000 euros. Indique cuál de los siguientes procedimientos de contratación resulta más adecuado
+        y ágil para su tramitación:'
+      opciones:
+      - Contrato menor.
+      - Procedimiento abierto.
+      - Procedimiento abierto simplificado.
+      - Procedimiento negociado.
+      correcta: 2
+    - n: 14
+      enunciado: 'Indique el plazo que corresponde para la presentación de proposiciones por los licitadores,
+        a contar desde el siguiente a la publicación del anuncio de licitación en el perfil de contratante:'
+      opciones:
+      - No podrá ser inferior a diez días hábiles.
+      - No podrá ser inferior a veinte días hábiles.
+      - No podrá ser inferior a un mes.
+      - No podrá ser inferior a dos meses.
+      correcta: 0
+    - n: 15
+      enunciado: 'Atendiendo al Artículo 198.4 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector
+        Público, a efectos de los correspondientes pagos que debe satisfacer la AEMET al adjudicatario
+        del mencionado contrato de servicios, indique la respuesta correcta:'
+      opciones:
+      - Existe la obligación de abonar el precio dentro de los treinta días siguientes a la fecha de presentación
+        de la factura ante el registro administrativo correspondiente en los términos establecidos en
+        la normativa vigente sobre factura electrónica.
+      - Existe la obligación de abonar el precio dentro del mes siguiente a la fecha de aprobación de
+        los documentos que acrediten la conformidad con lo dispuesto en el contrato de servicios prestados.
+      - Existe la obligación de abonar el precio dentro del mes siguiente a la fecha de presentación de
+        la factura ante el registro administrativo correspondiente en los términos establecidos en la
+        normativa vigente sobre factura electrónica.
+      - Existe la obligación de abonar el precio dentro de los treinta días siguientes a la fecha de aprobación
+        de los documentos que acrediten la conformidad con lo dispuesto en el contrato de los servicios
+        prestados.
+      correcta: 3
+    - n: 16
+      enunciado: 'En el mencionado contrato de servicios, el contratista incumple la obligación de presentar
+        la factura ante el registro administrativo correspondiente en los términos establecidos en la
+        normativa vigente sobre factura electrónica, en tiempo y forma, habiéndola presentado a dos meses
+        desde la fecha de prestación del servicio. Posteriormente, el contratista exige el abono de intereses
+        de demora y la indemnización por los costes de cobro a la AEMET, alegando que con posterioridad,
+        ésta también ha incumplido los plazos de pago recogidos en el artículo 198.4 de la Ley 9/2017,
+        de 8 de noviembre, de Contratos del Sector Público. Indique cómo se debe proceder:'
+      opciones:
+      - El devengo de intereses no se iniciará hasta transcurridos treinta días desde la fecha de la correcta
+        presentación de la factura, sin que la Administración haya aprobado la conformidad, si procede,
+        y efectuado el correspondiente abono.
+      - El devengo de intereses no se iniciará hasta transcurrido un mes desde la fecha de la correcta
+        presentación de la factura, sin que la Administración haya aprobado la conformidad, si procede,
+        y efectuado el correspondiente abono.
+      - No procede devengo de intereses dado que el contratista ha incumplido la obligación de presentar
+        la factura ante el registro administrativo correspondiente en tiempo y forma, superando el límite
+        de un mes para el devengo de intereses.
+      - No procede devengo de intereses dado que el contratista ha incumplido la obligación de presentar
+        la factura ante el registro administrativo correspondiente en tiempo y forma, superando el límite
+        de treinta días para el devengo de intereses.
+      correcta: 0
+    - n: 17
+      enunciado: Según el artículo 32.b de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público,
+        para tener consideración de medio propio personificado, ¿qué porcentaje mínimo de las actividades
+        del ente destinatario del encargo se deben llevar a cabo en el ejercicio de los cometidos que
+        le han sido confiados por el poder adjudicador que hace el encargo?
+      opciones:
+      - Mayor del 40%.
+      - Mayor del 60%.
+      - Mayor del 70%.
+      - Mayor del 80%.
+      correcta: 3
+    - n: 18
+      enunciado: 'Con respecto al contrato de obras del nuevo edificio, en base a lo dispuesto en el enunciado
+        y en aplicación del artículo 47 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria,
+        indique la respuesta correcta:'
+      opciones:
+      - La distribución de anualidades es incorrecta, por exceder las cantidades sobre el presupuesto
+        base de licitación que se indican en el citado artículo.
+      - La distribución de anualidades es correcta, por no exceder las cantidades sobre el presupuesto
+        base de licitación que se indican en el citado artículo.
+      - La distribución de anualidades es correcta, por no exceder las cantidades sobre el crédito inicial
+        que se indican en el citado artículo.
+      - La distribución de anualidades es incorrecta, por exceder las cantidades sobre el crédito inicial
+        que se indican en el citado artículo.
+      correcta: 2
+    - n: 19
+      enunciado: Parte de los fondos que financiaron la obra se obtuvieron a raíz de un convenio con el
+        actual Ministerio de Transportes y Movilidad Sostenible. Dicho convenio recogía un compromiso
+        económico de 1.000.000 de euros. Indique la respuesta correcta en base al artículo 53 de la Ley
+        40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+      opciones:
+      - Este convenio debió ser remitido al Tribunal de Cuentas dentro de los tres meses siguientes a
+        la suscripción.
+      - Este convenio debió ser remitido al Ministerio de Hacienda dentro de los tres meses siguientes
+        a la suscripción.
+      - Este convenio debió ser remitido al Tribunal de Cuentas dentro de los seis meses siguientes a
+        la suscripción.
+      - Este convenio debió ser remitido al Ministerio de Hacienda dentro de los seis meses siguientes
+        a la suscripción.
+      correcta: 0
+    - n: 20
+      enunciado: Según lo dispuesto en el artículo 244 de la Ley 9/2017, de 8 de noviembre, de Contratos
+        del Sector Público, ¿a partir de qué plazo transcurrido desde la recepción de la obra del edificio
+        nuevo, sin que se haya manifestado ningún daño o perjuicio, queda totalmente extinguida cualquier
+        responsabilidad del contratista?
+      opciones:
+      - 3 años.
+      - 5 años
+      - 10 años
+      - 15 años
+      correcta: 3
+    reserva:
+    - n: 1
+      enunciado: Con respecto al expediente de responsabilidad patrimonial de la Administración pública,
+        según el artículo 81 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común
+        de las Administraciones Públicas, ¿en cuál de los siguientes casos se debe será preceptivo solicitar
+        dictamen del Consejo de Estado?
+      opciones:
+      - Cuando las indemnizaciones estimadas sean de cuantía igual o superior a 20.000 euros.
+      - Cuando las indemnizaciones estimadas sean de cuantía igual o superior a 30.000 euros.
+      - Cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 50.000 euros.
+      - Cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 40.000 euros.
+      correcta: 2
+    - n: 2
+      enunciado: 'En base al artículo 91 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo
+        Común de las Administraciones Públicas, si el procedimiento de responsabilidad patrimonial se
+        inició el 31/08/2022, y no ha recaído ni se ha notificado resolución expresa, indique la respuesta
+        correcta:'
+      opciones:
+      - El plazo concluirá el 01/11/2022 y podrá entenderse que la resolución es contraria a la indemnización
+        del particular.
+      - El plazo concluirá el 30/11/2022 y podrá entenderse que la resolución es favorable a la indemnización
+        del particular.
+      - El plazo concluirá el 28/02/2023 y podrá entenderse que la resolución es contraria a la indemnización
+        del particular
+      - El plazo concluirá el 01/03/2023 y podrá entenderse que la resolución es favorable a la indemnización
+        del particular.
+      correcta: 2
+    - n: 3
+      enunciado: Atendiendo a lo dispuesto en el artículo 34 de la Ley 40/2015, de 1 de octubre, de Régimen
+        Jurídico del Sector Público, la cuantía de la indemnización se calculará con referencia al día
+        en que la lesión efectivamente se produjo, sin perjuicio de su actualización a la fecha en que
+        se ponga fin al procedimiento de responsabilidad y de los intereses que procedan. ¿Con arreglo
+        a qué índice se realiza la citada actualización?
+      opciones:
+      - Índice de Garantía de la Competitividad.
+      - Índice Promedio de Compensación.
+      - Índice General de Indemnización.
+      - Índice de Compensación Armonizada.
+      correcta: 0
+    - n: 4
+      enunciado: Finalmente, la resolución administrativa del procedimiento de responsabilidad patrimonial
+        iniciado a instancia de interesado resulta ser desestimatoria. Indique qué recurso sería procedente
+        presentar frente a esta resolución.
+      opciones:
+      - Recurso de alzada. El plazo para la interposición del recurso de alzada será de un mes, por ser
+        un acto expreso.
+      - Potestativo de revisión. El plazo para la interposición del recurso de revisión será de tres meses,
+        por ser un acto expreso.
+      - Por tratarse de un acto firme en vía administrativa, procederá el recurso extraordinario de revisión.
+      - Recurso contencioso-administrativo.
+      correcta: 3
+    - n: 5
+      enunciado: 'En la localidad donde se ubica la nueva sede de la AEMET, se encuentran unas instalaciones
+        de la Universidad local que convergen con los intereses de la AEMET. En consecuencia, se plantea
+        la creación de un consorcio para el desarrollo de actividades de interés común a todas ellas dentro
+        del ámbito de sus competencias. Sobre su creación, indique cómo se debe proceder con la creación
+        del consorcio, según lo dispuesto en el artículo 123 de la Ley 40/2015, de 1 de octubre, de Régimen
+        Jurídico del Sector Público:'
+      opciones:
+      - La creación del consorcio se formaliza mediante resolución de acuerdo suscrito por ambas partes.
+        Dentro de la AEMET, la suscripción corresponde al máximo órgano de dirección de la agencia.
+      - Se requerirá que su creación se autorice por Real Decreto, al ser un consorcio en el que participa
+        la Administración General del Estado o sus organismos públicos y entidades vinculados o dependientes.
+      - Dada la participación en el consorcio de un organismo público de la Administración General del
+        Estado, se requerirá que el acuerdo de creación conste con autorización previa del titular del
+        departamento ministerial participante.
+      - La competencia para la suscripción del convenio de creación no podrá ser objeto de delegación,
+        y corresponderá al titular del departamento ministerial participante.
+      correcta: 3

@@ -1,0 +1,155 @@
+- id: fp-10-q01
+  enunciado: "Según el Real Decreto 364/1995, ¿cuál es el sistema normal de provisión de puestos de trabajo adscritos a funcionarios?"
+  opciones:
+    - "La libre designación."
+    - "El concurso."
+    - "La comisión de servicios."
+    - "La redistribución de efectivos."
+  correcta: 1
+  explicacion: "El art. 36.1 del RD 364/1995 dice que los puestos se proveerán por concurso, que es el sistema normal de provisión, o por libre designación, según determinen las RPT. La comisión de servicios es una forma temporal."
+  fuente: "RD 364/1995, art. 36.1"
+  cita: "de acuerdo con los procedimientos de concurso, que es el sistema normal de provisión, o de libre designación"
+  dificultad: 1
+
+- id: fp-10-q02
+  enunciado: "Según el Real Decreto 364/1995, el plazo de presentación de solicitudes en los concursos de provisión de puestos es de:"
+  opciones:
+    - "Veinte días naturales."
+    - "Diez días hábiles."
+    - "Un mes."
+    - "Quince días hábiles."
+  correcta: 3
+  explicacion: "El art. 42.2 del RD 364/1995 fija quince días hábiles desde el siguiente a la publicación de la convocatoria en el BOE. Veinte días naturales es el plazo de solicitudes de los procesos selectivos de ingreso (art. 18.1)."
+  fuente: "RD 364/1995, art. 42.2"
+  cita: "El plazo de presentación de instancias será de quince días hábiles"
+  dificultad: 1
+
+- id: fp-10-q03
+  enunciado: "Según el artículo 80.1 del TREBEP, la libre designación con convocatoria pública consiste en:"
+  opciones:
+    - "La apreciación discrecional por el órgano competente de la idoneidad de los candidatos."
+    - "La valoración reglada de los méritos de los candidatos por un órgano colegiado técnico."
+    - "La elección por sorteo público entre los candidatos que reúnan los requisitos exigidos."
+    - "La adjudicación del puesto al candidato con mayor antigüedad en el cuerpo o escala."
+  correcta: 0
+  explicacion: "El art. 80.1 TREBEP la define como la apreciación discrecional por el órgano competente de la idoneidad de los candidatos en relación con los requisitos del puesto. La valoración de méritos por órganos colegiados técnicos es propia del concurso (art. 79.1)."
+  fuente: "TREBEP, art. 80.1"
+  cita: "La libre designación con convocatoria pública consiste en la apreciación discrecional por el órgano competente de la idoneidad de los candidatos"
+  dificultad: 1
+
+- id: fp-10-q04
+  enunciado: "Según el Real Decreto 364/1995, las comisiones de servicios tienen una duración máxima de:"
+  opciones:
+    - "Seis meses, prorrogables por otros seis."
+    - "Dos años, improrrogables."
+    - "Un año, prorrogable por otro."
+    - "Tres meses, prorrogables por otros tres."
+  correcta: 2
+  explicacion: "El art. 64.3 del RD 364/1995 fija una duración máxima de un año prorrogable por otro si el puesto no se ha cubierto con carácter definitivo."
+  fuente: "RD 364/1995, art. 64.3"
+  cita: "tendrán una duración máxima de un año prorrogable por otro"
+  dificultad: 1
+
+- id: fp-10-q05
+  enunciado: "Según el Real Decreto 364/1995, para poder participar en los concursos de provisión, con carácter general los funcionarios deben haber permanecido en su puesto de destino definitivo un mínimo de:"
+  opciones:
+    - "Un año."
+    - "Tres años."
+    - "Cinco años."
+    - "Dos años."
+  correcta: 3
+  explicacion: "El art. 41.2 del RD 364/1995 (y el art. 20.1.f de la Ley 30/1984) exige dos años, salvo en el ámbito de una Secretaría de Estado o Departamento, en caso de remoción de un puesto obtenido por concurso y en el de supresión del puesto."
+  fuente: "RD 364/1995, art. 41.2"
+  cita: "Los funcionarios deberán permanecer en cada puesto de trabajo de destino definitivo un mínimo de dos años para poder participar en los concursos de provisión"
+  dificultad: 2
+
+- id: fp-10-q06
+  enunciado: "Según el Real Decreto 364/1995, ¿qué funcionarios NO pueden participar en los concursos de provisión de puestos?"
+  opciones:
+    - "Los suspensos en firme, mientras dure la suspensión."
+    - "Los que están en excedencia por cuidado de familiares."
+    - "Los que se encuentran en servicios especiales."
+    - "Los que ocupan un puesto en comisión de servicios."
+  correcta: 0
+  explicacion: "El art. 41.1 del RD 364/1995 permite participar a los funcionarios cualquiera que sea su situación administrativa, excepto los suspensos en firme mientras dure la suspensión."
+  fuente: "RD 364/1995, art. 41.1"
+  cita: "excepto los suspensos en firme que no podrán participar mientras dure la suspensión"
+  dificultad: 2
+
+- id: fp-10-q07
+  enunciado: "Según el Real Decreto 364/1995, el plazo para tomar posesión del puesto obtenido en un concurso es de:"
+  opciones:
+    - "Quince días naturales, o un mes si hay cambio de residencia."
+    - "Tres días hábiles, o un mes si hay cambio de residencia o reingreso."
+    - "Ocho días hábiles, o treinta días si hay cambio de residencia."
+    - "Un mes en todo caso, desde la publicación de la resolución."
+  correcta: 1
+  explicacion: "El art. 48.1 del RD 364/1995 fija tres días hábiles sin cambio de residencia y un mes si comporta cambio de residencia o reingreso al servicio activo. Los quince días naturales son el plazo de toma de posesión tras superar un proceso selectivo (art. 114.12 RDL 6/2023)."
+  fuente: "RD 364/1995, art. 48.1"
+  cita: "El plazo para tomar posesión será de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia o el reingreso al servicio activo."
+  dificultad: 2
+
+- id: fp-10-q08
+  enunciado: "En los concursos de la AGE, la puntuación de cada uno de los méritos generales (grado, trabajo desarrollado, cursos y antigüedad):"
+  opciones:
+    - "No puede superar el 50 % de la puntuación máxima ni bajar del 5 %."
+    - "No puede superar el 30 % de la puntuación máxima ni bajar del 10 %."
+    - "No puede superar el 40 % de la puntuación máxima ni bajar del 10 %."
+    - "No puede superar el 60 % de la puntuación máxima ni bajar del 20 %."
+  correcta: 2
+  explicacion: "El art. 44.3 del RD 364/1995 dice que la puntuación de cada concepto no podrá exceder del 40 por 100 de la puntuación máxima total ni ser inferior al 10 por 100."
+  fuente: "RD 364/1995, art. 44.3"
+  cita: "no podrá exceder en ningún caso del 40 por 100 de la puntuación máxima total ni ser inferior al 10 por 100 de la misma."
+  dificultad: 2
+
+- id: fp-10-q09
+  enunciado: "Según el Real Decreto 364/1995, el cese de un funcionario en un puesto de libre designación:"
+  opciones:
+    - "Es discrecional, y su motivación se refiere a la competencia para adoptarlo."
+    - "Exige expediente contradictorio con audiencia al interesado de diez días hábiles."
+    - "Solo procede por rendimiento insuficiente debidamente acreditado en expediente."
+    - "Requiere el informe previo y favorable de la Junta de Personal correspondiente."
+  correcta: 0
+  explicacion: "El art. 58.1 del RD 364/1995 permite cesar con carácter discrecional, y la motivación se referirá a la competencia para adoptar el cese. El procedimiento con audiencia de diez días hábiles e informe de la Junta de Personal es el de la remoción en puestos obtenidos por concurso (art. 50)."
+  fuente: "RD 364/1995, art. 58.1"
+  cita: "Los funcionarios nombrados para puestos de trabajo de libre designación podrán ser cesados con carácter discrecional."
+  dificultad: 2
+
+- id: fp-10-q10
+  enunciado: "Según el Real Decreto 364/1995, los destinos adjudicados en un concurso son irrenunciables, salvo que el funcionario:"
+  opciones:
+    - "Lo solicite por escrito en los tres días hábiles siguientes a la publicación de la resolución."
+    - "Alegue razones de conciliación de la vida familiar debidamente acreditadas ante el órgano."
+    - "Obtenga un destino que suponga cambio de residencia y no desee trasladarse a la nueva localidad."
+    - "Obtenga otro destino por convocatoria pública antes de acabar el plazo de toma de posesión."
+  correcta: 3
+  explicacion: "El art. 49.1 del RD 364/1995 solo admite la renuncia si, antes de finalizar el plazo de toma de posesión, se ha obtenido otro destino mediante convocatoria pública."
+  fuente: "RD 364/1995, art. 49.1"
+  cita: "Los destinos adjudicados serán irrenunciables, salvo que, antes de finalizar el plazo de toma de posesión, se hubiere obtenido otro destino mediante convocatoria pública."
+  dificultad: 3
+
+- id: fp-10-q11
+  enunciado: "Mediante la redistribución de efectivos, los funcionarios que ocupan con carácter definitivo puestos no singularizados pueden ser adscritos a otros puestos:"
+  opciones:
+    - "De cualquier nivel de complemento de destino, siempre que estén en la misma provincia."
+    - "De nivel de complemento de destino superior, siempre previa convocatoria pública."
+    - "De igual naturaleza y nivel de complementos de destino y específico, sin cambio de municipio."
+    - "De igual nivel de complementos, aunque suponga cambio de municipio con indemnización."
+  correcta: 2
+  explicacion: "El art. 59.1 del RD 364/1995 exige que el nuevo puesto sea de la misma naturaleza, nivel de complemento de destino y complemento específico, con el mismo procedimiento de provisión y sin cambio de municipio. El puesto obtenido tiene carácter definitivo."
+  fuente: "RD 364/1995, art. 59.1"
+  cita: "a otros de la misma naturaleza, nivel de complemento de destino y complemento específico, siempre que para la provisión de los referidos puestos esté previsto el mismo procedimiento y sin que ello suponga cambio de municipio."
+  dificultad: 3
+
+- id: fp-10-q12
+  enunciado: "Según el Real Decreto-ley 6/2023, el nombramiento del personal directivo público profesional en la Administración del Estado:"
+  opciones:
+    - "Se hace por concurso específico y tiene carácter indefinido."
+    - "Se hace por libre designación y dura como máximo cinco años, renovables."
+    - "Admite la cobertura provisional mientras se resuelve la convocatoria."
+    - "Está abierto a funcionarios de carrera de los subgrupos A1 y A2."
+  correcta: 1
+  explicacion: "El art. 127 RDL 6/2023 exige la libre designación, sin cobertura provisional, con una duración máxima de cinco años renovables por periodos idénticos. El art. 126 exige pertenecer al subgrupo A1."
+  fuente: "Real Decreto-ley 6/2023, art. 127.2"
+  cita: "El nombramiento del personal directivo público tendrá una duración máxima de cinco años, que podrá ser renovable por períodos idénticos"
+  dificultad: 3

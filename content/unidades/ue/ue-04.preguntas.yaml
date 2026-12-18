@@ -1,0 +1,155 @@
+- id: ue-04-q01
+  enunciado: "Según el artículo 17.3 del TUE, el mandato de la Comisión es de:"
+  opciones:
+    - "Cinco años."
+    - "Cuatro años."
+    - "Seis años."
+    - "Dos años y medio."
+  correcta: 0
+  explicacion: "El mandato de la Comisión es de cinco años, igual que el de los diputados al Parlamento Europeo."
+  fuente: "TUE, art. 17.3"
+  cita: "El mandato de la Comisión será de cinco años."
+  dificultad: 1
+
+- id: ue-04-q02
+  enunciado: "Según el artículo 17.2 del TUE, salvo que los Tratados dispongan otra cosa, los actos legislativos de la Unión solo pueden adoptarse a propuesta de:"
+  opciones:
+    - "El Consejo Europeo."
+    - "El Parlamento Europeo."
+    - "La Comisión."
+    - "El Consejo."
+  correcta: 2
+  explicacion: "La Comisión tiene, como regla general, el monopolio de la iniciativa legislativa. El Parlamento y el Consejo pueden pedirle que presente propuestas, pero no proponer ellos mismos salvo en los casos específicos previstos en los Tratados."
+  fuente: "TUE, art. 17.2"
+  cita: "Los actos legislativos de la Unión sólo podrán adoptarse a propuesta de la Comisión, excepto cuando los Tratados dispongan otra cosa."
+  dificultad: 1
+
+- id: ue-04-q03
+  enunciado: "Según el artículo 17.7 del TUE, el Presidente de la Comisión es elegido por:"
+  opciones:
+    - "El Consejo Europeo, por unanimidad."
+    - "Los Gobiernos de los Estados miembros, de común acuerdo."
+    - "El Consejo, por mayoría cualificada."
+    - "El Parlamento Europeo, a propuesta del Consejo Europeo."
+  correcta: 3
+  explicacion: "El Consejo Europeo, teniendo en cuenta el resultado de las elecciones europeas, propone por mayoría cualificada un candidato, y el Parlamento Europeo lo elige por mayoría de los miembros que lo componen."
+  fuente: "TUE, art. 17.7"
+  cita: "el Consejo Europeo propondrá al Parlamento Europeo, por mayoría cualificada, un candidato al cargo de Presidente de la Comisión. El Parlamento Europeo elegirá al candidato por mayoría de los miembros que lo componen."
+  dificultad: 1
+
+- id: ue-04-q04
+  enunciado: "Según el artículo 17.1 del TUE, ¿qué institución ejecuta el presupuesto y gestiona los programas de la Unión?"
+  opciones:
+    - "El Consejo."
+    - "La Comisión."
+    - "El Tribunal de Cuentas."
+    - "El Parlamento Europeo."
+  correcta: 1
+  explicacion: "Ejecutar el presupuesto y gestionar los programas es función de la Comisión. El Parlamento y el Consejo ejercen conjuntamente la función presupuestaria y el Tribunal de Cuentas fiscaliza las cuentas."
+  fuente: "TUE, art. 17.1"
+  cita: "Ejecutará el presupuesto y gestionará los programas."
+  dificultad: 1
+
+- id: ue-04-q05
+  enunciado: "Según el artículo 17.5 del TUE, a partir del 1 de noviembre de 2014, y salvo que el Consejo Europeo decida por unanimidad modificar ese número, la Comisión estará compuesta por:"
+  opciones:
+    - "Un nacional de cada Estado miembro."
+    - "Un número de miembros igual a dos tercios del número de Estados."
+    - "Un número de miembros igual a la mitad del número de Estados."
+    - "Veinte miembros, además de su Presidente y el Alto Representante."
+  correcta: 1
+  explicacion: "El art. 17.5 prevé un número de miembros correspondiente a los dos tercios del número de Estados, incluidos el Presidente y el Alto Representante, salvo que el Consejo Europeo decida por unanimidad modificarlo. En la práctica la Comisión sigue teniendo un comisario por Estado (27 según la web oficial de la UE), pero eso no es lo que establece el art. 17.5 como regla."
+  fuente: "TUE, art. 17.5"
+  cita: "la Comisión estará compuesta por un número de miembros correspondiente a los dos tercios del número de Estados miembros"
+  dificultad: 2
+
+- id: ue-04-q06
+  enunciado: "Según el artículo 17.7 del TUE, una vez obtenido el voto de aprobación del Parlamento Europeo, la Comisión es nombrada por:"
+  opciones:
+    - "El Parlamento Europeo, por mayoría de sus miembros."
+    - "El Consejo, de común acuerdo con el Presidente electo."
+    - "Los Gobiernos de los Estados miembros, de común acuerdo."
+    - "El Consejo Europeo, por mayoría cualificada."
+  correcta: 3
+  explicacion: "El Parlamento aprueba colegiadamente al Presidente, al Alto Representante y a los demás miembros; sobre esa base, el Consejo Europeo nombra la Comisión por mayoría cualificada. El Consejo, de común acuerdo con el Presidente electo, solo adopta antes la lista de los demás miembros."
+  fuente: "TUE, art. 17.7"
+  cita: "Sobre la base de dicha aprobación, la Comisión será nombrada por el Consejo Europeo, por mayoría cualificada."
+  dificultad: 2
+
+- id: ue-04-q07
+  enunciado: "Según el artículo 247 del TFUE, el miembro de la Comisión que deje de reunir las condiciones necesarias para ejercer sus funciones o haya cometido una falta grave puede ser cesado por:"
+  opciones:
+    - "El Tribunal de Justicia, a instancia del Consejo o de la Comisión."
+    - "El Parlamento Europeo, mediante una moción de censura individual."
+    - "El Consejo, por unanimidad, a propuesta del Parlamento Europeo."
+    - "El Consejo Europeo, por mayoría cualificada y sin otro trámite."
+  correcta: 0
+  explicacion: "El cese lo declara el Tribunal de Justicia, a instancia del Consejo (por mayoría simple) o de la Comisión. La moción de censura del Parlamento afecta a la Comisión en su conjunto, no a un miembro concreto."
+  fuente: "TFUE, art. 247"
+  cita: "podrá ser cesado por el Tribunal de Justicia, a instancia del Consejo, por mayoría simple, o de la Comisión."
+  dificultad: 2
+
+- id: ue-04-q08
+  enunciado: "Según el artículo 250 del TFUE, los acuerdos de la Comisión se adoptan por:"
+  opciones:
+    - "Unanimidad de sus miembros."
+    - "Decisión de su Presidente, oído el colegio."
+    - "Mayoría de sus miembros."
+    - "Mayoría de los miembros presentes."
+  correcta: 2
+  explicacion: "La Comisión es un órgano colegiado que decide por mayoría de sus miembros; su reglamento interno fija el quórum."
+  fuente: "TFUE, art. 250"
+  cita: "Los acuerdos de la Comisión se adoptarán por mayoría de sus miembros."
+  dificultad: 2
+
+- id: ue-04-q09
+  enunciado: "Según el artículo 11.4 del TUE, pueden tomar la iniciativa de invitar a la Comisión a presentar una propuesta legislativa al menos:"
+  opciones:
+    - "Quinientos mil ciudadanos, nacionales de al menos siete Estados miembros."
+    - "Dos millones de ciudadanos, nacionales de al menos la mitad de los Estados miembros."
+    - "Cien mil ciudadanos, nacionales de cualquier Estado miembro."
+    - "Un millón de ciudadanos, nacionales de un número significativo de Estados."
+  correcta: 3
+  explicacion: "La iniciativa ciudadana europea exige un grupo de al menos un millón de ciudadanos de la Unión que sean nacionales de un número significativo de Estados miembros. Los procedimientos y condiciones se fijan por reglamento (art. 24 TFUE)."
+  fuente: "TUE, art. 11.4"
+  cita: "Un grupo de al menos un millón de ciudadanos de la Unión, que sean nacionales de un número significativo de Estados miembros, podrá tomar la iniciativa de invitar a la Comisión Europea"
+  dificultad: 2
+
+- id: ue-04-q10
+  enunciado: "Según el artículo 293.1 del TFUE, cuando el Consejo se pronuncia a propuesta de la Comisión, como regla general solo puede modificar la propuesta:"
+  opciones:
+    - "Por mayoría cualificada de sus miembros."
+    - "Por unanimidad."
+    - "Con el acuerdo previo del Parlamento Europeo."
+    - "Con la conformidad expresa de la Comisión."
+  correcta: 1
+  explicacion: "El Consejo solo puede modificar la propuesta de la Comisión por unanimidad, salvo en los casos que enumera el propio artículo (por ejemplo, la conciliación y la tercera lectura del procedimiento legislativo ordinario). Mientras el Consejo no se pronuncie, la Comisión puede modificar su propuesta."
+  fuente: "TFUE, art. 293.1"
+  cita: "Cuando, en virtud de los Tratados, el Consejo se pronuncie a propuesta de la Comisión, únicamente podrá modificar la propuesta por unanimidad"
+  dificultad: 3
+
+- id: ue-04-q11
+  enunciado: "Según el artículo 17.6 del TUE, el Presidente de la Comisión nombra Vicepresidentes:"
+  opciones:
+    - "De entre los miembros de la Comisión, distintos del Alto Representante."
+    - "De entre los diputados al Parlamento Europeo, con su aprobación."
+    - "A propuesta del Consejo Europeo, que decide por mayoría cualificada."
+    - "Previa aprobación del Consejo, que decide por mayoría simple."
+  correcta: 0
+  explicacion: "El Presidente nombra Vicepresidentes de entre los miembros de la Comisión, distintos del Alto Representante, que ya es Vicepresidente por mandato del art. 18.4 TUE."
+  fuente: "TUE, art. 17.6.c"
+  cita: "nombrará Vicepresidentes, distintos del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, de entre los miembros de la Comisión."
+  dificultad: 3
+
+- id: ue-04-q12
+  enunciado: "Según el artículo 290 del TFUE, un acto legislativo puede delegar en la Comisión los poderes para adoptar actos no legislativos de alcance general que:"
+  opciones:
+    - "Regulen los elementos esenciales del ámbito de que se trate."
+    - "Deroguen el propio acto legislativo que los habilita."
+    - "Completen o modifiquen elementos no esenciales del acto legislativo."
+    - "Fijen condiciones uniformes de ejecución de los actos en todos los Estados."
+  correcta: 2
+  explicacion: "Los actos delegados completan o modifican determinados elementos no esenciales del acto legislativo; los elementos esenciales quedan reservados al acto legislativo. Las condiciones uniformes de ejecución son el objeto de los actos de ejecución (art. 291)."
+  fuente: "TFUE, art. 290.1"
+  cita: "Un acto legislativo podrá delegar en la Comisión los poderes para adoptar actos no legislativos de alcance general que completen o modifiquen determinados elementos no esenciales del acto legislativo."
+  dificultad: 3

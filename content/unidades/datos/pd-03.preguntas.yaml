@@ -1,0 +1,155 @@
+- id: pd-03-q01
+  enunciado: "Según el artículo 12.3 del RGPD, el responsable facilitará al interesado la información relativa a sus actuaciones ante una solicitud de ejercicio de derechos, en cualquier caso, en el plazo de:"
+  opciones:
+    - "Diez días hábiles desde su presentación."
+    - "Quince días naturales desde su recepción."
+    - "Un mes a partir de su recepción."
+    - "Tres meses desde su presentación."
+  correcta: 2
+  explicacion: "El art. 12.3 RGPD fija el plazo de un mes a partir de la recepción de la solicitud, prorrogable otros dos meses en caso necesario."
+  fuente: "RGPD, art. 12.3"
+  cita: "en cualquier caso, en el plazo de un mes a partir de la recepción de la solicitud"
+  dificultad: 1
+
+- id: pd-03-q02
+  enunciado: "Según el artículo 12.3 del RGPD, el plazo para responder a una solicitud de ejercicio de derechos podrá prorrogarse, en caso necesario:"
+  opciones:
+    - "Un mes más."
+    - "Otros dos meses."
+    - "Otros tres meses."
+    - "Hasta seis meses."
+  correcta: 1
+  explicacion: "El plazo de un mes podrá prorrogarse otros dos meses, teniendo en cuenta la complejidad y el número de solicitudes. La prórroga se comunica al interesado dentro del primer mes, indicando los motivos."
+  fuente: "RGPD, art. 12.3"
+  cita: "Dicho plazo podrá prorrogarse otros dos meses en caso necesario"
+  dificultad: 1
+
+- id: pd-03-q03
+  enunciado: "El RGPD denomina también «el derecho al olvido» al derecho de:"
+  opciones:
+    - "Supresión."
+    - "Oposición."
+    - "Limitación del tratamiento."
+    - "Rectificación."
+  correcta: 0
+  explicacion: "La rúbrica del art. 17 RGPD es «Derecho de supresión («el derecho al olvido»)». La LOPDGDD regula además, como derechos digitales, el derecho al olvido en búsquedas de Internet y en redes sociales (arts. 93 y 94)."
+  fuente: "RGPD, art. 17"
+  cita: "Derecho de supresión («el derecho al olvido»)"
+  dificultad: 1
+
+- id: pd-03-q04
+  enunciado: "Según el artículo 20.1 del RGPD, el derecho a la portabilidad permite al interesado recibir los datos personales que haya facilitado a un responsable:"
+  opciones:
+    - "En papel, mediante una copia certificada por el responsable."
+    - "En el formato propio que elija libremente el responsable."
+    - "Cifrados y protegidos con una contraseña de uso personal."
+    - "En un formato estructurado, de uso común y lectura mecánica."
+  correcta: 3
+  explicacion: "El art. 20.1 reconoce el derecho a recibir los datos en un formato estructurado, de uso común y lectura mecánica, y a transmitirlos a otro responsable sin que lo impida el primero."
+  fuente: "RGPD, art. 20.1"
+  cita: "en un formato estructurado, de uso común y lectura mecánica"
+  dificultad: 1
+
+- id: pd-03-q05
+  enunciado: "Según el artículo 13.3 de la LOPDGDD, a efectos del artículo 12.5 del RGPD, se podrá considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante el plazo de:"
+  opciones:
+    - "Tres meses."
+    - "Seis meses."
+    - "Un año."
+    - "Dos años."
+  correcta: 1
+  explicacion: "La LOPDGDD considera repetitivo el ejercicio del derecho de acceso más de una vez en seis meses, a menos que exista causa legítima. Las solicitudes repetitivas pueden considerarse excesivas y permiten cobrar un canon razonable o negarse a actuar (art. 12.5 RGPD)."
+  fuente: "LOPDGDD, art. 13.3"
+  cita: "se podrá considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante el plazo de seis meses"
+  dificultad: 2
+
+- id: pd-03-q06
+  enunciado: "Según el artículo 20.3 del RGPD, el derecho a la portabilidad no se aplicará al tratamiento que sea necesario para:"
+  opciones:
+    - "Cumplir una misión de interés público o ejercer poderes públicos."
+    - "La ejecución de un contrato en el que el interesado es parte."
+    - "Los fines para los que el interesado dio su consentimiento."
+    - "Un tratamiento que se efectúe por medios automatizados."
+  correcta: 0
+  explicacion: "La portabilidad no se aplica al tratamiento necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos. Al contrario, el consentimiento o el contrato como base jurídica y el tratamiento por medios automatizados son precisamente los requisitos para que exista el derecho."
+  fuente: "RGPD, art. 20.3"
+  cita: "Tal derecho no se aplicará al tratamiento que sea necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos"
+  dificultad: 2
+
+- id: pd-03-q07
+  enunciado: "Según el artículo 21 del RGPD, cuando el tratamiento de datos tenga por objeto la mercadotecnia directa, el interesado:"
+  opciones:
+    - "Solo puede oponerse alegando motivos de su situación particular."
+    - "Solo puede oponerse si el tratamiento se basa en su consentimiento."
+    - "Puede oponerse, salvo que el responsable acredite motivos imperiosos."
+    - "Puede oponerse en todo momento y los datos dejan de usarse para ello."
+  correcta: 3
+  explicacion: "Frente a la mercadotecnia directa el interesado puede oponerse en todo momento (art. 21.2) y los datos dejarán de ser tratados para dichos fines (art. 21.3). Los motivos de la situación particular y los motivos legítimos imperiosos del responsable corresponden a la oposición del art. 21.1."
+  fuente: "RGPD, art. 21.2 y 21.3"
+  cita: "el interesado tendrá derecho a oponerse en todo momento al tratamiento de los datos personales que le conciernan"
+  dificultad: 2
+
+- id: pd-03-q08
+  enunciado: "Según el artículo 11.2 de la LOPDGDD, la información básica que se facilite al afectado cuando se informa por capas deberá contener, al menos:"
+  opciones:
+    - "El plazo de conservación, los destinatarios y las transferencias."
+    - "Los datos del delegado de protección de datos y la base jurídica."
+    - "Identidad del responsable, finalidad y posibilidad de ejercer derechos."
+    - "La lógica aplicada a las decisiones automatizadas y sus consecuencias."
+  correcta: 2
+  explicacion: "La información básica contendrá al menos la identidad del responsable (y de su representante, en su caso), la finalidad del tratamiento y la posibilidad de ejercer los derechos de los arts. 15 a 22 RGPD. El resto de la información se pone a disposición mediante una dirección electrónica u otro medio de acceso sencillo e inmediato."
+  fuente: "LOPDGDD, art. 11.2"
+  cita: "deberá contener, al menos: a) La identidad del responsable del tratamiento y de su representante, en su caso. b) La finalidad del tratamiento. c) La posibilidad de ejercer los derechos establecidos en los artículos 15 a 22"
+  dificultad: 2
+
+- id: pd-03-q09
+  enunciado: "Según el artículo 15.3 del RGPD, por cualquier otra copia que solicite el interesado, además de la copia de los datos objeto de tratamiento, el responsable:"
+  opciones:
+    - "Podrá percibir un canon razonable basado en los costes administrativos."
+    - "Deberá facilitarla siempre gratis, en el formato que pida el interesado."
+    - "Podrá cobrar el precio de mercado que fije libremente el responsable."
+    - "Podrá negarse a facilitarla en todo caso, sin necesidad de justificarlo."
+  correcta: 0
+  explicacion: "El responsable facilita una copia de los datos y, por cualquier otra copia, podrá percibir un canon razonable basado en los costes administrativos. No puede fijar libremente el precio ni negarse sin más."
+  fuente: "RGPD, art. 15.3"
+  cita: "El responsable podrá percibir por cualquier otra copia solicitada por el interesado un canon razonable basado en los costes administrativos."
+  dificultad: 2
+
+- id: pd-03-q10
+  enunciado: "Según el artículo 22.2 del RGPD, el derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizado no se aplicará si la decisión:"
+  opciones:
+    - "Se basa en el interés legítimo del responsable del tratamiento."
+    - "Ha sido adoptada por una autoridad pública en sus funciones."
+    - "Se refiere a datos que el interesado ha hecho manifiestamente públicos."
+    - "Se basa en el consentimiento explícito del interesado."
+  correcta: 3
+  explicacion: "El art. 22.2 admite tres excepciones: que la decisión sea necesaria para la celebración o ejecución de un contrato, que esté autorizada por el Derecho de la Unión o de los Estados miembros con garantías adecuadas, o que se base en el consentimiento explícito del interesado. El interés legítimo no figura entre ellas."
+  fuente: "RGPD, art. 22.2.c)"
+  cita: "se basa en el consentimiento explícito del interesado."
+  dificultad: 3
+
+- id: pd-03-q11
+  enunciado: "Según el artículo 18.1 del RGPD, ¿en cuál de los siguientes supuestos tiene derecho el interesado a obtener la limitación del tratamiento?"
+  opciones:
+    - "Cuando retire el consentimiento en que se basaba el tratamiento."
+    - "Cuando impugne la exactitud de los datos, mientras se verifica."
+    - "Cuando los datos deban suprimirse por una obligación legal."
+    - "Cuando el tratamiento tenga por objeto la mercadotecnia directa."
+  correcta: 1
+  explicacion: "El art. 18.1.a) prevé la limitación cuando el interesado impugne la exactitud de los datos, durante un plazo que permita al responsable verificarla. La retirada del consentimiento y la obligación legal de suprimir son supuestos del derecho de supresión (art. 17.1); la mercadotecnia directa da lugar al derecho de oposición (art. 21.2)."
+  fuente: "RGPD, art. 18.1.a)"
+  cita: "el interesado impugne la exactitud de los datos personales, durante un plazo que permita al responsable verificar la exactitud de los mismos"
+  dificultad: 3
+
+- id: pd-03-q12
+  enunciado: "Según el artículo 15.2 de la LOPDGDD, cuando la supresión derive del ejercicio del derecho de oposición a la mercadotecnia directa, el responsable:"
+  opciones:
+    - "Deberá suprimir todos los datos del afectado, sin conservar ninguno."
+    - "Podrá conservar bloqueados todos los datos del afectado durante tres años."
+    - "Podrá conservar los datos identificativos para evitar tratamientos futuros."
+    - "Deberá comunicar la supresión a la AEPD en el plazo de diez días."
+  correcta: 2
+  explicacion: "El art. 15.2 LOPDGDD permite conservar los datos identificativos del afectado necesarios para impedir tratamientos futuros con fines de mercadotecnia directa; así el responsable puede saber a quién no debe dirigirse."
+  fuente: "LOPDGDD, art. 15.2"
+  cita: "el responsable podrá conservar los datos identificativos del afectado necesarios con el fin de impedir tratamientos futuros para fines de mercadotecnia directa"
+  dificultad: 3

@@ -128,30 +128,75 @@ bloques:
   - n: 10
     titulo: La organización de la Unión Europea. El Consejo Europeo, el Consejo, el Parlamento Europeo,
       la Comisión Europea y el Tribunal de Justicia de la Unión Europea.
-    unidades: []
+    unidades:
+    - ue-01
+    - ue-02
+    - ue-03
+    - ue-04
+    - ue-05
   - n: 11
     titulo: 'Las Leyes del Procedimiento Administrativo Común de las Administraciones Públicas y del Régimen
       Jurídico del Sector Público. El procedimiento administrativo común y sus fases. La revisión de los
       actos en vía administrativa: revisión de oficio y recursos administrativos. El recurso contencioso-administrativo.
       Actividad administrativa impugnable. Las partes: capacidad, legitimación, representación y defensa.'
-    unidades: []
+    unidades:
+    - pa-04
+    - pa-05
+    - pa-06
+    - pa-07
+    - pa-08
+    - pa-09
+    - pa-10
+    - pa-11
+    - pa-12
+    - pa-13
+    - rv-01
+    - rv-02
+    - rv-03
+    - rv-04
+    - rv-05
+    - rv-06
   - n: 12
     titulo: 'La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones.'
-    unidades: []
+    unidades:
+    - pd-01
+    - pd-02
+    - pd-03
+    - pd-04
   - n: 13
     titulo: 'El personal funcionario al servicio de las Administraciones públicas: concepto y clases.
       Régimen jurídico. El Registro Central de Personal. Programación de efectivos y Oferta de Empleo
       Público. Selección. Provisión de puestos de trabajo. Situaciones administrativas de los funcionarios.'
-    unidades: []
+    unidades:
+    - fp-01
+    - fp-02
+    - fp-03
+    - fp-04
+    - fp-05
+    - fp-07
+    - fp-08
+    - fp-09
+    - fp-10
   - n: 14
     titulo: Derechos y deberes de los funcionarios. La carrera administrativa. Promoción interna. El sistema
       de retribuciones e indemnizaciones. Régimen disciplinario. El régimen de la Seguridad Social de
       los funcionarios.
-    unidades: []
+    unidades:
+    - fd-01
+    - fd-02
+    - fd-03
+    - fd-04
+    - fd-05
+    - fd-07
+    - fd-08
+    - sl-01
+    - sl-02
   - n: 15
     titulo: El presupuesto del Estado en España. Contenido, elaboración y estructura. Fases del ciclo
       presupuestario.
-    unidades: []
+    unidades:
+    - pr-02
+    - pr-04
   - n: 16
     titulo: 'Políticas de igualdad y contra la violencia de género. Políticas de igualdad de trato y no
       discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.'
@@ -213,7 +258,11 @@ bloques:
     titulo: 'Procesadores de texto: Word 365. Principales funciones y utilidades. Creación y estructuración
       del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno
       de trabajo.'
-    unidades: []
+    unidades:
+    - wd-01
+    - wd-02
+    - wd-03
+    - wd-04
   - n: 9
     titulo: 'Hojas de cálculo: Excel 365. Principales funciones y utilidades. Libros, hojas y celdas.
       Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos.
@@ -226,13 +275,25 @@ bloques:
   - n: 10
     titulo: 'Bases de datos: Access 365. Principales funciones y utilidades. Tablas. Consultas. Formularios.
       Informes. Relaciones.'
-    unidades: []
+    unidades:
+    - ac-01
+    - ac-02
+    - ac-03
+    - ac-04
   - n: 11
     titulo: 'Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. Crear, enviar, recibir,
       responder y reenviar mensajes. Reglas de mensaje. Libreta de direcciones. Entorno colaborativo:
       Microsoft Teams y OneDrive.'
-    unidades: []
+    unidades:
+    - ol-01
+    - ol-02
+    - ol-03
+    - ol-04
   - n: 12
     titulo: Internet. Funcionalidades básicas de los navegadores web. Asistentes de inteligencia artificial
       en el puesto de trabajo. Uso responsable y riesgos.
-    unidades: []
+    unidades:
+    - nt-01
+    - nt-02
+    - nt-03
+    - nt-04

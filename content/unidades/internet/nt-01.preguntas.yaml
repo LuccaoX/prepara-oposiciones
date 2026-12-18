@@ -1,0 +1,143 @@
+- id: nt-01-q01
+  enunciado: "¿Qué significan las siglas URL?"
+  opciones:
+    - "Localizador uniforme de recursos."
+    - "Lenguaje unificado de red."
+    - "Enlace universal de registro."
+    - "Localizador único de redes locales."
+  correcta: 0
+  explicacion: "URL significa Uniform Resource Locator, localizador uniforme de recursos: la dirección de un recurso único en Internet, como una página, una imagen o un documento."
+  fuente: "MDN: ¿Qué es una URL?"
+  dificultad: 1
+
+- id: nt-01-q02
+  enunciado: "¿Cuál es la función del DNS?"
+  opciones:
+    - "Cifrar la conexión entre el navegador y el servidor."
+    - "Traducir los nombres de dominio a direcciones IP."
+    - "Comprimir las páginas para que carguen antes."
+    - "Asignar los nombres de dominio a sus titulares."
+  correcta: 1
+  explicacion: "El DNS (sistema de nombres de dominio) funciona como una libreta de direcciones: el navegador lo consulta para obtener la dirección IP del servidor que corresponde al nombre de dominio escrito. Cifrar es tarea de HTTPS/TLS y asignar dominios, de los registros y registradores."
+  fuente: "MDN: Cómo funciona la web"
+  dificultad: 1
+
+- id: nt-01-q03
+  enunciado: "Según la descripción de MDN, ¿qué relación hay entre Internet y la Web?"
+  opciones:
+    - "Son dos nombres distintos para referirse a la misma red mundial."
+    - "La Web es la red física e Internet, las páginas que circulan por ella."
+    - "Internet es la infraestructura y la Web, un servicio que funciona sobre ella."
+    - "Internet es la versión pública de la Web, que es una red privada."
+  correcta: 2
+  explicacion: "Internet es una infraestructura técnica que conecta miles de millones de ordenadores; la Web es un servicio construido sobre esa infraestructura. Hay otros servicios sobre Internet, como el correo electrónico."
+  fuente: "MDN: ¿Cómo funciona Internet?"
+  dificultad: 1
+
+- id: nt-01-q04
+  enunciado: "¿Qué es una intranet?"
+  opciones:
+    - "La parte de Internet a la que solo se accede con HTTPS."
+    - "Una red pública de acceso gratuito ofrecida por una Administración."
+    - "La red que une los servidores DNS de todo el mundo."
+    - "Una red privada restringida a los miembros de una organización."
+  correcta: 3
+  explicacion: "Una intranet es una red privada restringida a los miembros de una organización. Si se abre toda o parte de ella a otras organizaciones para colaborar, se habla de extranet. Ambas usan la misma infraestructura y protocolos que Internet."
+  fuente: "MDN: ¿Cómo funciona Internet? (intranets y extranets)"
+  dificultad: 1
+
+- id: nt-01-q05
+  enunciado: "En el nombre de dominio sede.ejemplo.es, ¿cuál es el dominio de nivel superior (TLD)?"
+  opciones:
+    - "sede"
+    - "ejemplo"
+    - "es"
+    - "sede.ejemplo"
+  correcta: 2
+  explicacion: "Los nombres de dominio se leen de derecha a izquierda: el TLD es la última parte (es). La etiqueta justo antes del TLD (ejemplo) es el dominio de segundo nivel y sede es un subdominio."
+  fuente: "MDN: ¿Qué es un nombre de dominio?"
+  dificultad: 2
+
+- id: nt-01-q06
+  enunciado: "¿Cuál de estas es una dirección IPv4 válida?"
+  opciones:
+    - "2001:db8:8b73::8a2e:370:1337"
+    - "192.0.2.172"
+    - "www.ejemplo.es"
+    - "https://192.0.2"
+  correcta: 1
+  explicacion: "Una dirección IPv4 está formada por cuatro números separados por puntos, como 192.0.2.172. La que lleva grupos separados por dos puntos es IPv6; www.ejemplo.es es un nombre de dominio."
+  fuente: "MDN: ¿Qué es un nombre de dominio?"
+  dificultad: 2
+
+- id: nt-01-q07
+  enunciado: "En la URL https://www.ejemplo.es/tramites/ayuda.html?idioma=es#plazos, ¿qué es «https»?"
+  opciones:
+    - "El esquema, que indica el protocolo para solicitar el recurso."
+    - "El dominio de nivel superior del sitio web visitado."
+    - "El parámetro que se envía al servidor con la petición."
+    - "La ruta del recurso dentro del servidor web de destino."
+  correcta: 0
+  explicacion: "La primera parte de la URL es el esquema, que indica el protocolo que debe usar el navegador. Después de :// viene la autoridad (dominio y, si no es el estándar, puerto); luego la ruta, los parámetros tras ? y el ancla tras #."
+  fuente: "MDN: ¿Qué es una URL?"
+  dificultad: 2
+
+- id: nt-01-q08
+  enunciado: "¿Qué puerto se usa de forma estándar para HTTPS, y por eso suele omitirse en la URL?"
+  opciones:
+    - "80"
+    - "21"
+    - "8080"
+    - "443"
+  correcta: 3
+  explicacion: "El puerto se omite si el servidor usa los puertos estándar: 80 para HTTP y 443 para HTTPS."
+  fuente: "MDN: ¿Qué es una URL?"
+  dificultad: 2
+
+- id: nt-01-q09
+  enunciado: "Al abrir un enlace, el navegador muestra el código de estado 404. ¿Qué significa?"
+  opciones:
+    - "Que el servidor ha sufrido un error interno."
+    - "Que la petición se ha atendido correctamente."
+    - "Que el servidor no encuentra el recurso solicitado."
+    - "Que el recurso se ha movido de forma permanente."
+  correcta: 2
+  explicacion: "404 Not Found indica que el servidor no pudo encontrar el contenido solicitado; es un error del cliente (códigos 400-499). El error interno del servidor es 500, la respuesta correcta es 200 OK y el traslado permanente es 301."
+  fuente: "MDN: Códigos de estado de respuesta HTTP"
+  dificultad: 2
+
+- id: nt-01-q10
+  enunciado: "Se dice que HTTP es un protocolo «sin estado». ¿Qué significa y cómo se resuelve?"
+  opciones:
+    - "Que no cifra los datos; se resuelve usando HTTPS."
+    - "Que no guarda datos entre peticiones; las cookies permiten crear sesiones."
+    - "Que no confirma la entrega; se resuelve con los códigos de estado."
+    - "Que no tiene versiones; se resuelve con las extensiones del navegador."
+  correcta: 1
+  explicacion: "HTTP es un protocolo sin estado: no guarda ningún dato entre dos peticiones. Las cookies permiten relacionar las peticiones y definen las sesiones, por ejemplo para seguir identificado o mantener una cesta de la compra."
+  fuente: "MDN: Generalidades del protocolo HTTP"
+  dificultad: 3
+
+- id: nt-01-q11
+  enunciado: "¿Quién gestiona el registro de los nombres de dominio «.es»?"
+  opciones:
+    - "La ICANN, directamente para cada país."
+    - "Cada comunidad autónoma, en su territorio."
+    - "El proveedor de acceso a Internet del titular."
+    - "La entidad pública empresarial Red.es."
+  correcta: 3
+  explicacion: "El registro de dominios .es lo gestiona la entidad pública empresarial Red.es (dominios.es); el alta se tramita a través de registradores acreditados, que no son quienes gestionan el registro. La ICANN mantiene la lista completa de dominios de nivel superior."
+  fuente: "Dominios .es (dominios.es)"
+  dificultad: 3
+
+- id: nt-01-q12
+  enunciado: "Al escribir un nombre de dominio en el navegador, ¿qué se consulta primero para obtener su dirección IP?"
+  opciones:
+    - "La caché DNS local del propio equipo."
+    - "El registrador que vendió el dominio."
+    - "El historial de navegación del usuario."
+    - "El servidor web que aloja el sitio."
+  correcta: 0
+  explicacion: "El navegador pregunta primero al equipo si ya conoce la IP de ese nombre (caché DNS local). Si no, el equipo pregunta a un servidor DNS. Con la IP, el navegador se comunica con el servidor web."
+  fuente: "MDN: ¿Qué es un nombre de dominio? (cómo funciona una solicitud DNS)"
+  dificultad: 3

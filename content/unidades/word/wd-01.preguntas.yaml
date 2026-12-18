@@ -1,0 +1,143 @@
+- id: wd-01-q01
+  enunciado: "En Word, la vista Backstage, con opciones como Nuevo, Abrir, Guardar como o Imprimir, se abre desde:"
+  opciones:
+    - "La pestaña Archivo."
+    - "La pestaña Inicio."
+    - "La pestaña Vista."
+    - "La pestaña Revisar."
+  correcta: 0
+  explicacion: "Al pulsar la pestaña Archivo se abre la vista Backstage, que reúne las operaciones que afectan al documento completo: Nuevo, Abrir, Información, Guardar, Guardar como, Imprimir, Exportar, Opciones, etc."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (Abrir la página Archivo para usar la vista Backstage)"
+  dificultad: 1
+
+- id: wd-01-q02
+  enunciado: "¿Qué vista de Word muestra las páginas tal como se imprimirán, con sus márgenes, encabezados y pies de página?"
+  opciones:
+    - "Borrador."
+    - "Diseño de impresión."
+    - "Diseño web."
+    - "Esquema."
+  correcta: 1
+  explicacion: "Diseño de impresión es la vista habitual de trabajo y muestra cada página como se imprimirá. Borrador muestra solo el texto, sin encabezados ni pies; Diseño web lo muestra como una página web, sin saltos de página; y Esquema muestra la estructura de títulos."
+  fuente: "Soporte de Microsoft: vistas de Word"
+  dificultad: 1
+
+- id: wd-01-q03
+  enunciado: "¿Qué combinación de teclas expande o contrae la cinta de opciones de Word?"
+  opciones:
+    - "Alt+F1"
+    - "Mayús+F1"
+    - "Ctrl+F1"
+    - "Ctrl+F10"
+  correcta: 2
+  explicacion: "Ctrl+F1 expande o contrae la cinta de opciones. Mayús+F1 muestra el panel Mostrar formato, Alt+F1 va al campo siguiente y Ctrl+F10 maximiza o restaura la ventana del documento."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word"
+  dificultad: 1
+
+- id: wd-01-q04
+  enunciado: "¿En qué posiciones puede colocarse la barra de herramientas de acceso rápido?"
+  opciones:
+    - "En cualquier borde de la ventana: arriba, abajo, a la izquierda o a la derecha."
+    - "Solo en la barra de estado, junto a los botones de vista."
+    - "Dentro de la pestaña Inicio, como un grupo más de la cinta."
+    - "Encima de la cinta, en la barra de título, o debajo de la cinta."
+  correcta: 3
+  explicacion: "La barra de herramientas de acceso rápido solo tiene dos ubicaciones: encima de la cinta, en la barra de título (la predeterminada), o debajo de la cinta. Se cambia desde su menú Personalizar o en Archivo > Opciones."
+  fuente: "Soporte de Microsoft: personalizar la barra de herramientas de acceso rápido"
+  dificultad: 2
+
+- id: wd-01-q05
+  enunciado: "Al personalizar la cinta de opciones de Word, ¿cuál de estas acciones NO se puede realizar?"
+  opciones:
+    - "Crear una pestaña nueva con grupos propios."
+    - "Quitar un comando de un grupo integrado de Office."
+    - "Cambiar el nombre de una pestaña predeterminada."
+    - "Ocultar una pestaña predeterminada, como Correspondencia."
+  correcta: 1
+  explicacion: "No se puede quitar un comando de un grupo integrado: los comandos solo se añaden o quitan en grupos personalizados. Lo que sí se puede hacer es crear un grupo personalizado con los comandos deseados y quitar el grupo predeterminado. Crear pestañas, renombrarlas y ocultar las predeterminadas está permitido."
+  fuente: "Soporte de Microsoft: personalizar la cinta de opciones en Office"
+  dificultad: 3
+
+- id: wd-01-q06
+  enunciado: "Un usuario crea en Word una pestaña personalizada de la cinta. ¿Dónde aparecerá esa pestaña?"
+  opciones:
+    - "Solo en Word, el programa en el que se ha creado."
+    - "En Word y en Excel, pero no en el resto de programas."
+    - "En todos los programas de Microsoft 365 del equipo."
+    - "Solo en el documento que estaba abierto al crearla."
+  correcta: 0
+  explicacion: "Las personalizaciones de la cinta solo se aplican al programa en el que se hacen: lo que se cambia en Word no se ve en Excel ni en PowerPoint. Para llevarlas a otros equipos se pueden exportar e importar."
+  fuente: "Soporte de Microsoft: personalizar la cinta de opciones en Office"
+  dificultad: 2
+
+- id: wd-01-q07
+  enunciado: "¿Qué vista de Word permite ver el documento por niveles de título y reorganizar apartados completos subiéndolos o bajándolos?"
+  opciones:
+    - "Modo de lectura."
+    - "Borrador."
+    - "Diseño web."
+    - "Esquema."
+  correcta: 3
+  explicacion: "La vista Esquema muestra la estructura del documento por niveles y permite subir, bajar, expandir y contraer títulos con su texto. Modo de lectura sirve para leer, Borrador para escribir sin elementos de página y Diseño web para ver el documento como una página web."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (vista Esquema)"
+  dificultad: 2
+
+- id: wd-01-q08
+  enunciado: "¿Qué pestaña de la cinta no se puede ocultar ni cambiar de posición al personalizar la cinta?"
+  opciones:
+    - "Inicio."
+    - "Vista."
+    - "Archivo."
+    - "Insertar."
+  correcta: 2
+  explicacion: "Se puede cambiar el orden de Inicio, Insertar, Diseño y las demás pestañas, y ocultarlas, pero la pestaña Archivo no se puede mover ni ocultar."
+  fuente: "Soporte de Microsoft: personalizar la cinta de opciones en Office"
+  dificultad: 2
+
+- id: wd-01-q09
+  enunciado: "¿Qué hace el botón Mostrar u ocultar (¶) del grupo Párrafo de la pestaña Inicio?"
+  opciones:
+    - "Muestra u oculta las marcas de formato, que no se imprimen."
+    - "Inserta un salto de párrafo en la posición del cursor."
+    - "Muestra u oculta la regla horizontal y la regla vertical."
+    - "Selecciona el párrafo completo en el que está el cursor."
+  correcta: 0
+  explicacion: "Mostrar u ocultar (¶) hace visibles las marcas de formato: marcas de párrafo, espacios, tabulaciones y saltos de página o de sección. Estas marcas no se imprimen. La regla se muestra desde la pestaña Vista."
+  fuente: "Soporte de Microsoft: Vincular al anterior (Inicio > Mostrar u ocultar ¶)"
+  dificultad: 1
+
+- id: wd-01-q10
+  enunciado: "¿En qué apartado se cambian el formato predeterminado con el que Word guarda los documentos y la frecuencia de la Autorrecuperación?"
+  opciones:
+    - "Archivo > Información > Proteger documento."
+    - "Archivo > Opciones > Avanzadas."
+    - "Archivo > Opciones > Guardar."
+    - "Revisar > Proteger > Restringir edición."
+  correcta: 2
+  explicacion: "Archivo > Opciones > Guardar reúne las opciones de guardado: formato predeterminado de los archivos, ubicación predeterminada y cada cuántos minutos se guarda la información de Autorrecuperación."
+  fuente: "Soporte de Microsoft: opciones de guardado de Word"
+  dificultad: 2
+
+- id: wd-01-q11
+  enunciado: "¿Dónde se configuran el nombre de usuario y las iniciales que Word asocia a los comentarios y a los cambios realizados con control de cambios?"
+  opciones:
+    - "Revisar > Control de cambios > Opciones."
+    - "Archivo > Información > Propiedades."
+    - "Archivo > Opciones > Revisión."
+    - "Archivo > Opciones > General."
+  correcta: 3
+  explicacion: "El nombre de usuario y las iniciales se establecen en Archivo > Opciones > General, en el apartado para personalizar la copia de Microsoft Office. Word los usa para identificar al autor de comentarios y revisiones."
+  fuente: "Soporte de Microsoft: opciones generales de Word"
+  dificultad: 3
+
+- id: wd-01-q12
+  enunciado: "Se quiere añadir a la barra de herramientas de acceso rápido un comando que no aparece en ninguna pestaña de la cinta. ¿Cómo se hace?"
+  opciones:
+    - "Con clic derecho en la cinta y Agregar a la barra de herramientas de acceso rápido."
+    - "En Más comandos, eligiendo la lista Comandos que no están en la cinta de opciones."
+    - "Creando primero una pestaña personalizada y arrastrando el comando hasta la barra."
+    - "No se puede: la barra solo admite comandos que ya estén en la cinta."
+  correcta: 1
+  explicacion: "Desde Personalizar barra de herramientas de acceso rápido > Más comandos, en la lista Elegir comandos de se selecciona Comandos que no están en la cinta de opciones, se busca el comando y se pulsa Agregar. El clic derecho solo sirve para comandos visibles en la cinta."
+  fuente: "Soporte de Microsoft: personalizar la barra de herramientas de acceso rápido"
+  dificultad: 3

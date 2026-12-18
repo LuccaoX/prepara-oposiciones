@@ -1,0 +1,155 @@
+- id: ue-05-q01
+  enunciado: "Según el artículo 19.1 del TUE, el Tribunal de Justicia de la Unión Europea comprende:"
+  opciones:
+    - "El Tribunal de Justicia, el Tribunal General y el Tribunal de Cuentas."
+    - "El Tribunal de Justicia, el Tribunal General y el Tribunal Europeo de Derechos Humanos."
+    - "El Tribunal de Justicia, el Tribunal General y los tribunales especializados."
+    - "El Tribunal de Justicia y los tribunales supremos de los Estados miembros."
+  correcta: 2
+  explicacion: "El TJUE comprende el Tribunal de Justicia, el Tribunal General y los tribunales especializados. El Tribunal de Cuentas es otra institución distinta y el Tribunal Europeo de Derechos Humanos no pertenece a la Unión."
+  fuente: "TUE, art. 19.1"
+  cita: "El Tribunal de Justicia de la Unión Europea comprenderá el Tribunal de Justicia, el Tribunal General y los tribunales especializados."
+  dificultad: 1
+
+- id: ue-05-q02
+  enunciado: "Según el Protocolo sobre la fijación de las sedes de las instituciones, el Tribunal de Justicia de la Unión Europea tiene su sede en:"
+  opciones:
+    - "Estrasburgo."
+    - "Luxemburgo."
+    - "La Haya."
+    - "Bruselas."
+  correcta: 1
+  explicacion: "El TJUE tiene su sede en Luxemburgo, como el Tribunal de Cuentas y el Banco Europeo de Inversiones. En La Haya tiene su sede Europol y en Estrasburgo, el Parlamento Europeo."
+  fuente: "Protocolo n.º 6 anejo a los Tratados, artículo único, letra d)"
+  cita: "El Tribunal de Justicia de la Unión Europea tendrá su sede en Luxemburgo."
+  dificultad: 1
+
+- id: ue-05-q03
+  enunciado: "Según el artículo 19.2 del TUE, el Tribunal de Justicia está compuesto por:"
+  opciones:
+    - "Un juez por Estado miembro, asistido por abogados generales."
+    - "Dos jueces por Estado miembro, asistidos por abogados generales."
+    - "Quince jueces elegidos por el Parlamento Europeo."
+    - "Un juez por Estado miembro, sin abogados generales."
+  correcta: 0
+  explicacion: "El Tribunal de Justicia tiene un juez por Estado miembro y está asistido por abogados generales. Del Tribunal General el Tratado dice que tendrá «al menos» un juez por Estado miembro (hoy, dos)."
+  fuente: "TUE, art. 19.2"
+  cita: "El Tribunal de Justicia estará compuesto por un juez por Estado miembro. Estará asistido por abogados generales."
+  dificultad: 1
+
+- id: ue-05-q04
+  enunciado: "Según el artículo 19.2 del TUE, los jueces y abogados generales del Tribunal de Justicia son nombrados de común acuerdo por los Gobiernos de los Estados miembros para un período de:"
+  opciones:
+    - "Cinco años."
+    - "Nueve años, no renovable."
+    - "Tres años."
+    - "Seis años."
+  correcta: 3
+  explicacion: "Se nombran para seis años y pueden ser nombrados de nuevo. Cada tres años hay una renovación parcial, y tres años dura también el mandato del Presidente del Tribunal, elegido por los jueces."
+  fuente: "TUE, art. 19.2"
+  cita: "Serán nombrados de común acuerdo por los Gobiernos de los Estados miembros para un período de seis años."
+  dificultad: 1
+
+- id: ue-05-q05
+  enunciado: "Según el artículo 267 del TFUE, cuando se plantea una cuestión prejudicial en un asunto pendiente ante un órgano jurisdiccional nacional cuyas decisiones no son susceptibles de ulterior recurso judicial de Derecho interno, dicho órgano:"
+  opciones:
+    - "Está obligado a someter la cuestión al Tribunal de Justicia."
+    - "Decide libremente si la somete o no al Tribunal de Justicia."
+    - "Debe someterla al Tribunal Constitucional de su Estado."
+    - "Debe pedir antes autorización a la Comisión Europea."
+  correcta: 0
+  explicacion: "Cualquier órgano jurisdiccional nacional puede plantear la cuestión si la estima necesaria para su fallo, pero el que resuelve en última instancia está obligado a hacerlo."
+  fuente: "TFUE, art. 267"
+  cita: "dicho órgano estará obligado a someter la cuestión al Tribunal."
+  dificultad: 2
+
+- id: ue-05-q06
+  enunciado: "Según el artículo 263 del TFUE, el recurso de anulación debe interponerse en el plazo de:"
+  opciones:
+    - "Un mes."
+    - "Tres meses."
+    - "Seis semanas."
+    - "Dos meses."
+  correcta: 3
+  explicacion: "El plazo es de dos meses a partir, según los casos, de la publicación del acto, de su notificación al recurrente o, a falta de ello, del día en que este haya tenido conocimiento del mismo."
+  fuente: "TFUE, art. 263"
+  cita: "Los recursos previstos en el presente artículo deberán interponerse en el plazo de dos meses"
+  dificultad: 2
+
+- id: ue-05-q07
+  enunciado: "Según el artículo 258 del TFUE, si la Comisión estima que un Estado miembro ha incumplido sus obligaciones, antes de recurrir al Tribunal de Justicia debe:"
+  opciones:
+    - "Obtener autorización del Consejo, por mayoría cualificada."
+    - "Pedir un informe previo al Parlamento Europeo."
+    - "Emitir un dictamen motivado, oído el Estado afectado."
+    - "Imponer al Estado una multa coercitiva provisional."
+  correcta: 2
+  explicacion: "La Comisión emite un dictamen motivado después de ofrecer al Estado la posibilidad de presentar observaciones; si el Estado no se atiene a él en el plazo fijado, puede recurrir al Tribunal. Las multas las impone el Tribunal, no la Comisión, cuando el Estado no ejecuta la sentencia (art. 260)."
+  fuente: "TFUE, art. 258"
+  cita: "emitirá un dictamen motivado al respecto, después de haber ofrecido a dicho Estado la posibilidad de presentar sus observaciones"
+  dificultad: 2
+
+- id: ue-05-q08
+  enunciado: "Según el artículo 282.2 del TFUE, el objetivo principal del Sistema Europeo de Bancos Centrales es:"
+  opciones:
+    - "Lograr el pleno empleo en la Unión."
+    - "Mantener la estabilidad de precios."
+    - "Garantizar un tipo de cambio fijo del euro."
+    - "Financiar los déficits de los Estados miembros."
+  correcta: 1
+  explicacion: "El objetivo principal del SEBC es mantener la estabilidad de precios; sin perjuicio de él, apoya las políticas económicas generales de la Unión."
+  fuente: "TFUE, art. 282.2"
+  cita: "El objetivo principal del SEBC será mantener la estabilidad de precios."
+  dificultad: 2
+
+- id: ue-05-q09
+  enunciado: "Según el artículo 285 del TFUE, el Tribunal de Cuentas está compuesto por:"
+  opciones:
+    - "Un nacional de cada Estado miembro."
+    - "Dos nacionales de cada Estado miembro."
+    - "Quince miembros elegidos por el Parlamento."
+    - "Los presidentes de los tribunales de cuentas nacionales."
+  correcta: 0
+  explicacion: "El Tribunal de Cuentas está compuesto por un nacional de cada Estado miembro, que ejerce sus funciones con plena independencia. Sus miembros los nombra el Consejo, previa consulta al Parlamento Europeo, para seis años renovables."
+  fuente: "TFUE, art. 285"
+  cita: "El Tribunal de Cuentas estará compuesto por un nacional de cada Estado miembro."
+  dificultad: 2
+
+- id: ue-05-q10
+  enunciado: "Según el artículo 252 del TFUE, el Tribunal de Justicia está asistido por:"
+  opciones:
+    - "Un abogado general por cada Estado miembro."
+    - "Nueve abogados generales, número que fija el Estatuto."
+    - "Seis abogados generales, ampliables por el Consejo por mayoría cualificada."
+    - "Ocho abogados generales, ampliables por el Consejo por unanimidad."
+  correcta: 3
+  explicacion: "El Tratado fija ocho abogados generales; si el Tribunal lo solicita, el Consejo, por unanimidad, puede aumentar su número (la web oficial de la UE indica que hoy son once)."
+  fuente: "TFUE, art. 252"
+  cita: "El Tribunal de Justicia estará asistido por ocho abogados generales. Si el Tribunal de Justicia lo solicitare, el Consejo, por unanimidad, podrá aumentar el número de abogados generales."
+  dificultad: 3
+
+- id: ue-05-q11
+  enunciado: "Según el artículo 283.2 del TFUE, el mandato de los miembros del Comité Ejecutivo del Banco Central Europeo es de:"
+  opciones:
+    - "Seis años, renovable una vez."
+    - "Ocho años, no renovable."
+    - "Cinco años, renovable."
+    - "Ocho años, renovable una vez."
+  correcta: 1
+  explicacion: "El presidente, el vicepresidente y los otros cuatro miembros del Comité Ejecutivo los nombra el Consejo Europeo por mayoría cualificada para ocho años, sin posibilidad de renovación."
+  fuente: "TFUE, art. 283.2"
+  cita: "Su mandato tendrá una duración de ocho años y no será renovable."
+  dificultad: 3
+
+- id: ue-05-q12
+  enunciado: "Según el artículo 256.1 del TFUE, contra las resoluciones dictadas en primera instancia por el Tribunal General cabe:"
+  opciones:
+    - "Recurso de apelación ante el Tribunal de Justicia, tanto sobre los hechos como sobre el Derecho."
+    - "Recurso de amparo ante el Tribunal Constitucional del Estado afectado."
+    - "Recurso de casación ante el Tribunal de Justicia, limitado a cuestiones de Derecho."
+    - "Recurso de revisión ante el Consejo, que resuelve por mayoría cualificada."
+  correcta: 2
+  explicacion: "Contra las resoluciones del Tribunal General en primera instancia puede interponerse recurso de casación ante el Tribunal de Justicia limitado a las cuestiones de Derecho, en las condiciones que fija el Estatuto."
+  fuente: "TFUE, art. 256.1"
+  cita: "podrá interponerse recurso de casación ante el Tribunal de Justicia limitado a las cuestiones de Derecho"
+  dificultad: 3

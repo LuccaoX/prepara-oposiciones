@@ -1,0 +1,155 @@
+- id: sl-04-q01
+  enunciado: "Según su artículo 1.1, el IV Convenio colectivo único es de aplicación:"
+  opciones:
+    - "Al personal laboral de la AGE y sus organismos autónomos."
+    - "A todo el personal funcionario y laboral de la AGE."
+    - "Al personal laboral de todas las Administraciones Públicas."
+    - "Al personal laboral de la AGE destinado en el exterior."
+  correcta: 0
+  explicacion: "El art. 1.1 lo aplica al personal laboral de la Administración General del Estado y sus organismos autónomos; el art. 1.2 añade otros ámbitos concretos. El personal laboral en el exterior está excluido (art. 2.a)."
+  fuente: "IV Convenio único, art. 1.1"
+  cita: "será de aplicación al personal laboral de la Administración General del Estado y sus organismos autónomos"
+  dificultad: 1
+
+- id: sl-04-q02
+  enunciado: "El sistema de clasificación del IV Convenio único se estructura en:"
+  opciones:
+    - "Cuerpos, escalas y especialidades de personal laboral."
+    - "Categorías profesionales y niveles retributivos."
+    - "Grupos profesionales, familias profesionales y/o especialidades."
+    - "Subgrupos de titulación A1, A2, C1 y C2."
+  correcta: 2
+  explicacion: "El art. 7.1 estructura la clasificación en grupos profesionales, familias profesionales y/o especialidades, en relación con el Sistema Educativo y el Sistema Nacional de Cualificaciones Profesionales. Los subgrupos A1, A2, C1 y C2 son de funcionarios."
+  fuente: "IV Convenio único, art. 7.1"
+  cita: "se estructura en grupos profesionales, familias profesionales y/o especialidades"
+  dificultad: 1
+
+- id: sl-04-q03
+  enunciado: "¿Qué titulación se exige para el ingreso en el grupo profesional E2?"
+  opciones:
+    - "Título de Graduado en Educación Secundaria Obligatoria."
+    - "Título de Bachiller o Técnico o equivalentes."
+    - "Título del Nivel 1 del MECES o equivalente."
+    - "Ninguna titulación prevista en el sistema educativo."
+  correcta: 1
+  explicacion: "El art. 8.1.d exige para el E2 el título de Bachiller o Técnico o equivalentes. El de Graduado en ESO corresponde al E1, el Nivel 1 del MECES al M1 y la falta de titulación al E0."
+  fuente: "IV Convenio único, art. 8.1.d"
+  cita: "Grupo profesional E2: Título de Bachiller o Técnico o equivalentes."
+  dificultad: 1
+
+- id: sl-04-q04
+  enunciado: "El período de prueba del personal de nuevo ingreso por turno libre en los grupos profesionales M3 y M2 es de:"
+  opciones:
+    - "Quince días laborables."
+    - "Un mes."
+    - "Seis meses."
+    - "Tres meses."
+  correcta: 3
+  explicacion: "El art. 32.1 fija tres meses para los grupos M3 y M2, un mes para los demás y quince días laborables para el personal sin titulación."
+  fuente: "IV Convenio único, art. 32.1"
+  cita: "cuya duración será de tres meses para los grupos profesionales M3 y M2"
+  dificultad: 1
+
+- id: sl-04-q05
+  enunciado: "¿Cuál de los siguientes colectivos está excluido del ámbito de aplicación del IV Convenio único?"
+  opciones:
+    - "El personal laboral de la Administración de Justicia no transferida."
+    - "El personal laboral de la Agencia Española de Protección de Datos."
+    - "El personal laboral de los organismos autónomos de la AGE."
+    - "El personal laboral que presta servicios en el exterior."
+  correcta: 3
+  explicacion: "El art. 2.a excluye al personal laboral que presta servicios en el exterior. La Administración de Justicia no transferida y la AEPD se incluyen expresamente en el art. 1.2, y los organismos autónomos en el art. 1.1."
+  fuente: "IV Convenio único, art. 2.a"
+  cita: "Quedan excluidos del ámbito de aplicación del presente Convenio: a) El personal laboral que presta servicios en el exterior."
+  dificultad: 2
+
+- id: sl-04-q06
+  enunciado: "En el sistema de clasificación del IV Convenio único, ¿qué elemento «determina el contenido concreto de la prestación laboral y establece el perfil profesional de cada puesto»?"
+  opciones:
+    - "El grupo profesional."
+    - "La especialidad."
+    - "La familia profesional."
+    - "El nivel de cualificación."
+  correcta: 1
+  explicacion: "Es la especialidad (art. 7.5). El grupo profesional agrupa aptitudes, titulaciones y contenido general de la prestación (art. 7.3) y la familia profesional agrupa por afinidad de la competencia profesional (art. 7.4)."
+  fuente: "IV Convenio único, art. 7.5"
+  cita: "La especialidad determina el contenido concreto de la prestación laboral y establece el perfil profesional de cada puesto"
+  dificultad: 2
+
+- id: sl-04-q07
+  enunciado: "Una vez denunciado el IV Convenio único y mientras no se alcance acuerdo sobre otro que lo sustituya:"
+  opciones:
+    - "Pierde su vigencia a los doce meses de la denuncia."
+    - "Solo mantiene sus cláusulas normativas, no las demás."
+    - "Mantiene la vigencia de la totalidad de su contenido."
+    - "Vuelve a aplicarse supletoriamente el III Convenio único."
+  correcta: 2
+  explicacion: "El art. 3.3 dispone que, denunciado el Convenio y hasta que se logre acuerdo expreso sobre otro, se mantiene la vigencia de la totalidad de su contenido. Si no se denuncia, se prorroga automáticamente por períodos anuales."
+  fuente: "IV Convenio único, art. 3.3"
+  cita: "Denunciado este convenio y hasta tanto se logre acuerdo expreso sobre otro que lo sustituya, se mantendrá la vigencia de la totalidad de su contenido."
+  dificultad: 2
+
+- id: sl-04-q08
+  enunciado: "Según el artículo 31.1 del IV Convenio único, cada órgano de selección está compuesto, como mínimo, por:"
+  opciones:
+    - "Cuatro representantes de la Administración y tres de los trabajadores."
+    - "Tres representantes de la Administración y tres de los trabajadores."
+    - "Cinco representantes de la Administración y dos de los trabajadores."
+    - "Cuatro representantes de la Administración, sin representación sindical."
+  correcta: 0
+  explicacion: "El art. 31.1 exige como mínimo cuatro representantes de la Administración (uno ostenta la presidencia y otro la secretaría) y tres de los trabajadores y trabajadoras."
+  fuente: "IV Convenio único, art. 31.1"
+  cita: "como mínimo, por cuatro representantes de la Administración, uno de los cuales ostentará la presidencia y otro la secretaría y por tres de los trabajadores y trabajadoras"
+  dificultad: 2
+
+- id: sl-04-q09
+  enunciado: "Con carácter general, pueden participar en los procesos de promoción interna del IV Convenio único:"
+  opciones:
+    - "Los fijos del grupo inmediatamente inferior con dos años de servicios en él."
+    - "Los fijos o temporales de cualquier grupo con un año de servicios."
+    - "Los fijos del grupo inmediatamente inferior con cinco años de servicios."
+    - "Los fijos de cualquier grupo inferior, sin requisito de antigüedad."
+  correcta: 0
+  explicacion: "El art. 28.2 permite participar a todo el personal laboral fijo del grupo profesional inmediatamente inferior que haya prestado dos años de servicios efectivos en ese grupo y cumpla los requisitos de titulación y cualificación."
+  fuente: "IV Convenio único, art. 28.2"
+  cita: "podrá participar todo el personal laboral fijo, del grupo profesional inmediatamente inferior, siempre que haya prestado dos años de servicios efectivos en dicho grupo profesional"
+  dificultad: 2
+
+- id: sl-04-q10
+  enunciado: "Para incluir en el ámbito del IV Convenio único a nuevo personal después de su entrada en vigor se exige:"
+  opciones:
+    - "Un acuerdo previo del Consejo de Ministros."
+    - "La sola decisión del Departamento afectado."
+    - "La conformidad de la mayoría del colectivo afectado."
+    - "La unanimidad de la Comisión Negociadora."
+  correcta: 2
+  explicacion: "El art. 1.3 exige que la mayoría del colectivo afectado manifieste su conformidad a la integración, individualmente o a través de sus representantes; la propuesta pasa por la Subcomisión Paritaria y la aprueba la Comisión Paritaria."
+  fuente: "IV Convenio único, art. 1.3"
+  cita: "exigirá que la mayoría del colectivo afectado manifieste su conformidad a la integración"
+  dificultad: 3
+
+- id: sl-04-q11
+  enunciado: "Según el artículo 32.4 del IV Convenio único, el pacto que establece un período de prueba es nulo cuando:"
+  opciones:
+    - "La persona procede de una bolsa de trabajo provincial."
+    - "El puesto convocado pertenece a los grupos M3 o M2."
+    - "El contrato tiene una duración superior a seis meses."
+    - "La persona ya realizó esas mismas funciones en el ámbito del Convenio."
+  correcta: 3
+  explicacion: "Es nulo el pacto de período de prueba cuando la persona ya ha desempeñado las mismas funciones con anterioridad, bajo cualquier modalidad de contratación, dentro del ámbito del Convenio."
+  fuente: "IV Convenio único, art. 32.4"
+  cita: "Será nulo el pacto que establezca un período de prueba cuando la persona haya ya desempeñado las mismas funciones con anterioridad, bajo cualquier modalidad de contratación, dentro del ámbito de aplicación del presente Convenio."
+  dificultad: 3
+
+- id: sl-04-q12
+  enunciado: "Cuando en el ámbito del IV Convenio único se utiliza el sistema de concurso-oposición:"
+  opciones:
+    - "Se valora primero el concurso y su nota permite saltar la oposición."
+    - "Hay que superar la oposición para acceder a la fase de concurso."
+    - "Concurso y oposición se puntúan juntos, sin fases eliminatorias."
+    - "Solo puede usarse en los procesos de promoción interna."
+  correcta: 1
+  explicacion: "El art. 29.c reserva el concurso-oposición a procesos en los que la experiencia laboral es un elemento sustancial y exige superar la oposición para acceder a la fase de concurso."
+  fuente: "IV Convenio único, art. 29.c"
+  cita: "En caso de utilizarse el concurso-oposición habrá que superar la oposición para acceder a la fase de concurso."
+  dificultad: 3

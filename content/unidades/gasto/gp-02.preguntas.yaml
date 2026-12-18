@@ -1,0 +1,155 @@
+- id: gp-02-q01
+  enunciado: "Según el artículo 47.2 de la LGP, el número de ejercicios a que pueden aplicarse los gastos de carácter plurianual no será superior a:"
+  opciones:
+    - "Cuatro."
+    - "Tres."
+    - "Cinco."
+    - "Seis."
+  correcta: 0
+  explicacion: "El art. 47.2 LGP fija un máximo de cuatro ejercicios, salvo que el Gobierno, en casos especialmente justificados, incremente el número de anualidades (art. 47.3)."
+  fuente: "LGP, art. 47.2"
+  cita: "El número de ejercicios a que pueden aplicarse los gastos no será superior a cuatro."
+  dificultad: 1
+
+- id: gp-02-q02
+  enunciado: "Según el artículo 47.2 de la LGP, el gasto que se impute al ejercicio inmediato siguiente no podrá exceder de la cantidad que resulte de aplicar al crédito inicial el:"
+  opciones:
+    - "60 por ciento."
+    - "70 por ciento."
+    - "50 por ciento."
+    - "80 por ciento."
+  correcta: 1
+  explicacion: "Los porcentajes son: 70 % en el ejercicio inmediato siguiente, 60 % en el segundo y 50 % en el tercero y en el cuarto."
+  fuente: "LGP, art. 47.2"
+  cita: "en el ejercicio inmediato siguiente, el 70 por ciento"
+  dificultad: 1
+
+- id: gp-02-q03
+  enunciado: "Según el artículo 47.1 de la LGP, para adquirir compromisos de gasto que se extiendan a ejercicios posteriores es necesario, entre otros requisitos, que:"
+  opciones:
+    - "Los autorice en todo caso el Consejo de Ministros."
+    - "Exista crédito inicial en todos los ejercicios afectados."
+    - "Su ejecución se inicie en el propio ejercicio."
+    - "El gasto se impute al capítulo de inversiones reales."
+  correcta: 2
+  explicacion: "El art. 47.1 exige que la ejecución se inicie en el propio ejercicio y que no se superen los límites y anualidades del apartado 2. La intervención del Consejo de Ministros solo es necesaria para superar esos límites (art. 47.3)."
+  fuente: "LGP, art. 47.1"
+  cita: "siempre que su ejecución se inicie en el propio ejercicio y que no superen los límites y anualidades fijados en el número siguiente"
+  dificultad: 1
+
+- id: gp-02-q04
+  enunciado: "Según el artículo 47.2 de la LGP, las limitaciones de porcentajes y anualidades NO se aplican a los compromisos derivados de:"
+  opciones:
+    - "Los contratos de obra."
+    - "Los contratos de servicios."
+    - "Las subvenciones en concurrencia competitiva."
+    - "Los arrendamientos de inmuebles."
+  correcta: 3
+  explicacion: "El art. 47.2 excluye de las limitaciones los compromisos derivados de la carga financiera de la Deuda y de los arrendamientos de inmuebles, incluidos los contratos mixtos de arrendamiento y adquisición."
+  fuente: "LGP, art. 47.2"
+  cita: "Estas limitaciones no serán de aplicación a los compromisos derivados de la carga financiera de la Deuda y de los arrendamientos de inmuebles"
+  dificultad: 1
+
+- id: gp-02-q05
+  enunciado: "En los contratos de obra de carácter plurianual, salvo los realizados bajo la modalidad de abono total del precio, el artículo 47.2 de la LGP exige una retención adicional de crédito del:"
+  opciones:
+    - "10 por ciento del importe de adjudicación."
+    - "10 por ciento del presupuesto de licitación."
+    - "5 por ciento del importe de adjudicación."
+    - "20 por ciento del crédito inicial."
+  correcta: 0
+  explicacion: "La retención adicional es del 10 % del importe de adjudicación y se efectúa en el momento en que esta se realiza."
+  fuente: "LGP, art. 47.2"
+  cita: "se efectuará una retención adicional de crédito del 10 por ciento del importe de adjudicación"
+  dificultad: 2
+
+- id: gp-02-q06
+  enunciado: "Según el artículo 47.2 de la LGP, el gasto imputado al tercer ejercicio posterior no podrá exceder de aplicar al crédito inicial el:"
+  opciones:
+    - "60 por ciento."
+    - "50 por ciento."
+    - "40 por ciento."
+    - "70 por ciento."
+  correcta: 1
+  explicacion: "El tercer y el cuarto ejercicio tienen el mismo límite, el 50 %. El 60 % corresponde solo al segundo ejercicio y el 70 % al inmediato siguiente."
+  fuente: "LGP, art. 47.2"
+  cita: "y en los ejercicios tercero y cuarto, el 50 por ciento"
+  dificultad: 2
+
+- id: gp-02-q07
+  enunciado: "Según el artículo 47.3 de la LGP, la propuesta para que el Gobierno modifique los porcentajes o incremente el número de anualidades de un compromiso plurianual la eleva al Consejo de Ministros:"
+  opciones:
+    - "El ministro interesado, previo informe de la Intervención General."
+    - "La Dirección General de Presupuestos, a iniciativa de la Intervención General."
+    - "El Ministro de Hacienda, a iniciativa del ministerio correspondiente."
+    - "El Presidente del Gobierno, previo dictamen del Consejo de Estado."
+  correcta: 2
+  explicacion: "La eleva el Ministro de Hacienda, a iniciativa del ministerio correspondiente, previo informe de la Dirección General de Presupuestos que acredite su coherencia con la programación plurianual."
+  fuente: "LGP, art. 47.3"
+  cita: "el Ministro de Hacienda, a iniciativa del ministerio correspondiente, elevará al Consejo de Ministros la oportuna propuesta"
+  dificultad: 2
+
+- id: gp-02-q08
+  enunciado: "Según el artículo 47 bis de la LGP, si la Ley de Presupuestos de un ejercicio posterior no autoriza créditos suficientes para cumplir un compromiso plurianual ya formalizado, el órgano competente debe en primer lugar:"
+  opciones:
+    - "Acordar la resolución del negocio jurídico."
+    - "Solicitar un crédito extraordinario a las Cortes."
+    - "Reajustar las anualidades sin más trámite."
+    - "Comunicar tal circunstancia al tercero."
+  correcta: 3
+  explicacion: "El orden del art. 47 bis es: 1.º comunicar la circunstancia al tercero; 2.º si los créditos lo permiten, reprogramar con reajuste de anualidades; 3.º si no es posible, resolver el negocio fijando las compensaciones."
+  fuente: "LGP, art. 47 bis"
+  cita: "estará obligado a comunicar tal circunstancia al tercero, tan pronto como se tenga conocimiento de ello"
+  dificultad: 2
+
+- id: gp-02-q09
+  enunciado: "Según la Orden de 1 de febrero de 1996 sobre documentos contables de la AGE, el documento RC de ejercicios posteriores se utiliza para:"
+  opciones:
+    - "Solicitar el certificado de cumplimiento de los límites del art. 47 LGP."
+    - "Registrar la autorización de gastos imputables a presupuestos futuros."
+    - "Registrar el compromiso de gastos imputables a presupuestos futuros."
+    - "Proponer al Consejo de Ministros la ampliación de los porcentajes."
+  correcta: 0
+  explicacion: "El RC de ejercicios posteriores sirve para solicitar el certificado de cumplimiento de los límites del art. 47 LGP. La autorización y el compromiso con cargo a ejercicios futuros se registran con los documentos A y D de ejercicios posteriores."
+  fuente: "Orden de 1 de febrero de 1996, de documentos contables, apartado sexto.1.d)"
+  cita: "Documento RC de ejercicios posteriores: Se utilizará para solicitar el certificado de cumplimiento de los límites que establece el artículo 47"
+  dificultad: 2
+
+- id: gp-02-q10
+  enunciado: "Según el artículo 48.1 de la LGP, cuando se difiere el pago del precio de inmuebles adquiridos directamente por importe superior a seis millones de euros, el desembolso inicial a la firma de la escritura no podrá ser inferior al:"
+  opciones:
+    - "10 por ciento del precio."
+    - "25 por ciento del precio."
+    - "30 por ciento del precio."
+    - "50 por ciento del precio."
+  correcta: 1
+  explicacion: "El desembolso inicial no puede ser inferior al 25 % del precio; el resto puede distribuirse en los cuatro ejercicios siguientes dentro de los porcentajes del art. 47."
+  fuente: "LGP, art. 48.1"
+  cita: "sin que, en ningún caso, el desembolso inicial a la firma de la escritura pueda ser inferior al 25 por ciento del precio"
+  dificultad: 3
+
+- id: gp-02-q11
+  enunciado: "Según el artículo 47.2 de la LGP, la retención adicional de crédito del 10 por ciento en los contratos de obra plurianuales:"
+  opciones:
+    - "Se suma a los porcentajes de límite, sin computar en ellos."
+    - "Se aplica siempre al primer ejercicio de ejecución del contrato."
+    - "Computa dentro de los porcentajes establecidos en el artículo."
+    - "Se exige también en los contratos de abono total del precio."
+  correcta: 2
+  explicacion: "La ley dice que estas retenciones computarán dentro de los porcentajes. Se aplican al ejercicio en que termina el plazo de la obra o al siguiente, según cuándo se prevea pagar la certificación final, y no se exigen en las obras de abono total del precio."
+  fuente: "LGP, art. 47.2"
+  cita: "Estas retenciones computarán dentro de los porcentajes establecidos en este artículo."
+  dificultad: 3
+
+- id: gp-02-q12
+  enunciado: "Según el artículo 47.5 de la LGP, no podrán adquirirse compromisos de gasto con cargo a ejercicios futuros cuando se trate de:"
+  opciones:
+    - "Contratos de obra bajo la modalidad de abono total del precio."
+    - "Convenios suscritos con otras Administraciones públicas."
+    - "Encargos a medios propios en tramitación anticipada."
+    - "Subvenciones del artículo 22.2.a) de la Ley General de Subvenciones."
+  correcta: 3
+  explicacion: "El art. 47.5 prohíbe compromisos futuros para las subvenciones del art. 22.2.a) de la Ley General de Subvenciones, que son las previstas nominativamente en los presupuestos. Las obras de abono total siguen el procedimiento del art. 47 (art. 48.2), y los convenios y encargos admiten tramitación anticipada (art. 47.6)."
+  fuente: "LGP, art. 47.5"
+  cita: "No podrán adquirirse compromisos de gasto con cargo a ejercicios futuros cuando se trate de la concesión de subvenciones a las que resulte de aplicación lo dispuesto en el artículo 22.2.a)"
+  dificultad: 3

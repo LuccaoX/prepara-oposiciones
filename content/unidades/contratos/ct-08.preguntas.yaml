@@ -1,0 +1,155 @@
+- id: ct-08-q01
+  enunciado: "Según el artículo 23.1 de la Ley General de Subvenciones, el procedimiento para la concesión de subvenciones en régimen de concurrencia competitiva se inicia:"
+  opciones:
+    - "A solicitud del interesado, en cualquier momento del ejercicio."
+    - "Siempre de oficio."
+    - "De oficio o a instancia de parte, según prevean las bases."
+    - "A propuesta de la Intervención Delegada correspondiente."
+  correcta: 1
+  explicacion: "El art. 23.1 LGS dispone que el procedimiento se inicia siempre de oficio, mediante convocatoria aprobada por el órgano competente que se publica en la BDNS y, en extracto, en el BOE (art. 23.2)."
+  fuente: "LGS, art. 23.1"
+  cita: "El procedimiento para la concesión de subvenciones se inicia siempre de oficio."
+  dificultad: 1
+
+- id: ct-08-q02
+  enunciado: "Según el artículo 10.1 de la Ley General de Subvenciones, en la Administración General del Estado son órganos competentes para conceder subvenciones:"
+  opciones:
+    - "Los Subsecretarios y los Directores Generales."
+    - "El Consejo de Ministros, en todo caso."
+    - "Los Delegados del Gobierno en las Comunidades Autónomas."
+    - "Los Ministros y los Secretarios de Estado."
+  correcta: 3
+  explicacion: "Conceden subvenciones los Ministros y los Secretarios de Estado y los presidentes o directores de los organismos y entidades públicas vinculados o dependientes de la AGE, previa consignación presupuestaria. El Consejo de Ministros solo autoriza las de más de 12 millones de euros."
+  fuente: "LGS, art. 10.1"
+  cita: "Los Ministros y los Secretarios de Estado en la Administración General del Estado"
+  dificultad: 1
+
+- id: ct-08-q03
+  enunciado: "Según el artículo 25.5 de la Ley General de Subvenciones, el vencimiento del plazo máximo sin haberse notificado la resolución del procedimiento de concesión legitima a los interesados para entender:"
+  opciones:
+    - "Desestimada por silencio administrativo la solicitud de concesión."
+    - "Estimada por silencio administrativo la solicitud de concesión."
+    - "Caducado el procedimiento, con archivo de las actuaciones."
+    - "Concedida la subvención por la cuantía de la propuesta provisional."
+  correcta: 0
+  explicacion: "El silencio en la concesión de subvenciones es desestimatorio. El plazo máximo para resolver y notificar no puede exceder de seis meses, salvo ley o normativa de la Unión Europea (art. 25.4)."
+  fuente: "LGS, art. 25.5"
+  cita: "El vencimiento del plazo máximo sin haberse notificado la resolución legitima a los interesados para entender desestimada por silencio administrativo la solicitud de concesión de la subvención."
+  dificultad: 1
+
+- id: ct-08-q04
+  enunciado: "Según el artículo 17.1 de la Ley General de Subvenciones, en el ámbito de la Administración General del Estado las bases reguladoras de la concesión se aprueban por:"
+  opciones:
+    - "Real decreto acordado en Consejo de Ministros."
+    - "Resolución del órgano concedente."
+    - "Orden ministerial."
+    - "Ley de Presupuestos Generales del Estado."
+  correcta: 2
+  explicacion: "Las bases se aprueban por orden ministerial, previo informe de los servicios jurídicos y de la Intervención Delegada correspondiente, y se publican en el BOE. El real decreto se reserva para las subvenciones directas excepcionales del art. 22.2.c) (art. 28.2)."
+  fuente: "LGS, art. 17.1"
+  cita: "Las citadas bases se aprobarán por orden ministerial"
+  dificultad: 1
+
+- id: ct-08-q05
+  enunciado: "Según el artículo 10.2 de la Ley General de Subvenciones, la concesión de subvenciones de cuantía superior a 12 millones de euros requiere:"
+  opciones:
+    - "La aprobación del gasto por el Consejo de Ministros, en lugar del órgano concedente."
+    - "El dictamen previo del Consejo de Estado sobre las bases reguladoras."
+    - "La autorización previa del Consejo de Ministros, que no implica la aprobación del gasto."
+    - "El informe favorable de la Intervención General de la Administración del Estado."
+  correcta: 2
+  explicacion: "Se exige la autorización previa del Consejo de Ministros (o de la Comisión Delegada del Gobierno para Asuntos Económicos, si lo prevé la normativa reguladora). Esa autorización no implica la aprobación del gasto, que corresponde en todo caso al órgano competente."
+  fuente: "LGS, art. 10.2"
+  cita: "La referida autorización no implicará la aprobación del gasto, que, en todo caso, corresponderá al órgano competente."
+  dificultad: 2
+
+- id: ct-08-q06
+  enunciado: "Según el artículo 12.1 de la Ley General de Subvenciones, los fondos públicos que la entidad colaboradora entrega y distribuye a los beneficiarios:"
+  opciones:
+    - "En ningún caso se considerarán integrantes de su patrimonio."
+    - "Se integran en su patrimonio hasta su entrega a los beneficiarios."
+    - "Se consideran ingresos propios de la entidad a efectos fiscales."
+    - "Pueden destinarse a sus fines propios si lo autoriza el órgano concedente."
+  correcta: 0
+  explicacion: "La entidad colaboradora actúa en nombre y por cuenta del órgano concedente, y los fondos que recibe para entregar y distribuir no forman parte, en ningún caso, de su patrimonio."
+  fuente: "LGS, art. 12.1"
+  cita: "en ningún caso, se considerarán integrantes de su patrimonio"
+  dificultad: 2
+
+- id: ct-08-q07
+  enunciado: "Según el artículo 24.6 de la Ley General de Subvenciones, las propuestas de resolución provisional y definitiva:"
+  opciones:
+    - "Crean un derecho a favor del beneficiario propuesto, condicionado a su aceptación."
+    - "Son actos recurribles en alzada ante el órgano concedente."
+    - "Vinculan al órgano concedente, que solo puede apartarse de ellas motivadamente."
+    - "No crean derecho alguno a su favor mientras no se le notifique la concesión."
+  correcta: 3
+  explicacion: "Las propuestas no crean derecho alguno frente a la Administración a favor del beneficiario propuesto mientras no se le haya notificado la resolución de concesión."
+  fuente: "LGS, art. 24.6"
+  cita: "Las propuestas de resolución provisional y definitiva no crean derecho alguno a favor del beneficiario propuesto, frente a la Administración, mientras no se le haya notificado la resolución de concesión."
+  dificultad: 2
+
+- id: ct-08-q08
+  enunciado: "Según el artículo 20.3 de la Ley General de Subvenciones, el órgano responsable de la administración y custodia de la Base de Datos Nacional de Subvenciones es:"
+  opciones:
+    - "El Tribunal de Cuentas, como órgano fiscalizador externo."
+    - "La Intervención General de la Administración del Estado."
+    - "La Dirección General de Presupuestos."
+    - "La Agencia Estatal de Administración Tributaria."
+  correcta: 1
+  explicacion: "La IGAE es responsable de la administración y custodia de la BDNS y adopta las medidas necesarias para garantizar la confidencialidad y seguridad de la información."
+  fuente: "LGS, art. 20.3"
+  cita: "La Intervención General de la Administración del Estado es el órgano responsable de la administración y custodia de la BDNS"
+  dificultad: 2
+
+- id: ct-08-q09
+  enunciado: "Según el artículo 24.4 de la Ley General de Subvenciones, notificada la propuesta de resolución provisional, se concederá a los interesados para presentar alegaciones un plazo de:"
+  opciones:
+    - "Cinco días."
+    - "Quince días."
+    - "Diez días."
+    - "Un mes."
+  correcta: 2
+  explicacion: "La propuesta provisional, motivada, se notifica a los interesados con un plazo de 10 días para alegaciones. Puede prescindirse de la audiencia si no se tienen en cuenta otros hechos ni alegaciones que los aducidos por los interesados."
+  fuente: "LGS, art. 24.4"
+  cita: "se concederá un plazo de 10 días para presentar alegaciones."
+  dificultad: 2
+
+- id: ct-08-q10
+  enunciado: "Según el artículo 29.3 de la Ley General de Subvenciones, la subcontratación debe celebrarse por escrito y autorizarse previamente por la entidad concedente cuando la actividad concertada con terceros:"
+  opciones:
+    - "Supere el 50 % del importe de la subvención, cualquiera que sea su cuantía."
+    - "Exceda del 20 % de la subvención y esta sea superior a 60.000 euros."
+    - "Exceda del 10 % de la subvención y esta supere los 30.000 euros."
+    - "Se encargue a personas o entidades vinculadas con el beneficiario."
+  correcta: 1
+  explicacion: "El art. 29.3 exige contrato escrito y autorización previa cuando lo subcontratado excede del 20 % de la subvención y esta supera 60.000 euros. El 50 % es el máximo subcontratable si las bases no fijan otro porcentaje (art. 29.2)."
+  fuente: "LGS, art. 29.3"
+  cita: "Cuando la actividad concertada con terceros exceda del 20 por ciento del importe de la subvención y dicho importe sea superior a 60.000 euros"
+  dificultad: 3
+
+- id: ct-08-q11
+  enunciado: "Según el artículo 22.2.a) de la Ley General de Subvenciones, se entiende por subvención prevista nominativamente en los Presupuestos Generales del Estado aquella en que aparecen determinados en los estados de gasto, al menos:"
+  opciones:
+    - "Su objeto y su cuantía máxima."
+    - "Su beneficiario y el convenio que la canaliza."
+    - "Su finalidad y el órgano concedente."
+    - "Su dotación presupuestaria y su beneficiario."
+  correcta: 3
+  explicacion: "Basta con que figuren en los estados de gasto la dotación presupuestaria y el beneficiario. El objeto se determina expresamente en el convenio o resolución de concesión, que es el instrumento habitual para canalizarlas (art. 28.1)."
+  fuente: "LGS, art. 22.2.a)"
+  cita: "aquella en que al menos su dotación presupuestaria y beneficiario aparezcan determinados en los estados de gasto del Presupuesto."
+  dificultad: 3
+
+- id: ct-08-q12
+  enunciado: "Según el artículo 11.3 de la Ley General de Subvenciones, cuando se conceda una subvención a una agrupación de personas sin personalidad jurídica:"
+  opciones:
+    - "Debe nombrarse un representante o apoderado único con poderes bastantes."
+    - "La agrupación debe constituirse antes en sociedad mercantil o cooperativa."
+    - "Solo el miembro que presente la solicitud tendrá la condición de beneficiario."
+    - "La subvención deberá pagarse a través de una entidad colaboradora."
+  correcta: 0
+  explicacion: "Si las bases lo prevén, las agrupaciones sin personalidad pueden ser beneficiarias. Se hacen constar los compromisos y el importe de cada miembro, que son también beneficiarios, y debe nombrarse un representante o apoderado único con poderes bastantes."
+  fuente: "LGS, art. 11.3"
+  cita: "deberá nombrarse un representante o apoderado único de la agrupación, con poderes bastantes"
+  dificultad: 3

@@ -1,0 +1,143 @@
+- id: wd-03-q01
+  enunciado: "¿Qué tipo de salto de sección inicia la nueva sección en la misma página, por ejemplo para cambiar el número de columnas sin empezar una página nueva?"
+  opciones:
+    - "Página siguiente."
+    - "Página par."
+    - "Continuo."
+    - "Salto de columna."
+  correcta: 2
+  explicacion: "El salto de sección Continuo inicia la nueva sección en la misma página y se usa a menudo para cambiar el número de columnas. Página siguiente y Página par empiezan la sección en otra página; el salto de columna no crea una sección."
+  fuente: "Soporte de Microsoft: insertar un salto de sección"
+  dificultad: 1
+
+- id: wd-03-q02
+  enunciado: "¿A partir de qué genera Word una tabla de contenido automática?"
+  opciones:
+    - "De los párrafos que tienen aplicados estilos de título."
+    - "De las entradas marcadas con Marcar entrada."
+    - "De los marcadores insertados en el documento."
+    - "De las palabras escritas en negrita."
+  correcta: 0
+  explicacion: "Word crea la tabla de contenido automática a partir de los títulos del documento, es decir, de los párrafos con estilos de título (Título 1, Título 2...). Las entradas marcadas con Marcar entrada sirven para el índice alfabético."
+  fuente: "Soporte de Microsoft: insertar una tabla de contenido"
+  dificultad: 1
+
+- id: wd-03-q03
+  enunciado: "¿Dónde aparecen las notas al final en un documento de Word?"
+  opciones:
+    - "En la parte inferior de la página donde está la referencia."
+    - "En el margen derecho, junto al texto comentado."
+    - "En el encabezado de la página siguiente."
+    - "Al final del documento."
+  correcta: 3
+  explicacion: "Las notas al final se muestran al final del documento, mientras que las notas al pie aparecen en la parte inferior de la página. Ambas se insertan desde la pestaña Referencias."
+  fuente: "Soporte de Microsoft: insertar notas al pie y notas al final en Word"
+  dificultad: 1
+
+- id: wd-03-q04
+  enunciado: "¿En qué pestaña de Word está el botón Iniciar combinación de correspondencia?"
+  opciones:
+    - "Referencias."
+    - "Correspondencia."
+    - "Insertar."
+    - "Revisar."
+  correcta: 1
+  explicacion: "La combinación de correspondencia se gestiona en la pestaña Correspondencia: Iniciar combinación de correspondencia, Seleccionar destinatarios, Insertar campo combinado, Vista previa de resultados y Finalizar y combinar. Esa pestaña también sirve para sobres y etiquetas."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado de Word (pestaña Correspondencia)"
+  dificultad: 1
+
+- id: wd-03-q05
+  enunciado: "Un documento empieza con una portada en la que no debe aparecer el número de página. ¿Qué opción de encabezados y pies hay que activar?"
+  opciones:
+    - "Primera página diferente."
+    - "Páginas pares e impares diferentes."
+    - "Vincular al anterior."
+    - "Mostrar texto del documento."
+  correcta: 0
+  explicacion: "Primera página diferente permite que la primera página tenga un encabezado y pie propios o ninguno, de modo que el número no se ve en ella. Páginas pares e impares diferentes distingue las páginas pares de las impares."
+  fuente: "Soporte de Microsoft: insertar números de página"
+  dificultad: 2
+
+- id: wd-03-q06
+  enunciado: "Un documento tiene dos secciones y se quiere un encabezado distinto en la segunda. Una vez en el encabezado de la segunda sección, ¿qué hay que hacer?"
+  opciones:
+    - "Activar Páginas pares e impares diferentes."
+    - "Insertar un salto de página antes del encabezado."
+    - "Desactivar Vincular al anterior."
+    - "Activar Primera página diferente en la primera sección."
+  correcta: 2
+  explicacion: "Por defecto las secciones están vinculadas y el encabezado de una pasa a la siguiente. Para que la segunda sección tenga uno distinto hay que desactivar Vincular al anterior en su encabezado. Si el botón está atenuado es que no existe salto de sección."
+  fuente: "Soporte de Microsoft: Vincular al anterior"
+  dificultad: 2
+
+- id: wd-03-q07
+  enunciado: "¿Qué ocurre al pulsar la tecla Tab con el cursor en la última celda de una tabla de Word?"
+  opciones:
+    - "Se inserta una tabulación dentro de la celda."
+    - "El cursor sale de la tabla y pasa al párrafo siguiente."
+    - "Se selecciona la tabla completa."
+    - "Se añade una fila nueva al final de la tabla."
+  correcta: 3
+  explicacion: "Tab pasa a la celda siguiente y, en la última celda, añade una fila nueva al final de la tabla. Para insertar una tabulación dentro de una celda se usa Ctrl+Tab."
+  fuente: "Soporte de Microsoft: métodos abreviados de teclado (trabajar con tablas)"
+  dificultad: 2
+
+- id: wd-03-q08
+  enunciado: "En Finalizar y combinar, ¿qué hace la opción Editar documentos individuales?"
+  opciones:
+    - "Abre el origen de datos para corregir los registros."
+    - "Crea un documento nuevo con todas las copias combinadas, que se puede revisar."
+    - "Envía cada copia combinada por correo electrónico a su destinatario."
+    - "Guarda cada copia combinada como un archivo independiente en la carpeta Documentos."
+  correcta: 1
+  explicacion: "Editar documentos individuales genera un documento nuevo con todas las cartas (o sobres, etiquetas...) ya combinadas, que se puede revisar y modificar antes de imprimir. Las otras opciones de Finalizar y combinar son Imprimir documentos y Enviar mensajes de correo electrónico."
+  fuente: "Soporte de Microsoft: usar combinación de correspondencia para personalizar cartas"
+  dificultad: 2
+
+- id: wd-03-q09
+  enunciado: "Se inserta un salto de sección Página impar al final de la página 3. ¿En qué página empieza la nueva sección?"
+  opciones:
+    - "En la página 3."
+    - "En la página 5."
+    - "En la página 4."
+    - "En la página 7."
+  correcta: 1
+  explicacion: "El salto de sección Página impar inicia la nueva sección en la siguiente página impar. Después de la página 3, la siguiente impar es la 5. Con un salto Página par, la sección empezaría en la 4."
+  fuente: "Soporte de Microsoft: insertar un salto de sección"
+  dificultad: 3
+
+- id: wd-03-q10
+  enunciado: "Un documento usa Primera página diferente para la portada y se quiere que la segunda página muestre el número 1. ¿Qué valor se pone en Iniciar en, dentro de Formato del número de página?"
+  opciones:
+    - "1"
+    - "2"
+    - "-1"
+    - "0"
+  correcta: 3
+  explicacion: "Si la numeración empieza en 0, la portada cuenta como página 0 (y no muestra número por tener Primera página diferente) y la segunda página muestra el 1."
+  fuente: "Soporte de Microsoft: insertar números de página"
+  dificultad: 3
+
+- id: wd-03-q11
+  enunciado: "Para crear un índice alfabético de términos con sus números de página, ¿qué hay que hacer antes de usar Referencias > Insertar índice?"
+  opciones:
+    - "Marcar las entradas con Referencias > Marcar entrada."
+    - "Aplicar el estilo Título 1 a cada término del índice."
+    - "Insertar un marcador con Insertar > Marcador en cada término."
+    - "Poner una nota al pie en cada término con Referencias."
+  correcta: 0
+  explicacion: "Para el índice se marcan primero las entradas con Marcar entrada, que inserta un campo XE oculto; después Insertar índice reúne las entradas, las ordena alfabéticamente y añade sus números de página. Los estilos de título se usan para la tabla de contenido."
+  fuente: "Soporte de Microsoft: crear y actualizar un índice en Word"
+  dificultad: 2
+
+- id: wd-03-q12
+  enunciado: "Después de crear la tabla de contenido se añaden dos apartados nuevos con estilo Título 2. Al actualizar la tabla, ¿qué opción hay que elegir para que aparezcan?"
+  opciones:
+    - "Actualizar solo los números de página."
+    - "Insertar una tabla de contenido manual."
+    - "Actualizar toda la tabla."
+    - "Marcar entrada en cada apartado nuevo."
+  correcta: 2
+  explicacion: "Actualizar solo los números de página no añade títulos nuevos: para incluirlos hay que actualizar toda la tabla. Una tabla de contenido manual no se basa en los títulos y no se actualiza."
+  fuente: "Soporte de Microsoft: insertar una tabla de contenido"
+  dificultad: 3

@@ -1,0 +1,155 @@
+- id: gp-08-q01
+  enunciado: "Según el artículo 40.1.c) de la LGP, en los créditos para operaciones de capital se distinguirán:"
+  opciones:
+    - "Los activos financieros y los pasivos financieros."
+    - "Los gastos de personal y los gastos financieros."
+    - "Los gastos corrientes en bienes y servicios y las transferencias."
+    - "Las inversiones reales y las transferencias de capital."
+  correcta: 3
+  explicacion: "Las operaciones de capital son las inversiones reales (capítulo 6) y las transferencias de capital (capítulo 7). Activos y pasivos financieros son operaciones financieras (capítulos 8 y 9)."
+  fuente: "LGP, art. 40.1.c)"
+  cita: "En los créditos para operaciones de capital se distinguirán las inversiones reales y las transferencias de capital."
+  dificultad: 1
+
+- id: gp-08-q02
+  enunciado: "Según el código de la clasificación económica de los gastos (Resolución de 20 de enero de 2014), la adquisición de bienes fungibles, de duración previsiblemente inferior al ejercicio y no inventariables se imputa al capítulo:"
+  opciones:
+    - "2."
+    - "6."
+    - "4."
+    - "8."
+  correcta: 0
+  explicacion: "Se imputan al capítulo 2 los bienes fungibles, de duración previsiblemente inferior al ejercicio, no inventariables o de gasto previsiblemente reiterativo. Basta con que reúnan alguna de esas características."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, capítulo 2"
+  cita: "Tener una duración previsiblemente inferior al ejercicio presupuestario"
+  dificultad: 1
+
+- id: gp-08-q03
+  enunciado: "Según el código de la clasificación económica de los gastos, los pagos sin contrapartida directa de los receptores, que los destinan a financiar gastos de naturaleza corriente, se imputan al capítulo de:"
+  opciones:
+    - "Gastos corrientes en bienes y servicios."
+    - "Transferencias corrientes."
+    - "Transferencias de capital."
+    - "Gastos financieros."
+  correcta: 1
+  explicacion: "Son transferencias corrientes (capítulo 4). Si el receptor destina los fondos a operaciones de capital, la transferencia es de capital (capítulo 7)."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, capítulo 4"
+  cita: "sin contrapartida directa por parte de los agentes receptores, los cuales destinan estos fondos a financiar gastos de naturaleza corriente"
+  dificultad: 1
+
+- id: gp-08-q04
+  enunciado: "Según el artículo 2.1 de la Ley General de Subvenciones, uno de los requisitos para que una disposición dineraria sea subvención es:"
+  opciones:
+    - "Que el beneficiario sea siempre una persona jurídica pública."
+    - "Que se conceda siempre mediante convocatoria pública previa."
+    - "Que se entregue sin contraprestación directa del beneficiario."
+    - "Que su importe esté fijado en la Ley de Presupuestos."
+  correcta: 2
+  explicacion: "Los requisitos son: entrega sin contraprestación directa, sujeción a un objetivo, proyecto, actividad, comportamiento o situación, y finalidad de fomento de una actividad de utilidad pública o interés social. El beneficiario puede ser público o privado."
+  fuente: "LGS, art. 2.1.a)"
+  cita: "Que la entrega se realice sin contraprestación directa de los beneficiarios."
+  dificultad: 1
+
+- id: gp-08-q05
+  enunciado: "Según el código de la clasificación económica de los gastos, a efectos del capítulo de inversiones reales, un gasto se considera amortizable cuando:"
+  opciones:
+    - "Su importe supera el umbral que fije la Intervención General."
+    - "Se paga en varias anualidades presupuestarias sucesivas."
+    - "Contribuye a mantener la actividad del sujeto en ejercicios futuros."
+    - "Se financia con transferencias de capital recibidas del Estado."
+  correcta: 2
+  explicacion: "Es amortizable el gasto que contribuye al mantenimiento de la actividad del sujeto que lo realiza en ejercicios futuros. Los gastos inmateriales amortizables van al capítulo 6."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, capítulo 6"
+  cita: "Un gasto se considerará amortizable cuando contribuya al mantenimiento de la actividad del sujeto que lo realiza en ejercicios futuros."
+  dificultad: 2
+
+- id: gp-08-q06
+  enunciado: "Según el código de la clasificación económica de los gastos, como norma general, las grandes reparaciones que alargan la vida útil del bien se imputan:"
+  opciones:
+    - "Al artículo 21 del capítulo 2, Reparaciones, mantenimiento y conservación."
+    - "Al capítulo 7, Transferencias de capital."
+    - "Al artículo 22 del capítulo 2, Material, suministros y otros."
+    - "Al capítulo 6, Inversiones reales."
+  correcta: 3
+  explicacion: "Las reparaciones ordinarias van al artículo 21, pero las grandes reparaciones que aumentan la productividad, capacidad, rendimiento, eficiencia o vida útil del bien se imputan al capítulo 6."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, artículo 21"
+  cita: "Como norma general las grandes reparaciones que supongan un incremento de la productividad, capacidad, rendimiento, eficiencia o alargamiento de la vida útil del bien se imputarán al capítulo 6."
+  dificultad: 2
+
+- id: gp-08-q07
+  enunciado: "Según el código de la clasificación económica de los gastos, las transferencias y subvenciones, tanto dinerarias como en especie, se imputan:"
+  opciones:
+    - "En función del beneficiario final de las mismas."
+    - "En función del órgano que las concede."
+    - "En función del intermediario que las distribuye."
+    - "En función del momento en que se pagan."
+  correcta: 0
+  explicacion: "Se imputan según el beneficiario final. Por eso los artículos de los capítulos 4 y 7 se ordenan por agente receptor: comunidades autónomas, entidades locales, empresas privadas, familias, exterior, etc."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, capítulos 4 y 7"
+  cita: "se imputarán en función del beneficiario final de las mismas"
+  dificultad: 2
+
+- id: gp-08-q08
+  enunciado: "Según la regla 77 de la Instrucción de operatoria contable, en la tramitación de un contrato el Servicio gestor expide el documento D:"
+  opciones:
+    - "Al inicio del expediente de contratación."
+    - "Cuando se formaliza el contrato."
+    - "Cuando se aprueba el expediente de gasto."
+    - "Cuando el contratista justifica la prestación."
+  correcta: 1
+  explicacion: "Al iniciar el expediente se expide un RC; al aprobar el gasto, un A; al formalizar el contrato, un D; y, justificada la prestación, un OK (regla 78)."
+  fuente: "Instrucción de operatoria contable, regla 77.2"
+  cita: "Cuando se formalicen los contratos, el Servicio gestor competente expedirá el respectivo documento D"
+  dificultad: 2
+
+- id: gp-08-q09
+  enunciado: "Según la regla 83 de la Instrucción de operatoria contable, una vez dictado el acuerdo de concesión de una subvención nominativa, el Servicio gestor formula:"
+  opciones:
+    - "Un documento AD o ADOK."
+    - "Un documento RC de ejercicios posteriores."
+    - "Un documento A, previo a la convocatoria."
+    - "Un documento D, sin fase de aprobación."
+  correcta: 0
+  explicacion: "Tras el acuerdo de concesión se expide un AD o un ADOK. Si se expidió AD, al vencimiento de las obligaciones se formulan los documentos OK. En las nominativas no hay convocatoria."
+  fuente: "Instrucción de operatoria contable, regla 83.3"
+  cita: "el Servicio gestor formulará un documento AD o ADOK"
+  dificultad: 2
+
+- id: gp-08-q10
+  enunciado: "Según el código de la clasificación económica de los gastos, los gastos de un ejercicio no materializados en activos pero susceptibles de producir efectos en varios ejercicios futuros, como las campañas de promoción de turismo, se imputan:"
+  opciones:
+    - "Al capítulo 2, como trabajos realizados por otras empresas."
+    - "Al capítulo 4, como transferencias corrientes."
+    - "Al capítulo 6, como inversiones de carácter inmaterial."
+    - "Al capítulo 7, como transferencias de capital."
+  correcta: 2
+  explicacion: "El artículo 64 del capítulo 6 recoge los gastos de inversiones de carácter inmaterial: campañas de promoción, ferias, exposiciones, estudios y trabajos técnicos, investigación y desarrollo, etc."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, artículo 64"
+  cita: "susceptibles de producir sus efectos en varios ejercicios futuros, tales como campañas de promoción de turismo"
+  dificultad: 3
+
+- id: gp-08-q11
+  enunciado: "Según el código de la clasificación económica de los gastos, los gastos concertados en la modalidad de leasing cuando no se vaya a ejercitar la opción de compra se imputan:"
+  opciones:
+    - "Al capítulo 6, por el importe total de las cuotas."
+    - "Al capítulo 3, por el importe total de las cuotas."
+    - "Al capítulo 8, como activos financieros."
+    - "Al capítulo 2, como arrendamientos y cánones."
+  correcta: 3
+  explicacion: "El artículo 20 del capítulo 2 incluye el leasing cuando no se va a ejercitar la opción de compra. Si se transfieren los riesgos y ventajas de la propiedad, y especialmente si se ejercita la opción, va al capítulo 6 la parte de recuperación del coste, y la carga financiera a gastos financieros."
+  fuente: "Resolución de 20 de enero de 2014, anexo IV, artículo 20"
+  cita: "los gastos concertados bajo la modalidad de «leasing», siempre que no se vaya a ejercitar la opción de compra"
+  dificultad: 3
+
+- id: gp-08-q12
+  enunciado: "Según el artículo 2.4 de la Ley General de Subvenciones, no tienen carácter de subvención:"
+  opciones:
+    - "Las ayudas concedidas por convocatoria pública a empresas privadas."
+    - "Las prestaciones derivadas del sistema de clases pasivas del Estado."
+    - "Las becas de estudio concedidas por concurrencia competitiva."
+    - "Las subvenciones nominativas previstas en los Presupuestos."
+  correcta: 1
+  explicacion: "El art. 2.4 excluye, entre otras, las prestaciones de la Seguridad Social, las de clases pasivas, pensiones de guerra y por actos de terrorismo, y los beneficios fiscales. Las pensiones de clases pasivas se imputan al capítulo 4 como prestaciones sociales."
+  fuente: "LGS, art. 2.4.e)"
+  cita: "Las prestaciones derivadas del sistema de clases pasivas del Estado"
+  dificultad: 3

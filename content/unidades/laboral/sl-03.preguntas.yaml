@@ -1,0 +1,155 @@
+- id: sl-03-q01
+  enunciado: "Según el artículo 11.1 del TREBEP, el personal laboral presta servicios retribuidos por las Administraciones Públicas en virtud de:"
+  opciones:
+    - "Un nombramiento legal de carácter estatutario."
+    - "Un nombramiento temporal por razones de urgencia."
+    - "Un contrato administrativo de servicios profesionales."
+    - "Un contrato de trabajo formalizado por escrito."
+  correcta: 3
+  explicacion: "El art. 11.1 TREBEP define al personal laboral como el que, en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. El nombramiento es propio de los funcionarios."
+  fuente: "TREBEP, art. 11.1"
+  cita: "Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito"
+  dificultad: 1
+
+- id: sl-03-q02
+  enunciado: "Además de los principios de igualdad, mérito y capacidad, los procedimientos de selección del personal laboral temporal se rigen por el principio de:"
+  opciones:
+    - "Antigüedad en la Administración."
+    - "Celeridad."
+    - "Libre designación por el órgano."
+    - "Confianza o asesoramiento especial."
+  correcta: 1
+  explicacion: "El art. 11.3 TREBEP añade, para el personal laboral temporal, el principio de celeridad, con la finalidad de atender razones expresamente justificadas de necesidad y urgencia."
+  fuente: "TREBEP, art. 11.3"
+  cita: "En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad"
+  dificultad: 1
+
+- id: sl-03-q03
+  enunciado: "Según el artículo 61.7 del TREBEP, los sistemas selectivos del personal laboral fijo son:"
+  opciones:
+    - "Oposición, concurso-oposición o concurso de valoración de méritos."
+    - "Solo oposición y concurso-oposición, salvo que una ley disponga otra cosa."
+    - "Libre designación, concurso u oposición, a elección del órgano convocante."
+    - "Exclusivamente el concurso de valoración de méritos de los aspirantes."
+  correcta: 0
+  explicacion: "El art. 61.7 TREBEP admite para el personal laboral fijo la oposición, el concurso-oposición y el concurso de valoración de méritos. Para los funcionarios de carrera, el concurso solo cabe excepcionalmente y en virtud de ley (art. 61.6)."
+  fuente: "TREBEP, art. 61.7"
+  cita: "Los sistemas selectivos de personal laboral fijo serán los de oposición, concurso-oposición, con las características establecidas en el apartado anterior, o concurso de valoración de méritos."
+  dificultad: 1
+
+- id: sl-03-q04
+  enunciado: "Los extranjeros con residencia legal en España pueden acceder a las Administraciones Públicas:"
+  opciones:
+    - "Como funcionarios de carrera, en igualdad con los españoles."
+    - "Solo como funcionarios interinos y por razones de urgencia."
+    - "Como personal laboral, en igualdad de condiciones que los españoles."
+    - "Como personal eventual, en puestos de confianza o asesoramiento."
+  correcta: 2
+  explicacion: "El art. 57.4 TREBEP permite a los extranjeros con residencia legal en España acceder como personal laboral en igualdad de condiciones que los españoles. El acceso como funcionario se limita a los nacionales de la Unión Europea y asimilados (art. 57.1 a 3)."
+  fuente: "TREBEP, art. 57.4"
+  cita: "los extranjeros con residencia legal en España podrán acceder a las Administraciones Públicas, como personal laboral, en igualdad de condiciones que los españoles"
+  dificultad: 1
+
+- id: sl-03-q05
+  enunciado: "Según el artículo 7 del TREBEP, el personal laboral al servicio de las Administraciones públicas se rige:"
+  opciones:
+    - "Exclusivamente por el TREBEP y por sus normas reglamentarias de desarrollo."
+    - "Por el Derecho administrativo y, de forma supletoria, por los convenios colectivos."
+    - "Por la legislación laboral, los convenios y los preceptos del TREBEP que lo dispongan."
+    - "Solo por el Estatuto de los Trabajadores y por su contrato individual de trabajo."
+  correcta: 2
+  explicacion: "El art. 7 TREBEP dispone que el personal laboral se rige por la legislación laboral, por las demás normas convencionalmente aplicables y por los preceptos del Estatuto que así lo dispongan."
+  fuente: "TREBEP, art. 7"
+  cita: "se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan"
+  dificultad: 2
+
+- id: sl-03-q06
+  enunciado: "En la Administración General del Estado, los órganos de selección de personal laboral deben estar formados por:"
+  opciones:
+    - "Un número impar de miembros, al menos uno a propuesta de los trabajadores."
+    - "Un número par de miembros, la mitad de ellos a propuesta de los sindicatos más representativos."
+    - "Un número impar de miembros, todos funcionarios del Departamento."
+    - "Cinco miembros como máximo, sin representación de los trabajadores."
+  correcta: 0
+  explicacion: "El art. 30 del Reglamento General de Ingreso exige un número impar de miembros, uno de los cuales, al menos, designado a propuesta de la representación de los trabajadores."
+  fuente: "RD 364/1995, art. 30"
+  cita: "deberán estar formados por un número impar de miembros, uno de los cuales, al menos, será designado a propuesta de la representación de los trabajadores"
+  dificultad: 2
+
+- id: sl-03-q07
+  enunciado: "Según el artículo 96.1.b del TREBEP, el despido disciplinario del personal laboral:"
+  opciones:
+    - "Puede sancionar tanto faltas graves como muy graves."
+    - "Solo procede si existe una sentencia penal firme."
+    - "No comporta inhabilitación posterior de ningún tipo."
+    - "Solo puede sancionar la comisión de faltas muy graves."
+  correcta: 3
+  explicacion: "El despido disciplinario solo puede sancionar faltas muy graves y comporta la inhabilitación para ser titular de un nuevo contrato de trabajo con funciones similares a las que se desempeñaban."
+  fuente: "TREBEP, art. 96.1.b"
+  cita: "Despido disciplinario del personal laboral, que sólo podrá sancionar la comisión de faltas muy graves"
+  dificultad: 2
+
+- id: sl-03-q08
+  enunciado: "Si se declara improcedente el despido de un trabajador laboral fijo acordado por una falta muy grave tras expediente disciplinario:"
+  opciones:
+    - "La Administración elige entre readmitirlo o indemnizarlo."
+    - "Procede la readmisión del personal laboral fijo."
+    - "Procede únicamente una indemnización tasada."
+    - "El trabajador pasa a la situación de excedencia forzosa."
+  correcta: 1
+  explicacion: "El art. 96.2 TREBEP establece que procederá la readmisión del personal laboral fijo cuando sea declarado improcedente el despido acordado por una falta muy grave tras expediente disciplinario."
+  fuente: "TREBEP, art. 96.2"
+  cita: "Procederá la readmisión del personal laboral fijo cuando sea declarado improcedente el despido acordado como consecuencia de la incoación de un expediente disciplinario por la comisión de una falta muy grave."
+  dificultad: 2
+
+- id: sl-03-q09
+  enunciado: "Según el artículo 2.2 de la Ley 53/1984, de Incompatibilidades, en su ámbito de aplicación se entiende incluido:"
+  opciones:
+    - "Solo el personal funcionario de carrera, excluidos el interino y el laboral."
+    - "Todo el personal, sea cual sea la naturaleza de su relación de empleo."
+    - "El personal laboral solo cuando su convenio colectivo lo prevea."
+    - "El personal funcionario y el eventual, pero no el laboral."
+  correcta: 1
+  explicacion: "El art. 2.2 incluye a todo el personal, cualquiera que sea la naturaleza jurídica de la relación de empleo; por tanto, también al personal laboral. El IV Convenio único se remite además a esta legislación (art. 92)."
+  fuente: "Ley 53/1984, art. 2.2"
+  cita: "se entenderá incluido todo el personal, cualquiera que sea la naturaleza jurídica de la relación de empleo"
+  dificultad: 2
+
+- id: sl-03-q10
+  enunciado: "Quien accede a un nuevo puesto del sector público incompatible con el que venía desempeñando y no ejercita la opción en el plazo de toma de posesión:"
+  opciones:
+    - "Se entiende que opta por el puesto que venía desempeñando."
+    - "Pierde los dos puestos y pasa a la situación de suspensión de funciones."
+    - "Puede compatibilizar ambos hasta que se resuelva su situación."
+    - "Opta por el nuevo puesto y queda en excedencia voluntaria en el otro."
+  correcta: 3
+  explicacion: "Según el art. 10 de la Ley 53/1984, a falta de opción en plazo se entiende que se opta por el nuevo puesto, pasando a excedencia voluntaria en el que se venía desempeñando."
+  fuente: "Ley 53/1984, art. 10"
+  cita: "A falta de opción en el plazo señalado se entenderá que optan por el nuevo puesto, pasando a la situación de excedencia voluntaria en los que vinieran desempeñando."
+  dificultad: 3
+
+- id: sl-03-q11
+  enunciado: "Sobre la compatibilidad entre un puesto de trabajo en el sector público y la pensión de jubilación, la Ley 53/1984 establece que:"
+  opciones:
+    - "En el ámbito laboral, la jubilación parcial es compatible con un puesto a tiempo parcial."
+    - "La pensión de jubilación es compatible con cualquier puesto público a tiempo parcial."
+    - "La pensión de jubilación se extingue definitivamente al ocupar un puesto público."
+    - "Solo es incompatible la pensión de Clases Pasivas, no la del Régimen General."
+  correcta: 0
+  explicacion: "El art. 3.2 declara incompatible el puesto público con la pensión de jubilación de Derechos Pasivos o de cualquier régimen público de Seguridad Social, que queda en suspenso (no se extingue). Por excepción, en el ámbito laboral, la pensión de jubilación parcial es compatible con un puesto a tiempo parcial."
+  fuente: "Ley 53/1984, art. 3.2"
+  cita: "Por excepción, en el ámbito laboral, será compatible la pensión de jubilación parcial con un puesto de trabajo a tiempo parcial."
+  dificultad: 3
+
+- id: sl-03-q12
+  enunciado: "En la Administración del Estado, los puestos son con carácter general de funcionarios. ¿Cuál de los siguientes puede desempeñarse por personal laboral según el artículo 15.1.c de la Ley 30/1984?"
+  opciones:
+    - "Los puestos de inspección que implican el ejercicio de potestades públicas."
+    - "Los puestos de jefatura de las unidades administrativas de servicios centrales."
+    - "Los puestos con funciones auxiliares de carácter instrumental y apoyo administrativo."
+    - "Los puestos de gestión y recaudación de recursos de las entidades gestoras."
+  correcta: 2
+  explicacion: "El art. 15.1.c de la Ley 30/1984 enumera las excepciones a la regla general; entre ellas, los puestos con funciones auxiliares de carácter instrumental y apoyo administrativo. Las funciones que implican potestades públicas corresponden siempre a funcionarios (art. 9.2 TREBEP)."
+  fuente: "Ley 30/1984, art. 15.1.c"
+  cita: "Los puestos con funciones auxiliares de carácter instrumental y apoyo administrativo."
+  dificultad: 3

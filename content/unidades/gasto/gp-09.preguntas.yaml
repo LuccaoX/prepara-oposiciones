@@ -1,0 +1,155 @@
+- id: gp-09-q01
+  enunciado: "Según el artículo 1 del Real Decreto 725/1989, los anticipos de caja fija son:"
+  opciones:
+    - "Libramientos presupuestarios que deben justificarse en un plazo de tres meses."
+    - "Provisiones extrapresupuestarias y permanentes para gastos repetitivos."
+    - "Anticipos reintegrables de retribuciones concedidos al personal en activo."
+    - "Pagos en firme a los acreedores directos de gastos de menor cuantía."
+  correcta: 1
+  explicacion: "Son provisiones de fondos de carácter extrapresupuestario y permanente a Pagadurías, Cajas y Habilitaciones para gastos periódicos o repetitivos del capítulo 2. El propio artículo aclara que no son pagos a justificar."
+  fuente: "Real Decreto 725/1989, art. 1"
+  cita: "las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a Pagadurías, Cajas y Habilitaciones"
+  dificultad: 1
+
+- id: gp-09-q02
+  enunciado: "Según el Real Decreto 725/1989, la cuantía global de los anticipos de caja fija concedidos no puede exceder, sobre el total de créditos del capítulo de gastos corrientes en bienes y servicios del ministerio u organismo autónomo, del:"
+  opciones:
+    - "5 por 100."
+    - "10 por 100."
+    - "7 por 100."
+    - "14 por 100."
+  correcta: 2
+  explicacion: "El límite general es el 7 por 100 de los créditos del capítulo 2. El 14 por 100 es el máximo que la LGP permite a la Agencia Española de Cooperación Internacional."
+  fuente: "Real Decreto 725/1989, art. 2.2"
+  cita: "La cuantía global de los anticipos de Caja fija concedidos no podrá exceder del 7 por 100"
+  dificultad: 1
+
+- id: gp-09-q03
+  enunciado: "Según el artículo 79.4 de la LGP, con carácter general, el plazo de rendición de las cuentas justificativas de los pagos a justificar es de:"
+  opciones:
+    - "Tres meses."
+    - "Un mes."
+    - "Seis meses."
+    - "Doce meses."
+  correcta: 0
+  explicacion: "El plazo general es de tres meses; seis en expropiaciones y pagos en el extranjero. Excepcionalmente pueden ampliarse a seis y doce meses, respectivamente."
+  fuente: "LGP, art. 79.4"
+  cita: "El plazo de rendición de las cuentas será de tres meses"
+  dificultad: 1
+
+- id: gp-09-q04
+  enunciado: "Según el Real Decreto 640/1987, las órdenes de pago a justificar se expiden a favor de:"
+  opciones:
+    - "El acreedor final de cada uno de los gastos."
+    - "La Dirección General del Tesoro y Política Financiera."
+    - "La Intervención Delegada del departamento gestor."
+    - "Las Cajas pagadoras de los ministerios y organismos."
+  correcta: 3
+  explicacion: "Se expiden a favor de las Cajas pagadoras, al frente de cada una de las cuales hay un Cajero pagador con nombramiento expreso. La Caja paga después a los acreedores finales."
+  fuente: "Real Decreto 640/1987, art. 4.1"
+  cita: "se expedirán a favor de las Cajas pagadoras que a este efecto se crearán en los Ministerios y Organismos autónomos"
+  dificultad: 1
+
+- id: gp-09-q05
+  enunciado: "Según el Real Decreto 725/1989, con cargo al anticipo de caja fija no pueden realizarse pagos individualizados superiores a 5.000 euros, excepto, entre otros, los destinados a:"
+  opciones:
+    - "Material de oficina no inventariable."
+    - "Indemnizaciones por razón del servicio."
+    - "Reparación y conservación de edificios."
+    - "Arrendamiento de edificios y locales."
+  correcta: 1
+  explicacion: "Las excepciones al límite de 5.000 euros son los gastos de teléfono, energía eléctrica, combustibles e indemnizaciones por razón del servicio. Además, no pueden acumularse varios gastos en un justificante ni fraccionarse un gasto."
+  fuente: "Real Decreto 725/1989, art. 2.3"
+  cita: "excepto los destinados a gastos de teléfono, energía eléctrica, combustibles o indemnizaciones por razón del servicio"
+  dificultad: 2
+
+- id: gp-09-q06
+  enunciado: "Según el artículo 79.4 de la LGP, las cuentas de los pagos a justificar correspondientes a expropiaciones y a pagos en el extranjero pueden rendirse en el plazo de:"
+  opciones:
+    - "Tres meses."
+    - "Un año."
+    - "Dos meses."
+    - "Seis meses."
+  correcta: 3
+  explicacion: "Para expropiaciones y pagos en el extranjero el plazo es de seis meses, que excepcionalmente puede ampliarse a doce. El plazo general es de tres meses, ampliable a seis."
+  fuente: "LGP, art. 79.4"
+  cita: "excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses"
+  dificultad: 2
+
+- id: gp-09-q07
+  enunciado: "Según el Real Decreto 725/1989, los Cajeros pagadores rinden cuentas de los gastos atendidos con anticipos de caja fija a medida que sus necesidades de tesorería aconsejen la reposición de fondos y, necesariamente:"
+  opciones:
+    - "En el mes de diciembre de cada año."
+    - "En el mes de junio de cada año."
+    - "Al cierre de cada trimestre natural."
+    - "En enero del ejercicio siguiente."
+  correcta: 0
+  explicacion: "La rendición es obligatoria, en todo caso, en diciembre, para que los gastos se apliquen al presupuesto del año en que se realizan."
+  fuente: "Real Decreto 725/1989, art. 7.1"
+  cita: "necesariamente, en el mes de diciembre de cada año"
+  dificultad: 2
+
+- id: gp-09-q08
+  enunciado: "Según la regla 29 de la Instrucción de operatoria contable, las propuestas de pago a justificar se contabilizan mediante:"
+  opciones:
+    - "Un documento AD a favor del acreedor final."
+    - "Un documento RC a favor de la Unidad Central de Caja."
+    - "Un documento ADOK u OK a favor de la Caja Pagadora."
+    - "Una propuesta de pago no presupuestaria."
+  correcta: 2
+  explicacion: "Se contabilizan con ADOK u OK a favor de la Caja Pagadora que pagará a los acreedores finales. La propuesta de pago no presupuestaria es la que se usa para constituir o aumentar el anticipo de caja fija (regla 35)."
+  fuente: "Instrucción de operatoria contable, regla 29.1"
+  cita: "La contabilización de propuestas de pago a justificar se realizará mediante documento ADOK, o, en su caso, OK, expedido a favor de la Caja Pagadora"
+  dificultad: 2
+
+- id: gp-09-q09
+  enunciado: "Según el artículo 79.6 de la LGP, la aprobación o reparo de la cuenta justificativa de los pagos a justificar por la autoridad competente debe llevarse a cabo en el curso de:"
+  opciones:
+    - "El mes siguiente a la aportación de los justificantes."
+    - "Los dos meses siguientes a la aportación de los justificantes."
+    - "Los tres meses siguientes a la aportación de los justificantes."
+    - "Los seis meses siguientes al cierre del ejercicio."
+  correcta: 1
+  explicacion: "La aprobación o el reparo debe producirse en los dos meses siguientes a la fecha de aportación de los documentos justificativos."
+  fuente: "LGP, art. 79.6"
+  cita: "En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos"
+  dificultad: 2
+
+- id: gp-09-q10
+  enunciado: "Según el Real Decreto 725/1989, establecido el sistema de anticipos de caja fija, no pueden tramitarse libramientos aplicados al presupuesto a favor de perceptores directos, salvo los de reposición del anticipo, por importe inferior a:"
+  opciones:
+    - "5.000 euros."
+    - "3.000 euros."
+    - "1.000 euros."
+    - "600 euros."
+  correcta: 3
+  explicacion: "Por debajo de 600 euros, esos gastos deben pagarse con el anticipo de caja fija. Los 5.000 euros son el máximo de cada pago individualizado con cargo al anticipo."
+  fuente: "Real Decreto 725/1989, art. 2.3"
+  cita: "por importe inferior a 600 euros"
+  dificultad: 3
+
+- id: gp-09-q11
+  enunciado: "Según el Real Decreto 640/1987, el efectivo que se autorice en las Cajas pagadoras para indemnizaciones por razón de servicio y otras atenciones de menor cuantía no puede exceder de:"
+  opciones:
+    - "Los pagos que se prevea realizar durante un mes."
+    - "El 7 por 100 de los créditos del capítulo 2."
+    - "Los pagos que se prevea realizar durante un trimestre."
+    - "5.000 euros por cada Caja pagadora."
+  correcta: 0
+  explicacion: "El efectivo no puede exceder de los pagos previstos durante un mes, y de su custodia responde directamente el Cajero pagador."
+  fuente: "Real Decreto 640/1987, art. 7.2"
+  cita: "que no podrán exceder de los pagos que se prevea realizar durante un mes"
+  dificultad: 3
+
+- id: gp-09-q12
+  enunciado: "Según el artículo 79.3 de la LGP, la cantidad no invertida de los libramientos a justificar en el ejercicio en que se aprobaron:"
+  opciones:
+    - "Puede aplicarse a gastos del ejercicio siguiente sin más trámite."
+    - "Se incorpora al anticipo de caja fija de la Caja pagadora."
+    - "Se justifica con carta de pago de su reintegro al Tesoro."
+    - "Queda en la Caja pagadora hasta la siguiente orden de pago."
+  correcta: 2
+  explicacion: "Con los libramientos a justificar solo se pagan obligaciones del ejercicio, y lo no invertido se justifica con la carta de pago de su reintegro al Tesoro por el cajero pagador. Solo para gastos en el extranjero puede el Consejo de Ministros acordar su uso en el ejercicio siguiente."
+  fuente: "LGP, art. 79.3"
+  cita: "será justificada mediante carta de pago demostrativa de su reintegro al tesoro público"
+  dificultad: 3

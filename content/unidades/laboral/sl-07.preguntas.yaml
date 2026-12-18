@@ -1,0 +1,155 @@
+- id: sl-07-q01
+  enunciado: "Según el artículo 205.1.a de la LGSS, aplicable plenamente a partir de 2027, la edad para acceder a la pensión de jubilación contributiva es:"
+  opciones:
+    - "Sesenta y cinco años, sea cual sea el periodo de cotización acreditado."
+    - "Sesenta y seis años, o sesenta y cuatro con treinta y cinco años cotizados."
+    - "Sesenta y ocho años, o sesenta y seis con cuarenta años cotizados."
+    - "Sesenta y siete años, o sesenta y cinco con 38 años y 6 meses cotizados."
+  correcta: 3
+  explicacion: "El art. 205.1.a exige 67 años, o 65 cuando se acrediten 38 años y 6 meses de cotización. La DT 7.ª aplicó esta regla de forma gradual; a partir de 2027 rige ya en su totalidad."
+  fuente: "LGSS, art. 205.1.a y DT 7.ª"
+  cita: "Haber cumplido sesenta y siete años de edad, o sesenta y cinco años cuando se acrediten treinta y ocho años y seis meses de cotización"
+  dificultad: 1
+
+- id: sl-07-q02
+  enunciado: "El período mínimo de cotización para la pensión de jubilación contributiva es de:"
+  opciones:
+    - "Quince años, dos de ellos dentro de los quince inmediatamente anteriores."
+    - "Diez años, dos de ellos dentro de los cinco inmediatamente anteriores."
+    - "Veinte años, cinco de ellos dentro de los diez inmediatamente anteriores."
+    - "Quince años, sin ningún requisito sobre los años más recientes."
+  correcta: 0
+  explicacion: "El art. 205.1.b exige quince años cotizados, de los cuales al menos dos deben estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho."
+  fuente: "LGSS, art. 205.1.b"
+  cita: "Tener cubierto un período mínimo de cotización de quince años, de los cuales al menos dos deberán estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho."
+  dificultad: 1
+
+- id: sl-07-q03
+  enunciado: "¿Qué prestación por muerte y supervivencia está destinada a hacer frente a los gastos de sepelio?"
+  opciones:
+    - "La indemnización a tanto alzado."
+    - "La prestación temporal de viudedad."
+    - "El auxilio por defunción."
+    - "El subsidio en favor de familiares."
+  correcta: 2
+  explicacion: "El art. 218 LGSS concede un auxilio por defunción para hacer frente a los gastos de sepelio a quien los haya soportado. La indemnización a tanto alzado se añade cuando la muerte se debe a accidente de trabajo o enfermedad profesional (art. 216.2)."
+  fuente: "LGSS, art. 218"
+  cita: "un auxilio por defunción para hacer frente a los gastos de sepelio a quien los haya soportado"
+  dificultad: 1
+
+- id: sl-07-q04
+  enunciado: "Según el artículo 263 de la LGSS, la protección por desempleo se estructura en dos niveles:"
+  opciones:
+    - "Básico y complementario, este último de carácter voluntario."
+    - "Contributivo y asistencial, ambos públicos y obligatorios."
+    - "Contributivo obligatorio y asistencial de carácter voluntario."
+    - "Un único nivel contributivo, gestionado por las mutuas."
+  correcta: 1
+  explicacion: "El art. 263.1 estructura la protección en un nivel contributivo y en un nivel asistencial, ambos de carácter público y obligatorio. El asistencial es complementario del contributivo."
+  fuente: "LGSS, art. 263.1"
+  cita: "La protección por desempleo se estructura en un nivel contributivo y en un nivel asistencial, ambos de carácter público y obligatorio."
+  dificultad: 1
+
+- id: sl-07-q05
+  enunciado: "Para calcular la pensión de jubilación contributiva, por los primeros quince años cotizados se aplica a la base reguladora:"
+  opciones:
+    - "El 40 por ciento."
+    - "El 50 por ciento."
+    - "El 60 por ciento."
+    - "El 26,92 por ciento."
+  correcta: 1
+  explicacion: "El art. 210.1.a atribuye el 50 % a los primeros quince años; los meses siguientes suman porcentajes adicionales hasta el 100 %. El 26,92 % es el porcentaje de quince años de servicios en Clases Pasivas, no en el Régimen General."
+  fuente: "LGSS, art. 210.1.a"
+  cita: "Por los primeros quince años cotizados, el 50 por ciento."
+  dificultad: 2
+
+- id: sl-07-q06
+  enunciado: "Si el causante estaba en alta y fallece por enfermedad común, para que nazca la pensión de viudedad debe haber cotizado:"
+  opciones:
+    - "Quince años a lo largo de toda su vida laboral."
+    - "Ciento ochenta días en los cinco años anteriores."
+    - "Quinientos días dentro de los cinco años anteriores."
+    - "Dos años dentro de los diez anteriores al fallecimiento."
+  correcta: 2
+  explicacion: "El art. 219.1 exige, si el causante estaba en alta o asimilada, quinientos días cotizados dentro de los cinco años inmediatamente anteriores. Los quince años se exigen cuando el causante no estaba en alta."
+  fuente: "LGSS, art. 219.1"
+  cita: "hubiera completado un período de cotización de quinientos días, dentro de los cinco años inmediatamente anteriores a la fecha del hecho causante de la pensión"
+  dificultad: 2
+
+- id: sl-07-q07
+  enunciado: "Según el artículo 223.1 de la LGSS, la pensión de viudedad:"
+  opciones:
+    - "Es compatible con cualesquiera rentas de trabajo."
+    - "Es incompatible con cualquier trabajo por cuenta ajena."
+    - "Solo es compatible con trabajos a tiempo parcial."
+    - "Solo es compatible con rentas inferiores al salario mínimo."
+  correcta: 0
+  explicacion: "El art. 223.1 declara la pensión de viudedad compatible con cualesquiera rentas de trabajo. Se extingue, en cambio, cuando el beneficiario contrae matrimonio o constituye pareja de hecho (art. 223.2)."
+  fuente: "LGSS, art. 223.1"
+  cita: "La pensión de viudedad será compatible con cualesquiera rentas de trabajo."
+  dificultad: 2
+
+- id: sl-07-q08
+  enunciado: "La cuantía de la prestación contributiva por desempleo se obtiene aplicando a la base reguladora:"
+  opciones:
+    - "El 80 % de la base durante toda la duración de la prestación."
+    - "El 60 % los seis primeros meses y el 50 % después."
+    - "El 75 % los primeros 180 días y el 60 % después."
+    - "El 70 % los primeros 180 días y el 60 % desde el día 181."
+  correcta: 3
+  explicacion: "El art. 270.2 fija el 70 % durante los ciento ochenta primeros días y el 60 % a partir del día ciento ochenta y uno, con los topes máximo y mínimo del art. 270.3."
+  fuente: "LGSS, art. 270.2"
+  cita: "el 70 por ciento durante los ciento ochenta primeros días y el 60 por ciento a partir del día ciento ochenta y uno"
+  dificultad: 2
+
+- id: sl-07-q09
+  enunciado: "La jubilación anticipada por voluntad del interesado permite adelantar la edad ordinaria como máximo:"
+  opciones:
+    - "Cuatro años, con 33 años cotizados."
+    - "Tres años, con 30 años cotizados."
+    - "Cinco años, con 38 años cotizados."
+    - "Dos años, con 35 años cotizados."
+  correcta: 3
+  explicacion: "El art. 208.1 exige una edad inferior en dos años, como máximo, a la ordinaria y 35 años de cotización efectiva. Los cuatro años de adelanto con 33 años cotizados corresponden a la jubilación anticipada por causa no imputable al trabajador (art. 207)."
+  fuente: "LGSS, art. 208.1"
+  cita: "Tener cumplida una edad que sea inferior en dos años, como máximo, a la edad que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a)"
+  dificultad: 2
+
+- id: sl-07-q10
+  enunciado: "¿En cuál de estos casos NO se encuentra el trabajador en situación legal de desempleo?"
+  opciones:
+    - "Extinción del contrato por causas objetivas."
+    - "Baja voluntaria sin causa prevista en la ley."
+    - "Fin del contrato temporal por sustitución."
+    - "Despido colectivo acordado por el empresario."
+  correcta: 1
+  explicacion: "El art. 267.2.a excluye a quienes cesan voluntariamente en el trabajo, salvo los supuestos de resolución voluntaria previstos en los arts. 40, 41.3, 49.1.m) y 50 ET. El despido colectivo, las causas objetivas y la expiración del contrato temporal sí son situaciones legales de desempleo (art. 267.1.a)."
+  fuente: "LGSS, art. 267.2.a"
+  cita: "a) Cuando cesen voluntariamente en el trabajo, salvo lo previsto en el apartado 1.a) 5.º."
+  dificultad: 3
+
+- id: sl-07-q11
+  enunciado: "Según la escala del artículo 269.1 de la LGSS, el período mínimo de cotización que da derecho a la prestación contributiva por desempleo y su duración son:"
+  opciones:
+    - "360 días cotizados en los seis años anteriores, que dan 120 días de prestación."
+    - "180 días cotizados en los cuatro años anteriores, que dan 90 días de prestación."
+    - "360 días cotizados en los seis años anteriores, que dan 180 días de prestación."
+    - "720 días cotizados en los seis años anteriores, que dan 720 días de prestación."
+  correcta: 0
+  explicacion: "La escala del art. 269.1 empieza en 360 días cotizados en los seis años anteriores, que generan 120 días de prestación; el máximo, 720 días de prestación, exige 2.160 días cotizados."
+  fuente: "LGSS, art. 269.1"
+  cita: "Desde 360 hasta 539 | 120"
+  dificultad: 3
+
+- id: sl-07-q12
+  enunciado: "Sin hijos comunes, para que la pareja de hecho superviviente tenga derecho a la pensión vitalicia de viudedad se exige:"
+  opciones:
+    - "Dos años de convivencia e inscripción un año antes."
+    - "Tres años de convivencia, sin necesidad de inscripción."
+    - "Cinco años de convivencia e inscripción dos años antes."
+    - "Inscripción cinco años antes, sin exigir convivencia."
+  correcta: 2
+  explicacion: "El art. 221.2 exige una convivencia estable y notoria ininterrumpida no inferior a cinco años y la inscripción en un registro de parejas de hecho o documento público con una antelación mínima de dos años. Con hijos comunes basta una convivencia de dos años."
+  fuente: "LGSS, art. 221.2"
+  cita: "una convivencia estable y notoria con carácter inmediato al fallecimiento del causante y con una duración ininterrumpida no inferior a cinco años"
+  dificultad: 3
